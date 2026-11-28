@@ -3522,5 +3522,10 @@
   "status": 200,
   "logo": "https://www.clonk.ai/apple-icon.png",
   "image": "https://clonk.ai/og-image.png"
+ },
+ "hackllm-jailbreaks": {
+  "verifie": "2026-11-28",
+  "status": 200,
+  "logo": "https://www.hackllm.biz/assets/favicon.svg"
  }
 }
