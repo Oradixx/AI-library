@@ -20594,5 +20594,33 @@
     "url": "https://delta.dev"
    }
   ]
+ },
+ {
+  "nom": "Clonk",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://clonk.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Appli Mac qui pilote des essaims d'agents (Claude Code, Codex, Cursor, Copilot, Antigravity, Grok, OpenCode, Kimi, Pi) depuis une seule conversation, sur vos abonnements existants et sur toutes vos machines, locales ou cloud. Un « Commander » par projet répartit le travail entre les agents et boucle sur un objectif (/goal) jusqu'à l'atteindre, y compris la nuit. Simulateur iOS intégré, mise en ligne web et TestFlight en un clic, appli iPhone pour suivre, travail à plusieurs.",
+  "offre": "Free sans crédits (vos propres abonnements), Pro à 12 $/mois, Team à 29 $/mois, 3 jours de Pro offerts. Licence à vie à 99 $ pendant le Black Friday (jusqu'au 1er décembre 2026). Mac Apple silicon uniquement, code fermé. Les comparaisons avec T3 Code (« 80 % plus léger ») viennent de l'éditeur.",
+  "licence": "",
+  "tags": [
+   "cockpit",
+   "mac",
+   "essaim",
+   "ios"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/0xPaulius/status/2126425239802310697",
+  "coeur": false,
+  "accroche": "Cockpit Mac où un « Commander » fait travailler des essaims d'agents vers un objectif",
+  "usage": [
+   "Lancer une app web ou iPhone et laisser les agents la construire pendant la nuit",
+   "Répartir un projet entre Claude Code, Codex et Cursor depuis une seule conversation"
+  ],
+  "slug": "clonk",
+  "lot": 6
  }
 ]
