@@ -7,7 +7,6 @@ cursor-cloud-agents
 datacamp
 designeer-xyz
 openai-codex-for-oss
-openclaw-test-audit-skill
 perplexity-education-pro
 perplexity-pro-edu
 ported2browser-com
@@ -15,4 +14,5 @@ portfolio-0z5a-github-io
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
 skill-issue-in
+snl-ucsb-paper-writing-skill
 snowflake
