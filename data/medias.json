@@ -1253,7 +1253,7 @@
   "verifie": "2026-11-28",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/990613b2d1194e7bdeb7a495537bf052a2f9c6c3ef5dcba5b56f56b32efdceeb/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/1c97211a1096c0b30c613c1cb228c63ebcc2f0aef92f76404bb948e0cad207ba/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-11-28",
@@ -2551,8 +2551,7 @@
  },
  "driftbase-app": {
   "verifie": "2026-11-28",
-  "status": 200,
-  "logo": "https://driftbase.app/favicon.svg"
+  "status": 0
  },
  "eloshapes": {
   "verifie": "2026-11-28",
@@ -3527,5 +3526,9 @@
   "verifie": "2026-11-28",
   "status": 200,
   "logo": "https://www.hackllm.biz/assets/favicon.svg"
+ },
+ "find-skills": {
+  "verifie": "2026-11-28",
+  "status": 200
  }
 }

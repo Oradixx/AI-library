@@ -6,6 +6,7 @@ claude-pro
 cursor-cloud-agents
 datacamp
 designeer-xyz
+driftbase-app
 openai-codex-for-oss
 perplexity-education-pro
 perplexity-pro-edu
