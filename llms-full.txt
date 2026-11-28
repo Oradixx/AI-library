@@ -1,4 +1,4 @@
-# AI library : index complet (761 outils)
+# AI library : index complet (762 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -271,7 +271,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - llama-bench — Outil de llama.cpp qui mesure la vitesse d'un modèle en jetons par seconde. Gratuit. https://github.com/ggml-org/llama.cpp (llama-bench)
 - llmfit — Vérifie si un fichier de modèle tient dans la mémoire de sa machine. Gratuit. https://github.com/AlexsJones/llmfit (llmfit)
 - Local Model Explorer — Space LocalLLaMA qui montre quelles quantifications GGUF tiennent sur ton GPU, ton Mac ou ton CPU. Gratuit. https://huggingface.co/spaces/LocalLLaMA/local-model-explorer (local-model-explorer)
-- localmaxxing.com — Site qui publie des mesures de performance de modèles locaux. Gratuit. https://localmaxxing.com (localmaxxing-com)
+- LocalMaxxing — Mesures réelles de vitesse des modèles locaux selon le matériel et le moteur. Gratuit, Freemium. https://localmaxxing.com (localmaxxing-com)
 - mac-llm-bench — Banc de mesures pour connaître les performances des LLM sur Mac. Gratuit. https://github.com/enescingoz/mac-llm-bench (mac-llm-bench)
 - omlx.ai/benchmarks — Page de mesures de performance publiées pour le moteur oMLX. Gratuit. https://omlx.ai/benchmarks (omlx-ai-benchmarks)
 - SiliconBench (arXiv 2609.19169) — Article arXiv qui mesure les écarts réels entre moteurs d'inférence. Gratuit. https://arxiv.org/abs/2609.19169 (siliconbench-arxiv-2609-19169)
@@ -875,6 +875,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - agents-radar — Suit les dépôts IA en tendance pour repérer de nouveaux projets. Gratuit. https://github.com/duanyytop/agents-radar (agents-radar)
 - free-llm-api-resources (cheahjs) — Liste d'API de modèles de langage accessibles gratuitement. Gratuit. https://github.com/jtig37/free-llm-api-resources (free-llm-api-resources-cheahjs)
+- HackLLM : jailbreaks — 125 prompts de jailbreak par modèle, plus un annuaire des LLM gratuits et non censurés. Gratuit. https://hackllm.biz/jailbreaks (hackllm-jailbreaks)
 - Hermes Agent docs : fallback providers — Documentation de Hermes Agent sur les fournisseurs de secours et les pools de clés. Gratuit. https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers (hermes-agent-docs-fallback-providers)
 
 ### Opportunités et concours

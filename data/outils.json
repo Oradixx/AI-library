@@ -4597,29 +4597,34 @@
   "lot": 1
  },
  {
-  "nom": "localmaxxing.com",
+  "nom": "LocalMaxxing",
   "theme": "Mesure et benchmarks",
   "url": "https://localmaxxing.com",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Freemium"
   ],
   "statut": "Noté",
-  "description": "Publication de mesures.",
-  "offre": "",
+  "description": "Tests de vitesse d'inférence locale fournis par la communauté : tokens par seconde selon le GPU, la puce Apple Silicon, le CPU et le moteur (llama.cpp, Ollama, LM Studio). Plus de 13 600 tests, 1 000 modèles et 120 configurations matérielles, avec classement, calculateur de décodage et benchmarks de qualité.",
+  "offre": "Consultation gratuite. CLI lmx pour publier ses propres mesures (lmx speed-test). Propose aussi la location d'endpoints au token et une offre Pro avec API.",
   "licence": "",
   "tags": [
-   "bench"
+   "bench",
+   "local",
+   "gpu",
+   "mac"
   ],
   "source": "Documents et fil",
   "post": "",
   "slug": "localmaxxing-com",
-  "accroche": "Site qui publie des mesures de performance de modèles locaux",
+  "accroche": "Mesures réelles de vitesse des modèles locaux selon le matériel et le moteur",
   "usage": [
-   "Consulter des mesures publiées avant de choisir un modèle local",
-   "Comparer ses propres résultats à des mesures publiées"
+   "Savoir à quelle vitesse un modèle tournera sur son Mac avant de le télécharger",
+   "Comparer llama.cpp, Ollama et LM Studio sur la même machine",
+   "Publier ses propres mesures avec le CLI lmx"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 6
  },
  {
   "nom": "mac-llm-bench",
@@ -20622,5 +20627,38 @@
   ],
   "slug": "clonk",
   "lot": 6
+ },
+ {
+  "nom": "HackLLM : jailbreaks",
+  "theme": "Listes et catalogues",
+  "url": "https://hackllm.biz/jailbreaks",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Collection de 125 prompts de jailbreak classés par modèle, sur un site qui recense aussi les accès gratuits aux LLM (freeLLM) et les modèles locaux non censurés avec leurs besoins en mémoire (HackLocal).",
+  "offre": "Gratuit. Contourner les protections d'un service peut enfreindre ses conditions d'utilisation et faire suspendre le compte : à réserver aux modèles locaux ou au test de robustesse.",
+  "licence": "",
+  "tags": [
+   "jailbreak",
+   "prompts",
+   "non censuré"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/monokern/status/2126277870435909837",
+  "coeur": false,
+  "accroche": "125 prompts de jailbreak par modèle, plus un annuaire des LLM gratuits et non censurés",
+  "usage": [
+   "Tester la robustesse d'un modèle local ou de son propre agent",
+   "Trouver un modèle local non censuré adapté à sa mémoire"
+  ],
+  "slug": "hackllm-jailbreaks",
+  "lot": 6,
+  "liens": [
+   {
+    "label": "HackLLM : LLM gratuits et modèles locaux",
+    "url": "https://hackllm.biz"
+   }
+  ]
  }
 ]
