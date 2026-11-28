@@ -1,4 +1,4 @@
-# AI library : index complet (762 outils)
+# AI library : index complet (763 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -667,6 +667,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - cloudflare/security-audit-skill — Skill de Cloudflare qui fait auditer la sécurité d'un code par un agent. Gratuit. https://github.com/cloudflare/security-audit-skill (cloudflare-security-audit-skill)
 - Context Mode (MCP) — Serveur MCP qui réduit le contexte consommé par l'agent. Gratuit. (context-mode-mcp)
 - diagram-design — Skill qui aide un agent à produire des diagrammes clairs. Gratuit. https://github.com/cathrynlavery/diagram-design (diagram-design)
+- find-skills (Vercel) — Fait chercher et installer des skills par l'agent dans le catalogue public skills.sh. Gratuit, Open source. https://github.com/vercel-labs/skills/tree/main/skills/find-skills (find-skills)
 - gods-eye-view — Simulateur 3D de satellite espion qui tourne dans le navigateur. Gratuit, Open source. https://github.com/bilawalsidhu/gods-eye-view (gods-eye-view)
 - google/elephant-goldfish-model — Plugin où un agent écrit un design doc que des sessions neuves critiquent. Gratuit, Open source. https://github.com/google/elephant-goldfish-model (google-elephant-goldfish-model)
 - Graphify — Cartographie une base de code pour que Claude puisse l'interroger. Gratuit, Open source. https://github.com/Graphify-Labs/graphify (graphify)

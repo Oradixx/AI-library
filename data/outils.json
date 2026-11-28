@@ -20660,5 +20660,39 @@
     "url": "https://hackllm.biz"
    }
   ]
+ },
+ {
+  "nom": "find-skills (Vercel)",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Skill officielle du CLI skills de Vercel : quand on demande « existe-t-il une skill pour X ? », l'agent consulte le classement skills.sh, lance npx skills find, vérifie la qualité (installations, auteur, étoiles GitHub) et propose la commande d'installation.",
+  "offre": "Simple fichier d'instructions, sans script. Le CLI l'installe d'office au niveau utilisateur (~/.agents/skills et ~/.claude/skills), même pour une installation de projet. Retrait : npx skills remove find-skills -g.",
+  "licence": "MIT",
+  "tags": [
+   "skill",
+   "catalogue",
+   "npx skills"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Fait chercher et installer des skills par l'agent dans le catalogue public skills.sh",
+  "usage": [
+   "Demander à son agent s'il existe une skill pour une tâche",
+   "Comparer plusieurs skills avant d'en installer une"
+  ],
+  "slug": "find-skills",
+  "lot": 6,
+  "liens": [
+   {
+    "label": "Catalogue skills.sh",
+    "url": "https://skills.sh"
+   }
+  ]
  }
 ]
