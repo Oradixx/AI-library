@@ -17,3 +17,4 @@ reddit-r-localaistack-reglages-qwen3-6
 skill-issue-in
 snl-ucsb-paper-writing-skill
 snowflake
+uber-software-factory

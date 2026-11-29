@@ -1253,7 +1253,7 @@
   "verifie": "2026-11-29",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/8230e5250a061a0a3762dba2a59310058b4f3c78b3a942ec0e717ad7ae1ad4c5/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/289e78278146db44f1c0eb6c147aa95341536885df1090505ac7b2b5afd203ca/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-11-29",
@@ -1711,8 +1711,8 @@
  "capcut": {
   "verifie": "2026-11-29",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-11-29",
@@ -1769,7 +1769,7 @@
  "safe-exam-browser": {
   "verifie": "2026-11-29",
   "status": 200,
-  "logo": "https://safeexambrowser.org/apple-touch-icon.png?v=gAEABXnBxw"
+  "logo": "data:,"
  },
  "google-chrome": {
   "verifie": "2026-11-29",
@@ -2203,7 +2203,8 @@
  "fireworks-ai": {
   "verifie": "2026-11-29",
   "status": 200,
-  "logo": "https://fireworks.ai/favicon.ico"
+  "logo": "https://fireworks.ai/apple-icon.png?7a21affc7a2d4744",
+  "image": "https://cdn.sanity.io/images/pv37i0yn/horizon/899fcf63d80829771ad528d647686f3d7265fe23-1200x720.png?v=2026-10-14T02%3A51%3A14Z"
  },
  "zcode-z-ai": {
   "verifie": "2026-11-29",
@@ -3525,7 +3526,7 @@
   "verifie": "2026-11-29",
   "status": 200,
   "logo": "https://www.clonk.ai/apple-icon.png",
-  "image": "https://clonk.ai/og-image.png"
+  "image": "https://clonk.ai/og-image.png?v=2"
  },
  "hackllm-jailbreaks": {
   "verifie": "2026-11-29",
@@ -3556,5 +3557,154 @@
   "status": 200,
   "logo": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
   "image": "https://substackcdn.com/image/fetch/$s_!7IJp!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.45!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc364211b-5f05-4834-9c12-d2485bf0a608_281x612.jpeg"
+ },
+ "agency-agents": {
+  "verifie": "2026-11-29",
+  "status": 200
+ },
+ "myclaw": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://myclaw.ai/brand/wink-v20261116/icons/180.png",
+  "image": "https://myclaw.ai/og/home-ai-team-v20261117.png"
+ },
+ "google-workspace-mcp": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/touchicon-180-new.png",
+  "image": "https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/opengraph/white.png"
+ },
+ "code-execution-with-mcp-anthropic": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "image": "https://assets.claude.com/a7ec054fc759aa6d1155b49e382b921492815dcf.jpg"
+ },
+ "code-mode-cloudflare": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://blog.cloudflare.com/favicon.ico",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01KW47KP2ERHW0YYWZBD4YRP8X.png"
+ },
+ "uber-software-factory": {
+  "verifie": "2026-11-29",
+  "status": 406
+ },
+ "unsloth-mcp-engines": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F2815821428-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252FHpyELzcNe0topgVLGCZY%252Fsites%252Fsite_mXXTe%252Ficon%252FUdYqQdRpLXMz6O8ejTLD%252Funsloth%2520sticker.png%3Falt%3Dmedia%26token%3D2a5ba961-51cb-4094-8545-6eb20ad1e06e&width=180&height=180&sign=b709942c962da64a60984fd0aa47638b&sv=3",
+  "image": "https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F2815821428-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252FHpyELzcNe0topgVLGCZY%252Fsites%252Fsite_mXXTe%252Fsocialpreview%252FOeFDVbzp4cgwaId7PbvL%252Funsloth%2520docs%2520pic.png%3Falt%3Dmedia%26token%3Df34a6bcc-db15-449a-bc2d-e0e8f52fe953&width=1200&height=630&sign=9a9d6aae5e35625d4a32adaf8cf74290&sv=3"
+ },
+ "gguf-pieges-hugging-face-malspark": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://malspark.com/apple-touch-icon.png",
+  "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png"
+ },
+ "lmarena": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://arena.ai/apple-touch-icon.png",
+  "image": "https://indexable.arena.ai/routes/arena-preview--og-twitter--1200x630--v1.jpg"
+ },
+ "swe-bench-verified": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://www.swebench.com/favicon.ico"
+ },
+ "terminal-bench": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://www.tbench.ai/fav.png",
+  "image": "https://www.tbench.ai/terminal-bench-og-1200x630.png"
+ },
+ "humanity-s-last-exam": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://lastexam.ai/apple-icon.png?70bf7382ad9f096e",
+  "image": "https://lastexam.ai/social/hle.png"
+ },
+ "arc-agi": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://arcprize.org/media/images/favicon.png",
+  "image": "https://arcprize.org/media/images/og-image-default.jpg"
+ },
+ "gpqa-diamond": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://github.com/idavidrein.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/idavidrein/gpqa"
+ },
+ "mmlu-pro": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/TIGER-Lab/MMLU-Pro.png"
+ },
+ "livecodebench": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://livecodebench.github.io/images/favicon.svg"
+ },
+ "aider-polyglot": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://aider.chat/assets/icons/apple-touch-icon.png",
+  "image": "https://aider.chat/assets/leaderboard.jpg"
+ },
+ "osworld": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "http://osworld-v1.xlang.ai/static/images/favicon.png"
+ },
+ "tau2-bench": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://github.com/sierra-research.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/sierra-research/tau2-bench"
+ },
+ "metr-time-horizons": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://metr.org/assets/images/favicon/apple-touch-icon.png",
+  "image": "https://metr.org/assets/images/logo/og-image-logo.png"
+ },
+ "frontiermath": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://epoch.ai/favicon.svg",
+  "image": "https://epoch.ai/legacy_assets/images/frontiermath-banner.png"
+ },
+ "epoch-ai-benchmarking-hub": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://epoch.ai/favicon.svg",
+  "image": "https://epoch.ai/assets/images/datahub/thumbnails/benchmarking-thumbnail.png"
+ },
+ "matharena": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://matharena.ai/static/images/optimized/favicon-small.ico?v=1795622439000000000",
+  "image": "https://matharena.ai/static/images/social-card.png?v=1795622439000000000"
+ },
+ "scale-seal-leaderboards": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://labs.scale.com/apple-touch-icon.png",
+  "image": "https://labs.scale.com/og?title=AI%20Model%20Leaderboards%20%26%20Benchmarks&subtitle=Scale%20Labs&theme=light"
+ },
+ "browsecomp": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5vsvsjylZKyS0lbYCdDwyI/e8b19cebbb2bbf843119bce363d5a5f5/BrowseComp_artcard_16.9.png?w=1600&h=900&fit=fill"
+ },
+ "gdpval": {
+  "verifie": "2026-11-29",
+  "status": 200,
+  "logo": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/65D5lQ6o5VqRjLuebLijXO/63db445c96aa2ec29d5a4e76fe20169d/GDPval__Art_Card.png?w=1600&h=900&fit=fill"
  }
 }
