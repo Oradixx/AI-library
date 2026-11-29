@@ -13,7 +13,7 @@ const CHIPS = [
 const RANK = { "À tester": 0, "À lire": 1, "": 2, "Noté": 2, "Écarté": 9 };
 
 let items = [], rayons = [], medias = {}, bySlug = {}, rayonOf = {}, maxLot = 1;
-const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "" };
+const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "", avec: "" };
 let lastList = [];
 let lastFocus = null;
 let pouce = null;
@@ -34,6 +34,7 @@ function readHash() {
   state.q = p.get("q") || "";
   state.tarifs = new Set((p.get("tarif") || "").split(",").filter(Boolean));
   state.outil = p.get("outil") || "";
+  state.avec = state.outil ? p.get("avec") || "" : "";
   state.vue = p.get("vue") || "";
   $("q").value = state.q;
 }
@@ -46,6 +47,7 @@ function hashFor(over = {}) {
   if (s.tarifs.size) p.set("tarif", [...s.tarifs].join(","));
   if (s.vue) p.set("vue", s.vue);
   if (s.outil) p.set("outil", s.outil);
+  if (s.outil && s.avec) p.set("avec", s.avec);
   const h = p.toString();
   return h ? "#" + h : location.pathname + location.search;
 }
@@ -334,22 +336,82 @@ function openFiche(slug, push = true) {
       ${(it.usage || []).length ? `<h3>Cas d'usage</h3><ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
       ${it.offre ? `<h3>Offre et points d'attention</h3><p class="offre">${esc(it.offre)}</p>` : ""}
       ${img ? `<img class="apercu" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+      ${comparePicker(it)}
       ${alts.length ? `<h3>Dans le même rayon</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
       <p class="foot">${m.verifie ? `Lien vérifié le ${esc(fmtDate(new Date(m.verifie)))}. ` : ""}Cas d'usage rédigés avec une IA, à vérifier.</p>
     </div>
     <div class="pouce">${idx > 0 ? `<button class="btn ico" type="button" data-step="-1" aria-label="Outil précédent">${ICO.prec}</button>` : ""}${linkBtn(links[0], true)}${idx >= 0 && idx < lastList.length - 1 ? `<button class="btn ico" type="button" data-step="1" aria-label="Outil suivant">${ICO.suiv}</button>` : ""}<button class="btn ico" type="button" data-close aria-label="Fermer la fiche">${ICO.fermer}</button></div>`;
+  showPanel(f, push, slug, "");
+  f.classList.remove("cmp");
+  pouce?.disconnect();
+  pouce = new IntersectionObserver(([e]) => f.classList.toggle("defile", !e.isIntersecting && e.boundingClientRect.top < 0), { root: f });
+  pouce.observe(f.querySelector(".acces"));
+  $("fiche-titre").focus({ preventScroll: true });
+}
+
+function showPanel(f, push, slug, avec) {
   f.hidden = false;
   $("veil").hidden = false;
   setInert(true);
   document.body.style.overflow = "hidden";
   state.outil = slug;
+  state.avec = avec;
   if (push) history.pushState(null, "", hashFor());
   fichePoussee = push || fichePoussee;
   f.scrollTop = 0;
   f.classList.remove("defile");
+}
+
+// ---------- Comparaison de deux outils ----------
+// Candidats : le même thème, ou le même rayon quand le thème est seul.
+function peersOf(it) {
+  const ok = (x) => x.slug !== it.slug && x.statut !== "Écarté";
+  const same = items.filter((x) => x.theme === it.theme && ok(x));
+  return sorted(same.length ? same : items.filter((x) => rayonName(x) === rayonName(it) && ok(x)));
+}
+function compareOptions(it, current = "") {
+  return peersOf(it).map((x) => `<option value="${esc(x.slug)}"${x.slug === current ? " selected" : ""}>${esc(x.nom)}</option>`).join("");
+}
+function comparePicker(it) {
+  if (!peersOf(it).length) return "";
+  return `<h3>Comparer</h3><label class="cmp-pick">Comparer avec <select data-compare="${esc(it.slug)}"><option value="">Choisir un outil…</option>${compareOptions(it)}</select></label>`;
+}
+function openCompare(a, b, push = true) {
+  const A = bySlug[a], B = bySlug[b];
+  if (!A || !B || a === b) return A ? openFiche(a, push) : closeFiche(false);
+  const f = $("fiche");
+  f.style.setProperty("--bind", colorOf(A));
+  const tagsA = new Set(A.tags || []), tagsB = new Set(B.tags || []);
+  const tags = (it, other) => (it.tags || []).map((t) => `<span class="pill${other.has(t) ? " commun" : ""}">${esc(t)}</span>`).join("") || "—";
+  const list = (it) => ((it.usage || []).length ? `<ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : "—");
+  const links = (it) => accessList(it).slice(0, -1).map((l, i) => linkBtn(l, i === 0)).join("") || "—";
+  const ligne = (label, fa, fb) => `<div class="cmp-row"><h3>${label}</h3><div>${fa}</div><div>${fb}</div></div>`;
+  const txt = (v) => (v ? `<p>${esc(v)}</p>` : "<p>—</p>");
+  f.innerHTML = `
+    <header class="bande">
+      <div class="bar"><span class="nav"><button type="button" data-outil="${esc(a)}">Retour à la fiche</button><button type="button" data-close>Fermer</button></span></div>
+      <h2 id="fiche-titre" tabindex="-1">Comparer</h2>
+      <p class="ou">${esc(rayonOf[A.theme].nom)} › ${esc(A.theme)}${A.theme !== B.theme ? ` et ${esc(B.theme)}` : ""}</p>
+    </header>
+    <div class="body">
+      <div class="cmp-row cmp-head"><span></span>
+        <div><a href="${hashFor({ outil: a, avec: "" })}" data-outil="${esc(a)}">${logo(A)}${esc(A.nom)}</a></div>
+        <div><a href="${hashFor({ outil: b, avec: "" })}" data-outil="${esc(b)}">${logo(B)}${esc(B.nom)}</a>
+          <label class="cmp-pick">Changer <select data-compare="${esc(a)}">${compareOptions(A, b)}</select></label></div>
+      </div>
+      ${ligne("En bref", txt(A.accroche), txt(B.accroche))}
+      ${ligne("Tarif", `<div class="tags">${pills(A, 6)}</div>`, `<div class="tags">${pills(B, 6)}</div>`)}
+      ${ligne("Licence", txt(A.licence), txt(B.licence))}
+      ${ligne("À quoi ça sert", txt(A.description), txt(B.description))}
+      ${ligne("Cas d'usage", list(A), list(B))}
+      ${ligne("Offre et points d'attention", txt(A.offre), txt(B.offre))}
+      ${ligne("Mots-clés", `<div class="tags">${tags(A, tagsB)}</div>`, `<div class="tags">${tags(B, tagsA)}</div>`)}
+      ${ligne("Accès", `<div class="acces">${links(A)}</div>`, `<div class="acces">${links(B)}</div>`)}
+      <p class="foot">Les mots-clés en commun sont soulignés. Cas d'usage rédigés avec une IA, à vérifier.</p>
+    </div>`;
+  showPanel(f, push, a, b);
+  f.classList.add("cmp");
   pouce?.disconnect();
-  pouce = new IntersectionObserver(([e]) => f.classList.toggle("defile", !e.isIntersecting && e.boundingClientRect.top < 0), { root: f });
-  pouce.observe(f.querySelector(".acces"));
   $("fiche-titre").focus({ preventScroll: true });
 }
 
@@ -364,7 +426,7 @@ function closeFiche(push = true) {
   $("veil").hidden = true;
   setInert(false);
   document.body.style.overflow = "";
-  state.outil = "";
+  state.outil = ""; state.avec = "";
   if (push) replaceHash();
   if (!was) return;
   const back = lastFocus && document.contains(lastFocus) ? lastFocus : $("list").querySelector(`[data-outil="${CSS.escape(was)}"]`);
@@ -373,6 +435,7 @@ function closeFiche(push = true) {
 }
 
 function step(d) {
+  if (state.avec) return;
   const i = lastList.findIndex((x) => x.slug === state.outil);
   const next = lastList[i + d];
   if (next) openFiche(next.slug, false), replaceHash();
@@ -455,9 +518,14 @@ document.addEventListener("keydown", (e) => {
 window.addEventListener("popstate", () => {
   const was = state.outil;
   readHash(); render();
-  if (state.outil) return openFiche(state.outil, false);
+  if (state.outil) return state.avec ? openCompare(state.outil, state.avec, false) : openFiche(state.outil, false);
   fichePoussee = false;
   if (was && !$("fiche").hidden) { state.outil = was; closeFiche(false); }
+});
+document.addEventListener("change", (e) => {
+  const sel = e.target.closest("[data-compare]");
+  // Remplace l'entrée d'historique : « Fermer » referme tout, comme depuis une fiche.
+  if (sel && sel.value) { openCompare(sel.dataset.compare, sel.value, false); replaceHash(); }
 });
 $("q").addEventListener("input", () => { state.q = $("q").value.trim(); replaceHash(); render(); });
 for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", render);
@@ -482,7 +550,7 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     maxLot = Math.max(1, ...items.map((it) => it.lot || 1));
     readHash();
     render();
-    if (state.outil) openFiche(state.outil, false);
+    if (state.outil) state.avec ? openCompare(state.outil, state.avec, false) : openFiche(state.outil, false);
     else if (state.rayon || state.vue || filtersActive()) $("list").scrollIntoView();
   })
   .catch(() => {

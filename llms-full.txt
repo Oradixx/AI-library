@@ -1,4 +1,4 @@
-# AI library : index complet (767 outils)
+# AI library : index complet (793 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -16,6 +16,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - IronClaw — Agent personnel léger de NEAR AI, cloisonné par un bac à sable WebAssembly. Gratuit, Open source. https://github.com/nearai/ironclaw (ironclaw)
 - Letta (ex-MemGPT) — Agent dont la mémoire à long terme est organisée en niveaux. Gratuit, Open source. https://github.com/letta-ai/letta (letta-ex-memgpt)
 - Migration Grok Bot → MausBot → OpenBot : leçons — Leçons d'une migration entre agents personnels, centrée sur les webhooks. Gratuit. (migration-grok-bot-mausbot-openbot-lecons)
+- MyClaw — Des coéquipiers IA hébergés, chacun avec son rôle, ses outils et son ordinateur cloud. Payant. https://myclaw.ai (myclaw)
 - nanobot — Agent personnel compact en Python, facile à lire et à modifier. Gratuit, Open source. https://github.com/HKUDS/nanobot (nanobot)
 - NanoClaw — Agent personnel léger qui isole chaque conversation dans son propre conteneur. Gratuit, Open source. https://github.com/nanocoai/nanoclaw (nanoclaw)
 - Open Duet (Anil-matcha) — Équipe de collègues IA qui pilote vos agents de code et vos modèles. Gratuit, Open source. (open-duet-anil-matcha)
@@ -133,11 +134,13 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Browser Use — Bibliothèque qui laisse un agent IA naviguer sur le web à votre place. Gratuit, Open source. https://browser-use.com (browser-use)
 - Browserbase — Service cloud qui fournit des navigateurs sans interface à la demande. Freemium. https://www.browserbase.com (browserbase)
 - Chrome DevTools MCP — Serveur MCP qui donne à un agent les outils de développement de Chrome. Gratuit, Open source. https://github.com/ChromeDevTools/chrome-devtools-mcp (chrome-devtools-mcp)
+- Code Mode (Cloudflare) — Donner à un agent toute une API sous forme de TypeScript plutôt que des centaines d'outils. Gratuit, Open source. https://blog.cloudflare.com/code-mode/ (code-mode-cloudflare)
 - Composio — Plateforme qui donne aux agents des centaines d'intégrations prêtes à l'emploi. Freemium. https://composio.dev (composio)
 - cua-driver (Computer Use) — Pilote multiplateforme qui laisse un agent utiliser clavier, souris et écran d'un ordinateur. Gratuit, Open source. https://github.com/trycua/cua (cua-driver-computer-use)
 - Docker MCP Gateway — Passerelle de Docker qui regroupe plusieurs serveurs MCP derrière un seul point d'accès. Gratuit, Open source. https://github.com/docker/mcp-gateway (docker-mcp-gateway)
 - FastMCP — Bibliothèque Python pour créer rapidement des serveurs MCP. Gratuit, Open source. https://gofastmcp.com (fastmcp)
 - Ghidra + MCP Ghidra — Outil de rétro-ingénierie de la NSA, pilotable par un agent via un serveur MCP. Gratuit, Open source. https://ghidra-sre.org (ghidra-mcp-ghidra)
+- Google Workspace MCP — Les serveurs MCP officiels de Google pour Gmail, Drive, Docs, Calendar et le reste. Gratuit. https://developers.google.com/workspace/guides/configure-mcp-servers (google-workspace-mcp)
 - Hermes Home Assistant / Content Engine / ImageGen / YouTube Dock — Plugins Hermes pour domotique, contenu, images et YouTube, sans besoin identifié. Gratuit. (hermes-home-assistant-content-engine-imagegen-youtube-dock)
 - Hermes Sheets — Plugin Hermes pour lancer des recherches à partir d'un tableur. Gratuit. (hermes-sheets)
 - Hermes Shortcuts — Plugin qui permet d'interroger Hermes avec Siri ou l'app Raccourcis. Gratuit. (hermes-shortcuts)
@@ -153,6 +156,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Stagehand — Framework de Browserbase pour piloter un navigateur en mêlant code et langage naturel. Gratuit, Open source. https://www.stagehand.dev (stagehand)
 - TinyFish — Service d'agents qui naviguent et agissent sur des sites web. Freemium. https://www.tinyfish.ai (tinyfish)
 - ToolHive — Outil de Stacklok qui lance et gère des serveurs MCP dans des conteneurs. Gratuit, Open source. https://github.com/stacklok/toolhive (toolhive)
+- Unsloth : piloter Blender, Unreal et Unity — Un modèle local qui crée des assets dans Blender, Unreal ou Unity tout seul. Gratuit, Open source. https://unsloth.ai/docs/basics/mcp/mcp-engines (unsloth-mcp-engines)
 - Workato Enterprise MCP — Serveurs MCP d'entreprise proposés par la plateforme d'automatisation Workato. Payant. https://www.workato.com (workato-enterprise-mcp)
 - Zapier MCP — Service qui ouvre les actions Zapier aux agents via MCP. Freemium. https://zapier.com/mcp (zapier-mcp)
 
@@ -265,7 +269,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### Mesure et benchmarks
 
-- Artificial Analysis — Site qui compare les modèles d'IA sur la qualité, la vitesse et le prix. Gratuit. https://artificialanalysis.ai (artificial-analysis)
+- Artificial Analysis — Intelligence, vitesse et prix des modèles comparés par un tiers indépendant. Gratuit. https://artificialanalysis.ai (artificial-analysis)
 - BFCL — Classement de Berkeley qui mesure la capacité des modèles à appeler des outils. Gratuit. https://gorilla.cs.berkeley.edu/leaderboard.html (bfcl)
 - caffeinate -i — Commande macOS qui empêche la mise en veille du Mac pendant un test. Gratuit. https://ss64.com/mac/caffeinate.html (caffeinate-i)
 - FineEnvs / multi-harness-rl — Ressource qui montre que le harnais peut déplacer un score de 13 points. Gratuit. https://github.com/adithya-s-k/FineEnvs (fineenvs-multi-harness-rl)
@@ -277,6 +281,27 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - mac-llm-bench — Banc de mesures pour connaître les performances des LLM sur Mac. Gratuit. https://github.com/enescingoz/mac-llm-bench (mac-llm-bench)
 - omlx.ai/benchmarks — Page de mesures de performance publiées pour le moteur oMLX. Gratuit. https://omlx.ai/benchmarks (omlx-ai-benchmarks)
 - SiliconBench (arXiv 2609.19169) — Article arXiv qui mesure les écarts réels entre moteurs d'inférence. Gratuit. https://arxiv.org/abs/2609.19169 (siliconbench-arxiv-2609-19169)
+
+### Benchmarks de référence
+
+- Aider Polyglot — Le classement d'édition de code multi-langages, avec le coût. Gratuit. https://aider.chat/docs/leaderboards/ (aider-polyglot)
+- ARC-AGI — Puzzles faciles pour un humain, durs pour une IA : le test de généralisation. Gratuit. https://arcprize.org/leaderboard (arc-agi)
+- BrowseComp (OpenAI) — Mesure les agents qui cherchent une aiguille sur le web. Gratuit. https://openai.com/index/browsecomp/ (browsecomp)
+- Epoch AI Benchmarking Hub — Les résultats de benchmarks mesurés par un tiers indépendant. Gratuit. https://epoch.ai/benchmarks (epoch-ai-benchmarking-hub)
+- FrontierMath (Epoch AI) — Les maths de niveau recherche, pour mesurer le haut du panier. Gratuit. https://epoch.ai/frontiermath (frontiermath)
+- GDPval (OpenAI) — Mesure les IA sur de vrais livrables de 44 métiers face à des experts. Gratuit. https://openai.com/index/gdpval/ (gdpval)
+- GPQA Diamond — Questions de sciences niveau doctorat qu'on ne trouve pas sur Google. Gratuit. https://github.com/idavidrein/gpqa (gpqa-diamond)
+- Humanity's Last Exam — Les questions les plus dures que des experts ont pu écrire pour les IA. Gratuit. https://lastexam.ai (humanity-s-last-exam)
+- LiveCodeBench — Benchmark de code sans triche : des problèmes publiés après l'entraînement. Gratuit. https://livecodebench.github.io (livecodebench)
+- LMArena — Le classement des modèles par votes humains à l'aveugle. Gratuit. https://lmarena.ai (lmarena)
+- MathArena — Les modèles face aux concours de maths, sans contamination. Gratuit. https://matharena.ai (matharena)
+- METR : horizon temporel des tâches — Combien de temps de travail humain un agent sait accomplir seul. Gratuit. https://metr.org/time-horizons/ (metr-time-horizons)
+- MMLU-Pro — QCM de culture générale avancée, très utilisé pour les modèles ouverts. Gratuit. https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro (mmlu-pro)
+- OSWorld — Mesure les agents qui pilotent un vrai ordinateur. Gratuit. https://os-world.github.io (osworld)
+- Scale SEAL Leaderboards — Classements sur des tests privés, plus durs à truquer. Gratuit. https://scale.com/leaderboard (scale-seal-leaderboards)
+- SWE-bench Verified — La référence pour mesurer un agent qui corrige de vrais bugs. Gratuit. https://www.swebench.com (swe-bench-verified)
+- Terminal-Bench — Mesure ce que valent les agents dans un vrai terminal. Gratuit. https://www.tbench.ai (terminal-bench)
+- τ²-bench (Sierra) — Mesure un agent de service client qui utilise des outils et suit des règles. Gratuit. https://github.com/sierra-research/tau2-bench (tau2-bench)
 
 ### Fine-tuning et ML
 
@@ -700,6 +725,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Statusline Claude Code coûteuse (gist) — Gist qui montre comment une statusline mal faite gaspille des tokens. Gratuit, Open source. https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce (statusline-claude-code-couteuse-gist)
 - taste-skill (senlindesign) — Skill qui extrait le style de design d'un site existant. Gratuit, Open source. https://github.com/senlindesign/taste-skill (taste-skill-senlindesign)
 - TasteSkill v2 (Leonxlnx) — Skill qui guide la direction artistique d'un agent et vérifie le rendu. Gratuit, Open source. https://github.com/Leonxlnx/taste-skill (tasteskill-v2-leonxlnx)
+- The Agency (agency-agents) — Plus de 230 sous-agents prêts à l'emploi, organisés comme une entreprise. Gratuit, Open source. https://github.com/msitarzewski/agency-agents (agency-agents)
 - tri-signets — Trie des liens d'outils IA en cinq questions et rend un verdict par outil. Gratuit. (tri-signets)
 - which-skills — Indique quelles skills, connecteurs et modes conviennent à une demande. Gratuit. (which-skills)
 
@@ -842,6 +868,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - FrankYouChill : stack d'agents open source — Panorama d'une stack open source pour développer des agents. Gratuit. (frankyouchill-stack-d-agents-open-source)
 - FrankYouChill : stack d'infra d'agents — Panorama de l'infrastructure nécessaire pour faire tourner des agents. Gratuit. (frankyouchill-stack-d-infra-d-agents)
 - FrankYouChill : stack IA locale — Discussion sur les stacks d'IA fonctionnant en local. Gratuit. (frankyouchill-stack-ia-locale)
+- GGUF piégés sur Hugging Face (Malspark) — Comment des GGUF piégés font exécuter des commandes, et comment les détecter. Gratuit. https://malspark.com/blog/malicious-gguf-models-hugging-face/ (gguf-pieges-hugging-face-malspark)
 - Harness, Loop, Graph : les 3 couches (Whitemon) — Les trois couches qui décident si un agent fonctionne. Gratuit. https://x.com/0xWhitemon/status/2119430401701621865 (harness-loop-graph-les-3-couches-whitemon)
 - Harness, Loops, Graphs : les 7 niveaux (m4lka) — Échelle en 7 niveaux pour rendre un agent vraiment autonome. Gratuit. https://x.com/m4lkxx/status/2114338456750997922 (harness-loops-graphs-les-7-niveaux-m4lka)
 - Hermes Agent : 9 étapes pour le rendre « super intelligent » — Méthode pour qu'Hermes Agent arrête de refaire les mêmes erreurs. Gratuit. https://x.com/BkashJosi/status/2123432148028002386 (hermes-agent-9-etapes-super-intelligent)
@@ -871,8 +898,10 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Self-hosted Claude Managed Agents (bêta privée) — Héberger soi-même le harness et les sandboxes des agents Claude. Gratuit. (self-hosted-claude-managed-agents-beta-privee)
 - Simon Høiberg : qualité Opus avec Qwen 27B — Approche pour rapprocher un petit modèle de la qualité d'Opus. Gratuit. (simon-hiberg-qualite-opus-avec-qwen-27b)
 - Steering de neurones sur Qwen3.5 4B — Expérience de pilotage de neurones sur un modèle Qwen. Gratuit. (steering-de-neurones-sur-qwen3-5-4b)
+- Uber : la « software factory » d'agents — Comment Uber fait tourner et évalue un million d'appels de skills par mois. Gratuit. https://www.uber.com/blog/efficient-software-factory/ (uber-software-factory)
 - Vasuman : article à coller dans Claude Code — Article conçu pour être collé directement dans Claude Code. Gratuit. (vasuman-article-a-coller-dans-claude-code)
 - Your Grok Bot Is Burning Money : Harness Fixes It — Séparer écriture, décision, règles et essaim pour un agent moins cher. Gratuit. https://x.com/irongiantXBT/status/2122662343306059780 (your-grok-bot-is-burning-money-harness-fixes-it)
+- « Code execution with MCP » (Anthropic) — Comment Anthropic a divisé par 75 le contexte d'outils d'un agent en lui faisant écrire du code. Gratuit. https://www.anthropic.com/engineering/code-execution-with-mcp (code-execution-with-mcp-anthropic)
 - « Superintelligence is Arriving » (Alexandr Wang) — Essai d'Alexandr Wang sur l'arrivée de la superintelligence et l'année à venir. Gratuit. https://x.com/alexandr_wang/status/2124636606959345776 (superintelligence-is-arriving-alexandr-wang)
 - « The End of Harness Engineering » — Article qui soutient que seul le jeu d'évaluation reste un travail humain. Gratuit. (the-end-of-harness-engineering)
 

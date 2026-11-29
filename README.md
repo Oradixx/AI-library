@@ -7,6 +7,7 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 - 8 rayons (Agents, Modèles, API et offres, Héberger, Construire, Design, Skills, Lire et apprendre), définis dans `data/rayons.json`. Chaque rayon regroupe des sous-thèmes.
 - Page d'accueil : 3 coups de cœur par rayon (`"coeur": true` dans les données).
 - Fiche par outil : description, cas d'usage, offre, liens d'accès, outils du même sous-thème. Lien direct : `#outil=<slug>`, ou la page de partage `outil/<slug>/` (aperçu avec image sur X, Slack…).
+- Comparaison de deux outils : depuis une fiche, « Comparer avec » propose les outils du même thème (ou du même rayon) et les aligne ligne par ligne. Lien direct : `#outil=<slug>&avec=<slug>`.
 - Les outils écartés sont masqués par défaut (« Plus de filtres »).
 
 ## Collecte

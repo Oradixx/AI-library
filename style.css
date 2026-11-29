@@ -601,6 +601,26 @@ main:focus { outline: none; }
 .fiche .foot .btn { margin-top: 10px; min-height: 38px; }
 /* Barre du pouce : sur téléphone, le lien principal et « Fermer » restent à portée. */
 .pouce { display: none; }
+/* Comparaison : la fiche s'élargit et aligne les deux outils ligne par ligne. */
+.fiche.cmp { width: min(920px, 100%); }
+.cmp-pick { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--encre-2); font-size: 0.95rem; }
+.cmp-pick select { min-height: 40px; max-width: 100%; padding: 0 10px; border: 1px solid rgba(43, 29, 22, 0.45); border-radius: 6px; background: #fff; color: var(--encre); font: inherit; }
+.cmp-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) minmax(0, 1fr); gap: 8px 22px; padding: 14px 0; border-top: 1px solid rgba(43, 29, 22, 0.14); }
+.cmp-row h3 { margin: 0; font-size: 1rem; }
+.cmp-row > div { min-width: 0; }
+.cmp-row .tags, .cmp-row .acces { margin-top: 0; }
+.cmp-row .acces .btn { min-height: 38px; padding: 0 14px; }
+.cmp-head { border-top: 0; padding-top: 0; }
+.cmp-head a { display: flex; align-items: center; gap: 10px; color: var(--encre); font: 700 1.2rem/1.2 var(--sc); text-decoration: none; }
+.cmp-head .cmp-pick { margin-top: 10px; }
+.fiche .pill.commun { text-decoration: underline; text-decoration-color: var(--bind); text-underline-offset: 3px; }
+@media (max-width: 720px) {
+  .cmp-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 14px; }
+  .cmp-row h3, .cmp-head > span { grid-column: 1 / -1; }
+  .cmp-head > span { display: none; }
+  .cmp-head a { font-size: 1.05rem; }
+  .cmp-row p, .cmp-row li { font-size: 0.95rem; }
+}
 .btn.ico { width: 44px; padding: 0; flex: none; }
 .btn.ico svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 

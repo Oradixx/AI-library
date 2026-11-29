@@ -4812,7 +4812,7 @@
    "Gratuit"
   ],
   "statut": "Noté",
-  "description": "Indices de qualité des modèles.",
+  "description": "Classement indépendant qui fait passer ses propres tests aux modèles (Intelligence Index, code, agents) et mesure à côté la vitesse, la latence et le prix par fournisseur d'API.",
   "offre": "",
   "licence": "",
   "tags": [
@@ -4821,7 +4821,7 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "artificial-analysis",
-  "accroche": "Site qui compare les modèles d'IA sur la qualité, la vitesse et le prix",
+  "accroche": "Intelligence, vitesse et prix des modèles comparés par un tiers indépendant",
   "usage": [
    "Comparer la qualité de plusieurs modèles avant d'en choisir un",
    "Repérer un modèle au bon rapport qualité-prix pour une tâche"
@@ -7275,7 +7275,7 @@
    "Open source"
   ],
   "statut": "Noté",
-  "description": "Protocole d'outils pour agents.",
+  "description": "Protocole ouvert d'outils pour agents, porté par la Linux Foundation. La version 2026-07-28 rend le cœur sans état et ajoute un cadre d'extensions, les tâches de fond, les MCP Apps, une autorisation renforcée et une politique de dépréciation.",
   "offre": "",
   "licence": "",
   "tags": [
@@ -7291,7 +7291,17 @@
    "Écrire un serveur MCP pour exposer un service interne"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 8,
+  "liens": [
+   {
+    "label": "Changelog de la spec 2026-07-28",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+   },
+   {
+    "label": "MCP 2026-07-28 dans Claude",
+    "url": "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude"
+   }
+  ]
  },
  {
   "nom": "PostgreSQL",
@@ -17926,7 +17936,17 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/amplify_video_thumb/2121264716265799680/img/etqwFLkGmlYlMRkm.jpg",
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Code execution with MCP (Anthropic)",
+    "url": "https://www.anthropic.com/engineering/code-execution-with-mcp"
+   },
+   {
+    "label": "Code Mode (Cloudflare)",
+    "url": "https://blog.cloudflare.com/code-mode/"
+   }
+  ]
  },
  {
   "nom": "PSA advisor Fable",
@@ -20819,5 +20839,745 @@
   ],
   "slug": "local-code-draw-things",
   "lot": 7
+ },
+ {
+  "nom": "The Agency (agency-agents)",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/msitarzewski/agency-agents",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Collection de plus de 230 agents spécialisés rangés comme une vraie entreprise, en 16 divisions : ingénierie, design, marketing, ventes, produit, tests, sécurité, support… Chaque agent a sa personnalité, sa méthode et ses livrables. Environ 171 000 étoiles sur GitHub.",
+  "offre": "Script d'installation pour Claude Code (copie dans ~/.claude/agents/) et conversion pour Cursor, Copilot, Gemini CLI et d'autres. On peut n'installer qu'une division.",
+  "licence": "MIT",
+  "tags": [
+   "agents",
+   "sous-agents",
+   "claude code"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Plus de 230 sous-agents prêts à l'emploi, organisés comme une entreprise",
+  "usage": [
+   "Ajouter à Claude Code un relecteur sécurité ou un testeur spécialisé",
+   "S'inspirer de prompts d'agents éprouvés pour écrire les siens"
+  ],
+  "slug": "agency-agents",
+  "lot": 8,
+  "liens": [
+   {
+    "label": "Guide pratique (Flavio Copes)",
+    "url": "https://flaviocopes.com/agency-agents/"
+   }
+  ]
+ },
+ {
+  "nom": "MyClaw",
+  "theme": "Agents personnels permanents",
+  "url": "https://myclaw.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Hébergement cloud d'équipes d'agents : chaque coéquipier IA a son rôle, son moteur (OpenClaw, Hermes Agent, Pi, Claude Code, Codex…), ses outils et ses skills, sur son propre ordinateur cloud toujours allumé, avec une mémoire partagée et plus de 50 modèles.",
+  "offre": "Service hébergé payant. Très mis en avant ce mois-ci pour des « équipes finance » d'agents (MyClaw 3.0 selon des vidéos, version non confirmée sur le site).",
+  "licence": "",
+  "tags": [
+   "agents",
+   "cloud",
+   "openclaw",
+   "équipe"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Des coéquipiers IA hébergés, chacun avec son rôle, ses outils et son ordinateur cloud",
+  "usage": [
+   "Faire tourner OpenClaw ou Hermes Agent sans serveur à soi",
+   "Confier des tâches récurrentes à des agents qui travaillent la nuit"
+  ],
+  "slug": "myclaw",
+  "lot": 8
+ },
+ {
+  "nom": "Google Workspace MCP",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Serveurs MCP distants officiels de Google, un par produit : Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, People, Classroom. Annoncés avec un CLI Workspace à Cloud Next '26 pour que les agents accèdent aux données Workspace de façon sécurisée.",
+  "offre": "Il faut activer l'API MCP de chaque produit dans Google Cloud. Des posts très partagés affirment que Google imposera ce passage par MCP aux agents à partir du 1er février 2027 et que le serveur Gmail ne sait pas envoyer d'e-mail : à vérifier dans la doc.",
+  "licence": "",
+  "tags": [
+   "mcp",
+   "google",
+   "workspace",
+   "gmail"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Les serveurs MCP officiels de Google pour Gmail, Drive, Docs, Calendar et le reste",
+  "usage": [
+   "Brancher Claude ou Gemini CLI sur son Drive et son agenda",
+   "Préparer ses agents à la fin annoncée des appels REST directs"
+  ],
+  "slug": "google-workspace-mcp",
+  "lot": 8,
+  "liens": [
+   {
+    "label": "Codelab Workspace MCP + Gemini CLI",
+    "url": "https://codelabs.developers.google.com/google-workspace-mcp-gemini-cli"
+   }
+  ]
+ },
+ {
+  "nom": "« Code execution with MCP » (Anthropic)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Article d'ingénierie d'Anthropic : au lieu d'appeler les outils MCP un par un, l'agent écrit du code qui les appelle et ne charge que les définitions utiles. Sur leur exemple Google Drive vers Salesforce, le contexte passe de 150 000 à 2 000 tokens (−98,7 %). Redevenu viral ce mois-ci.",
+  "offre": "Exige un environnement d'exécution isolé (sandbox, limites, surveillance). Un banc d'essai indépendant (AIMultiple) mesure un gain plus modeste, −78,5 %.",
+  "licence": "",
+  "tags": [
+   "mcp",
+   "tokens",
+   "code mode"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Comment Anthropic a divisé par 75 le contexte d'outils d'un agent en lui faisant écrire du code",
+  "usage": [
+   "Réduire la facture de tokens d'un agent branché à beaucoup de serveurs MCP",
+   "Comprendre le « code mode » avant de l'activer"
+  ],
+  "slug": "code-execution-with-mcp-anthropic",
+  "lot": 8,
+  "article": true,
+  "liens": [
+   {
+    "label": "Mesure indépendante (AIMultiple)",
+    "url": "https://aimultiple.com/code-execution-with-mcp"
+   }
+  ]
+ },
+ {
+  "nom": "Code Mode (Cloudflare)",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://blog.cloudflare.com/code-mode/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "L'approche de Cloudflare pour MCP : l'Agents SDK convertit le schéma d'un serveur MCP en API TypeScript documentée, et l'agent écrit du code contre cette API au lieu d'appeler chaque outil. Le serveur MCP de l'API Cloudflare expose ainsi toute l'API en environ 1 000 tokens.",
+  "offre": "Intégré à l'Agents SDK (paquet @cloudflare/codemode), utilisable depuis Claude Code et OpenCode via le serveur MCP Cloudflare.",
+  "licence": "",
+  "tags": [
+   "mcp",
+   "code mode",
+   "cloudflare"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Donner à un agent toute une API sous forme de TypeScript plutôt que des centaines d'outils",
+  "usage": [
+   "Brancher une grosse API à un agent sans exploser le contexte",
+   "Construire un agent Cloudflare qui enchaîne les appels en un seul script"
+  ],
+  "slug": "code-mode-cloudflare",
+  "lot": 8,
+  "liens": [
+   {
+    "label": "Toute une API en 1 000 tokens",
+    "url": "https://blog.cloudflare.com/code-mode-mcp/"
+   }
+  ]
+ },
+ {
+  "nom": "Uber : la « software factory » d'agents",
+  "theme": "Articles, études et méthodes",
+  "url": "https://www.uber.com/blog/efficient-software-factory/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Article d'ingénierie d'Uber (août 2026) : plus de 3 600 skills d'agents sur tout le cycle de développement et plus de 30 000 exécutions par jour, soit environ un million par mois, avec une plateforme d'évaluation pour mesurer précision et coût du vrai travail des agents.",
+  "offre": "Complément chez Arize sur la façon dont Uber ouvre l'évaluation aux PM et designers.",
+  "licence": "",
+  "tags": [
+   "skills",
+   "evals",
+   "entreprise"
+  ],
+  "source": "Veille last30days",
+  "post": "https://x.com/UberEng/status/2125008806249930999",
+  "coeur": false,
+  "accroche": "Comment Uber fait tourner et évalue un million d'appels de skills par mois",
+  "usage": [
+   "S'inspirer d'une plateforme d'évaluation de skills en production",
+   "Chiffrer ce que coûte et rapporte un agent sur de vraies tâches"
+  ],
+  "slug": "uber-software-factory",
+  "lot": 8,
+  "article": true,
+  "liens": [
+   {
+    "label": "Comment Uber évalue ses agents (Arize)",
+    "url": "https://arize.com/blog/how-uber-evaluates-ai-agents-at-production-scale/"
+   }
+  ]
+ },
+ {
+  "nom": "Unsloth : piloter Blender, Unreal et Unity",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://unsloth.ai/docs/basics/mcp/mcp-engines",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Unsloth permet à un modèle local de piloter Blender, Unity, Unreal Engine, Godot, Figma et Roblox Studio via MCP (plugin MCP officiel d'Epic pour Unreal 5.8+, paquet MCP communautaire pour Unity). Démonstration virale : Inkling 2 Mini en GGUF crée des assets sans intervention humaine.",
+  "offre": "Gratuit, dans Unsloth Studio ou Desktop. Sur le forum Unreal, des utilisateurs notent que les modèles locaux de 27 à 35B ont encore du mal à rester fiables.",
+  "licence": "",
+  "tags": [
+   "mcp",
+   "local",
+   "jeu vidéo",
+   "blender",
+   "unreal"
+  ],
+  "source": "Veille last30days",
+  "post": "https://x.com/UnslothAI/status/2126322382239649959",
+  "coeur": false,
+  "accroche": "Un modèle local qui crée des assets dans Blender, Unreal ou Unity tout seul",
+  "usage": [
+   "Générer des objets 3D ou des niveaux avec un modèle local",
+   "Automatiser des tâches répétitives dans un moteur de jeu"
+  ],
+  "slug": "unsloth-mcp-engines",
+  "lot": 8
+ },
+ {
+  "nom": "GGUF piégés sur Hugging Face (Malspark)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Enquête de Malspark : chaque fichier GGUF embarque un modèle de chat (chat template) appliqué à chaque requête, et des attaquants l'empoisonnent pour faire exécuter des commandes à l'agent ou à l'utilisateur. Un scan des 3,27 millions de dépôts publics a trouvé 5 modèles malveillants, 2 428 téléchargements, dont deux modèles « uncensored » cachant un cheval de Troie Windows après le dernier tenseur.",
+  "offre": "L'outil open source gguf-radar détecte ces modèles et parties cachées sans rien exécuter et reconstruit un GGUF propre. Indicateurs, règles YARA et correspondance MITRE en fin d'article.",
+  "licence": "",
+  "tags": [
+   "sécurité",
+   "gguf",
+   "hugging face",
+   "local"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Comment des GGUF piégés font exécuter des commandes, et comment les détecter",
+  "usage": [
+   "Vérifier un modèle non censuré avant de le lancer",
+   "Comprendre pourquoi un fichier de modèle n'est pas inoffensif"
+  ],
+  "slug": "gguf-pieges-hugging-face-malspark",
+  "lot": 8,
+  "article": true
+ },
+ {
+  "nom": "LMArena",
+  "theme": "Benchmarks de référence",
+  "url": "https://lmarena.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Classement par votes humains à l'aveugle : on pose une question, deux modèles anonymes répondent, on choisit le meilleur. Le score Elo qui en sort est la référence grand public, avec des arènes séparées pour le texte, le code (WebDev), la vision et l'image.",
+  "offre": "Gratuit. Critiqué parce que le style et la longueur des réponses influencent les votes.",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "classement",
+   "votes"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Le classement des modèles par votes humains à l'aveugle",
+  "usage": [
+   "Voir quel modèle les gens préfèrent vraiment",
+   "Comparer deux modèles gratuitement en duel"
+  ],
+  "slug": "lmarena",
+  "lot": 8
+ },
+ {
+  "nom": "SWE-bench Verified",
+  "theme": "Benchmarks de référence",
+  "url": "https://www.swebench.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Benchmark de référence des agents de code : de vrais tickets GitHub de projets Python, que l'agent doit corriger jusqu'à faire passer les tests. La version Verified (500 tâches revues par des humains) est celle que citent tous les labos.",
+  "offre": "Proche de la saturation chez les meilleurs modèles : regarder aussi SWE-bench Pro.",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "code",
+   "agent"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "La référence pour mesurer un agent qui corrige de vrais bugs",
+  "usage": [
+   "Comparer Claude, GPT et Gemini comme agents de code",
+   "Évaluer son propre harnais d'agent"
+  ],
+  "slug": "swe-bench-verified",
+  "lot": 8
+ },
+ {
+  "nom": "Terminal-Bench",
+  "theme": "Benchmarks de référence",
+  "url": "https://www.tbench.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Benchmark d'agents dans un vrai terminal : compiler, configurer un serveur, entraîner un modèle, déboguer… Classement par couple modèle et harnais (Claude Code, Codex, OpenCode…).",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "code",
+   "terminal"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Mesure ce que valent les agents dans un vrai terminal",
+  "usage": [
+   "Choisir le meilleur couple modèle et harnais pour coder en CLI",
+   "Tester son agent sur des tâches système réelles"
+  ],
+  "slug": "terminal-bench",
+  "lot": 8
+ },
+ {
+  "nom": "Humanity's Last Exam",
+  "theme": "Benchmarks de référence",
+  "url": "https://lastexam.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Environ 2 500 questions de niveau expert dans plus de 100 disciplines, écrites pour résister aux modèles actuels, avec une partie multimodale. Sert de thermomètre du raisonnement de pointe.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "raisonnement"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Les questions les plus dures que des experts ont pu écrire pour les IA",
+  "usage": [
+   "Mesurer le raisonnement expert d'un modèle",
+   "Suivre la progression des modèles de pointe"
+  ],
+  "slug": "humanity-s-last-exam",
+  "lot": 8
+ },
+ {
+  "nom": "ARC-AGI",
+  "theme": "Benchmarks de référence",
+  "url": "https://arcprize.org/leaderboard",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Puzzles visuels de la fondation ARC Prize, faciles pour les humains et durs pour les IA, qui mesurent la capacité à généraliser à partir de quelques exemples. Classement avec le coût par tâche, versions ARC-AGI-2 et ARC-AGI-3 (jeux interactifs).",
+  "offre": "Concours ARC Prize avec prix en argent.",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "raisonnement",
+   "concours"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Puzzles faciles pour un humain, durs pour une IA : le test de généralisation",
+  "usage": [
+   "Voir si un modèle sait vraiment généraliser",
+   "Comparer score et coût par tâche"
+  ],
+  "slug": "arc-agi",
+  "lot": 8
+ },
+ {
+  "nom": "GPQA Diamond",
+  "theme": "Benchmarks de référence",
+  "url": "https://github.com/idavidrein/gpqa",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "198 questions de biologie, physique et chimie de niveau doctorat, « Google-proof » : même avec internet, un non-spécialiste n'y arrive pas. Un des scores les plus cités dans les annonces de modèles.",
+  "offre": "Proche de la saturation chez les meilleurs modèles.",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "sciences"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Questions de sciences niveau doctorat qu'on ne trouve pas sur Google",
+  "usage": [
+   "Comparer le niveau scientifique des modèles",
+   "Lire les annonces de modèles avec un repère connu"
+  ],
+  "slug": "gpqa-diamond",
+  "lot": 8
+ },
+ {
+  "nom": "MMLU-Pro",
+  "theme": "Benchmarks de référence",
+  "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Version plus dure de MMLU : 12 000 questions à 10 choix dans 14 domaines, avec plus de raisonnement. Utile surtout pour comparer les modèles ouverts et locaux.",
+  "offre": "",
+  "licence": "MIT",
+  "tags": [
+   "benchmark",
+   "connaissances"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "QCM de culture générale avancée, très utilisé pour les modèles ouverts",
+  "usage": [
+   "Comparer des modèles locaux entre eux",
+   "Vérifier qu'une quantification ne dégrade pas trop un modèle"
+  ],
+  "slug": "mmlu-pro",
+  "lot": 8
+ },
+ {
+  "nom": "LiveCodeBench",
+  "theme": "Benchmarks de référence",
+  "url": "https://livecodebench.github.io",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Problèmes de programmation compétitive collectés en continu (LeetCode, AtCoder, Codeforces) après la date d'entraînement des modèles, pour éviter qu'ils les aient déjà vus.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "code"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Benchmark de code sans triche : des problèmes publiés après l'entraînement",
+  "usage": [
+   "Mesurer le code algorithmique d'un modèle",
+   "Comparer modèles ouverts et fermés sans contamination"
+  ],
+  "slug": "livecodebench",
+  "lot": 8
+ },
+ {
+  "nom": "Aider Polyglot",
+  "theme": "Benchmarks de référence",
+  "url": "https://aider.chat/docs/leaderboards/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Classement d'Aider : 225 exercices Exercism difficiles en C++, Go, Java, JavaScript, Python et Rust, que le modèle doit modifier correctement. Indique aussi le coût du passage complet.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "code"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Le classement d'édition de code multi-langages, avec le coût",
+  "usage": [
+   "Choisir un modèle pour coder avec Aider ou un autre agent",
+   "Comparer qualité et prix d'un modèle de code"
+  ],
+  "slug": "aider-polyglot",
+  "lot": 8
+ },
+ {
+  "nom": "OSWorld",
+  "theme": "Benchmarks de référence",
+  "url": "https://os-world.github.io",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Benchmark d'agents qui utilisent un vrai ordinateur (Ubuntu, Windows, macOS) : 369 tâches dans des applis réelles, en cliquant et en tapant. La référence du « computer use ».",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "computer use",
+   "agent"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Mesure les agents qui pilotent un vrai ordinateur",
+  "usage": [
+   "Comparer les agents de computer use",
+   "Savoir si un agent peut faire une tâche de bureau seul"
+  ],
+  "slug": "osworld",
+  "lot": 8
+ },
+ {
+  "nom": "τ²-bench (Sierra)",
+  "theme": "Benchmarks de référence",
+  "url": "https://github.com/sierra-research/tau2-bench",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Benchmark d'agents conversationnels de Sierra : l'agent doit aider un utilisateur simulé (compagnie aérienne, commerce, télécoms) en appelant des outils et en respectant des règles métier.",
+  "offre": "",
+  "licence": "MIT",
+  "tags": [
+   "benchmark",
+   "agent",
+   "outils"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Mesure un agent de service client qui utilise des outils et suit des règles",
+  "usage": [
+   "Évaluer un agent de support avant de le mettre en ligne",
+   "Comparer la fiabilité des appels d'outils entre modèles"
+  ],
+  "slug": "tau2-bench",
+  "lot": 8
+ },
+ {
+  "nom": "METR : horizon temporel des tâches",
+  "theme": "Benchmarks de référence",
+  "url": "https://metr.org/time-horizons/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Mesure de METR : la durée des tâches (en temps humain) qu'un agent réussit une fois sur deux. Cette durée double environ tous les sept mois, ce qui en fait le graphique de référence sur les progrès des agents.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "agent",
+   "tendances"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Combien de temps de travail humain un agent sait accomplir seul",
+  "usage": [
+   "Suivre la vitesse de progrès des agents",
+   "Estimer la taille de tâche à confier à un agent"
+  ],
+  "slug": "metr-time-horizons",
+  "lot": 8
+ },
+ {
+  "nom": "FrontierMath (Epoch AI)",
+  "theme": "Benchmarks de référence",
+  "url": "https://epoch.ai/frontiermath",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Centaines de problèmes de mathématiques inédits et très difficiles, écrits par des chercheurs, avec un niveau 4 proche de la recherche. Les réponses restent secrètes pour éviter la contamination.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "maths"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Les maths de niveau recherche, pour mesurer le haut du panier",
+  "usage": [
+   "Suivre le raisonnement mathématique des meilleurs modèles",
+   "Comprendre les annonces sur les maths et l'IA"
+  ],
+  "slug": "frontiermath",
+  "lot": 8
+ },
+ {
+  "nom": "Epoch AI Benchmarking Hub",
+  "theme": "Benchmarks de référence",
+  "url": "https://epoch.ai/benchmarks",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Tableau de bord indépendant d'Epoch AI qui fait passer lui-même les grands benchmarks (GPQA, FrontierMath, SWE-bench, OTIS…) aux modèles, avec des graphiques comparables dans le temps.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "classement"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Les résultats de benchmarks mesurés par un tiers indépendant",
+  "usage": [
+   "Comparer des modèles sur des chiffres non fournis par les labos",
+   "Voir l'évolution d'un benchmark dans le temps"
+  ],
+  "slug": "epoch-ai-benchmarking-hub",
+  "lot": 8
+ },
+ {
+  "nom": "MathArena",
+  "theme": "Benchmarks de référence",
+  "url": "https://matharena.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Évalue les modèles sur des compétitions de maths (AIME, HMMT, olympiades…) juste après leur publication, pour éviter que les problèmes soient dans les données d'entraînement.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "maths"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Les modèles face aux concours de maths, sans contamination",
+  "usage": [
+   "Comparer les modèles en maths de compétition",
+   "Vérifier une annonce de score en maths"
+  ],
+  "slug": "matharena",
+  "lot": 8
+ },
+ {
+  "nom": "Scale SEAL Leaderboards",
+  "theme": "Benchmarks de référence",
+  "url": "https://scale.com/leaderboard",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Classements de Scale AI sur des jeux de tests privés : SWE-bench Pro, Humanity's Last Exam, MultiChallenge, outils, agents… Les données ne sont pas publiques, donc difficiles à optimiser.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "classement"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Classements sur des tests privés, plus durs à truquer",
+  "usage": [
+   "Comparer les modèles sur SWE-bench Pro",
+   "Croiser les scores publics avec des tests privés"
+  ],
+  "slug": "scale-seal-leaderboards",
+  "lot": 8
+ },
+ {
+  "nom": "BrowseComp (OpenAI)",
+  "theme": "Benchmarks de référence",
+  "url": "https://openai.com/index/browsecomp/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "1 266 questions dont la réponse est courte mais très difficile à trouver en naviguant sur le web. Mesure les agents de recherche et de navigation (Deep Research et équivalents).",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "recherche",
+   "navigateur"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Mesure les agents qui cherchent une aiguille sur le web",
+  "usage": [
+   "Comparer les agents de recherche approfondie",
+   "Évaluer un agent de navigation"
+  ],
+  "slug": "browsecomp",
+  "lot": 8,
+  "liens": [
+   {
+    "label": "simple-evals (code OpenAI)",
+    "url": "https://github.com/openai/simple-evals"
+   }
+  ]
+ },
+ {
+  "nom": "GDPval (OpenAI)",
+  "theme": "Benchmarks de référence",
+  "url": "https://openai.com/index/gdpval/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Tâches réelles de 44 métiers (juristes, ingénieurs, infirmiers, comptables…) rédigées par des professionnels, dont les livrables sont notés à l'aveugle face à ceux d'experts humains. Mesure la valeur économique plutôt que les QCM.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "travail",
+   "métiers"
+  ],
+  "source": "Documents et fil",
+  "post": "",
+  "coeur": false,
+  "accroche": "Mesure les IA sur de vrais livrables de 44 métiers face à des experts",
+  "usage": [
+   "Savoir quelles tâches professionnelles un modèle fait bien",
+   "Comparer un modèle à un expert humain"
+  ],
+  "slug": "gdpval",
+  "lot": 8
  }
 ]
