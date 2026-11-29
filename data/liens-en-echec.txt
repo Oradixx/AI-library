@@ -7,6 +7,7 @@ cursor-cloud-agents
 datacamp
 designeer-xyz
 driftbase-app
+find-skills
 openai-codex-for-oss
 perplexity-education-pro
 perplexity-pro-edu
