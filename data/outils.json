@@ -20028,7 +20028,7 @@
   ],
   "statut": "Noté",
   "description": "Modèle ouvert et multimodal (texte et images) de Thinking Machines, 26 milliards de paramètres, transformeur « bouclé » qui repasse trois fois dans ses couches centrales. Annoncé en tête des modèles ouverts de moins de 100 milliards de paramètres en code agentique (DeepSWE v1.1 : 48,2 %).",
-  "offre": "Poids sur Hugging Face (thinkingmachines/Inkling-2-Mini), versions GGUF chez Unsloth et ggml-org pour llama.cpp, aussi disponible sur Tinker. Tourne sur un portable : Atomic Chat publie 6 quantifications GGUF de 27,7 à 6,88 Go, la meilleure en dessous de 8 Go étant AD-IQ1_M (7,26 Go, 81 % d'accord avec BF16), donc jouable sur 8 Go de RAM.",
+  "offre": "Poids sur Hugging Face (thinkingmachines/Inkling-2-Mini), versions GGUF chez Unsloth et ggml-org pour llama.cpp, aussi disponible sur Tinker. Tourne sur un portable : Atomic Chat publie 6 quantifications GGUF de 27,7 à 6,88 Go, la meilleure en dessous de 8 Go étant AD-IQ1_M (7,26 Go, 81 % d'accord avec BF16), donc jouable sur 8 Go de RAM. Version EXL3 de grant-ai (10,1 Go avec modèle brouillon DFlash2) : 259 tok/s sur un M5 Ultra, tourne sur un GPU de 16 Go ou un Mac de 24 Go.",
   "licence": "Apache-2.0",
   "tags": [
    "modèle local",
@@ -20044,11 +20044,15 @@
    "Comparer un modèle local aux modèles cloud sur ses propres tâches"
   ],
   "slug": "inkling-2-mini",
-  "lot": 3,
+  "lot": 9,
   "liens": [
    {
     "label": "Quantifications GGUF (Atomic Chat)",
     "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-GGUF"
+   },
+   {
+    "label": "EXL3 pour Mac et 16 Go de VRAM (grant-ai)",
+    "url": "https://huggingface.co/grant-ai/Inkling-2-Mini-EXL3"
    }
   ]
  },
@@ -21579,5 +21583,154 @@
   ],
   "slug": "gdpval",
   "lot": 8
+ },
+ {
+  "nom": "Mainplane",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://mainplane.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Harnais d'agents open source et auto-hébergé : des « super-agents » qui mènent des projets entiers, pilotent des ordinateurs (workers) reliés avec des contrôles de sécurité fins, partagent un disque distant et gèrent eux-mêmes leur contexte. Interface web, QR code pour discuter depuis le téléphone, connecteurs de messagerie, n'importe quel modèle y compris local.",
+  "offre": "Gratuit, avec son abonnement Claude ou ChatGPT. Installation serveur en une commande (curl … | sh -s -- server quickstart). Version 0.6.0 en novembre 2026.",
+  "licence": "MIT",
+  "tags": [
+   "harnais",
+   "auto-hébergé",
+   "agents",
+   "mobile"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Mainplane/status/2125395113711108453",
+  "coeur": false,
+  "accroche": "Harnais d'agents auto-hébergé qui relie vos ordinateurs et se pilote depuis le téléphone",
+  "usage": [
+   "Faire tourner des agents sur un serveur maison et leur parler depuis son téléphone",
+   "Donner à un agent plusieurs ordinateurs à piloter sans Tailscale"
+  ],
+  "slug": "mainplane",
+  "lot": 9,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/mainplane-ai/mainplane"
+   }
+  ]
+ },
+ {
+  "nom": "Virlo",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://virlo.ai/claude/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Moteur de recherche de vidéos virales (TikTok, Instagram Reels, YouTube Shorts) pensé pour les agents : plus de 23 millions de vidéos déjà « regardées », avec transcription, texte à l'écran, type de tournage et détection des vrais outliers. Connecteur officiel dans l'annuaire Claude et serveur MCP pour Claude Code.",
+  "offre": "Compte gratuit pour démarrer, le connecteur Claude n'a pas de frais séparé. Claude Code : claude mcp add --transport http virlo https://dev.virlo.ai/api/mcp/mcp. Le guide viral qui le présente est écrit par un affilié (lien ?via=x).",
+  "licence": "",
+  "tags": [
+   "mcp",
+   "réseaux sociaux",
+   "tiktok",
+   "veille"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/dsqjaffa/status/2122800276264366529",
+  "coeur": false,
+  "accroche": "Donner à Claude la vue sur ce qui cartonne sur TikTok, Reels et Shorts",
+  "usage": [
+   "Trouver les formats et accroches qui marchent dans sa niche",
+   "Surveiller ses concurrents sur TikTok et Instagram depuis Claude"
+  ],
+  "slug": "virlo",
+  "lot": 9
+ },
+ {
+  "nom": "nvdriver (QuixiAI)",
+  "theme": "GPU et calcul",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Pilote noyau Linux open source pour GPU NVIDIA, écrit en Rust #![no_std] en salle blanche, compatible avec les bibliothèques NVIDIA d'origine (CUDA, NVML, PyTorch, llama.cpp). Lève des restrictions de gamme (P2P PCIe, Resizable BAR) et pousse la mémoire HBM2 des V100 : +26 % de bande passante annoncée. Supporte de Maxwell à Blackwell.",
+  "offre": "Projet d'Eric Hartford (QuixiAI). Pilote noyau expérimental : à réserver à des machines de test, pas de licence affichée par GitHub au moment de l'ajout.",
+  "licence": "",
+  "tags": [
+   "gpu",
+   "nvidia",
+   "linux",
+   "rust"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/QuixiAI/status/2126563242885738856",
+  "coeur": false,
+  "accroche": "Pilote NVIDIA open source en Rust qui débloque P2P et performances sur Linux",
+  "usage": [
+   "Tirer plus de bande passante de vieilles V100 pour l'inférence locale",
+   "Activer le P2P entre cartes grand public sur un serveur multi-GPU"
+  ],
+  "slug": "nvdriver",
+  "lot": 9
+ },
+ {
+  "nom": "Carte des ADE (« hot crazy matrix »)",
+  "theme": "Listes et catalogues",
+  "url": "https://x.com/mattgapp/status/2126899169080361141",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Carte humoristique mais très partagée des environnements de développement agentiques (ADE), classés « hot » contre « crazy » : T3 Code, Claude Code desktop, Codex app, Devin, Factory, Amp, Conductor-like (Orca, Herdr, Paradev), cmux, Emdash, Claude Squad, Vibe Kanban-like (Multica, Zeron, bb), super.engineering, Gas Town… Une bonne liste de près de 45 outils à explorer.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "ade",
+   "cockpit",
+   "liste"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Près de 45 environnements de développement agentiques placés sur une carte",
+  "usage": [
+   "Repérer des cockpits d'agents qu'on ne connaît pas encore",
+   "Situer T3 Code parmi ses concurrents"
+  ],
+  "slug": "carte-des-ade-hot-crazy-matrix",
+  "lot": 9,
+  "image_post": "https://pbs.twimg.com/media/HYRDel2bQAAuwtA?format=jpg&name=large"
+ },
+ {
+  "nom": "Carte des API d'IA non censurées (Paul Klay)",
+  "theme": "Listes et catalogues",
+  "url": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Graphique de novembre 2026 qui compare une trentaine d'API d'IA non censurées selon le prix de 10 000 requêtes DeepSeek V4.1 Flash par mois et le nombre de familles de modèles non censurés : Unlid (5 $), Lutheos (4 $), Dagon Inference, OpenUncensored, NanoGPT, Venice AI, UncensoredLLM.ai, Unrestrictable, NEAR AI Cloud, Phala…",
+  "offre": "Accompagne un article de l'auteur sur la sécurité (« comment pirater une entreprise pour 5 $ »). Prix promotionnels marqués d'un astérisque, à vérifier sur chaque site. Usage soumis aux conditions de chaque fournisseur.",
+  "licence": "",
+  "tags": [
+   "non censuré",
+   "api",
+   "prix",
+   "liste"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Une trentaine d'API non censurées comparées par prix et nombre de modèles",
+  "usage": [
+   "Trouver une API non censurée bon marché pour tester un modèle",
+   "Comparer les fournisseurs avant de payer"
+  ],
+  "slug": "carte-api-ia-non-censurees",
+  "lot": 9,
+  "image_post": "https://pbs.twimg.com/media/HYNgqFHXYAA_wNf?format=jpg&name=large"
  }
 ]

@@ -1,4 +1,4 @@
-# AI library : index complet (793 outils)
+# AI library : index complet (798 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -42,6 +42,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - insideout.sh — Outil pour ingénieurs IA, cité aux côtés d'orchestrator.inc. Freemium. https://insideout.sh (insideout-sh)
 - insomnia — Garde le Mac et ses agents actifs, même capot fermé. Gratuit, Open source. (insomnia)
 - keel (Avid) — Harnais macOS où un décideur choisit parmi des options préparées, avec journal des décisions. Gratuit, Open source. (keel-avid)
+- Mainplane — Harnais d'agents auto-hébergé qui relie vos ordinateurs et se pilote depuis le téléphone. Gratuit, Open source. https://mainplane.ai (mainplane)
 - OpenBot (openbot.run) — Espace de travail pour des équipiers IA persistants, sur serveur et sur mobile. Gratuit. https://openbot.run (openbot-openbot-run)
 - orchestrator.inc — Outil d'orchestration d'agents destiné aux ingénieurs IA. Freemium. https://orchestrator.inc (orchestrator-inc)
 - Paperclip — Appli open source pour diriger des agents autonomes comme une équipe. Gratuit, Open source. https://github.com/paperclipai/paperclip (paperclip)
@@ -157,6 +158,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - TinyFish — Service d'agents qui naviguent et agissent sur des sites web. Freemium. https://www.tinyfish.ai (tinyfish)
 - ToolHive — Outil de Stacklok qui lance et gère des serveurs MCP dans des conteneurs. Gratuit, Open source. https://github.com/stacklok/toolhive (toolhive)
 - Unsloth : piloter Blender, Unreal et Unity — Un modèle local qui crée des assets dans Blender, Unreal ou Unity tout seul. Gratuit, Open source. https://unsloth.ai/docs/basics/mcp/mcp-engines (unsloth-mcp-engines)
+- Virlo — Donner à Claude la vue sur ce qui cartonne sur TikTok, Reels et Shorts. Freemium. https://virlo.ai/claude/ (virlo)
 - Workato Enterprise MCP — Serveurs MCP d'entreprise proposés par la plateforme d'automatisation Workato. Payant. https://www.workato.com (workato-enterprise-mcp)
 - Zapier MCP — Service qui ouvre les actions Zapier aux agents via MCP. Freemium. https://zapier.com/mcp (zapier-mcp)
 
@@ -443,6 +445,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Kaggle — Notebooks gratuits avec GPU, jeux de données et compétitions de data science. Gratuit. https://www.kaggle.com (kaggle)
 - Lightning AI — Studios de développement en ligne avec GPU et crédits mensuels offerts. Gratuit. https://lightning.ai (lightning-ai)
 - Modal — Calcul GPU sans serveur et bacs à sable, lancés depuis du code Python. Crédits. https://modal.com (modal)
+- nvdriver (QuixiAI) — Pilote NVIDIA open source en Rust qui débloque P2P et performances sur Linux. Gratuit, Open source. https://github.com/QuixiAI/nvdriver (nvdriver)
 
 ### Réseau et exposition
 
@@ -908,6 +911,8 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 ### Listes et catalogues
 
 - agents-radar — Suit les dépôts IA en tendance pour repérer de nouveaux projets. Gratuit. https://github.com/duanyytop/agents-radar (agents-radar)
+- Carte des ADE (« hot crazy matrix ») — Près de 45 environnements de développement agentiques placés sur une carte. Gratuit. https://x.com/mattgapp/status/2126899169080361141 (carte-des-ade-hot-crazy-matrix)
+- Carte des API d'IA non censurées (Paul Klay) — Une trentaine d'API non censurées comparées par prix et nombre de modèles. Gratuit. https://x.com/PaulKlayVC/status/2126649928545874221 (carte-api-ia-non-censurees)
 - free-llm-api-resources (cheahjs) — Liste d'API de modèles de langage accessibles gratuitement. Gratuit. https://github.com/jtig37/free-llm-api-resources (free-llm-api-resources-cheahjs)
 - HackLLM : jailbreaks — 125 prompts de jailbreak par modèle, plus un annuaire des LLM gratuits et non censurés. Gratuit. https://hackllm.biz/jailbreaks (hackllm-jailbreaks)
 - Hermes Agent docs : fallback providers — Documentation de Hermes Agent sur les fournisseurs de secours et les pools de clés. Gratuit. https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers (hermes-agent-docs-fallback-providers)
