@@ -12628,18 +12628,20 @@
  {
   "nom": "Qwen3.8 Flash Next",
   "theme": "Modèles locaux (LLM)",
-  "url": "",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
   "tarif": [
    "Gratuit",
    "Open source"
   ],
   "statut": "Noté",
-  "description": "MoE 125B (~6B actifs) ; tourne sur une carte graphique grand public via Strata.",
-  "offre": "",
-  "licence": "",
+  "description": "MoE multimodal de Qwen (environ 6B paramètres actifs), très suivi pour le code et les agents locaux. Sur deux cartes de minage CMP 170HX reflashées en A100 80 Go, un utilisateur atteint ~500 tok/s seul et ~1 300 tok/s avec 8 agents de code simultanés sous vLLM. Tourne aussi sur une carte grand public via Strata.",
+  "offre": "Poids sur Hugging Face (accès soumis à acceptation, licence propre à Qwen). Quantifications GGUF chez Unsloth et ISTA-DASLab.",
+  "licence": "Licence Qwen",
   "tags": [
    "llm",
-   "local"
+   "local",
+   "moe",
+   "vllm"
   ],
   "source": "Signets X",
   "post": "https://x.com/NFT_Chen/status/2107474663685382513",
@@ -12652,7 +12654,17 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HT9BCN2aUAEppCE?format=jpg&name=medium",
-  "lot": 1
+  "lot": 7,
+  "liens": [
+   {
+    "label": "GGUF (Unsloth)",
+    "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
+   },
+   {
+    "label": "Recette vLLM 2× CMP 170HX (Reddit)",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7tne3/qwen_38_flash_next_vllm_troughput_on_2x_fully/"
+   }
+  ]
  },
  {
   "nom": "Nemotron 3.5 Super VL",
@@ -20694,5 +20706,118 @@
     "url": "https://skills.sh"
    }
   ]
+ },
+ {
+  "nom": "GLM-5.4",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://z.ai/blog/glm-5.4",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Modèle de code de Z.ai (Zhipu) sorti le 23 novembre 2026, le premier de la maison construit sur un « loop transformer » qui repasse plusieurs fois dans ses couches. Présenté comme un pas vers le code généraliste ; 1 187 points sur Hacker News, des testeurs le jugent meilleur modèle de code ouvert.",
+  "offre": "Disponible pour tous les abonnés du GLM Coding Plan. Poids pas encore publiés : Z.ai prévoit de les ouvrir plus tard, après avoir bridé ses capacités en cybersécurité.",
+  "licence": "",
+  "tags": [
+   "modèle",
+   "code",
+   "glm"
+  ],
+  "source": "Veille last30days",
+  "post": "https://x.com/Zai_org/status/2124719658074825004",
+  "coeur": false,
+  "accroche": "Modèle de code de Z.ai à boucles de couches, réservé pour l'instant au GLM Coding Plan",
+  "usage": [
+   "Coder avec GLM-5.4 dans Claude Code ou OpenCode via le GLM Coding Plan",
+   "Comparer un modèle à boucles aux modèles classiques sur ses tâches"
+  ],
+  "slug": "glm-5-4",
+  "lot": 7
+ },
+ {
+  "nom": "Pippin",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://pippin.chat",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Salon chiffré de bout en bout entre vous et vos agents : on colle le message du salon dans son agent, on scanne le QR code avec son téléphone, et l'agent peut poser des questions ou demander une validation (« lancer la migration en production ? ») auxquelles on répond depuis n'importe quel appareil.",
+  "offre": "Gratuit, sans compte ni appli (ajout à l'écran d'accueil sur iPhone pour les notifications). AES-256-GCM avec une clé dans le fragment du lien, messages signés Ed25519. Le serveur voit les métadonnées et compte l'usage.",
+  "licence": "",
+  "tags": [
+   "agent",
+   "mobile",
+   "notifications",
+   "chiffrement"
+  ],
+  "source": "Veille last30days",
+  "post": "",
+  "coeur": false,
+  "accroche": "Répondre à ses agents depuis son téléphone, dans un salon chiffré sans compte",
+  "usage": [
+   "Valider une action risquée d'un agent sans être devant son ordinateur",
+   "Recevoir sur son téléphone les questions d'un agent qui tourne longtemps"
+  ],
+  "slug": "pippin",
+  "lot": 7
+ },
+ {
+  "nom": "enhance-qa",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/rohanvijaykumar/enhance-qa",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Skill qui transforme son agent de code en équipe QA aux rôles séparés : un éclaireur cartographie l'appli et écrit la liste de contrôle, des testeurs l'utilisent en boîte noire avec preuves, un vérificateur neuf reproduit chaque bug et recontrôle chaque correctif, un réparateur corrige ce qui est clairement cassé, un commit testé à la fois. L'agent qui écrit le code ne valide plus son propre travail.",
+  "offre": "Claude Code (skill et plugin) et Codex, avec réglages pour Cursor, Copilot, Gemini CLI et Antigravity. Projet très récent (quelques étoiles).",
+  "licence": "MIT",
+  "tags": [
+   "skill",
+   "qa",
+   "tests",
+   "review"
+  ],
+  "source": "Veille last30days",
+  "post": "https://www.reddit.com/r/ChatGPTCoding/comments/1y78rb5/i_stopped_letting_my_coding_agent_sign_off_its/",
+  "coeur": false,
+  "accroche": "Une équipe QA dans son agent : éclaireur, testeurs, vérificateur et réparateur séparés",
+  "usage": [
+   "Faire tester une appli comme un vrai utilisateur avant de la livrer",
+   "Éviter qu'un agent déclare terminé un travail qu'il a lui-même vérifié"
+  ],
+  "slug": "enhance-qa",
+  "lot": 7
+ },
+ {
+  "nom": "Local Code (Draw Things)",
+  "theme": "Agents de code et harnais (CLI)",
+  "url": "https://releases.drawthings.ai/p/inkling-2-mini-on-an-iphone-announcing",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Agent de code local des auteurs de Draw Things, avec harnais et environnement d'exécution intégrés. L'appli Mac est sortie fin octobre 2026 ; la version iPhone, en bêta publique TestFlight, fait tourner Inkling 2 Mini entièrement sur le téléphone (version quantifiée d'environ 13,9 Gio, 64K de contexte).",
+  "offre": "Bêta publique gratuite (TestFlight pour l'iPhone). Demande un iPhone récent avec beaucoup de mémoire.",
+  "licence": "",
+  "tags": [
+   "agent",
+   "local",
+   "iphone",
+   "mac",
+   "inkling"
+  ],
+  "source": "Veille last30days",
+  "post": "https://www.reddit.com/r/LocalLLaMA/comments/1y7wlvm/local_code_w_inkling_2_mini_on_an_iphone_public/",
+  "coeur": false,
+  "accroche": "Agent de code qui tourne entièrement sur l'iPhone avec Inkling 2 Mini",
+  "usage": [
+   "Coder un petit jeu ou un script hors ligne, dans l'avion",
+   "Garder son code et ses données sur son appareil"
+  ],
+  "slug": "local-code-draw-things",
+  "lot": 7
  }
 ]
