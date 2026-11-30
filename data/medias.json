@@ -1711,8 +1711,8 @@
  "capcut": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-11-30",
@@ -2170,7 +2170,7 @@
  "workbuddy": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://download.codebuddy.ai/web/workbuddy-ai/50c0de674f68bab418923ec4b2893dca81d9da8c/assets/logo.svg"
+  "logo": "https://download.codebuddy.ai/web/workbuddy-ai/8c113fb316e4d73ea6336d0e878483fa94e2fbf4/assets/logo.svg"
  },
  "qoder": {
   "verifie": "2026-11-30",
@@ -2203,7 +2203,8 @@
  "fireworks-ai": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://fireworks.ai/favicon.ico"
+  "logo": "https://fireworks.ai/apple-icon.png?7a21affc7a2d4744",
+  "image": "https://cdn.sanity.io/images/pv37i0yn/horizon/899fcf63d80829771ad528d647686f3d7265fe23-1200x720.png?v=2026-10-14T02%3A51%3A14Z"
  },
  "zcode-z-ai": {
   "verifie": "2026-11-30",
@@ -3162,7 +3163,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/3d765f87bb460c8a0edc0f8216e57951630a88b1/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/7a2589fabf5552037a26e87c714a744b190533c2/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -3920,5 +3921,70 @@
   "status": 200,
   "logo": "https://vorflux.com/branding/apple-touch-icon.png?v=2",
   "image": "https://vorflux.com/branding/og-image.png"
+ },
+ "nanogpt": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://nano-gpt.com/favicon/apple-touch-icon.png",
+  "image": "https://nano-gpt.com/og/home.png?v=a296e784"
+ },
+ "uncensoredllm-ai": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://uncensoredllm.ai/icon.svg?icon.0sglqa5phe5o7.svg",
+  "image": "https://uncensoredllm.ai/opengraph-image"
+ },
+ "venice-ai": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://venice.ai/favicon.png",
+  "image": "https://venice.ai/social.webp"
+ },
+ "routerhub": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://routerhub.si/favicon.svg"
+ },
+ "redpill-ai": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://redpill.ai/apple-touch-icon.png",
+  "image": "https://redpill.ai/opengraph-image"
+ },
+ "heabsy": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://heabsy.com/favicon/apple-touch-icon.png",
+  "image": "https://heabsy.com/og/index.png"
+ },
+ "dagon-inference": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://dagon.so/apple-touch-icon.png",
+  "image": "https://dagon.so/og.jpg"
+ },
+ "phala-private-inference": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://phala.com/icon.png?207706d21df1f55f",
+  "image": "https://phala.com/opengraph-image-12jlf3.png?255988c083131736"
+ },
+ "unrestricted-sh": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://unrestricted.sh/apple-icon?5db4feb907a39cc9",
+  "image": "https://unrestricted.sh/share-image?v=9"
+ },
+ "near-ai-cloud": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://near.ai/favicon.svg",
+  "image": "https://near.ai/og/page/home"
+ },
+ "abliteration-ai": {
+  "verifie": "2026-11-30",
+  "status": 200,
+  "logo": "https://abliteration.ai/apple-icon.png",
+  "image": "https://abliteration.ai/home-share.jpg"
  }
 }
