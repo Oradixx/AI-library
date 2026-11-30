@@ -601,6 +601,7 @@ main:focus { outline: none; }
 .alts a { color: var(--encre); font-weight: 500; }
 .fiche .foot { margin-top: 32px; color: var(--encre-2); font-size: 0.9rem; }
 .fiche .foot .btn { margin-top: 10px; min-height: 38px; }
+.fiche .foot a:not(.btn) { display: inline-block; margin-top: 6px; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 /* Barre du pouce : sur téléphone, le lien principal et « Fermer » restent à portée. */
 .pouce { display: none; }
 /* Comparaison : la fiche s'élargit et aligne les deux outils ligne par ligne. */

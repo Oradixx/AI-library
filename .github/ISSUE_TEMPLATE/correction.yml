@@ -1,0 +1,26 @@
+name: Signaler une erreur sur une fiche
+description: Lien mort, offre périmée, prix ou licence faux, description trompeuse, doublon.
+title: "Correction : "
+labels: ["correction"]
+body:
+  - type: input
+    id: fiche
+    attributes:
+      label: Fiche concernée (identifiant)
+      description: Rempli automatiquement depuis le bouton « Signaler une erreur » de la fiche.
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type d'erreur
+      options: [Lien mort ou qui a changé, Offre ou prix périmé, Licence fausse, Description fausse ou trompeuse, Mauvais rayon ou thème, Doublon, Autre]
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Ce qui est faux et la bonne information
+      description: Ajoutez une source (lien officiel) si possible.
+    validations:
+      required: true

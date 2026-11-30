@@ -10,6 +10,7 @@ on:
       - "data/rayons.json"
       - "skills/**"
       - "scripts/pages.py"
+      - "scripts/verifier_donnees.py"
       - ".github/workflows/verifier.yml"
 
 permissions:
@@ -28,6 +29,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Contrôler les données du catalogue
+        run: python3 scripts/verifier_donnees.py
       - name: Vérifier les liens, images et logos
         run: python3 scripts/enrich.py
       - name: Générer les pages de partage

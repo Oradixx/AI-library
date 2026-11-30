@@ -234,7 +234,7 @@
   "statut": "Noté",
   "description": "Agent centré sur la mémoire hiérarchique à long terme.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "agent",
    "mémoire"
@@ -317,7 +317,7 @@
   "statut": "Noté",
   "description": "Exécute du code en local pour piloter la machine, orienté terminal interactif.",
   "offre": "",
-  "licence": "AGPL",
+  "licence": "AGPL-3.0",
   "tags": [
    "agent",
    "local"
@@ -345,7 +345,7 @@
   "statut": "À tester",
   "description": "Équipe de collègues IA nommés ; pilote Claude Code, Codex, Gemini CLI, ACP, OpenRouter, Ollama, LM Studio.",
   "offre": "Exige CopilotKit Intelligence, télémétrie.",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "agent",
    "équipe"
@@ -500,7 +500,7 @@
   "statut": "À lire",
   "description": "Équipe de bots via les CLI Claude, Codex et Grok (~23 k étoiles).",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "agent",
    "équipe"
@@ -588,7 +588,7 @@
   "statut": "À tester",
   "description": "Workstation agentique française : orchestrateur, revue par un second modèle, worktrees, mémoire, cron, bascule de quota, Telegram. Daemon installable sur serveur.",
   "offre": "Gratuit en solo, Pro pour plusieurs utilisateurs. Très jeune (nov. 2026).",
-  "licence": "AGPL v3",
+  "licence": "AGPL-3.0",
   "tags": [
    "cockpit",
    "vps",
@@ -892,7 +892,7 @@
   "statut": "Noté",
   "description": "Agent de code d'OpenAI, utilisable avec un abonnement ChatGPT.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "cli",
    "openai"
@@ -1006,7 +1006,7 @@
   "statut": "Noté",
   "description": "CLI de Gemini, coupée le 18 juin 2026, marche encore avec une clé API.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "google",
    "cli"
@@ -1218,7 +1218,7 @@
   "statut": "Noté",
   "description": "Agent de code dans VS Code.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "ide"
   ],
@@ -1245,7 +1245,7 @@
   "statut": "Noté",
   "description": "Agent de code en terminal, parle l'API OpenAI.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "cli"
   ],
@@ -1272,7 +1272,7 @@
   "statut": "Noté",
   "description": "Agent ACP de Block.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "cli",
    "acp"
@@ -1300,7 +1300,7 @@
   "statut": "Noté",
   "description": "Agent ACP de Qwen.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "cli",
    "acp"
@@ -1437,7 +1437,7 @@
   "statut": "Écarté",
   "description": "Routage modèle fort ou faible.",
   "offre": "Inactif depuis 2024.",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "routeur"
   ],
@@ -3469,7 +3469,7 @@
   "statut": "",
   "description": "Génératif MoE, UD-IQ3_XXS 13,2 Go, température 0,2 sous llama-server.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "llm",
    "local"
@@ -3605,7 +3605,7 @@
   "statut": "Noté",
   "description": "MXFP4 12,08 Go, surtout anglais.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "llm",
    "local"
@@ -3686,7 +3686,7 @@
   "statut": "Noté",
   "description": "Orienté outils, IQ3_XXS 13,6 Go.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "llm",
    "local"
@@ -3794,7 +3794,7 @@
   "statut": "Noté",
   "description": "Duel à surveiller contre Jackrong v2.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "llm",
    "local"
@@ -3848,7 +3848,7 @@
   "statut": "Noté",
   "description": "Petit modèle pour TD.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "llm",
    "local"
@@ -3929,7 +3929,7 @@
   "statut": "Noté",
   "description": "Décideur 47,61 ; llama.cpp, Ollama ≥ 0.35.1, oMLX.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "décision"
   ],
@@ -4246,7 +4246,7 @@
   "statut": "À tester",
   "description": "Embeddings 740M de Google, mode --embeddings de llama-server.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "embeddings"
   ],
@@ -4301,7 +4301,7 @@
   "statut": "",
   "description": "Base pour un encodeur affiné.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "nlp"
   ],
@@ -4878,7 +4878,7 @@
   "statut": "À tester",
   "description": "LoRA rapide, GGUF Dynamic ; notebook Colab Qwen3.5-4B.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "finetune"
   ],
@@ -4905,7 +4905,7 @@
   "statut": "",
   "description": "Hub de modèles et bibliothèque transformers.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "ml"
   ],
@@ -4957,7 +4957,7 @@
   "statut": "",
   "description": "Deep learning.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "ml"
   ],
@@ -7730,7 +7730,7 @@
   "statut": "Noté",
   "description": "Moteur de calcul des droits sociaux.",
   "offre": "",
-  "licence": "AGPL",
+  "licence": "AGPL-3.0",
   "tags": [
    "open data"
   ],
@@ -10886,7 +10886,7 @@
   "statut": "Écarté",
   "description": "Terminal d'abord avec une vraie UI : orchestrateur qui lance des panneaux workers (Claude, Codex, toute CLI), un worktree par panneau, approbations depuis le téléphone.",
   "offre": "AGPL, tarifs flous ; déjà couvert par T3.",
-  "licence": "AGPL",
+  "licence": "AGPL-3.0",
   "tags": [
    "worktree",
    "cockpit"
@@ -10913,7 +10913,7 @@
   "statut": "Noté",
   "description": "Multiplexeur d'agents en terminal (panneaux), version GPUI native très légère.",
   "offre": "",
-  "licence": "AGPL",
+  "licence": "AGPL-3.0",
   "tags": [
    "terminal",
    "cockpit"
@@ -12630,7 +12630,7 @@
   "statut": "Noté",
   "description": "GGUF les plus précis, tourne sur 12 Go.",
   "offre": "",
-  "licence": "Apache 2.0",
+  "licence": "Apache-2.0",
   "tags": [
    "llm",
    "local"
@@ -22478,7 +22478,7 @@
   "statut": "Noté",
   "description": "Terminal macOS natif (Swift, basé sur Ghostty) pensé pour les agents de code : onglets verticaux, notifications quand un agent attend, navigateur intégré et CLI qui laisse les agents piloter l'espace de travail.",
   "offre": "Gratuit, macOS uniquement.",
-  "licence": "AGPL",
+  "licence": "AGPL-3.0",
   "tags": [
    "terminal",
    "mac",

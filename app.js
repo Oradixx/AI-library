@@ -19,7 +19,8 @@ let lastFocus = null;
 let pouce = null;
 let fichePoussee = false;
 
-const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+// Accents retirés, tirets, points et barres lus comme des espaces : « claude-code » = « claude code ».
+const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[-_./]+/g, " ");
 const esc = (s) => (s || "").toString().replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (/^https?:\/\//.test(u || "") ? u : "");
 const colorOf = (it) => (rayonOf[it.theme] || {}).couleur || "#44506a";
@@ -56,8 +57,24 @@ const replaceHash = () => history.replaceState(null, "", hashFor());
 const pushHash = () => history.pushState(null, "", hashFor());
 
 // ---------- Filtres ----------
+// Un mot de 1 ou 2 lettres ne compte qu'en début de mot (« ia » ne trouve plus « via ») ; au-delà, n'importe où.
+const queryWords = () => norm(state.q).split(/\s+/).filter(Boolean);
+const hit = (hay, w) => (w.length > 2 ? hay.includes(w) : new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(hay));
+// Pertinence : nom exact, puis nom qui commence par la requête, puis mots dans le nom, les tags, l'accroche.
+function score(it) {
+  const q = norm(state.q).trim(), words = queryWords();
+  if (!q) return 0;
+  let s = it._nom === q ? 1000 : it._nom.startsWith(q) ? 500 : 0;
+  for (const w of words) {
+    if (new RegExp(`(^| )${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(it._nom)) s += 120;
+    else if (it._nom.includes(w)) s += 60;
+    if (it._tags.includes(w)) s += 30;
+    if (hit(it._acc, w)) s += 15;
+  }
+  return s;
+}
 function filtered(ignoreRayon = false, ignoreTarifs = false) {
-  const words = norm(state.q).split(/\s+/).filter(Boolean);
+  const words = queryWords();
   const source = $("source").value, showOut = $("ecartes").checked;
   const wanted = CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
   return items.filter((it) => {
@@ -66,13 +83,17 @@ function filtered(ignoreRayon = false, ignoreTarifs = false) {
     if (!showOut && it.statut === "Écarté") return false;
     if (source && !(it.source || "").includes(source)) return false;
     if (!ignoreTarifs && wanted.length && !(it.tarif || []).some((t) => wanted.includes(t))) return false;
-    return words.every((w) => it._hay.includes(w));
+    return words.every((w) => hit(it._hay, w));
   });
 }
 const COLL = new Intl.Collator("fr");
 function sorted(list) {
   const byName = (a, b) => COLL.compare(a.nom, b.nom);
   if ($("tri").value === "nom") return list.sort(byName);
+  if (state.q) {
+    const sc = new Map(list.map((it) => [it, score(it)]));
+    return list.sort((a, b) => sc.get(b) - sc.get(a) || (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
+  }
   return list.sort((a, b) => (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
 }
 const plural = (n, one, many) => `${n} ${n > 1 ? many : one}`;
@@ -100,6 +121,8 @@ function coverUrl(it) {
   return it.article || rayonName(it) === "Lire et apprendre" ? it.image_post || site : site || it.image_post || "";
 }
 const accroche = (it) => it.accroche || it.description || "";
+// « À quoi ça sert » ne s'affiche que s'il apprend quelque chose de plus que l'accroche.
+const utileDesc = (it) => { const d = it.description || ""; return d.length >= 80 && !norm(it.accroche).includes(norm(d).replace(/[.\s]+$/, "")); };
 // Date d'un article ou d'une lecture publiés sur X : l'identifiant du post (Snowflake) contient l'instant de publication.
 function xDate(it) {
   if (!it.article && rayonName(it) !== "Lire et apprendre") return null;
@@ -261,12 +284,14 @@ function viewResults() {
     lastList = groups.flatMap(([, g]) => parRayon(g).flat());
     return;
   }
-  $("list").innerHTML = rayons.map((r) => {
-    const g = list.filter((it) => rayonOf[it.theme].nom === r.nom);
-    return g.length ? `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(r.nom)}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>` : "";
-  }).join("");
+  // Les outils dont le nom correspond passent devant, puis le reste, rangé par rayon.
+  const best = state.q && $("tri").value !== "nom" && list.length > 6 ? list.filter((it) => score(it) >= 120).slice(0, 6) : [];
+  const rest = list.filter((it) => !best.includes(it));
+  const groups = rayons.map((r) => rest.filter((it) => rayonName(it) === r.nom)).filter((g) => g.length);
+  $("list").innerHTML = (best.length ? `<div class="rayon-head"><h2>Meilleurs résultats</h2></div><ul class="entries">${best.map((it) => row(it)).join("")}</ul>` : "") +
+    groups.map((g) => { const r = rayonOf[g[0].theme]; return `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(r.nom)}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>`; }).join("");
   $("count").textContent = plural(list.length, "résultat", "résultats");
-  lastList = rayons.flatMap((r) => list.filter((it) => rayonOf[it.theme].nom === r.nom));
+  lastList = [...best, ...groups.flat()];
 }
 
 function viewNouveautes() {
@@ -313,6 +338,8 @@ function accessLinks(it, links) {
   return links.map((l, i) => linkBtn(l, i === 0)).join("") + (broken ? `<p class="warn">Ce lien répondait ${m.status} lors de la dernière vérification : l'outil a peut-être changé d'adresse.</p>` : "");
 }
 
+// Formulaire GitHub pré-rempli avec la fiche : le moyen le plus court de faire remonter une offre périmée.
+const signaler = (it) => `${REPO}/issues/new?template=correction.yml&title=${encodeURIComponent(`Correction : ${it.nom}`)}&fiche=${encodeURIComponent(it.slug)}`;
 function openFiche(slug, push = true) {
   const it = bySlug[slug];
   if (!it) return closeFiche(false);
@@ -333,13 +360,14 @@ function openFiche(slug, push = true) {
       ${it.accroche ? `<p class="acc">${esc(it.accroche)}</p>` : ""}
       <div class="tags">${pills(it, 4)}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? '<span class="pill s-coeur">Coup de cœur</span>' : ""}</div>
       <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">Copier le lien de la fiche</button></div>
-      ${it.description ? `<h3>À quoi ça sert</h3><p>${esc(it.description)}</p>` : ""}
+      ${utileDesc(it) ? `<h3>À quoi ça sert</h3><p>${esc(it.description)}</p>` : ""}
       ${(it.usage || []).length ? `<h3>Cas d'usage</h3><ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
       ${it.offre ? `<h3>Offre et points d'attention</h3><p class="offre">${esc(it.offre)}</p>` : ""}
       ${img ? `<img class="apercu" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
       ${comparePicker(it)}
       ${alts.length ? `<h3>Dans le même rayon</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
-      <p class="foot">${m.verifie ? `Lien vérifié le ${esc(fmtDate(new Date(m.verifie)))}. ` : ""}Cas d'usage rédigés avec une IA, à vérifier.</p>
+      <p class="foot">${m.verifie ? `Lien vérifié le ${esc(fmtDate(new Date(m.verifie)))}. ` : ""}Cas d'usage rédigés avec une IA, à vérifier.
+        <a href="${esc(signaler(it))}" target="_blank" rel="noopener">Signaler une erreur<span class="sr"> (ouvre GitHub dans un nouvel onglet)</span></a></p>
     </div>
     <div class="pouce">${idx > 0 ? `<button class="btn ico" type="button" data-step="-1" aria-label="Outil précédent">${ICO.prec}</button>` : ""}${linkBtn(links[0], true)}${idx >= 0 && idx < lastList.length - 1 ? `<button class="btn ico" type="button" data-step="1" aria-label="Outil suivant">${ICO.suiv}</button>` : ""}<button class="btn ico" type="button" data-close aria-label="Fermer la fiche">${ICO.fermer}</button></div>`;
   showPanel(f, push, slug, "");
@@ -553,7 +581,9 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
   .then(([data, rs, md]) => {
     rayons = rs; medias = md;
     for (const r of rayons) for (const t of r.themes) rayonOf[t] = r;
-    items = data.map((it) => ({ ...it, coeur: !!it.coeur, _hay: norm([it.nom, it.accroche, it.description, it.offre, it.theme, it.licence, ...(it.usage || []), ...(it.tags || [])].join(" ")) }));
+    // Une fiche au thème inconnu est mise de côté (et signalée) plutôt que de faire tomber tout le catalogue.
+    data = data.filter((it) => rayonOf[it.theme] || console.warn(`Fiche ignorée, thème inconnu : ${it.slug} (${it.theme})`));
+    items = data.map((it) => ({ ...it, coeur: !!it.coeur, _nom: norm(it.nom).trim(), _tags: norm((it.tags || []).join(" ")), _acc: norm(it.accroche), _hay: norm([it.nom, it.accroche, it.description, it.offre, it.theme, it.licence, ...(it.usage || []), ...(it.tags || [])].join(" ")) }));
     for (const it of items) bySlug[it.slug] = it;
     maxLot = Math.max(1, ...items.map((it) => it.lot || 1));
     readHash();
