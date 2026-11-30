@@ -266,8 +266,8 @@ a.couche:hover, button.couche:hover, a.couche:focus-visible, button.couche:focus
 .c1 { --cc: #8a2b3c; --l: 214px; --m: 18px; }
 .c2 { --cc: #2a5444; --l: 238px; --m: 6px; }
 .c3 { --cc: #34417a; --l: 226px; --m: 12px; }
-/* Volumes de fond de pile : nervures à froid, sans dorure, pour ne pas passer pour des raccourcis. */
-.c4 { --cc: #5a3a22; --l: 250px; --m: 3px; --e: 32px; color: rgba(0, 0, 0, 0.4); }
+/* Ma pile (c4), puis un volume de fond sans dorure, pour ne pas passer pour un raccourci. */
+.c4 { --cc: #6b4423; --l: 250px; --m: 3px; --e: 36px; }
 .c5 { --cc: #24324a; --l: 262px; --e: 50px; color: rgba(0, 0, 0, 0.45); }
 
 /* ---------- Recherche et filtres ---------- */
@@ -690,7 +690,8 @@ footer p { max-width: 58ch; margin: 0; color: var(--lin-3); font-size: 0.92rem; 
   .pile { width: 100%; }
   .couche { width: min(var(--l), 100% - var(--m, 0px)); height: 34px; font-size: 0.98rem; }
   .c1 { --l: 250px; --m: 20px; } .c2 { --l: 274px; --m: 6px; } .c3 { --l: 262px; --m: 0px; }
-  .c4, .c5 { display: none; }
+  .c4 { --l: 238px; --m: 12px; }
+  .c5 { display: none; }
   .outils { margin-top: 22px; }
   .recherche { flex-basis: 100%; }
   .raccourci { display: none; }

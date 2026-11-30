@@ -14,7 +14,12 @@ const RANK = { "À tester": 0, "À lire": 1, "": 2, "Noté": 2, "Écarté": 9 };
 
 let alias = {}; // anciens slugs de fiches fusionnées → fiche gardée (data/alias.json)
 let items = [], rayons = [], medias = {}, bySlug = {}, rayonOf = {}, maxLot = 1;
-const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "", avec: "" };
+const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "", avec: "", partage: [] };
+// « Ma pile » : les fiches mises de côté, gardées dans ce navigateur seulement (rien n'est envoyé).
+const PILE_KEY = "ai-library-pile";
+let pile = (() => { try { const v = JSON.parse(localStorage.getItem(PILE_KEY)); return Array.isArray(v) ? v : []; } catch { return []; } })();
+const savePile = () => { try { localStorage.setItem(PILE_KEY, JSON.stringify(pile)); } catch { /* navigation privée : la pile vit le temps de la page */ } };
+const inPile = (slug) => pile.includes(slug);
 let lastList = [];
 let lastFocus = null;
 let pouce = null;
@@ -38,6 +43,9 @@ function readHash() {
   state.outil = alias[p.get("outil")] || p.get("outil") || "";
   state.avec = state.outil ? alias[p.get("avec")] || p.get("avec") || "" : "";
   state.vue = p.get("vue") || "";
+  // Pile partagée : #pile=a,b,c ouvre la liste de quelqu'un d'autre, sans toucher à la sienne.
+  state.partage = (p.get("pile") || "").split(",").filter(Boolean).map((s) => alias[s] || s);
+  if (state.partage.length) state.vue = "pile";
   $("q").value = state.q;
 }
 function hashFor(over = {}) {
@@ -47,7 +55,8 @@ function hashFor(over = {}) {
   if (s.theme) p.set("theme", s.theme);
   if (s.q) p.set("q", s.q);
   if (s.tarifs.size) p.set("tarif", [...s.tarifs].join(","));
-  if (s.vue) p.set("vue", s.vue);
+  if (s.vue === "pile" && s.partage.length) p.set("pile", s.partage.join(","));
+  else if (s.vue) p.set("vue", s.vue);
   if (s.outil) p.set("outil", s.outil);
   if (s.outil && s.avec) p.set("avec", s.avec);
   const h = p.toString();
@@ -164,8 +173,9 @@ function renderShelf() {
     <div class="pile" role="group" aria-label="Raccourcis">
       <button class="couche c1" type="button" data-home aria-pressed="${home}">Coups de cœur<span class="signet" aria-hidden="true"></span></button>
       <button class="couche c2" type="button" data-vue="nouveautes" aria-pressed="${state.vue === "nouveautes"}">Nouveautés <span class="n">${nouv}</span><span class="signet" aria-hidden="true"></span></button>
+      <button class="couche c4" type="button" data-vue="pile" aria-pressed="${state.vue === "pile"}">Ma pile <span class="n" data-pile-n>${pile.length}</span><span class="signet" aria-hidden="true"></span></button>
       <a class="couche c3" href="${REPO}/issues/new?template=outil.yml" target="_blank" rel="noopener" aria-label="Proposer un outil (ouvre GitHub dans un nouvel onglet)">Proposer un outil</a>
-      <span class="couche c4" aria-hidden="true"></span><span class="couche c5" aria-hidden="true"></span>
+      <span class="couche c5" aria-hidden="true"></span>
     </div></div>`;
   $("rail").innerHTML = `<div class="rail-rang"><button class="rail-dos rail-accueil" type="button" data-home>Sélection</button>${rayons.map((r) =>
     `<button class="rail-dos" type="button" data-rayon="${esc(r.nom)}" style="--c:${r.couleur}">${esc(r.nom)}</button>`).join("")}</div>`;
@@ -178,7 +188,9 @@ function updateShelf() {
   document.querySelectorAll(".dos, .rail-dos[data-rayon]").forEach((d) => d.setAttribute("aria-pressed", state.rayon === d.dataset.rayon));
   $("rail").querySelector("[data-home]")?.setAttribute("aria-pressed", !state.rayon && !state.vue && !filtersActive());
   sh.querySelector("[data-home]").setAttribute("aria-pressed", !state.rayon && !state.vue && !filtersActive());
-  sh.querySelector("[data-vue]").setAttribute("aria-pressed", state.vue === "nouveautes");
+  sh.querySelector('[data-vue="nouveautes"]').setAttribute("aria-pressed", state.vue === "nouveautes");
+  sh.querySelector('[data-vue="pile"]').setAttribute("aria-pressed", state.vue === "pile");
+  sh.querySelector("[data-pile-n]").textContent = pile.length;
   sh.classList.toggle("ouvert", !!state.rayon);
 }
 // Remplit la planche : épaisseur = base + k × outils, un seul k pour tous, réduit si un livre dépasse
@@ -295,6 +307,24 @@ function viewResults() {
   lastList = [...best, ...groups.flat()];
 }
 
+function viewPile() {
+  const partage = state.partage.length > 0;
+  const list = (partage ? state.partage : pile).map((s) => bySlug[alias[s] || s]).filter(Boolean);
+  const lien = location.origin + location.pathname + "#pile=" + list.map((it) => it.slug).join(",");
+  const actions = !list.length ? "" : partage
+    ? `<button class="link-btn" type="button" data-pile-tout>Tout ajouter à ma pile</button>`
+    : `<button class="link-btn" type="button" data-copy="${esc(lien)}">Copier le lien de partage</button> <button class="link-btn" type="button" data-pile-md>Copier en Markdown</button>`;
+  $("list").innerHTML = `<div class="rayon-head"><h2>${partage ? "Pile partagée" : "Ma pile"}</h2>
+    <p>${partage ? "Une sélection envoyée par quelqu'un. Votre propre pile n'est pas modifiée." : "Les fiches mises de côté avec « Mettre de côté ». Elles restent dans ce navigateur."}</p>
+    ${actions} <button class="link-btn" type="button" data-home>Revenir à la sélection</button></div>` +
+    (list.length ? `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>` : `<div class="empty"><p>Votre pile est vide. Ouvrez une fiche et choisissez « Mettre de côté » pour la retrouver ici.</p></div>`);
+  $("count").textContent = plural(list.length, "fiche", "fiches");
+  lastList = list;
+}
+const pileMarkdown = () => pile.map((s) => bySlug[s]).filter(Boolean)
+  .map((it) => `- [${it.nom}](${safeUrl(it.url) || safeUrl(it.post) || location.origin + location.pathname + "#outil=" + it.slug}) — ${accroche(it)}`).join("\n");
+const pileBtn = (it) => `<button class="btn" type="button" data-pile="${esc(it.slug)}" aria-pressed="${inPile(it.slug)}">${inPile(it.slug) ? "Retirer de ma pile" : "Mettre de côté"}</button>`;
+
 function viewNouveautes() {
   const list = sorted(filtered(true).filter((it) => it.lot === maxLot));
   $("list").innerHTML = !list.length ? `<div class="rayon-head"><h2>Nouveautés</h2></div>${emptyState(" parmi les nouveautés")}` : `<div class="rayon-head"><h2>Nouveautés</h2><p>Les derniers outils et lectures ajoutés au catalogue.</p>
@@ -310,7 +340,7 @@ function viewNouveautes() {
 // Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
 const TITRE = document.title;
 function setTitle() {
-  document.title = state.rayon ? `${state.theme || state.rayon} — AI library` : state.vue === "nouveautes" ? "Nouveautés — AI library" : state.q ? `« ${state.q} » — AI library` : TITRE;
+  document.title = state.rayon ? `${state.theme || state.rayon} — AI library` : state.vue === "nouveautes" ? "Nouveautés — AI library" : state.vue === "pile" ? "Ma pile — AI library" : state.q ? `« ${state.q} » — AI library` : TITRE;
 }
 function render() {
   setTitle();
@@ -318,6 +348,7 @@ function render() {
   renderChips();
   if (state.rayon) viewRayon();
   else if (state.vue === "nouveautes") viewNouveautes();
+  else if (state.vue === "pile") viewPile();
   else if (filtersActive()) viewResults();
   else viewSelection();
 }
@@ -370,7 +401,7 @@ function openFiche(slug, push = true) {
     <div class="body">
       ${it.accroche ? `<p class="acc">${esc(it.accroche)}</p>` : ""}
       <div class="tags">${pills(it, 4)}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? '<span class="pill s-coeur">Coup de cœur</span>' : ""}</div>
-      <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">Copier le lien de la fiche</button></div>
+      <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">Copier le lien de la fiche</button>${pileBtn(it)}</div>
       ${utileDesc(it) ? `<h3>À quoi ça sert</h3><p>${esc(it.description)}</p>` : ""}
       ${(it.usage || []).length ? `<h3>Cas d'usage</h3><ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
       ${it.offre ? `<h3>Offre et points d'attention</h3><p class="offre">${esc(it.offre)}</p>` : ""}
@@ -504,7 +535,7 @@ document.addEventListener("click", (e) => {
   }
   const nv = e.target.closest("[data-vue]");
   if (nv) {
-    state.vue = nv.dataset.vue; state.rayon = ""; state.theme = "";
+    state.vue = nv.dataset.vue; state.rayon = ""; state.theme = ""; state.partage = [];
     pushHash(); render();
     $("list").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     return focusList();
@@ -548,6 +579,24 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("[data-close]") || e.target.id === "veil") return closeFiche();
   const s = e.target.closest("[data-step]");
   if (s) return step(Number(s.dataset.step));
+  const pb = e.target.closest("[data-pile]");
+  if (pb) {
+    const slug = pb.dataset.pile;
+    pile = inPile(slug) ? pile.filter((s) => s !== slug) : [...pile, slug];
+    savePile();
+    pb.setAttribute("aria-pressed", inPile(slug));
+    pb.textContent = inPile(slug) ? "Retirer de ma pile" : "Mettre de côté";
+    updateShelf();
+    if (state.vue === "pile" && !state.partage.length) viewPile();
+    return;
+  }
+  if (e.target.closest("[data-pile-tout]")) {
+    pile = [...new Set([...pile, ...state.partage])]; savePile();
+    state.partage = []; pushHash(); render();
+    return focusList();
+  }
+  const md = e.target.closest("[data-pile-md]");
+  if (md) return navigator.clipboard?.writeText(pileMarkdown()).then(() => { md.textContent = "Markdown copié"; });
   const cp = e.target.closest("[data-copy]");
   if (cp) navigator.clipboard?.writeText(cp.dataset.copy).then(() => { cp.textContent = "Lien copié"; });
   if (e.target.id === "haut") window.scrollTo({ top: 0 });

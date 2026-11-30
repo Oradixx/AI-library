@@ -37,7 +37,7 @@ A hand-picked, organized catalog in French, not an exhaustive directory. Its ton
 - `docs/IDEES-DESIGN.md` records wanted directions and rejected attempts with reasons; read it before visual work.
 
 ## Evidence on Hand
-- `data/outils.json`: 763 entries with description, accroche, usage, offre, licence, tags, tarif; 24 coups de cœur.
+- `data/outils.json`: about 862 entries with description, accroche, usage, offre, licence, tags, tarif; 24 coups de cœur.
 - `data/medias.json`: link status, share images and logos.
 - Use cases and accroches were drafted with AI from notes and are flagged on the site as to be checked. There are no testimonials, audience numbers or partnerships; do not invent any.
 
