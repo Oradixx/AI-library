@@ -606,8 +606,9 @@ main:focus { outline: none; }
 .pouce { display: none; }
 /* Comparaison : la fiche s'élargit et aligne les deux outils ligne par ligne. */
 .fiche.cmp { width: min(920px, 100%); }
-.cmp-pick { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--encre-2); font-size: 0.95rem; }
-.cmp-pick select { min-height: 40px; max-width: 100%; padding: 0 10px; border: 1px solid rgba(43, 29, 22, 0.45); border-radius: 6px; background: #fff; color: var(--encre); font: inherit; }
+/* Le menu ne déborde jamais de la fiche, même avec un nom d'outil très long (téléphone). */
+.cmp-pick { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; max-width: 100%; color: var(--encre-2); font-size: 0.95rem; }
+.cmp-pick select { flex: 1 1 12rem; min-width: 0; width: 100%; min-height: 40px; max-width: 100%; padding: 0 10px; border: 1px solid rgba(43, 29, 22, 0.45); border-radius: 6px; background: #fff; color: var(--encre); font: inherit; }
 .cmp-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) minmax(0, 1fr); gap: 8px 22px; padding: 14px 0; border-top: 1px solid rgba(43, 29, 22, 0.14); }
 .cmp-row h3 { margin: 0; font-size: 1rem; }
 .cmp-row > div { min-width: 0; }

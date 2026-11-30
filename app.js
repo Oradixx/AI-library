@@ -137,7 +137,7 @@ function row(it, skip, plain = false) {
   const thumb = reading && coverUrl(it);
   const mono = logo({ ...it, slug: "" });
   const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
-  return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug })}" data-outil="${esc(it.slug)}">
+  return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
     ${visual}
     <span><span class="nom">${esc(it.nom)}</span>${it.coeur ? ' <span class="coeur-mark">Coup de cœur</span>' : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it, 3, [...(Array.isArray(skip) ? skip : []), "Gratuit"])}</span>
@@ -306,7 +306,13 @@ function viewNouveautes() {
   lastList = rayons.flatMap((r) => list.filter((it) => rayonOf[it.theme].nom === r.nom));
 }
 
+// Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
+const TITRE = document.title;
+function setTitle() {
+  document.title = state.rayon ? `${state.theme || state.rayon} — AI library` : state.vue === "nouveautes" ? "Nouveautés — AI library" : state.q ? `« ${state.q} » — AI library` : TITRE;
+}
 function render() {
+  setTitle();
   renderShelf();
   renderChips();
   if (state.rayon) viewRayon();
@@ -346,7 +352,11 @@ function openFiche(slug, push = true) {
   const m = medias[it.slug] || {};
   const img = coverUrl(it);
   const idx = lastList.findIndex((x) => x.slug === slug);
-  const alts = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté")).slice(0, 5);
+  // Outil payant ou freemium : trois voisins du même thème entièrement gratuits, open source ou offerts aux étudiants.
+  const libre = (x) => (x.tarif || []).some((t) => ["Gratuit", "Open source", "Étudiant"].includes(t)) && !(x.tarif || []).includes("Payant");
+  const gratuits = (it.tarif || []).some((t) => t === "Payant" || t === "Freemium") && !(it.tarif || []).includes("Gratuit")
+    ? sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && libre(x))).slice(0, 3) : [];
+  const alts = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !gratuits.includes(x))).slice(0, 5);
   const f = $("fiche");
   f.style.setProperty("--bind", colorOf(it));
   const links = accessList(it);
@@ -365,12 +375,14 @@ function openFiche(slug, push = true) {
       ${it.offre ? `<h3>Offre et points d'attention</h3><p class="offre">${esc(it.offre)}</p>` : ""}
       ${img ? `<img class="apercu" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
       ${comparePicker(it)}
-      ${alts.length ? `<h3>Dans le même rayon</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
+      ${gratuits.length ? `<h3>Alternatives gratuites</h3><ul class="entries vedettes">${gratuits.map((a) => row(a, ["Gratuit"], true)).join("")}</ul>` : ""}
+      ${alts.length ? `<h3>Dans le même rayon</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
       <p class="foot">${m.verifie ? `Lien vérifié le ${esc(fmtDate(new Date(m.verifie)))}. ` : ""}Cas d'usage rédigés avec une IA, à vérifier.
         <a href="${esc(signaler(it))}" target="_blank" rel="noopener">Signaler une erreur<span class="sr"> (ouvre GitHub dans un nouvel onglet)</span></a></p>
     </div>
     <div class="pouce">${idx > 0 ? `<button class="btn ico" type="button" data-step="-1" aria-label="Outil précédent">${ICO.prec}</button>` : ""}${linkBtn(links[0], true)}${idx >= 0 && idx < lastList.length - 1 ? `<button class="btn ico" type="button" data-step="1" aria-label="Outil suivant">${ICO.suiv}</button>` : ""}<button class="btn ico" type="button" data-close aria-label="Fermer la fiche">${ICO.fermer}</button></div>`;
   showPanel(f, push, slug, "");
+  document.title = `${it.nom} — AI library`;
   f.classList.remove("cmp");
   pouce?.disconnect();
   pouce = new IntersectionObserver(([e]) => f.classList.toggle("defile", !e.isIntersecting && e.boundingClientRect.top < 0), { root: f });
@@ -439,6 +451,7 @@ function openCompare(a, b, push = true) {
       <p class="foot">Les mots-clés en commun sont soulignés. Cas d'usage rédigés avec une IA, à vérifier.</p>
     </div>`;
   showPanel(f, push, a, b);
+  document.title = `${A.nom} ou ${B.nom} — AI library`;
   f.classList.add("cmp");
   pouce?.disconnect();
   $("fiche-titre").focus({ preventScroll: true });
@@ -456,6 +469,7 @@ function closeFiche(push = true) {
   setInert(false);
   document.body.style.overflow = "";
   state.outil = ""; state.avec = "";
+  setTitle();
   if (push) replaceHash();
   if (!was) return;
   const back = lastFocus && document.contains(lastFocus) ? lastFocus : $("list").querySelector(`[data-outil="${CSS.escape(was)}"]`);
@@ -541,6 +555,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "/" && $("fiche").hidden && !e.target.closest("input, select, textarea")) { e.preventDefault(); return $("q").focus(); }
   if ($("fiche").hidden) return;
   if (e.key === "Escape") closeFiche();
+  if (e.target.closest("input, select, textarea")) return;
   if (e.key === "ArrowRight") step(1);
   if (e.key === "ArrowLeft") step(-1);
 });
