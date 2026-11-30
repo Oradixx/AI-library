@@ -6,6 +6,7 @@ cursor-cloud-agents
 datacamp
 designeer-xyz
 driftbase-app
+openclaw-test-audit-skill
 perplexity-pro-edu
 ported2browser-com
 rareui-com
