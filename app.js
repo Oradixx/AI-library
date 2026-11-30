@@ -69,8 +69,9 @@ function filtered(ignoreRayon = false, ignoreTarifs = false) {
     return words.every((w) => it._hay.includes(w));
   });
 }
+const COLL = new Intl.Collator("fr");
 function sorted(list) {
-  const byName = (a, b) => a.nom.localeCompare(b.nom, "fr");
+  const byName = (a, b) => COLL.compare(a.nom, b.nom);
   if ($("tri").value === "nom") return list.sort(byName);
   return list.sort((a, b) => (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
 }
@@ -527,7 +528,14 @@ document.addEventListener("change", (e) => {
   // Remplace l'entrée d'historique : « Fermer » referme tout, comme depuis une fiche.
   if (sel && sel.value) { openCompare(sel.dataset.compare, sel.value, false); replaceHash(); }
 });
-$("q").addEventListener("input", () => { state.q = $("q").value.trim(); replaceHash(); render(); });
+// La frappe s'affiche tout de suite ; la liste se recalcule quand on marque une pause (sinon chaque lettre reconstruit 800+ lignes).
+let qTimer;
+$("q").addEventListener("input", () => {
+  clearTimeout(qTimer);
+  qTimer = setTimeout(applyQ, 150);
+});
+function applyQ() { clearTimeout(qTimer); if (state.q === $("q").value.trim()) return; state.q = $("q").value.trim(); replaceHash(); render(); }
+$("q").addEventListener("keydown", (e) => { if (e.key === "Enter") applyQ(); });
 for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", render);
 window.addEventListener("scroll", () => { $("haut").hidden = window.scrollY < 1200; }, { passive: true });
 new ResizeObserver(sizeSpines).observe($("shelf"));

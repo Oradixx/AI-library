@@ -442,6 +442,8 @@ main:focus { outline: none; }
 .tab[aria-pressed="true"] { border-color: var(--or-filet); border-bottom-color: var(--mur); background: var(--mur); color: var(--or-clair); box-shadow: inset 0 2px 0 var(--or-clair); }
 
 .entries { list-style: none; margin: 0; padding: 0; }
+/* Les lignes hors écran ne sont ni mises en page ni peintes : la liste complète reste fluide. */
+.entries:not(.vedettes) .entry { content-visibility: auto; contain-intrinsic-size: auto 64px; }
 .entry a {
   display: grid;
   grid-template-columns: 42px minmax(0, 1fr) auto;
