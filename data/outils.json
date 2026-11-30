@@ -820,7 +820,13 @@
    "Coder sur le quota de son abonnement Claude Pro"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Appli de bureau Claude Code",
+    "url": "https://code.claude.com/docs/en/desktop-quickstart"
+   }
+  ]
  },
  {
   "nom": "OpenCode",
@@ -901,7 +907,13 @@
    "Obtenir un second avis sur un changement de code"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Appli de bureau Codex",
+    "url": "https://openai.com/index/introducing-the-codex-app/"
+   }
+  ]
  },
  {
   "nom": "Pi",
@@ -21732,5 +21744,899 @@
   "slug": "carte-api-ia-non-censurees",
   "lot": 9,
   "image_post": "https://pbs.twimg.com/media/HYNgqFHXYAA_wNf?format=jpg&name=large"
+ },
+ {
+  "nom": "Gas Town",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/gastownhall/gastown",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Gestionnaire d'espaces multi-agents de Steve Yegge, en Go sur tmux : un agent « maire » coordonne 20 agents de code ou plus (Claude Code, Codex, Copilot, Gemini) répartis en « rigs » par projet.",
+  "offre": "Gratuit, en terminal. Encore en alpha.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "tmux",
+   "multi-agents"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un « maire » qui fait travailler vingt agents de code en parallèle",
+  "usage": [
+   "Lancer une flotte d'agents sur plusieurs projets à la fois",
+   "Expérimenter l'orchestration à grande échelle en terminal"
+  ],
+  "slug": "gas-town",
+  "lot": 10
+ },
+ {
+  "nom": "Cloudroom",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://cloudroom.dev",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Appli de bureau open source qui fait tourner Claude Code, Codex et Pi en local ou dans un bac à sable cloud par agent ; les agents continuent quand l'ordinateur est fermé.",
+  "offre": "Cœur gratuit et auto-hébergeable. Offre gratuite avec 1 000 crédits cloud par mois, Pro 50 $/mois, Super 150 $, Ultra 500 $.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "cockpit",
+   "cloud",
+   "sandbox"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Des agents de code en local ou dans le cloud, qui continuent portable fermé",
+  "usage": [
+   "Laisser tourner un agent la nuit sans laisser son Mac allumé",
+   "Isoler chaque agent dans son propre bac à sable"
+  ],
+  "slug": "cloudroom",
+  "lot": 10
+ },
+ {
+  "nom": "Agentastic",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://agentastic.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "IDE multi-agents natif pour Mac qui lance de nombreux CLI d'agents en parallèle, chacun dans un worktree git ou un conteneur isolé, avec des agents intégrés pour n'importe quel cloud.",
+  "offre": "Gratuit sans limite, on paie directement ses fournisseurs d'agents. macOS 14+, CLI pour Linux et WSL, appli iPhone en bêta.",
+  "licence": "Propriétaire",
+  "tags": [
+   "cockpit",
+   "mac",
+   "worktree"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "IDE Mac natif pour faire tourner beaucoup d'agents en parallèle",
+  "usage": [
+   "Comparer plusieurs agents sur la même tâche",
+   "Garder chaque agent dans son propre worktree"
+  ],
+  "slug": "agentastic",
+  "lot": 10
+ },
+ {
+  "nom": "Maestro",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/RunMaestro/Maestro",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "« Centre de commande » de bureau qui fait tourner Claude Code, Codex, OpenCode, Factory Droid et Copilot CLI en parallèle, avec worktrees git et automatisation de lots de tâches.",
+  "offre": "Gratuit et open source, multiplateforme.",
+  "licence": "AGPL-3.0",
+  "tags": [
+   "cockpit",
+   "worktree",
+   "automatisation"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un centre de commande pour lancer plusieurs agents et des lots de tâches",
+  "usage": [
+   "Enchaîner une liste de tâches sur plusieurs agents",
+   "Suivre plusieurs agents depuis une seule fenêtre"
+  ],
+  "slug": "maestro-runmaestro",
+  "lot": 10
+ },
+ {
+  "nom": "Nimbalyst",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://nimbalyst.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Espace de travail visuel pour Claude Code et Codex qui mêle édition Markdown, maquettes et diagrammes, gestion des sessions et des tâches, et montre les changements des agents en diff visuel.",
+  "offre": "Gratuit pour les particuliers, gratuit en bêta pour les équipes. Bureau et compagnon iOS et Android.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "markdown",
+   "visuel"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un espace visuel (documents, maquettes, diffs) autour de Claude Code et Codex",
+  "usage": [
+   "Planifier une fonctionnalité en Markdown puis la confier à un agent",
+   "Relire visuellement ce qu'un agent a changé"
+  ],
+  "slug": "nimbalyst",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/nimbalyst/nimbalyst"
+   }
+  ]
+ },
+ {
+  "nom": "Boxes",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://boxes.dev",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Service de « devbox » cloud qui donne à chaque agent Claude Code ou Codex son propre ordinateur Linux, pilotable depuis le bureau, le téléphone ou le terminal.",
+  "offre": "Essai gratuit (20 heures), Starter 19 $/utilisateur/mois, Pro 99 $, Max 249 $, plus 0,40 $ par heure de box supplémentaire.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "sandbox",
+   "mobile"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un ordinateur Linux cloud par agent, pilotable du téléphone",
+  "usage": [
+   "Faire tourner des agents sans garder son portable ouvert",
+   "Donner à chaque agent un environnement propre et jetable"
+  ],
+  "slug": "boxes-dev",
+  "lot": 10
+ },
+ {
+  "nom": "Traycer",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://traycer.ai",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "« Centre nerveux » open source du code agentique : il planifie le travail, fait tourner jusqu'à 22 agents côte à côte, chacun dans son worktree, puis vérifie les résultats.",
+  "offre": "Gratuit pour les particuliers avec son propre agent. Sync à 16 $/utilisateur/mois (annuel) pour les équipes, crédits et bacs à sable cloud en option.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "planification",
+   "vérification"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Planifier, lancer jusqu'à 22 agents en parallèle et vérifier leur travail",
+  "usage": [
+   "Découper une grosse tâche en plan avant de la confier aux agents",
+   "Vérifier automatiquement le travail des agents"
+  ],
+  "slug": "traycer",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/traycerai/traycer"
+   }
+  ]
+ },
+ {
+  "nom": "Tembo",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://tembo.io",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme cloud qui fait tourner Claude Code, Codex, Cursor, Amp et d'autres agents en parallèle dans des environnements isolés, à partir de tâches Slack, Linear ou GitHub, et rend des pull requests.",
+  "offre": "Pro 60 $/mois (90 $ d'usage), Max 200 $/mois (400 $ d'usage), entreprise sur devis, essai Max de 7 jours.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "agents",
+   "pull requests"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Des agents cloud qui transforment vos tickets Slack ou Linear en pull requests",
+  "usage": [
+   "Confier les petits tickets à des agents en arrière-plan",
+   "Faire tourner plusieurs agents sur le même ticket et choisir"
+  ],
+  "slug": "tembo",
+  "lot": 10
+ },
+ {
+  "nom": "Reason Machines",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://reasonmachines.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Startup Y Combinator dont l'agent Reason code en local ou sur des machines cloud, lance les tests et ouvre des pull requests, avec une couche Reason Network pour coordonner plusieurs agents.",
+  "offre": "Prix non affichés sur le site. Web, appli de bureau, Slack, API et terminal.",
+  "licence": "",
+  "tags": [
+   "agent",
+   "cloud",
+   "yc"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un agent de code local ou cloud, avec un réseau pour coordonner plusieurs agents",
+  "usage": [
+   "Faire coder et tester un agent sur une machine cloud",
+   "Coordonner des agents différents sur un même projet"
+  ],
+  "slug": "reason-machines",
+  "lot": 10
+ },
+ {
+  "nom": "OpenChamber",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://openchamber.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Environnement de développement agentique open source qui habille l'agent OpenCode d'une interface de bureau et web, avec barre latérale Git et sessions sur les issues et PR GitHub.",
+  "offre": "Gratuit. Bureau, navigateur, extension VS Code, serveur en une commande avec accès distant, bêtas iOS et Android.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "opencode",
+   "gui"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "L'interface graphique open source pour OpenCode",
+  "usage": [
+   "Utiliser OpenCode avec une vraie interface plutôt qu'en terminal",
+   "Traiter des issues GitHub depuis une session d'agent"
+  ],
+  "slug": "openchamber",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/openchamber/openchamber"
+   }
+  ]
+ },
+ {
+  "nom": "Devin",
+  "theme": "Agents de code et harnais (CLI)",
+  "url": "https://devin.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "L'ingénieur logiciel autonome de Cognition : il prend des tâches depuis le chat et les outils de tickets, travaille dans son propre environnement isolé et ouvre des pull requests.",
+  "offre": "Gratuit, Pro 20 $/mois, Max 200 $/mois, Teams 80 $/mois, entreprise sur devis. Web, Slack, Teams, Linear, Jira, GitHub, Devin Desktop.",
+  "licence": "Propriétaire",
+  "tags": [
+   "agent",
+   "cloud",
+   "autonome"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "L'ingénieur IA autonome de Cognition, qui livre des pull requests",
+  "usage": [
+   "Confier une tâche complète depuis Slack ou Linear",
+   "Faire avancer des tickets pendant qu'on travaille sur autre chose"
+  ],
+  "slug": "devin",
+  "lot": 10
+ },
+ {
+  "nom": "Orca",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://orca.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Environnement de développement d'agents qui fait tourner une flotte d'agents CLI (Claude Code, Codex, OpenCode) dans des worktrees parallèles, avec envoi d'un même prompt à plusieurs agents, comparaison des diffs et intégration des PR.",
+  "offre": "Gratuit. Bureau macOS, Windows, Linux, compagnon mobile, worktrees distants via SSH.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "worktree",
+   "comparaison"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Envoyer un prompt à plusieurs agents et comparer leurs diffs",
+  "usage": [
+   "Comparer Claude Code et Codex sur la même tâche",
+   "Gérer des worktrees sur un serveur distant"
+  ],
+  "slug": "orca-dev",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/stablyai/orca"
+   }
+  ]
+ },
+ {
+  "nom": "Paradev (ex-Superset)",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/ParadevAI/Paradev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Appli de bureau, anciennement Superset, qui fait tourner des agents de code CLI en parallèle en donnant à chaque tâche son worktree et sa branche ; elle n'embarque pas d'agent à elle.",
+  "offre": "Gratuit. macOS, AppImage Linux expérimentale.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "worktree"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un worktree et une branche par tâche, pour vos agents CLI existants",
+  "usage": [
+   "Lancer plusieurs tâches d'agents sans qu'elles se marchent dessus",
+   "Garder son agent préféré avec une interface de bureau"
+  ],
+  "slug": "paradev",
+  "lot": 10
+ },
+ {
+  "nom": "Hoplite",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://hoplite.sh",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme cloud (Y Combinator) qui fait tourner des agents de code dans des bacs à sable isolés, vérifie leurs changements et ouvre des pull requests, avec des tâches lancées depuis Slack, Linear ou Sentry.",
+  "offre": "Prix non affichés sur le site. Appli web, CLI et serveur MCP.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "agents",
+   "pull requests"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Des agents cloud qui corrigent les erreurs Sentry et ouvrent des PR vérifiées",
+  "usage": [
+   "Faire corriger automatiquement des erreurs remontées par Sentry",
+   "Confier des tickets Linear à des agents isolés"
+  ],
+  "slug": "hoplite",
+  "lot": 10
+ },
+ {
+  "nom": "Happy",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/slopus/happy",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Client mobile et web open source pour Claude Code et Codex, chiffré de bout en bout : on remplace la commande claude par happy et la session, qui tourne toujours sur son ordinateur, se suit depuis le téléphone.",
+  "offre": "Appli gratuite avec achats intégrés. iOS, Android, web, CLI.",
+  "licence": "MIT",
+  "tags": [
+   "mobile",
+   "claude code",
+   "chiffrement"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Suivre et piloter Claude Code depuis son téléphone",
+  "usage": [
+   "Répondre à son agent depuis le téléphone",
+   "Lancer une session sur son Mac et la reprendre en mobilité"
+  ],
+  "slug": "happy-coder",
+  "lot": 10
+ },
+ {
+  "nom": "Capy",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://capy.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme d'« essaims d'agents » (Y Combinator) qui orchestre de nombreux agents de code sur des machines cloud et locales, ouvre des pull requests et fait relire les diffs, jusqu'à 25 agents simultanés.",
+  "offre": "Gratuit avec ses propres ordinateurs, Lite 20 $/mois, Pro 100 $, Max 200 $, entreprise sur devis.",
+  "licence": "",
+  "tags": [
+   "cockpit",
+   "essaim",
+   "cloud"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un essaim jusqu'à 25 agents de code, en local ou dans le cloud",
+  "usage": [
+   "Paralléliser beaucoup de petites tâches de code",
+   "Mélanger agents locaux et machines cloud"
+  ],
+  "slug": "capy",
+  "lot": 10
+ },
+ {
+  "nom": "Paseo",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://paseo.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Environnement de développement agentique open source pour faire tourner beaucoup d'agents (Claude Code, Codex, OpenCode, Copilot, Pi) dans des worktrees parallèles depuis le bureau, le téléphone ou le terminal, grâce à un démon local.",
+  "offre": "Gratuit. Bureau macOS, applis iOS et Android, web, CLI, démon sans interface (Docker). Licence à confirmer sur GitHub.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "cockpit",
+   "mobile",
+   "worktree"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Piloter ses agents en parallèle depuis le bureau, le téléphone ou le terminal",
+  "usage": [
+   "Garder la main sur ses agents depuis le téléphone",
+   "Faire tourner un démon d'agents sur un serveur"
+  ],
+  "slug": "paseo",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/getpaseo/paseo"
+   }
+  ]
+ },
+ {
+  "nom": "Replicas",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://replicas.dev",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Startup Y Combinator qui fait tourner Claude Code et Codex dans des VM Linux isolées (microVM E2B) et rend des pull requests prêtes à relire.",
+  "offre": "100 $ d'usage offerts sans carte, puis forfaits qui incluent autant d'usage que leur prix. Tableau de bord web, Slack, Linear, GitHub, GitLab, API.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "sandbox",
+   "pull requests"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Claude Code et Codex dans des VM isolées, qui rendent des PR",
+  "usage": [
+   "Lancer des agents sans risque pour sa machine",
+   "Brancher des agents sur Slack et Linear"
+  ],
+  "slug": "replicas",
+  "lot": 10
+ },
+ {
+  "nom": "Factory (Droids)",
+  "theme": "Agents de code et harnais (CLI)",
+  "url": "https://factory.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Factory vend ses agents de code, les Droids, aux équipes logicielles : agents d'arrière-plan cloud et locaux, CLI, web et SDK.",
+  "offre": "Offre gratuite et Pro à 20 $/mois selon la doc ; les autres tarifs varient selon les sources.",
+  "licence": "",
+  "tags": [
+   "agent",
+   "équipe",
+   "cli"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Les Droids, agents de code de Factory pour les équipes",
+  "usage": [
+   "Faire tourner des agents en arrière-plan sur une base de code d'équipe",
+   "Intégrer des agents à ses outils via le SDK"
+  ],
+  "slug": "factory-droids",
+  "lot": 10
+ },
+ {
+  "nom": "Amp",
+  "theme": "Agents de code et harnais (CLI)",
+  "url": "https://ampcode.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Agent de code de Sourcegraph, avec des « orbs » cloud pour faire tourner des agents, et une tarification à l'usage sans marge.",
+  "offre": "Essai gratuit, on peut utiliser son abonnement ; usage payant sans majoration. Mac, iPhone, Android, Windows, Linux, web et terminal.",
+  "licence": "",
+  "tags": [
+   "agent",
+   "cli",
+   "cloud"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "L'agent de code de Sourcegraph, facturé à l'usage sans marge",
+  "usage": [
+   "Coder avec un agent sur toutes ses machines",
+   "Lancer des agents dans le cloud"
+  ],
+  "slug": "amp-sourcegraph",
+  "lot": 10
+ },
+ {
+  "nom": "Multica",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/multica-ai/multica",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Tableau de tâches open source où les agents de code (Claude Code, Codex, Copilot CLI, OpenCode, Gemini, Cursor Agent) reçoivent des tickets comme des coéquipiers, les prennent, commentent et rendent leur travail pour relecture.",
+  "offre": "Multica Cloud, applis de bureau ou auto-hébergement via Docker (prix non vérifiés).",
+  "licence": "Code source disponible",
+  "tags": [
+   "kanban",
+   "agents",
+   "équipe"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un tableau de tickets où les agents travaillent comme des coéquipiers",
+  "usage": [
+   "Assigner des tickets à des agents comme à des collègues",
+   "Suivre l'avancement de plusieurs agents sur un même tableau"
+  ],
+  "slug": "multica",
+  "lot": 10
+ },
+ {
+  "nom": "Zeron",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://zeron.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Centre de contrôle de bureau natif et open source qui fait tourner Claude Code, Codex, Cursor, Devin et d'autres agents sur ses propres machines, avec synchronisation multi-appareils en option.",
+  "offre": "Gratuit. macOS, Windows, Linux, iOS, Android, moteur sans interface pour serveurs Linux. Option Zeron Cloud sans prix affiché.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "multi-appareils"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un seul tableau de bord pour tous ses agents, sur toutes ses machines",
+  "usage": [
+   "Réunir Claude Code, Codex et Devin dans une interface",
+   "Piloter des agents sur un serveur depuis le téléphone"
+  ],
+  "slug": "zeron",
+  "lot": 10
+ },
+ {
+  "nom": "bb",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/get-bb/bb",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "IDE agentique local (« l'IDE d'agents qui se construit lui-même ») qui fait tourner Claude Code, Codex ou OpenCode dans des fils qu'on peut guider ou transmettre, avec des plugins GitHub, mémoire et tâches planifiées.",
+  "offre": "Gratuit. Appli web, CLI et API HTTP.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "local",
+   "plugins"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un IDE d'agents local, extensible par plugins, qui se construit lui-même",
+  "usage": [
+   "Guider ou passer la main entre plusieurs agents dans des fils",
+   "Planifier des tâches récurrentes pour ses agents"
+  ],
+  "slug": "bb-agentic-ide",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Présentation (Flavio Copes)",
+    "url": "https://flaviocopes.com/bb-agentic-ide/"
+   }
+  ]
+ },
+ {
+  "nom": "Emdash",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/generalaction/emdash",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Appli de bureau open source de General Action (Y Combinator W26) qui fait tourner de nombreux agents en parallèle, chacun dans un worktree isolé, avec relecture des diffs et fusion.",
+  "offre": "Gratuit, on paie seulement ses agents et modèles. macOS, Windows, Linux, et accès distant SSH.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "cockpit",
+   "worktree"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Plusieurs agents en parallèle, un worktree chacun, puis relecture et fusion",
+  "usage": [
+   "Faire travailler plusieurs agents sans conflits Git",
+   "Relire et fusionner le meilleur résultat"
+  ],
+  "slug": "emdash",
+  "lot": 10
+ },
+ {
+  "nom": "MonoCode",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/hardbeat920/monocode",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Interface de bureau open source (Tauri) qui réunit Claude Code, Codex, Cursor CLI et OpenCode dans des onglets au lieu de terminaux séparés.",
+  "offre": "Gratuit. macOS et Linux.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "gui"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Claude Code, Codex, Cursor et OpenCode dans une seule fenêtre à onglets",
+  "usage": [
+   "Arrêter de jongler entre plusieurs terminaux d'agents",
+   "Comparer rapidement plusieurs agents"
+  ],
+  "slug": "monocode",
+  "lot": 10
+ },
+ {
+  "nom": "cmux",
+  "theme": "Terminal et shell",
+  "url": "https://github.com/manaflow-ai/cmux",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Terminal macOS natif (Swift, basé sur Ghostty) pensé pour les agents de code : onglets verticaux, notifications quand un agent attend, navigateur intégré et CLI qui laisse les agents piloter l'espace de travail.",
+  "offre": "Gratuit, macOS uniquement.",
+  "licence": "AGPL",
+  "tags": [
+   "terminal",
+   "mac",
+   "notifications"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un terminal Mac fait pour les agents, qui prévient quand l'un d'eux attend",
+  "usage": [
+   "Suivre plusieurs sessions d'agents sans en rater une",
+   "Laisser un agent ouvrir un navigateur dans le terminal"
+  ],
+  "slug": "cmux",
+  "lot": 10
+ },
+ {
+  "nom": "super.engineering",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://super.engineering",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "« Plan de contrôle natif » pour une flotte d'agents de code, chacun dans son worktree, dans une appli en Rust dessinée par le GPU ; anciennement Superconductor.",
+  "offre": "Prix non affichés (liens Teams et Sponsor). macOS et Linux.",
+  "licence": "",
+  "tags": [
+   "cockpit",
+   "rust",
+   "worktree"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Un cockpit natif en Rust pour une flotte d'agents",
+  "usage": [
+   "Faire tourner beaucoup d'agents dans une appli très légère",
+   "Gérer une flotte d'agents en équipe"
+  ],
+  "slug": "super-engineering",
+  "lot": 10
+ },
+ {
+  "nom": "Agent of Empires",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://github.com/agent-of-empires/agent-of-empires",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Gestionnaire de sessions en terminal, en Rust sur tmux, qui fait tourner chaque agent (Claude Code, OpenCode, Codex, Gemini CLI, Copilot, Pi) dans sa session tmux, avec un tableau de bord web pour le mobile.",
+  "offre": "Gratuit. Linux et macOS, installation Homebrew, curl ou cargo.",
+  "licence": "MIT",
+  "tags": [
+   "tmux",
+   "terminal",
+   "agents"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Une session tmux par agent, et un tableau de bord web pour le téléphone",
+  "usage": [
+   "Gérer plusieurs agents en terminal",
+   "Surveiller ses sessions tmux depuis le téléphone"
+  ],
+  "slug": "agent-of-empires",
+  "lot": 10
+ },
+ {
+  "nom": "Synara",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://www.trysynara.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Espace de travail de bureau gratuit et local qui fait tourner les agents qu'on paie déjà (Claude Code, Codex, OpenCode, Cursor, Pi) en worktrees parallèles, avec relecture des diffs et pull request en un clic.",
+  "offre": "Appli gratuite, offre payante Synara Alto pour les connexions distantes. macOS, Windows, Linux, iPhone et iPad en bêta.",
+  "licence": "MIT",
+  "tags": [
+   "cockpit",
+   "worktree",
+   "local"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Vos agents existants en parallèle, avec diffs et PR en un clic",
+  "usage": [
+   "Lancer ses abonnements Claude et Codex côte à côte",
+   "Ouvrir une pull request directement depuis l'appli"
+  ],
+  "slug": "synara",
+  "lot": 10,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/Emanuele-web04/synara"
+   }
+  ]
+ },
+ {
+  "nom": "Claude Squad",
+  "theme": "Terminal et shell",
+  "url": "https://github.com/smtg-ai/claude-squad",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Appli en terminal qui gère plusieurs agents Claude Code, Codex, OpenCode ou Amp en parallèle, chacun dans son worktree git ; la commande est cs.",
+  "offre": "Gratuit. Demande tmux et gh, installation Homebrew ou script.",
+  "licence": "AGPL-3.0",
+  "tags": [
+   "terminal",
+   "tmux",
+   "worktree"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Plusieurs agents Claude Code en parallèle depuis le terminal",
+  "usage": [
+   "Lancer plusieurs tâches Claude Code sans interface graphique",
+   "Isoler chaque agent dans son worktree"
+  ],
+  "slug": "claude-squad",
+  "lot": 10
+ },
+ {
+  "nom": "Vorflux",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://vorflux.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme cloud de code « autonome » dont les AutoBots, disponibles 24 h sur 24 dans Slack, prennent en charge le travail d'ingénierie courant et livrent des pull requests avec des enregistrements de tests dans le navigateur.",
+  "offre": "Pas de prix affichés : on apporte son abonnement Claude ou Codex et on paie les heures de machine plus les tokens (ou des crédits Vorflux). Web, macOS, iOS, Android.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "slack",
+   "agents"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "coeur": false,
+  "accroche": "Des agents disponibles 24 h/24 dans Slack, qui livrent des PR testées",
+  "usage": [
+   "Confier le travail courant d'ingénierie à des agents dans Slack",
+   "Recevoir des PR avec la vidéo des tests"
+  ],
+  "slug": "vorflux",
+  "lot": 10
  }
 ]
