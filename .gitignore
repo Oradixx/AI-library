@@ -1,3 +1,4 @@
 # Skills installées localement (pas publiées avec le site)
 **/skills/last30days
 skills-lock.json
+__pycache__/
