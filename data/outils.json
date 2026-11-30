@@ -611,7 +611,7 @@
   "theme": "Orchestrateurs et cockpits d'agents",
   "url": "https://openbot.run",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "À tester",
   "description": "Espace de travail d'équipiers IA persistants : Codex, Claude Code, Gemini, OpenCode, Hermes en ACP ; navigateur et Computer Use par agent ; image Docker serveur ; appli mobile.",
@@ -887,7 +887,8 @@
   "theme": "Agents de code et harnais (CLI)",
   "url": "https://github.com/openai/codex",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Open source"
   ],
   "statut": "Noté",
   "description": "Agent de code d'OpenAI, utilisable avec un abonnement ChatGPT.",
@@ -1640,7 +1641,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://opencode.ai/zen",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "",
   "description": "DeepSeek V4.1 Flash Free, GLM 5.3 Flash Free, Big Pickle, MiMo, Nemotron ; 200K de contexte.",
@@ -1692,7 +1693,6 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://openrouter.ai",
   "tarif": [
-   "Gratuit",
    "Freemium"
   ],
   "statut": "À tester",
@@ -1720,7 +1720,6 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://aistudio.google.com",
   "tarif": [
-   "Gratuit",
    "Freemium"
   ],
   "statut": "À tester",
@@ -1772,7 +1771,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://console.groq.com",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Inférence très rapide (Llama, etc.).",
@@ -1798,7 +1797,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://cloud.cerebras.ai",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Inférence rapide.",
@@ -1902,7 +1901,6 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://ollama.com",
   "tarif": [
-   "Gratuit",
    "Freemium"
   ],
   "statut": "Noté",
@@ -1953,7 +1951,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://docs.github.com/en/github-models",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Modèles via le compte GitHub.",
@@ -2004,7 +2002,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://cohere.com",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "API Cohere.",
@@ -2339,32 +2337,6 @@
   "lot": 1
  },
  {
-  "nom": "Perplexity Education Pro",
-  "theme": "Abonnements IA et offres grand public",
-  "url": "https://www.perplexity.ai",
-  "tarif": [
-   "Étudiant"
-  ],
-  "statut": "Noté",
-  "description": "Perplexity Pro pour étudiants.",
-  "offre": "",
-  "licence": "",
-  "tags": [
-   "étudiant",
-   "recherche"
-  ],
-  "source": "Documents et fil",
-  "post": "",
-  "slug": "perplexity-education-pro",
-  "accroche": "Version Pro du moteur de réponses Perplexity, proposée aux étudiants",
-  "usage": [
-   "Chercher une information avec des sources citées",
-   "Préparer un exposé à partir de recherches sourcées"
-  ],
-  "coeur": false,
-  "lot": 1
- },
- {
   "nom": "ChatGPT Plus étudiant",
   "theme": "Abonnements IA et offres grand public",
   "url": "https://chatgpt.com",
@@ -2447,7 +2419,7 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://cloud.google.com/free",
   "tarif": [
-   "Gratuit",
+   "Freemium",
    "Essai"
   ],
   "statut": "Noté",
@@ -2603,7 +2575,6 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://huggingface.co/spaces",
   "tarif": [
-   "Gratuit",
    "Freemium"
   ],
   "statut": "Noté",
@@ -2631,7 +2602,7 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://instabox.sh",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "1 machine gratuite 4 vCPU / 8 Go.",
@@ -2782,7 +2753,7 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://github.com/features/codespaces",
   "tarif": [
-   "Gratuit",
+   "Freemium",
    "Étudiant"
   ],
   "statut": "Noté",
@@ -2939,7 +2910,7 @@
   "theme": "GPU et calcul",
   "url": "https://lightning.ai",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Studios GPU.",
@@ -3016,7 +2987,7 @@
   "theme": "Réseau et exposition",
   "url": "https://tailscale.com",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "À tester",
   "description": "VPN mesh pour accéder au VPS sans port ouvert.",
@@ -3170,7 +3141,6 @@
   "theme": "Réseau et exposition",
   "url": "https://workers.cloudflare.com",
   "tarif": [
-   "Gratuit",
    "Freemium"
   ],
   "statut": "Noté",
@@ -3359,7 +3329,7 @@
   "theme": "Offres étudiantes et packs",
   "url": "https://motherduck.com",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "DuckDB dans le cloud ; alternative à Snowflake.",
@@ -3411,7 +3381,7 @@
   "theme": "Offres étudiantes et packs",
   "url": "https://www.databricks.com/learn/free-edition",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Spark et notebooks.",
@@ -4563,7 +4533,8 @@
   "theme": "Mesure et benchmarks",
   "url": "https://huggingface.co/spaces/LocalLLaMA/local-model-explorer",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Open source"
   ],
   "statut": "Noté",
   "description": "Space LocalLLaMA : quelles quantifications GGUF tiennent sur ton GPU, ton Mac ou ton CPU, d'après la mémoire réelle mesurée.",
@@ -4613,7 +4584,6 @@
   "theme": "Mesure et benchmarks",
   "url": "https://localmaxxing.com",
   "tarif": [
-   "Gratuit",
    "Freemium"
   ],
   "statut": "Noté",
@@ -10005,32 +9975,6 @@
   "lot": 1
  },
  {
-  "nom": "Règles de Karpathy (CLAUDE.md)",
-  "theme": "Skills et plugins choisis",
-  "url": "https://github.com/forrestchang/andrej-karpathy-skills",
-  "tarif": [
-   "Gratuit"
-  ],
-  "statut": "À tester",
-  "description": "4 règles à copier dans un CLAUDE.md.",
-  "offre": "",
-  "licence": "",
-  "tags": [
-   "skill"
-  ],
-  "source": "Documents et fil",
-  "post": "",
-  "slug": "regles-de-karpathy-claude-md",
-  "accroche": "Quatre règles de conduite à copier dans le CLAUDE.md d'un agent de code",
-  "usage": [
-   "Pousser l'agent à réfléchir avant de coder",
-   "Limiter les changements aux lignes liées à la tâche",
-   "Garder un code simple, sans abstraction inutile"
-  ],
-  "coeur": false,
-  "lot": 1
- },
- {
   "nom": "Anatomy (wheresryan22)",
   "theme": "Skills et plugins choisis",
   "url": "",
@@ -10077,32 +10021,6 @@
    "Réviser un cours en répondant à des questions",
    "Vérifier sa compréhension sans recevoir directement la réponse",
    "Préparer un examen par le dialogue"
-  ],
-  "coeur": false,
-  "lot": 1
- },
- {
-  "nom": "Skills intégrées Claude (docx, pptx, xlsx, pdf, deep-research, skill-creator…)",
-  "theme": "Skills et plugins choisis",
-  "url": "https://github.com/anthropics/skills",
-  "tarif": [
-   "Gratuit"
-  ],
-  "statut": "",
-  "description": "Skills officielles d'Anthropic.",
-  "offre": "",
-  "licence": "",
-  "tags": [
-   "skill"
-  ],
-  "source": "Documents et fil",
-  "post": "",
-  "slug": "skills-integrees-claude-docx-pptx-xlsx-pdf-deep-research-ski",
-  "accroche": "Skills officielles d'Anthropic pour créer des documents Office, des PDF et des skills",
-  "usage": [
-   "Créer ou modifier un fichier Word, Excel ou PowerPoint",
-   "Extraire le texte ou remplir un formulaire PDF",
-   "Créer sa propre skill avec skill-creator"
   ],
   "coeur": false,
   "lot": 1
@@ -10908,7 +10826,8 @@
   "theme": "Orchestrateurs et cockpits d'agents",
   "url": "https://herdrui.dev",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Open source"
   ],
   "statut": "Noté",
   "description": "Multiplexeur d'agents en terminal (panneaux), version GPUI native très légère.",
@@ -11456,7 +11375,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://workbuddy.ai",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "DeepSeek V4.1 Flash.",
@@ -11535,7 +11454,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Qwen 3.8 27B, 128K, outils, compatible OpenAI.",
@@ -11589,7 +11508,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "",
   "tarif": [
-   "Gratuit"
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "DeepSeek V4.1 Flash 1017.",
@@ -11749,7 +11668,7 @@
   "theme": "Fournisseurs d'API et modèles cloud",
   "url": "https://fireworks.ai/pricing",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
   "description": "Fine-tuning de Muse Glimmer 30B à 0 $ jusqu'au 30 nov.",
@@ -12072,7 +11991,8 @@
   "offre": "1 an gratuit avec un e-mail .edu.",
   "licence": "",
   "tags": [
-   "étudiant"
+   "étudiant",
+   "recherche"
   ],
   "source": "Signets X",
   "post": "https://x.com/zefirium/status/2077025191561961519",
@@ -12080,7 +12000,9 @@
   "accroche": "Perplexity Pro offert un an aux étudiants ayant un e-mail .edu",
   "usage": [
    "Activer Perplexity Pro avec son adresse .edu",
-   "Faire des recherches sourcées pour ses cours ou mémoires"
+   "Faire des recherches sourcées pour ses cours ou mémoires",
+   "Chercher une information avec des sources citées",
+   "Préparer un exposé à partir de recherches sourcées"
   ],
   "coeur": false,
   "lot": 1
@@ -12113,7 +12035,7 @@
  {
   "nom": "Claude Max pour mainteneurs open source",
   "theme": "Offres étudiantes et packs",
-  "url": "https://www.anthropic.com/open-source",
+  "url": "https://claude.com/contact-sales/claude-for-oss",
   "tarif": [
    "Gratuit"
   ],
@@ -12138,7 +12060,7 @@
  {
   "nom": "OpenAI Codex for OSS",
   "theme": "Offres étudiantes et packs",
-  "url": "https://openai.com/open-source",
+  "url": "https://openai.com/form/codex-open-source-fund/",
   "tarif": [
    "Crédits"
   ],
@@ -14522,13 +14444,13 @@
  {
   "nom": "Portfolio 0z5a.github.io",
   "theme": "Design et UI",
-  "url": "https://0z5a.github.io",
+  "url": "",
   "tarif": [
    "Gratuit"
   ],
   "statut": "Noté",
   "description": "Page d'accueil satisfaisante.",
-  "offre": "",
+  "offre": "L'adresse d'origine (https://0z5a.github.io) ne répond plus (404 au 30 novembre 2026) ; reste le post X.",
   "licence": "",
   "tags": [
    "design"
@@ -14867,7 +14789,7 @@
    "Gratuit",
    "Open source"
   ],
-  "statut": "Noté",
+  "statut": "À tester",
   "description": "4 règles de Karpathy en un fichier.",
   "offre": "",
   "licence": "",
@@ -14881,7 +14803,10 @@
   "usage": [
    "Faire réfléchir l'agent avant qu'il ne code",
    "Obtenir des changements simples et ciblés",
-   "Ajouter ces règles à son fichier CLAUDE.md"
+   "Ajouter ces règles à son fichier CLAUDE.md",
+   "Pousser l'agent à réfléchir avant de coder",
+   "Limiter les changements aux lignes liées à la tâche",
+   "Garder un code simple, sans abstraction inutile"
   ],
   "coeur": false,
   "lot": 1
@@ -15180,7 +15105,8 @@
   "offre": "",
   "licence": "",
   "tags": [
-   "officiel"
+   "officiel",
+   "skill"
   ],
   "source": "Signets X",
   "post": "https://x.com/Mr_Buzzoni/status/2047644016632557700",
@@ -15189,7 +15115,10 @@
   "usage": [
    "Créer ou modifier des fichiers Word, PDF, PowerPoint et Excel",
    "Tester une appli web avec la skill webapp-testing",
-   "Écrire ses propres skills avec skill-creator"
+   "Écrire ses propres skills avec skill-creator",
+   "Créer ou modifier un fichier Word, Excel ou PowerPoint",
+   "Extraire le texte ou remplir un formulaire PDF",
+   "Créer sa propre skill avec skill-creator"
   ],
   "coeur": false,
   "lot": 1
@@ -17273,14 +17202,14 @@
  {
   "nom": "SNL-UCSB/paper-writing-skill",
   "theme": "Catalogue des 1 116 skills",
-  "url": "https://github.com/SNL-UCSB/paper-writing-skill",
+  "url": "",
   "tarif": [
    "Gratuit",
    "Open source"
   ],
   "statut": "Noté",
   "description": "Rédaction d'articles en 5 étapes.",
-  "offre": "",
+  "offre": "L'adresse d'origine (https://github.com/SNL-UCSB/paper-writing-skill) ne répond plus (404 au 30 novembre 2026) ; reste le post X.",
   "licence": "",
   "tags": [
    "recherche"
@@ -20616,7 +20545,6 @@
   "theme": "Agents de code et harnais (CLI)",
   "url": "https://zed.dev",
   "tarif": [
-   "Gratuit",
    "Open source",
    "Freemium"
   ],
@@ -21278,7 +21206,8 @@
   "theme": "Benchmarks de référence",
   "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Open source"
   ],
   "statut": "Noté",
   "description": "Version plus dure de MMLU : 12 000 questions à 10 choix dans 14 domaines, avec plus de raisonnement. Utile surtout pour comparer les modèles ouverts et locaux.",
@@ -21383,7 +21312,8 @@
   "theme": "Benchmarks de référence",
   "url": "https://github.com/sierra-research/tau2-bench",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Open source"
   ],
   "statut": "Noté",
   "description": "Benchmark d'agents conversationnels de Sierra : l'agent doit aider un utilisateur simulé (compagnie aérienne, commerce, télécoms) en appelant des outils et en respectant des règles métier.",

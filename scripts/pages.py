@@ -185,6 +185,15 @@ def main():
         d = out / e["slug"]
         d.mkdir(parents=True)
         (d / "index.html").write_text(page)
+    # Fiches fusionnées : l'ancienne adresse de partage renvoie vers la fiche gardée.
+    alias = json.loads((ROOT / "data/alias.json").read_text()) if (ROOT / "data/alias.json").exists() else {}
+    for vieux, neuf in alias.items():
+        d = out / vieux
+        d.mkdir(parents=True, exist_ok=True)
+        cible = f"{BASE}outil/{neuf}/"
+        (d / "index.html").write_text(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Fiche déplacée — AI library</title>'
+                                      f'<link rel="canonical" href="{cible}"><meta http-equiv="refresh" content="0; url={cible}"></head>'
+                                      f'<body><p><a href="{cible}">La fiche a été fusionnée : ouvrir la nouvelle fiche</a></p></body></html>\n')
     sitemap()
     print(f"{len(DATA)} pages de partage générées dans outil/")
     llms()

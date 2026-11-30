@@ -12,6 +12,7 @@ const CHIPS = [
 ];
 const RANK = { "À tester": 0, "À lire": 1, "": 2, "Noté": 2, "Écarté": 9 };
 
+let alias = {}; // anciens slugs de fiches fusionnées → fiche gardée (data/alias.json)
 let items = [], rayons = [], medias = {}, bySlug = {}, rayonOf = {}, maxLot = 1;
 const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "", avec: "" };
 let lastList = [];
@@ -34,8 +35,8 @@ function readHash() {
   state.theme = p.get("theme") || "";
   state.q = p.get("q") || "";
   state.tarifs = new Set((p.get("tarif") || "").split(",").filter(Boolean));
-  state.outil = p.get("outil") || "";
-  state.avec = state.outil ? p.get("avec") || "" : "";
+  state.outil = alias[p.get("outil")] || p.get("outil") || "";
+  state.avec = state.outil ? alias[p.get("avec")] || p.get("avec") || "" : "";
   state.vue = p.get("vue") || "";
   $("q").value = state.q;
 }
@@ -592,9 +593,9 @@ const majDe = (r) => {
   const d = new Date(r.headers.get("Last-Modified") || "");
   if (!isNaN(d)) $("maj").textContent = `Mis à jour le ${d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" })}`;
 };
-Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({}))])
-  .then(([data, rs, md]) => {
-    rayons = rs; medias = md;
+Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({})), getJSON("data/alias.json").catch(() => ({}))])
+  .then(([data, rs, md, al]) => {
+    rayons = rs; medias = md; alias = al;
     for (const r of rayons) for (const t of r.themes) rayonOf[t] = r;
     // Une fiche au thème inconnu est mise de côté (et signalée) plutôt que de faire tomber tout le catalogue.
     data = data.filter((it) => rayonOf[it.theme] || console.warn(`Fiche ignorée, thème inconnu : ${it.slug} (${it.theme})`));

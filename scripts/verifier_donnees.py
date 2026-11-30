@@ -56,6 +56,13 @@ def main():
     outils = json.loads((ROOT / "data/outils.json").read_text(encoding="utf-8"))
     rayons = json.loads((ROOT / "data/rayons.json").read_text(encoding="utf-8"))
     erreurs, avert = verifier(outils, rayons)
+    alias_f = ROOT / "data/alias.json"
+    slugs = {it.get("slug") for it in outils}
+    for vieux, neuf in (json.loads(alias_f.read_text(encoding="utf-8")) if alias_f.exists() else {}).items():
+        if neuf not in slugs:
+            erreurs.append(f"alias {vieux} → {neuf} : fiche cible inconnue")
+        if vieux in slugs:
+            erreurs.append(f"alias {vieux} : ce slug existe encore dans le catalogue")
     for a in avert:
         print("avertissement :", a)
     for e in erreurs:

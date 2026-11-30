@@ -1,0 +1,502 @@
+[
+ {
+  "slug": "openclaw",
+  "description": "Agent personnel open source, anciennement connu sous les noms Clawdbot et Moltbot, qu'on pilote depuis une messagerie. Il s'enrichit en installant des skills existantes, dont une grande bibliothèque. À faire tourner sur une machine isolée plutôt que sur le poste principal.",
+  "notes": ""
+ },
+ {
+  "slug": "zeroclaw",
+  "description": "Agent personnel écrit en Rust et distribué sous forme d'un binaire d'environ 3,4 Mo. Il demande l'approbation de l'utilisateur avant d'agir par défaut, et sert d'alternative légère à Hermes quand la mémoire d'un petit serveur ne suffit pas.",
+  "notes": "Plan B si 1 Go ne suffit pas pour Hermes."
+ },
+ {
+  "slug": "nanobot",
+  "description": "Agent personnel compact écrit en Python par HKUDS, d'environ 4 000 lignes de code et d'un poids de 100 à 200 Mo. Assez petit pour être lu en peu de temps, il peut tourner sur un serveur modeste et se modifier pour ses propres besoins.",
+  "notes": ""
+ },
+ {
+  "slug": "nanoclaw",
+  "description": "Agent personnel léger qui isole chaque conversation dans son propre conteneur. Cela limite les fuites d'une conversation à l'autre et ce que l'agent peut toucher sur la machine. Il est conçu pour fonctionner avec peu de ressources.",
+  "notes": ""
+ },
+ {
+  "slug": "ironclaw",
+  "description": "Agent personnel léger développé par NEAR AI, dont les actions s'exécutent dans un bac à sable WebAssembly pour limiter les dégâts possibles d'un agent autonome. Son binaire fait environ 8 Mo, ce qui permet de l'installer sur une petite machine.",
+  "notes": ""
+ },
+ {
+  "slug": "picoclaw",
+  "description": "Agent personnel de Sipeed conçu pour tourner sur des cartes électroniques à bas prix, dont le prix avoisine 10 $. Il permet de garder un assistant actif sans laisser un ordinateur allumé, et de tester un agent sur du matériel embarqué.",
+  "notes": ""
+ },
+ {
+  "slug": "cowagent",
+  "description": "Agent personnel permanent qui permet de déléguer des tâches, à faire tourner sur une machine isolée. Il est très suivi sur GitHub, avec environ 48 000 étoiles. Il est à comparer aux autres agents personnels avant d'être adopté.",
+  "notes": "À regarder."
+ },
+ {
+  "slug": "letta-ex-memgpt",
+  "description": "Agent dont la mémoire à long terme est organisée en niveaux hiérarchiques, anciennement appelé MemGPT. Il permet de garder le contexte d'un utilisateur entre les sessions, de construire un assistant qui se souvient des échanges passés, ou d'étudier cette architecture de mémoire.",
+  "notes": ""
+ },
+ {
+  "slug": "openjarvis",
+  "description": "Assistant personnel qui résume les e-mails, suit le calendrier et assure une veille sur des sujets choisis. Il sert à recevoir un digest régulier, à préparer sa journée à partir de son agenda et à suivre l'actualité d'un thème sans tout lire.",
+  "notes": ""
+ },
+ {
+  "slug": "elizaos",
+  "description": "Framework open source pour créer des bots IA présents sur Telegram, Discord et X. On peut s'en servir pour animer une communauté Discord avec un bot conversationnel, publier depuis un agent automatisé ou déployer un même bot sur plusieurs messageries.",
+  "notes": ""
+ },
+ {
+  "slug": "open-interpreter",
+  "description": "Assistant qui s'utilise dans le terminal et exécute du code en local pour piloter l'ordinateur. On décrit la tâche en langage naturel, par exemple traiter des fichiers ou analyser des données locales sans écrire soi-même le script. Licence AGPL-3.0.",
+  "notes": ""
+ },
+ {
+  "slug": "open-duet-anil-matcha",
+  "description": "Outil qui réunit une équipe de collègues IA nommés, chacun pilotant un agent de code ou un modèle : Claude Code, Codex, Gemini CLI, ACP, OpenRouter, Ollama ou LM Studio. Il permet de répartir le travail entre eux et de brancher des modèles locaux. Licence Apache-2.0.",
+  "notes": ""
+ },
+ {
+  "slug": "gemini-spark",
+  "description": "Agent personnel de Google, inclus à partir de l'abonnement Google AI Pro. Il permet de confier des tâches à un agent avec son compte Google, et sert de point de comparaison avec les agents personnels auto-hébergés.",
+  "notes": ""
+ },
+ {
+  "slug": "grok-bot",
+  "description": "Bot permanent de xAI qui fonctionne sur son propre ordinateur dans le cloud, sans occuper la machine de l'utilisateur. Il convient aux tâches longues confiées à un bot toujours actif. Formule payante.",
+  "notes": ""
+ },
+ {
+  "slug": "openmausbot",
+  "description": "Équipe de bots qui fait collaborer plusieurs bots sur une même tâche, en s'appuyant sur les CLI de Claude, Codex et Grok. Projet open source sous licence Apache-2.0, suivi par environ 23 000 étoiles sur GitHub.",
+  "notes": ""
+ },
+ {
+  "slug": "t3boat",
+  "description": "Outil qui crée en un clic une machine cloud boat.dev et l'ajoute à T3 Code, pour faire tourner des agents hors de son ordinateur. Les machines inactives se mettent en veille et le calcul est facturé à la minute.",
+  "notes": ""
+ },
+ {
+  "slug": "um-agent-coder",
+  "description": "Outil d'orchestration qui répartit un projet de code entre plusieurs agents en ligne de commande, chacun ayant un rôle défini. Il permet de coordonner ces agents CLI depuis un seul outil. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "keel-avid",
+  "description": "Harnais pour macOS dans lequel un décideur choisit parmi des options préparées à l'avance par l'hôte. Chaque décision est consignée dans un journal, ce qui permet de garder une trace de ce qui a été tranché. Licence MIT, gratuit.",
+  "notes": ""
+ },
+ {
+  "slug": "better-vault",
+  "description": "Clone local de NotebookLM : on interroge ses propres documents avec un modèle exécuté sur sa machine, via Ollama ou LM Studio, sans les envoyer dans le cloud. Les sources se rangent en carnets thématiques. Licence MIT, gratuit.",
+  "notes": ""
+ },
+ {
+  "slug": "claude-code",
+  "description": "Agent de code d'Anthropic, utilisable dans le terminal, dans VS Code ou dans T3. Il corrige des bugs à partir d'une description en langage naturel et peut planifier avant de coder. Inclus dans Claude Pro, avec un quota partagé avec le reste de l'abonnement.",
+  "notes": "Advisor, Code Mode, opusplan."
+ },
+ {
+  "slug": "opencode",
+  "description": "Agent de code open source qui fonctionne avec Gemini, avec les modèles gratuits d'OpenCode Zen ou avec des modèles locaux. Il permet de changer de modèle sans changer d'outil, et de travailler sur du code confidentiel avec un modèle local. Licence MIT.",
+  "notes": ""
+ },
+ {
+  "slug": "crush",
+  "description": "Client de code en terminal développé par Charm, adapté aux modèles locaux pour travailler sur du code confidentiel. Selon la fiche, il obtient le meilleur score au benchmark SWE-bench Pro avec Gemma 4, autour de 36 %. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "codex-cli",
+  "description": "Agent de code d'OpenAI, utilisable dans le terminal avec un abonnement ChatGPT plutôt qu'avec l'API. Il sert à écrire ou corriger du code et à obtenir un second avis sur une modification. Licence Apache-2.0, formule payante.",
+  "notes": ""
+ },
+ {
+  "slug": "pi",
+  "description": "Harnais d'agent de code minimal, à étudier pour comprendre la boucle de base d'un agent avant d'écrire le sien. Sa structure peut servir de point de départ à un harnais personnel. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "antigravity-ide-appli-agy",
+  "description": "Plateforme agentique de Google qui regroupe un IDE, une appli de chat et la CLI agy, pour coder avec des agents. Elle est incluse avec l'offre Google AI, et permet de passer de l'IDE au terminal sans changer de plateforme.",
+  "notes": ""
+ },
+ {
+  "slug": "antigravity-cli-agy",
+  "description": "CLI agentique de Google qui remplace la version hébergée de Gemini CLI. On peut y lancer des tâches de code depuis le terminal et migrer ses habitudes de Gemini CLI vers agy. Offre réservée aux étudiants, selon la fiche.",
+  "notes": ""
+ },
+ {
+  "slug": "gemini-cli",
+  "description": "CLI de Google pour utiliser Gemini dans le terminal, sous licence Apache-2.0. Coupée le 18 juin 2026 selon la fiche, elle reste utilisable avec une clé API et sert encore à faire tourner d'anciens scripts basés sur cet outil.",
+  "notes": ""
+ },
+ {
+  "slug": "kiro",
+  "description": "IDE et CLI agentique d'AWS qui transforme des spécifications en code : on rédige d'abord une spécification que l'agent suit. Il peut déclencher des actions automatiques à l'enregistrement d'un fichier. Fonctionne avec des crédits, dont une part gratuite chaque mois.",
+  "notes": ""
+ },
+ {
+  "slug": "github-copilot-free",
+  "description": "Offre gratuite de GitHub Copilot qui ajoute de la complétion de code par IA dans VS Code. Elle propose des suggestions pendant la frappe et permet de générer du code répétitif sans quitter l'éditeur.",
+  "notes": ""
+ },
+ {
+  "slug": "github-copilot-cli",
+  "description": "Agent GitHub Copilot utilisable directement dans le terminal, pour demander des commandes ou du code sans quitter la ligne de commande. Il permet d'utiliser Copilot hors de l'éditeur. Proposé en formule freemium.",
+  "notes": ""
+ },
+ {
+  "slug": "cagent",
+  "description": "Runtime d'agents de Docker : on décrit un agent dans un fichier de configuration, puis on le fait tourner dans l'écosystème Docker. Outil gratuit et open source, à voir pour qui travaille déjà avec les conteneurs Docker.",
+  "notes": ""
+ },
+ {
+  "slug": "cursor",
+  "description": "Éditeur de code avec IA intégrée, qui permet de modifier plusieurs fichiers à partir d'une seule demande, de compléter du code pendant la frappe et de poser des questions sur le code de son projet. Formule freemium.",
+  "notes": ""
+ },
+ {
+  "slug": "grok-cli",
+  "description": "Agent de code de xAI, utilisable dans le terminal pour travailler sur un projet avec les modèles Grok. Il permet aussi de le comparer aux autres agents de code. Formule payante.",
+  "notes": ""
+ },
+ {
+  "slug": "cline",
+  "description": "Agent de code qui s'utilise dans VS Code et modifie les fichiers avec l'accord de l'utilisateur, qui valide chaque modification proposée. Il se branche au modèle de son choix via une clé API. Licence Apache-2.0, gratuit.",
+  "notes": ""
+ },
+ {
+  "slug": "aider",
+  "description": "Agent de code en terminal qui modifie un dépôt Git à la demande et enregistre chaque modification dans un commit. Il parle l'API OpenAI, donc il se branche à tout modèle compatible, et peut toucher plusieurs fichiers d'un projet.",
+  "notes": ""
+ },
+ {
+  "slug": "goose",
+  "description": "Agent open source de Block, compatible ACP, pour coder et automatiser des tâches de développement en local. Il peut être branché dans un client compatible ACP et étendu avec des serveurs MCP. Licence Apache-2.0.",
+  "notes": ""
+ },
+ {
+  "slug": "qwen-code",
+  "description": "Agent de code en terminal de l'équipe Qwen, pour coder avec les modèles Qwen. Compatible ACP, il peut aussi être branché dans un client compatible ACP. Gratuit et open source, sous licence Apache-2.0.",
+  "notes": ""
+ },
+ {
+  "slug": "claude-in-chrome",
+  "description": "Extension Chrome qui laisse Claude agir dans le navigateur : remplir des formulaires web, naviguer sur un site pour une tâche ou automatiser des démarches répétitives. Elle est incluse avec Claude, formule payante.",
+  "notes": ""
+ },
+ {
+  "slug": "claude-code-router",
+  "description": "Outil qui fait passer les requêtes de Claude Code vers des modèles d'autres fournisseurs. On peut écrire ses propres règles de routage, par exemple envoyer les tâches simples vers un modèle moins cher. Environ 32 000 étoiles sur GitHub. Licence MIT.",
+  "notes": "Routeur personnalisé via CUSTOM_ROUTER_PATH."
+ },
+ {
+  "slug": "llmrouter",
+  "description": "Bibliothèque Python de routage développée à l'UIUC, qui choisit quel modèle traite chaque requête. Elle sert à expérimenter des stratégies de routage entre modèles ou à intégrer le routage dans un plugin d'agent. Licence MIT.",
+  "notes": "Cible d'un plugin."
+ },
+ {
+  "slug": "litellm",
+  "description": "Proxy compatible OpenAI qui permet d'appeler plusieurs fournisseurs avec un seul format d'API. Il peut basculer vers une autre API en cas d'erreur 429 et centraliser les clés API derrière un seul point d'accès. Licence MIT.",
+  "notes": ""
+ },
+ {
+  "slug": "routelabs-router",
+  "description": "Routeur qui envoie chaque requête vers un modèle local ou vers un modèle cloud selon sa confidentialité. Les requêtes sensibles restent en local et les requêtes ordinaires partent dans le cloud. Gratuit.",
+  "notes": ""
+ },
+ {
+  "slug": "llm-localfirst",
+  "description": "Routeur qui essaie d'abord un modèle local, selon la confidentialité des données, et limite les envois vers le cloud au strict nécessaire. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "ogentic-router",
+  "description": "Routeur qui oriente chaque requête vers un modèle selon sa confidentialité, pour séparer les requêtes privées des requêtes publiques. Il permet aussi de le comparer aux autres routeurs centrés sur la confidentialité. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "hermes-proxy",
+  "description": "Proxy qui présente un abonnement comme une API compatible OpenAI, afin de brancher Aider, Cline ou Codex dessus. Gratuit. Il sert surtout à comprendre comment un abonnement peut être exposé en API, et son usage doit être vérifié au regard de l'offre.",
+  "notes": ""
+ },
+ {
+  "slug": "hermes-opencode-acp",
+  "description": "Plugin pour Hermes qui donne accès aux modèles gratuits d'OpenCode en lançant OpenCode lui-même, plutôt qu'en appelant les modèles directement. Il permet à Hermes de passer par le vrai client OpenCode. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "freeride-h",
+  "description": "Plugin pour Hermes qui bascule vers un autre modèle gratuit quand un quota gratuit tombe, pour garder l'agent actif. Il permet de passer d'un modèle gratuit à un autre automatiquement. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "requesty",
+  "description": "Routeur d'API qui donne accès à plusieurs modèles par un seul point d'entrée. Il publie une liste des modèles gratuits avec leurs dates de fin, utile pour vérifier quels modèles restent disponibles et jusqu'à quand. Formule freemium.",
+  "notes": ""
+ },
+ {
+  "slug": "opencode-zen",
+  "description": "Service d'OpenCode qui donne accès à des modèles gratuits, dont DeepSeek V4.1 Flash Free, GLM 5.3 Flash Free, Big Pickle, MiMo et Nemotron, avec un contexte de 200 000 jetons. Il permet de coder gratuitement dans OpenCode.",
+  "notes": ""
+ },
+ {
+  "slug": "opencode-go",
+  "description": "Abonnement payant d'OpenCode, prévu pour continuer à coder quand le quota gratuit est épuisé, sans dépendre de ce quota. C'est l'option à considérer quand les modèles gratuits ne suffisent plus à un usage régulier.",
+  "notes": ""
+ },
+ {
+  "slug": "openrouter",
+  "description": "Agrégateur d'API qui donne accès à de nombreux modèles, de différents fournisseurs, par une seule interface. Il permet de tester des modèles gratuits signalés par le suffixe :free, de comparer plusieurs modèles sans ouvrir plusieurs comptes, et de réserver les modèles gratuits aux données non sensibles.",
+  "notes": ""
+ },
+ {
+  "slug": "google-ai-studio-gemini-api",
+  "description": "Console de Google pour obtenir une clé API Gemini et tester les modèles avant de les intégrer à une application. C'est la voie d'accès à Gemini à utiliser dans un agent tiers. Les conditions d'usage des données diffèrent selon les régions, avec un palier gratuit hors UE.",
+  "notes": "Seule voie autorisée pour Gemini dans un agent tiers."
+ },
+ {
+  "slug": "deepseek-api",
+  "description": "API officielle de DeepSeek, qui permet d'utiliser ses modèles dans un agent ou dans un script. Elle est facturée au token consommé. La fiche indique des tarifs autour de 0,14 $ à 0,28 $ par million de tokens pour DeepSeek V4 Flash.",
+  "notes": ""
+ },
+ {
+  "slug": "groq",
+  "description": "Service d'inférence très rapide pour des modèles ouverts comme Llama. Il convient aux applications interactives où la latence compte, et au prototypage gratuit dans la limite des quotas par minute et par jour.",
+  "notes": ""
+ },
+ {
+  "slug": "cerebras",
+  "description": "Service d'inférence rapide qui propose un quota gratuit par jour. Il permet de tester un modèle rapide sur des tâches courtes, ou de l'ajouter comme secours dans une chaîne de modèles. Selon la fiche, une carte bancaire ouvre un crédit supplémentaire.",
+  "notes": ""
+ },
+ {
+  "slug": "mistral-la-plateforme",
+  "description": "API de Mistral donnant accès à ses modèles de texte, de code et de vision, notamment Small, Codestral et Pixtral. Elle permet de compléter du code avec Codestral, d'analyser des images avec Pixtral, et ses serveurs sont situés à Paris.",
+  "notes": ""
+ },
+ {
+  "slug": "nvidia-nim",
+  "description": "Service de NVIDIA qui héberge des modèles pour le prototypage, sans les installer sur sa machine. Il sert à tester une application avec des modèles hébergés, à condition de ne pas y envoyer de données confidentielles, les échanges étant enregistrés.",
+  "notes": ""
+ },
+ {
+  "slug": "cloudflare-workers-ai",
+  "description": "Modèles d'IA exécutés sur le réseau de Cloudflare, appelables depuis les Workers. Il permet d'ajouter de l'IA à une fonction Worker et de prototyper dans la limite du quota gratuit quotidien.",
+  "notes": ""
+ },
+ {
+  "slug": "ollama-cloud",
+  "description": "Modèles hébergés par Ollama, utilisables avec les mêmes outils qu'en local. Il permet de lancer des modèles trop lourds pour sa machine tout en gardant ses habitudes Ollama. Une formule gratuite existe, avec des fenêtres d'usage de 5 heures et hebdomadaires.",
+  "notes": ""
+ },
+ {
+  "slug": "nous-portal",
+  "description": "API de Nous Research donnant accès à ses modèles Hermes. On peut s'en servir pour appeler ces modèles depuis une application ou pour brancher Hermes Agent sur l'API de Nous Research. Formule freemium.",
+  "notes": ""
+ },
+ {
+  "slug": "github-models",
+  "description": "Accès à des modèles d'IA avec son compte GitHub, dans des quotas gratuits limités. Il permet de tester des modèles sans créer de compte supplémentaire, et de prototyper une fonctionnalité IA avant de payer une API.",
+  "notes": ""
+ },
+ {
+  "slug": "hugging-face-inference",
+  "description": "Service d'inférence sans serveur pour appeler des modèles hébergés sur Hugging Face, sans les télécharger. Il sert à essayer un modèle du Hub ou à prototyper des tâches simples. Freemium, avec des démarrages à froid.",
+  "notes": ""
+ },
+ {
+  "slug": "cohere",
+  "description": "API de Cohere pour générer du texte, reclasser des résultats de recherche par pertinence et créer des embeddings pour une recherche sémantique. Une formule gratuite permet de tester l'API dans la limite d'appels mensuels.",
+  "notes": ""
+ },
+ {
+  "slug": "sambanova",
+  "description": "Service d'inférence rapide qui donne accès à des modèles hébergés, avec un quota quotidien par modèle. Il sert à tester ponctuellement un modèle rapide, ou à ajouter un secours dans une chaîne de fournisseurs.",
+  "notes": ""
+ },
+ {
+  "slug": "anthropic-api",
+  "description": "API d'Anthropic pour appeler Claude depuis ses applications, scripts ou outils tiers. Elle est payée à l'usage et sert à intégrer Claude dans un produit tout en restant dans les conditions d'utilisation.",
+  "notes": ""
+ },
+ {
+  "slug": "qwen4-max",
+  "description": "Grand modèle MoE de Qwen, dont la fiche indique une taille de 2,4 T, accessible uniquement en cloud et par API payante. Il sert à confier des tâches lourdes à un modèle hébergé, et à le comparer aux modèles ouverts exécutables en local.",
+  "notes": ""
+ },
+ {
+  "slug": "kimi-k3",
+  "description": "Modèle de Moonshot, utile pour comprendre le principe d'une cascade de modèles fondée sur une confiance calibrée, où un modèle moins coûteux traite les cas sûrs et les autres sont transmis plus loin. Accessible par API payante.",
+  "notes": "Cité avec Jev pour la cascade sur confiance calibrée."
+ },
+ {
+  "slug": "glm-5-3",
+  "description": "Modèle de Zhipu, disponible gratuitement en version Flash dans OpenCode Zen. Il permet de coder gratuitement avec GLM Flash dans OpenCode et de comparer GLM à DeepSeek sur les mêmes tâches.",
+  "notes": ""
+ },
+ {
+  "slug": "grok-xai",
+  "description": "Modèles et assistant conversationnel de xAI, accessibles dans l'application et par API. Il permet de poser des questions courantes à l'assistant Grok, ou d'appeler les modèles Grok depuis une application. Formule freemium.",
+  "notes": ""
+ },
+ {
+  "slug": "inception-mercury",
+  "description": "Modèles de langage par diffusion d'Inception, qui génèrent du texte selon une autre approche que les modèles classiques. Ils sont pris en charge par OpenBot et permettent de tester un modèle de diffusion. Formule payante.",
+  "notes": ""
+ },
+ {
+  "slug": "claude-pro",
+  "description": "Abonnement à l'application Claude, avec projets, recherche, artifacts et connecteurs, et à Claude Code, sur un quota partagé entre les deux. Il permet d'organiser des documents de travail, de créer des pages ou des schémas, et de coder avec le même abonnement.",
+  "notes": ""
+ },
+ {
+  "slug": "google-ai-plus",
+  "description": "Abonnement Google qui regroupe l'application Gemini (avec Flash), 400 Go de stockage, Gemini Notebook, Deep Research et Antigravity. Il permet de lancer des recherches approfondies et d'interroger ses sources dans Gemini Notebook.",
+  "notes": ""
+ },
+ {
+  "slug": "google-ai-pro-ultra",
+  "description": "Abonnements Google donnant accès aux modèles Gemini Pro et à Gemini 4 Argon, pour des tâches exigeantes. Ils permettent aussi d'activer l'agent Gemini Spark, inclus dès Google AI Pro.",
+  "notes": ""
+ },
+ {
+  "slug": "gemini-notebook-ex-notebooklm",
+  "description": "Carnets de sources, anciennement NotebookLM, pour poser des questions sur un ensemble de documents et écouter une synthèse audio de ses sources. Utile pour réviser un cours à partir de ses notes. Gratuit, avec une offre étudiante.",
+  "notes": ""
+ },
+ {
+  "slug": "gemini-deep-research",
+  "description": "Recherche longue dans l'application Gemini, qui aboutit à un rapport sourcé. Elle sert à faire un état des lieux d'un sujet nouveau, à comparer des offres avant un choix ou à préparer un dossier documenté. Offre étudiante.",
+  "notes": ""
+ },
+ {
+  "slug": "perplexity-education-pro",
+  "description": "Version Pro du moteur de réponses Perplexity, proposée aux étudiants. Elle permet de chercher une information avec des sources citées et de préparer un exposé à partir de recherches sourcées.",
+  "notes": ""
+ },
+ {
+  "slug": "oracle-cloud-always-free",
+  "description": "Offre gratuite d'Oracle sans limite de durée : une VM ARM Ampere et deux micro-VM AMD. Elle permet d'héberger un agent permanent, de faire tourner de petits services web en continu ou de tester un serveur Linux sans frais.",
+  "notes": ""
+ },
+ {
+  "slug": "azure-for-students",
+  "description": "Offre Azure pour étudiants, sans carte bancaire : 100 $ de crédit et 750 heures par mois sur certaines tailles de VM. Elle permet d'héberger un petit serveur, de choisir une taille de VM couverte et de découvrir les services Azure.",
+  "notes": ""
+ },
+ {
+  "slug": "google-cloud-e2-micro-essai",
+  "description": "Petite machine virtuelle e2-micro gratuite sans limite de durée, dans une région américaine, avec un crédit d'essai de 300 $ valable 90 jours. Elle sert à faire tourner un petit service en continu et à explorer Google Cloud.",
+  "notes": ""
+ },
+ {
+  "slug": "aws-free-plan-lightsail-s3",
+  "description": "Crédits AWS pour les nouveaux clients, valables six mois, utilisables avec Lightsail pour un petit serveur et S3 pour stocker des fichiers. Selon la fiche, le compte est fermé à la fin de la période, d'où l'intérêt de prévoir une migration.",
+  "notes": ""
+ },
+ {
+  "slug": "northflank",
+  "description": "Plateforme d'hébergement gratuite, sans carte, qui fournit deux services toujours actifs, une base de données et deux tâches cron. Elle convient à un bot qui doit rester actif, à des tâches récurrentes et à une petite application avec sa base.",
+  "notes": ""
+ },
+ {
+  "slug": "koyeb",
+  "description": "Plateforme d'hébergement d'applications avec une petite instance gratuite, de 512 Mo et 0,1 vCPU, située à Francfort. Elle convient à une petite API, à un site léger ou à un service déployé depuis un dépôt GitHub.",
+  "notes": ""
+ },
+ {
+  "slug": "render",
+  "description": "Plateforme d'hébergement d'applications web avec une offre gratuite de 512 Mo. L'instance gratuite s'endort après 15 minutes d'inactivité, ce qui convient à une démo qui peut attendre son réveil ou à un site déployé depuis un dépôt Git.",
+  "notes": ""
+ },
+ {
+  "slug": "heroku",
+  "description": "Plateforme (PaaS) pour déployer des applications sans gérer de serveur, par un simple git push. Avec le GitHub Student Pack, un crédit permet de l'utiliser comme hébergement pour les étudiants.",
+  "notes": ""
+ },
+ {
+  "slug": "hugging-face-spaces",
+  "description": "Hébergement de démos d'IA et de sites statiques sur Hugging Face, avec une machine CPU de 2 vCPU et 16 Go qui s'endort après 48 heures. Il permet de publier une page statique gratuitement ou de tester un modèle sur GPU avec ZeroGPU.",
+  "notes": ""
+ },
+ {
+  "slug": "instabox",
+  "description": "Machine cloud gratuite de 4 vCPU et 8 Go, pour des sessions de travail limitées dans le temps. Elle sert à lancer des calculs ponctuels sur une machine distante ou à tester un projet sans occuper son ordinateur.",
+  "notes": ""
+ },
+ {
+  "slug": "hetzner-cloud",
+  "description": "VPS fiable et peu cher, dont l'offre CX22 est indiquée autour de 3,79 € par mois. Il permet d'héberger un agent personnel actif jour et nuit ou plusieurs petits services sur un même serveur.",
+  "notes": ""
+ },
+ {
+  "slug": "ovh-vps",
+  "description": "Serveur privé virtuel sous Debian chez OVHcloud, hébergeur français. Il permet d'héberger ses services chez un fournisseur français et d'administrer un serveur Debian complet. Offre payante.",
+  "notes": ""
+ },
+ {
+  "slug": "digitalocean",
+  "description": "Fournisseur de cloud et de VPS pour héberger des sites et des applications. Il permet de louer un serveur virtuel pour un projet personnel ou de faire tourner une application web sur une machine virtuelle. Offre payante.",
+  "notes": ""
+ },
+ {
+  "slug": "github-codespaces",
+  "description": "Environnement de développement dans le cloud, ouvert depuis un dépôt GitHub. On peut coder depuis un navigateur sans rien installer, tester une branche dans un environnement propre. Les heures incluses avec GitHub Pro sont limitées et l'environnement s'éteint après inactivité.",
+  "notes": ""
+ },
+ {
+  "slug": "github-pages",
+  "description": "Hébergement gratuit de sites statiques directement depuis un dépôt GitHub. Il permet de publier un portfolio ou une documentation de projet, de mettre un site en ligne à chaque push et de relier son propre nom de domaine.",
+  "notes": ""
+ },
+ {
+  "slug": "boat-dev",
+  "description": "Fournisseur de machines cloud facturées à la minute, utilisé par t3boat et par les serveurs hébergés d'OpenBot. Il permet de louer une machine le temps d'une tâche, par exemple pour faire tourner des agents T3 Code à distance.",
+  "notes": ""
+ },
+ {
+  "slug": "umbrel",
+  "description": "Système d'exploitation pour transformer une machine en serveur maison, avec des applications à installer. Il permet d'héberger ses propres services à la maison, et OpenBot dispose d'une page d'installation dédiée. Gratuit et open source.",
+  "notes": ""
+ },
+ {
+  "slug": "kaggle",
+  "description": "Notebooks gratuits avec GPU, jeux de données et compétitions de data science. La fiche indique un GPU P100 ou deux T4. Utile pour entraîner un petit modèle sans frais ou participer à des compétitions de machine learning.",
+  "notes": ""
+ },
+ {
+  "slug": "modal",
+  "description": "Plateforme de calcul GPU sans serveur et de bacs à sable, lancés depuis du code Python. On peut exécuter une fonction sur GPU à la demande, isoler le code d'un agent dans un bac à sable, et utiliser le crédit mensuel offert pour des essais.",
+  "notes": ""
+ },
+ {
+  "slug": "lightning-ai",
+  "description": "Studios de développement en ligne avec GPU, accompagnés de crédits mensuels offerts. Ils permettent d'entraîner ou de tester un modèle sur GPU et de garder un Studio CPU pour le développement courant. Formule gratuite.",
+  "notes": ""
+ },
+ {
+  "slug": "google-colab",
+  "description": "Notebooks Python en ligne de Google, avec un accès possible à un GPU T4. Ils permettent de tester un modèle sur GPU sans rien installer, de partager un notebook d'expérience ou de suivre un tutoriel de machine learning pas à pas.",
+  "notes": ""
+ },
+ {
+  "slug": "awesome-free-compute-2026",
+  "description": "Liste d'offres de calcul gratuit à consulter avant de payer un serveur. Elle permet de repérer des offres gratuites de GPU et de serveurs, et de comparer leurs conditions. Ce n'est pas un outil, mais un répertoire à parcourir.",
+  "notes": ""
+ },
+ {
+  "slug": "tailscale",
+  "description": "VPN mesh qui relie ses appareils dans un réseau privé, pour joindre un serveur sans ouvrir de port public. Il permet d'accéder à son VPS en SSH, de relier son ordinateur, son téléphone et son serveur, et de limiter l'interface d'un agent à ses appareils.",
+  "notes": ""
+ },
+ {
+  "slug": "cloudflare-tunnel",
+  "description": "Service qui rend un service accessible sur Internet sans adresse IP publique ni port ouvert, en passant par un domaine géré par Cloudflare. Il sert à publier un webhook d'agent ou à montrer une application locale sans configurer son routeur.",
+  "notes": ""
+ }
+]

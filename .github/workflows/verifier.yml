@@ -8,6 +8,7 @@ on:
     paths:
       - "data/outils.json"
       - "data/rayons.json"
+      - "data/alias.json"
       - "skills/**"
       - "scripts/pages.py"
       - "scripts/verifier_donnees.py"
