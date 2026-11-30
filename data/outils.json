@@ -21725,7 +21725,7 @@
   ],
   "statut": "À lire",
   "description": "Graphique de novembre 2026 qui compare une trentaine d'API d'IA non censurées selon le prix de 10 000 requêtes DeepSeek V4.1 Flash par mois et le nombre de familles de modèles non censurés : Unlid (5 $), Lutheos (4 $), Dagon Inference, OpenUncensored, NanoGPT, Venice AI, UncensoredLLM.ai, Unrestrictable, NEAR AI Cloud, Phala…",
-  "offre": "Accompagne un article de l'auteur sur la sécurité (« comment pirater une entreprise pour 5 $ »). Prix promotionnels marqués d'un astérisque, à vérifier sur chaque site. Usage soumis aux conditions de chaque fournisseur.",
+  "offre": "Accompagne un article de l'auteur sur la sécurité (« comment pirater une entreprise pour 5 $ »). Prix promotionnels marqués d'un astérisque, à vérifier sur chaque site. Usage soumis aux conditions de chaque fournisseur. Fournisseurs confirmés et ajoutés à la bibliothèque : NanoGPT, UncensoredLLM.ai, Venice AI, RouterHub, RedPill, Heabsy, Dagon Inference, Phala, unrestricted.sh, NEAR AI Cloud, Abliteration.ai, Experiential Labs et Nodecode.",
   "licence": "",
   "tags": [
    "non censuré",
@@ -22637,6 +22637,302 @@
    "Recevoir des PR avec la vidéo des tests"
   ],
   "slug": "vorflux",
+  "lot": 10
+ },
+ {
+  "nom": "NanoGPT",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://nano-gpt.com",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle multi-modèles qui liste environ 1 280 modèles derrière une API compatible OpenAI, dont des modèles non censurés ; on peut payer sans compte en Lightning (L402).",
+  "offre": "Solde prépayé à l'usage, abonnement en option. Le chat privé n'est pas enregistré dans l'historique ; modèles en enclave sécurisée (TEE) seulement pour la famille phala/*. Environ 13 $ pour 10 000 requêtes DeepSeek V4.1 Flash selon le graphique de Paul Klay.",
+  "licence": "",
+  "tags": [
+   "api",
+   "passerelle",
+   "non censuré"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Plus de 1 000 modèles derrière une seule API, payable en Lightning sans compte",
+  "usage": [
+   "Tester beaucoup de modèles avec une seule clé",
+   "Payer à l'usage sans abonnement ni compte"
+  ],
+  "slug": "nanogpt",
+  "lot": 10
+ },
+ {
+  "nom": "UncensoredLLM.ai",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://uncensoredllm.ai",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle vers des modèles de chat non censurés et « abliterated », plus des modèles d'image et de vidéo, derrière une seule clé qui accepte les formats OpenAI, Anthropic et Gemini.",
+  "offre": "Prépayé dès 3 $, sans abonnement, bonus de crédit à partir de 50 $. Le nombre de modèles varie selon les pages (170 à 330).",
+  "licence": "",
+  "tags": [
+   "api",
+   "non censuré"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Des centaines de modèles non censurés derrière une clé compatible OpenAI et Anthropic",
+  "usage": [
+   "Brancher un modèle non censuré dans un outil compatible OpenAI",
+   "Tester des modèles abliterated sans les héberger"
+  ],
+  "slug": "uncensoredllm-ai",
+  "lot": 10
+ },
+ {
+  "nom": "Venice AI",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://venice.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme de modèles open source privés et non censurés, avec quatre modes de confidentialité choisis modèle par modèle (anonyme, privé sans rétention, enclave TEE attestée, chiffrement de bout en bout) visibles dans l'API.",
+  "offre": "Abonnements grand public (Pro 90 $/an, Pro Plus 367,50 $/an, Max 1 080 $/an) et API à l'usage. Paiement en Bitcoin, Coinbase ou USDC par requête (x402) sans compte.",
+  "licence": "",
+  "tags": [
+   "api",
+   "confidentialité",
+   "non censuré",
+   "crypto"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Modèles non censurés avec un mode de confidentialité choisi pour chaque modèle",
+  "usage": [
+   "Discuter avec un modèle non censuré sans laisser de trace",
+   "Utiliser une API privée payable en crypto"
+  ],
+  "slug": "venice-ai",
+  "lot": 10
+ },
+ {
+  "nom": "RouterHub",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://routerhub.si",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle à clé unique vers les modèles de pointe et des variantes abliterated de DeepSeek et GLM, avec un chat web.",
+  "offre": "Crédits prépayés à l'usage, sans abonnement ; recharge par carte ou crypto selon une fiche tierce. Rétention nulle seulement pour les requêtes API couvertes.",
+  "licence": "",
+  "tags": [
+   "api",
+   "passerelle",
+   "non censuré"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Une clé pour les modèles de pointe et des DeepSeek et GLM abliterated",
+  "usage": [
+   "Accéder à des variantes abliterated sans les héberger",
+   "Regrouper plusieurs fournisseurs derrière une seule clé"
+  ],
+  "slug": "routerhub",
+  "lot": 10
+ },
+ {
+  "nom": "RedPill",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://redpill.ai",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle compatible OpenAI qui route vers des fournisseurs en enclave sécurisée (Phala, Tinfoil, NEAR AI, Chutes) sur NVIDIA Confidential Compute, avec un reçu signé et une preuve d'hébergement pour chaque réponse.",
+  "offre": "À l'usage par token, sans minimum.",
+  "licence": "",
+  "tags": [
+   "api",
+   "tee",
+   "confidentialité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Une API qui prouve, réponse par réponse, que le modèle tourne en enclave",
+  "usage": [
+   "Utiliser des modèles avec une garantie vérifiable de confidentialité",
+   "Comparer plusieurs fournisseurs TEE avec une seule clé"
+  ],
+  "slug": "redpill-ai",
+  "lot": 10
+ },
+ {
+  "nom": "Heabsy",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://heabsy.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Fournisseur d'inférence pour entreprises avec une API compatible OpenAI et Anthropic ; son modèle Cyber Heabsy, peu enclin aux refus, est publié sur Hugging Face.",
+  "offre": "Tarif au token (Qwen3.8 27B vers 1,05 $ en entrée et 3,15 $ en sortie par million selon une fiche tierce), forfait code dès 20 $/mois. Rétention nulle en Europe annoncée par un tiers, non vérifiée.",
+  "licence": "",
+  "tags": [
+   "api",
+   "cybersécurité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Inférence compatible OpenAI et Anthropic, avec un modèle peu censuré pour la cybersécurité",
+  "usage": [
+   "Utiliser un modèle de cybersécurité qui refuse peu",
+   "Brancher Claude Code sur une inférence tierce"
+  ],
+  "slug": "heabsy",
+  "lot": 10
+ },
+ {
+  "nom": "Dagon Inference",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://dagon.so",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Inférence privée de modèles open source dont les refus ont été retirés, rattachée au projet Inkwell Finance sur Solana : paiement à la requête en USDC via x402, sans inscription.",
+  "offre": "Paiement par requête en USDC sur Solana, le site annonce aucun journal des prompts. Projet en pré-alpha : l'API n'a pas pu être testée.",
+  "licence": "",
+  "tags": [
+   "api",
+   "crypto",
+   "non censuré"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Inférence non censurée payée à la requête en USDC, sans compte",
+  "usage": [
+   "Tester un modèle sans refus sans créer de compte",
+   "Payer une API d'IA en crypto à la requête"
+  ],
+  "slug": "dagon-inference",
+  "lot": 10
+ },
+ {
+  "nom": "Phala Private Inference",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://phala.com",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Hébergement d'inférence confidentielle compatible OpenAI : tous les modèles tournent en enclave sécurisée (TEE), avec attestation et reçu vérifiable pour chaque réponse.",
+  "offre": "À l'usage depuis un solde, sans minimum. La doc précise qu'attestation et rétention nulle sont deux garanties distinctes.",
+  "licence": "",
+  "tags": [
+   "api",
+   "tee",
+   "confidentialité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Inférence en enclave sécurisée avec un reçu vérifiable pour chaque réponse",
+  "usage": [
+   "Traiter des données sensibles avec un modèle hébergé",
+   "Vérifier qu'un fournisseur ne voit pas ses prompts"
+  ],
+  "slug": "phala-private-inference",
+  "lot": 10
+ },
+ {
+  "nom": "unrestricted.sh",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://unrestricted.sh",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Modèles open source abliterated hébergés pour les agents de code et le chat, via des API compatibles OpenAI et Anthropic.",
+  "offre": "Forfaits Starter 15 $, Pro 39 $, Max 99 $ par mois avec usage inclus, ou recharges dès 5 $ ; paiement en USDT ou USDC. La FAQ affirme que prompts et réponses ne sont ni enregistrés ni utilisés pour l'entraînement.",
+  "licence": "",
+  "tags": [
+   "api",
+   "non censuré",
+   "agents"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Des modèles abliterated prêts pour les agents de code, compatibles OpenAI et Anthropic",
+  "usage": [
+   "Faire tourner un agent de code sur un modèle sans refus",
+   "Payer une API en crypto"
+  ],
+  "slug": "unrestricted-sh",
+  "lot": 10
+ },
+ {
+  "nom": "NEAR AI Cloud",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://near.ai/cloud",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "API d'inférence sur GPU confidentiels (Intel TDX et enclaves NVIDIA) avec attestation signée par le matériel pour chaque réponse et un vérificateur ouvert ; le catalogue attesté inclut des modèles abliterated comme DeepSeek V4.1 Flash.",
+  "offre": "À l'usage par token, sans minimum ni abonnement ; offres entreprise sur devis. Aucun journal des prompts ou réponses selon le comparatif du site.",
+  "licence": "",
+  "tags": [
+   "api",
+   "tee",
+   "confidentialité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Inférence sur GPU confidentiels, chaque réponse signée par le matériel",
+  "usage": [
+   "Utiliser un modèle avec une preuve matérielle de confidentialité",
+   "Accéder à des modèles abliterated dans un environnement attesté"
+  ],
+  "slug": "near-ai-cloud",
+  "lot": 10
+ },
+ {
+  "nom": "Abliteration.ai",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://abliteration.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Modèles non censurés hébergés derrière une API compatible OpenAI, avec clés par projet, quotas, journaux d'audit et une passerelle de règles pour la modération.",
+  "offre": "Forfaits avec crédit inclus (Developer 20 $, Growth 50 $, Scale 200 $ par mois) ou recharges dès 20 $. Aucune rétention des prompts par défaut, télémétrie opérationnelle conservée.",
+  "licence": "",
+  "tags": [
+   "api",
+   "non censuré",
+   "équipe"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
+  "coeur": false,
+  "accroche": "Modèles non censurés avec quotas, audit et règles de modération pour les équipes",
+  "usage": [
+   "Offrir un modèle non censuré à une équipe avec des garde-fous",
+   "Suivre l'usage par projet"
+  ],
+  "slug": "abliteration-ai",
   "lot": 10
  }
 ]
