@@ -1,7 +1,8 @@
 """Génère une petite page de partage par outil : outil/<slug>/index.html.
 
-Chaque page porte un titre, une description et une image de partage (aperçu sur X, Slack, etc.),
-puis redirige vers la fiche dans la bibliothèque (#outil=<slug>). Usage : python3 scripts/pages.py
+Chaque page porte la fiche complète (lisible par les moteurs et les aperçus sur X, Slack, etc.),
+puis redirige un visiteur humain vers la fiche dans la bibliothèque (#outil=<slug>). Écrit aussi sitemap.xml.
+Usage : python3 scripts/pages.py
 
 Génère aussi la version pour les agents : llms.txt, llms-full.txt (une ligne par outil)
 et skills/chercher-library.zip (la skill à télécharger depuis agents.html).
@@ -18,20 +19,70 @@ DATA = json.loads((ROOT / "data/outils.json").read_text())
 RAYONS = json.loads((ROOT / "data/rayons.json").read_text())
 MEDIAS = json.loads((ROOT / "data/medias.json").read_text()) if (ROOT / "data/medias.json").exists() else {}
 
+# Vraie page de fiche : lisible par les moteurs et les aperçus (contenu, canonical sur elle-même, JSON-LD).
+# Un visiteur humain est renvoyé aussitôt vers la fiche dans la bibliothèque, comme avant ; les robots lisent la page.
 PAGE = """<!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{titre} — AI library</title>
 <meta name="description" content="{desc}">
+{robots}<link rel="canonical" href="{url}">
+<meta property="og:type" content="{ogtype}">
+<meta property="og:site_name" content="AI library">
+<meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{titre}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-{image}<meta name="twitter:card" content="{card}">
-<link rel="canonical" href="{fiche}">
+<meta property="og:image" content="{image}">
+<meta name="twitter:card" content="{card}">
 <meta name="theme-color" content="#2b1d16">
-<style>html{{background:#2b1d16;color:#efe7da;font-family:sans-serif}}a{{color:#e9c46a}}</style>
-<meta http-equiv="refresh" content="0; url={fiche}">
-</head><body><p><a href="{fiche}">Ouvrir la fiche {titre}</a></p></body></html>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{jsonld}</script>
+<script>if (!/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|quora|whatsapp|telegram|discord|lighthouse/i.test(navigator.userAgent)) location.replace("{fiche}");</script>
+<style>body{{max-width:44rem;margin:0 auto;padding:24px 16px 48px;background:#2b1d16;color:#efe7da;font:17px/1.55 system-ui,sans-serif}}a{{color:#e9c46a}}h1{{margin:.2em 0;font-size:2rem;line-height:1.2}}.ou{{color:#cbbba5}}.pill{{display:inline-block;margin:0 6px 6px 0;padding:2px 10px;border:1px solid rgba(233,196,106,.4);border-radius:99px;font-size:.9rem}}h2{{margin-top:1.6em;font-size:1.15rem}}</style>
+</head><body>
+<p><a href="{fiche}">← Voir dans la bibliothèque AI library</a></p>
+<p class="ou">{ou}</p>
+<h1>{titre}</h1>
+{accroche}<p>{pills}</p>
+{corps}
+<p><a href="{fiche}">Ouvrir la fiche dans la bibliothèque</a></p>
+</body></html>
 """
+
+
+def corps(e):
+    """Contenu lisible de la fiche : description, cas d'usage, offre, liens."""
+    h = html.escape
+    out = []
+    if e.get("description"):
+        out.append(f"<h2>À quoi ça sert</h2><p>{h(e['description'])}</p>")
+    if e.get("usage"):
+        out.append("<h2>Cas d'usage</h2><ul>" + "".join(f"<li>{h(u)}</li>" for u in e["usage"]) + "</ul>")
+    if e.get("offre"):
+        out.append(f"<h2>Offre et points d'attention</h2><p>{h(e['offre'])}</p>")
+    liens = [(e.get("url"), "Site officiel"), (e.get("post") if e.get("post") != e.get("url") else "", "Post X")]
+    liens += [(l.get("url"), l.get("label")) for l in e.get("liens", [])]
+    liens = [(u, t) for u, t in liens if u and u.startswith("http")]
+    if liens:
+        out.append("<h2>Liens</h2><ul>" + "".join(f'<li><a href="{h(u)}" rel="noopener">{h(t)}</a></li>' for u, t in liens) + "</ul>")
+    return "\n".join(out)
+
+
+def jsonld(e, url, lecture):
+    d = {"@context": "https://schema.org", "@type": "Article" if lecture else "SoftwareApplication",
+         "name" if not lecture else "headline": e["nom"], "description": e.get("description") or e.get("accroche") or "",
+         "url": url, "inLanguage": "fr"}
+    if not lecture:
+        d["applicationCategory"] = e.get("theme", "")
+        if e.get("url"):
+            d["sameAs"] = e["url"]
+        if "Gratuit" in (e.get("tarif") or []) or "Open source" in (e.get("tarif") or []):
+            d["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
+        if e.get("licence"):
+            d["license"] = e["licence"]
+    # « </ » ne doit pas fermer la balise script.
+    return json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
 
 
 LLMS = """# AI library
@@ -95,23 +146,46 @@ def skill_zip():
                 z.writestr(info, f.read_bytes())
 
 
+def sitemap():
+    """sitemap.xml : accueil, page agents et fiches non écartées (à déclarer dans Search Console)."""
+    urls = [BASE, BASE + "agents.html"] + [f"{BASE}outil/{e['slug']}/" for e in DATA if e.get("statut") != "Écarté"]
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    xml += [f"  <url><loc>{html.escape(u)}</loc></url>" for u in urls]
+    xml.append("</urlset>")
+    (ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n")
+
+
 def main():
     out = ROOT / "outil"
     if out.exists():
         shutil.rmtree(out)
+    rayon_de = {t: r["nom"] for r in RAYONS for t in r["themes"]}
+    h = html.escape
     for e in DATA:
         img = (MEDIAS.get(e["slug"]) or {}).get("image") or e.get("image_post") or ""
+        url = f"{BASE}outil/{e['slug']}/"
+        rayon = rayon_de.get(e.get("theme"), "")
+        lecture = bool(e.get("article")) or rayon == "Lire et apprendre"
+        pills = list(e.get("tarif") or []) + ([e["licence"]] if e.get("licence") else [])
         page = PAGE.format(
-            titre=html.escape(e["nom"]),
-            desc=html.escape(e.get("accroche") or e.get("description") or "Fiche de la bibliothèque AI library"),
-            url=f"{BASE}outil/{e['slug']}/",
+            titre=h(e["nom"]),
+            desc=h(e.get("accroche") or e.get("description") or "Fiche de la bibliothèque AI library"),
+            url=url,
             fiche=f"{BASE}#outil={e['slug']}",
-            image=f'<meta property="og:image" content="{html.escape(img)}">\n' if img else "",
-            card="summary_large_image" if img else "summary",
+            robots='<meta name="robots" content="noindex">\n' if e.get("statut") == "Écarté" else "",
+            ogtype="article" if lecture else "website",
+            image=h(img or BASE + "og.jpg"),
+            card="summary_large_image",
+            jsonld=jsonld(e, url, lecture),
+            ou=h(f"{rayon} › {e.get('theme', '')}"),
+            accroche=f"<p><strong>{h(e['accroche'])}</strong></p>\n" if e.get("accroche") else "",
+            pills="".join(f'<span class="pill">{h(p)}</span>' for p in pills),
+            corps=corps(e),
         )
         d = out / e["slug"]
         d.mkdir(parents=True)
         (d / "index.html").write_text(page)
+    sitemap()
     print(f"{len(DATA)} pages de partage générées dans outil/")
     llms()
     skill_zip()
