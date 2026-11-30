@@ -91,8 +91,8 @@
  "grok-bot": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96",
-  "image": "https://x.ai/opengraph-image-1j7jya.png?opengraph-image.2syi5no49g9nu.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96"
+  "logo": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=3e970e77e0f3f5dad80fa7130adcd07e2f4c542a",
+  "image": "https://x.ai/opengraph-image-1j7jya.png?opengraph-image.2syi5no49g9nu.png?dpl=3e970e77e0f3f5dad80fa7130adcd07e2f4c542a"
  },
  "t3-code": {
   "verifie": "2026-11-30",
@@ -414,8 +414,8 @@
  "grok-xai": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96",
-  "image": "https://x.ai/opengraph-image-1j7jya.png?opengraph-image.2syi5no49g9nu.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96"
+  "logo": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=3e970e77e0f3f5dad80fa7130adcd07e2f4c542a",
+  "image": "https://x.ai/opengraph-image-1j7jya.png?opengraph-image.2syi5no49g9nu.png?dpl=3e970e77e0f3f5dad80fa7130adcd07e2f4c542a"
  },
  "inception-mercury": {
   "verifie": "2026-11-30",
@@ -446,10 +446,6 @@
   "verifie": "2026-11-30",
   "status": 200,
   "logo": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png"
- },
- "perplexity-education-pro": {
-  "verifie": "2026-11-30",
-  "status": 403
  },
  "chatgpt-plus-etudiant": {
   "verifie": "2026-11-30",
@@ -493,7 +489,7 @@
  "render": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=da18677eb93a",
+  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=bfa358770918",
   "image": "https://cdn.sanity.io/images/hvk0tap5/production/5a3d09340caee8e7a85e7daa6eef416b4197581e-1200x630.png?fit=max&auto=format"
  },
  "heroku": {
@@ -511,7 +507,7 @@
  "instabox": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://instabox.sh/assets/0b33e6f7ec0323be/favicon.svg"
+  "logo": "https://instabox.sh/assets/47d5ba1347bdc102/favicon.svg"
  },
  "hetzner-cloud": {
   "verifie": "2026-11-30",
@@ -1222,7 +1218,7 @@
  "apify-mcp": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://apify.com/apple-icon.png?apple-icon.1qabm0kj8blk6.png?dpl=f3a8610f15",
+  "logo": "https://apify.com/apple-icon.png?apple-icon.1qabm0kj8blk6.png?dpl=3dd86cb46b",
   "image": "https://apify.com/og-image?title=Thousands+of+tools%0Afor+your+AI"
  },
  "docker-mcp-gateway": {
@@ -1253,7 +1249,7 @@
   "verifie": "2026-11-30",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/92ceeed93c99e0059ceb0cbddc1563e5c8385f5a600df8a086ec8e2d84727aa3/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/653756616c96e8e3998f49b4c01f23ca944e3f5c19968188970c181dce5a3bb1/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-11-30",
@@ -1293,8 +1289,8 @@
  "coder": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://coder.com/favicon-180x180-light.png",
-  "image": "https://coder.com/_next/static/media/OpenGraph.f7fb2003.jpg"
+  "logo": "https://coder.com/favicon.svg",
+  "image": "https://coder-com-new.coderite.app/og/home"
  },
  "cubesandbox": {
   "verifie": "2026-11-30",
@@ -1514,7 +1510,7 @@
  "docker": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://www.docker.com/app/uploads/2026/11/docker-favicon-250x250.png",
+  "logo": "https://www.docker.com/favicon.ico",
   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
  },
  "orbstack": {
@@ -1711,8 +1707,8 @@
  "capcut": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-11-30",
@@ -1971,14 +1967,6 @@
   "verifie": "2026-11-30",
   "status": 200
  },
- "regles-de-karpathy-claude-md": {
-  "verifie": "2026-11-30",
-  "status": 200
- },
- "skills-integrees-claude-docx-pptx-xlsx-pdf-deep-research-ski": {
-  "verifie": "2026-11-30",
-  "status": 200
- },
  "ecc-en-bloc": {
   "verifie": "2026-11-30",
   "status": 200
@@ -2136,8 +2124,8 @@
  "hermes-agent-plugin-hackathon": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://web-assets.nousresearch.com/marketing/12ff3e715fdbac15a114a93261c3b5929d8586c5/assets/hermes-agent/icon.png",
-  "image": "https://web-assets.nousresearch.com/marketing/12ff3e715fdbac15a114a93261c3b5929d8586c5/assets/hermes-agent/og-image.png"
+  "logo": "https://web-assets.nousresearch.com/marketing/918c3bd5789c5d863c75e96fdff381e777320f09/assets/hermes-agent/icon.png",
+  "image": "https://web-assets.nousresearch.com/marketing/918c3bd5789c5d863c75e96fdff381e777320f09/assets/hermes-agent/og-image.png"
  },
  "yeta": {
   "verifie": "2026-11-30",
@@ -2170,7 +2158,7 @@
  "workbuddy": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://download.codebuddy.ai/web/workbuddy-ai/8c113fb316e4d73ea6336d0e878483fa94e2fbf4/assets/logo.svg"
+  "logo": "https://download.codebuddy.ai/web/workbuddy-ai/50c0de674f68bab418923ec4b2893dca81d9da8c/assets/logo.svg"
  },
  "qoder": {
   "verifie": "2026-11-30",
@@ -2243,8 +2231,8 @@
  "xai-api": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96",
-  "image": "https://x.ai/api/opengraph-image-1gic3x.jpg?opengraph-image.06cdxj5jqc21b.jpg?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96"
+  "logo": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=3e970e77e0f3f5dad80fa7130adcd07e2f4c542a",
+  "image": "https://x.ai/api/opengraph-image-1gic3x.jpg?opengraph-image.06cdxj5jqc21b.jpg?dpl=3e970e77e0f3f5dad80fa7130adcd07e2f4c542a"
  },
  "openai-api-credits-d-essai": {
   "verifie": "2026-11-30",
@@ -2281,11 +2269,15 @@
  },
  "claude-max-pour-mainteneurs-open-source": {
   "verifie": "2026-11-30",
-  "status": 404
+  "status": 200,
+  "logo": "https://claude.com/icon.svg",
+  "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop"
  },
  "openai-codex-for-oss": {
   "verifie": "2026-11-30",
-  "status": 404
+  "status": 200,
+  "logo": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png?w=1600&h=900&fit=fill"
  },
  "programmes-startups-openai-anthropic-google-cloud-nvidia-inc": {
   "verifie": "2026-11-30",
@@ -2638,7 +2630,8 @@
  },
  "skill-issue-in": {
   "verifie": "2026-11-30",
-  "status": 503
+  "status": 200,
+  "logo": "https://skill-issue.in/icon.svg?8eee438825685230"
  },
  "stickitupx": {
   "verifie": "2026-11-30",
@@ -2703,10 +2696,6 @@
   "verifie": "2026-11-30",
   "status": 200,
   "logo": "https://hancore.dev/favicon.svg"
- },
- "portfolio-0z5a-github-io": {
-  "verifie": "2026-11-30",
-  "status": 404
  },
  "addyosmani-agent-skills": {
   "verifie": "2026-11-30",
@@ -3070,10 +3059,6 @@
   "verifie": "2026-11-30",
   "status": 200
  },
- "snl-ucsb-paper-writing-skill": {
-  "verifie": "2026-11-30",
-  "status": 404
- },
  "imbad0202-academic-research-skills": {
   "verifie": "2026-11-30",
   "status": 200
@@ -3163,7 +3148,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/7a2589fabf5552037a26e87c714a744b190533c2/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/30e100829700c93599c0e323e551335abf2951c1/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -3423,7 +3408,7 @@
  "construct-tobia-donadon": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://www.tobiadonadon.com/apple-icon.png?apple-icon.0do4v6szjdfd2.png?dpl=dpl_5tZspTQmUzGbhNYtMYXChtDQMABc",
+  "logo": "https://www.tobiadonadon.com/apple-icon.png?apple-icon.0do4v6szjdfd2.png?dpl=dpl_5TZx5zHUj3k9vTzxqCfetzemYLzG",
   "image": "https://www.tobiadonadon.com/trail/trail-06.jpg"
  },
  "cuteafd": {
@@ -3508,7 +3493,7 @@
   "verifie": "2026-11-30",
   "status": 200,
   "logo": "https://delta.dev/favicon.svg",
-  "image": "https://delta.dev/index.png?v=1796040468307"
+  "image": "https://delta.dev/index.png?v=1796045628447"
  },
  "halo-competition-white-circle": {
   "verifie": "2026-11-30",
@@ -3686,8 +3671,8 @@
  "matharena": {
   "verifie": "2026-11-30",
   "status": 200,
-  "logo": "https://matharena.ai/static/images/optimized/favicon-small.ico?v=1795622439000000000",
-  "image": "https://matharena.ai/static/images/social-card.png?v=1795622439000000000"
+  "logo": "https://matharena.ai/static/images/optimized/favicon-small.ico?v=1796050442000000000",
+  "image": "https://matharena.ai/static/images/social-card.png?v=1796050442000000000"
  },
  "scale-seal-leaderboards": {
   "verifie": "2026-11-30",
@@ -3854,7 +3839,7 @@
   "verifie": "2026-11-30",
   "status": 200,
   "logo": "https://ampcode.com/app-icon.png?v=4",
-  "image": "https://ampcode.com/og-companies-of-the-future.jpg"
+  "image": "https://ampcode.com/og-home-luminous-orb.jpg"
  },
  "multica": {
   "verifie": "2026-11-30",
