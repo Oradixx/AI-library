@@ -183,7 +183,10 @@ p, li { text-wrap: pretty; }
     linear-gradient(90deg, rgba(0, 0, 0, 0.32), rgba(255, 255, 255, 0.1) 22%, rgba(255, 255, 255, 0) 48%, rgba(0, 0, 0, 0.18) 78%, rgba(0, 0, 0, 0.4));
   /* Joint avec le voisin, puis ombre portée sur le fond du meuble. */
   box-shadow: 2px 0 3px rgba(0, 0, 0, 0.5), 9px -5px 14px -3px rgba(0, 0, 0, 0.6);
-  transition: transform 0.18s var(--sortie), background-color 0.18s var(--sortie), box-shadow 0.18s var(--sortie);
+  /* Seul le déplacement est animé, sur un calque à part : le navigateur ne repeint pas les textures à chaque image,
+     et le livre suit le curseur sans traîner. L'ombre change d'un coup (l'animer forçait un repeint complet). */
+  will-change: transform;
+  transition: transform 0.12s ease-out, background-color 0.12s ease-out;
 }
 /* Doubles filets dorés en tête et en queue. */
 .dos::before, .dos::after {
@@ -244,7 +247,8 @@ p, li { text-wrap: pretty; }
   letter-spacing: 0.05em;
   text-decoration: none;
   text-align: left;
-  transition: transform 0.18s var(--sortie);
+  will-change: transform;
+  transition: transform 0.12s ease-out;
 }
 .couche::before, .couche::after {
   content: "";
