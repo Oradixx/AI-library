@@ -2755,7 +2755,7 @@
  },
  "openclaw-test-audit-skill": {
   "verifie": "2026-12-01",
-  "status": 200
+  "status": 503
  },
  "skillsync": {
   "verifie": "2026-12-01",
@@ -3498,7 +3498,7 @@
  "halo-competition-white-circle": {
   "verifie": "2026-12-01",
   "status": 200,
-  "logo": "https://whitecircle.com/apple-icon.png?apple-icon.0liunjhmwhukx.png?dpl=prod-202612011704-f1a2477564cb",
+  "logo": "https://whitecircle.com/apple-icon.png?apple-icon.0liunjhmwhukx.png?dpl=prod-202612012050-6a28a5b13d84",
   "image": "https://whitecircle.com/halo/competition/opengraph-image?7dc37dc5d4a18cc1"
  },
  "zed": {
@@ -4131,5 +4131,624 @@
   "verifie": "2026-12-01",
   "status": 200,
   "logo": "https://arnieramesh.com/favicon.ico"
+ },
+ "kilo-code": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://kilo.ai/favicon/apple-touch-icon.png?v=3",
+  "image": "https://kilo.ai/kilocode-social.png"
+ },
+ "openhands": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.openhands.dev/favicon.svg",
+  "image": "https://www.openhands.dev/assets/webflow/og/69161b32abf448a2df921a73_openhands_opengraph_01.png"
+ },
+ "crewai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://crewai.com/favicon.ico",
+  "image": "https://images.ctfassets.net/rmv9a2eqdsyw/26ld4zbjbNkeg6KGxkyLXE/7d686ce386ed7eb61f3d0f1d3709949c/og-image__2_.png"
+ },
+ "google-adk": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://adk.dev/assets/agent-development-kit.png",
+  "image": "https://adk.dev/assets/adk-social-card.png"
+ },
+ "pydantic-ai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://pydantic.dev/docs/favicon.png",
+  "image": "https://pydantic.dev/docs/og/ai/overview/index.png"
+ },
+ "microsoft-agent-framework": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/microsoft.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/microsoft/agent-framework"
+ },
+ "conductor": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.conductor.build/apple-icon.png?apple-icon.1jxify8gcumnm.png",
+  "image": "https://www.conductor.build/opengraph-image?e6005c6902b946ec"
+ },
+ "langfuse": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://langfuse.com/apple-touch-icon.png",
+  "image": "https://langfuse.com/api/og?title=Langfuse+%E2%80%93+Open+Source+Agent+Evals+%26+Observability&description=Trace%2C+evaluate%2C+and+improve+AI+agents+with+one+open+platform.+Use+production+data+to+understand+behavior%2C+collaborate+on+fixes%2C+and+ship+better+quality+at+lower+cost+and+latency."
+ },
+ "context7": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://context7.com/favicon.ico",
+  "image": "https://context7.com/opengraph-image?55026abe8d14202e"
+ },
+ "github-mcp-server": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/github.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/github/github-mcp-server"
+ },
+ "playwright-mcp": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/microsoft.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/microsoft/playwright-mcp"
+ },
+ "cloudflare-sandbox-sdk": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://developers.cloudflare.com/favicon.png",
+  "image": "https://developers.cloudflare.com/sandbox/og.png?v=a45996aa42e663ad"
+ },
+ "together-ai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png",
+  "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a49f86fc70648ca04854f6_OG-image-home.png"
+ },
+ "amazon-bedrock": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png"
+ },
+ "microsoft-foundry-azure-openai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://azure.microsoft.com/favicon.ico?v2"
+ },
+ "google-vertex-ai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.gstatic.com/cgc/super_cloud_gradient.png",
+  "image": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png"
+ },
+ "vercel-ai-gateway": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-57x57.png",
+  "image": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-images/ai-gateway-og.png"
+ },
+ "cloudflare-ai-gateway": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://developers.cloudflare.com/favicon.png",
+  "image": "https://developers.cloudflare.com/ai-gateway/og.png?v=d9b4c0d9dbab4986"
+ },
+ "claude-max": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://claude.com/icon.svg",
+  "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop"
+ },
+ "biome": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://biomejs.dev/img/favicon.svg",
+  "image": "https://biomejs.dev/img/og.png?v=2"
+ },
+ "prettier": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://prettier.io/favicon.ico"
+ },
+ "pnpm": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://pnpm.io/img/favicon.png",
+  "image": "https://pnpm.io/img/ogimage.png"
+ },
+ "typescript": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.typescriptlang.org/icons/icon-48x48.png?v=8944a05a8b601855de116c8a56d3b3ae"
+ },
+ "python": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.python.org/static/apple-touch-icon-144x144-precomposed.png",
+  "image": "https://www.python.org/static/opengraph-icon-200x200.png"
+ },
+ "go": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://go.dev/images/favicon-gopher-plain.png",
+  "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+ },
+ "rust": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://rust-lang.org/static/images/apple-touch-icon.png?v=ngJW8jGAmR",
+  "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
+ },
+ "redis": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://redis.io/apple-icon.png?apple-icon.0oi7qb05iiq_i.png",
+  "image": "https://redis.io/_next/static/immutable/media/open-graph.2wot1rsqh2ybe.png"
+ },
+ "sqlite": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://sqlite.org/favicon.ico"
+ },
+ "supabase": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://supabase.com/favicon/apple-icon-180x180.png",
+  "image": "https://supabase.com/images/og/supabase-og.png"
+ },
+ "langchain": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a17e4f0c916c644f4de1cd_webclip%20lg.png",
+  "image": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a907b277587adb77be09e34_Website%20preview%20.png"
+ },
+ "pinecone": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.pinecone.io/favicon.ico?favicon.3h22rnse5hgll.ico",
+  "image": "https://www.pinecone.io/api/og/?title=Trusted+knowledge+for&highlight=AI+in+production&alignment=center"
+ },
+ "terraform": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://developer.hashicorp.com/favicon.svg",
+  "image": "https://developer.hashicorp.com/og-image/terraform.jpg"
+ },
+ "helm": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://helm.sh/favicon.ico"
+ },
+ "tmux": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/tmux.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/tmux/tmux"
+ },
+ "neovim": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://neovim.io/favicon.ico",
+  "image": "https://neovim.io/logos/neovim-logo-social-preview.png"
+ },
+ "zellij": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://zellij.dev/favicon.ico",
+  "image": "https://zellij.dev/img/floating-panes-preview.png"
+ },
+ "ghostty": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://ghostty.org/favicon-16.png",
+  "image": "https://ghostty.org/social-share-card.jpg"
+ },
+ "iterm2": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://iterm2.com/favicon.ico"
+ },
+ "docker-desktop": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.docker.com/favicon.ico",
+  "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
+ },
+ "hammerspoon": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.hammerspoon.org/images/hammerspoon.ico"
+ },
+ "docusaurus": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://docusaurus.io/img/docusaurus.png",
+  "image": "https://docusaurus.io/img/docusaurus-social-card.jpg"
+ },
+ "vitepress": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://vitepress.dev/vitepress-logo-mini.png",
+  "image": "https://vitepress.dev/vitepress-og.jpg"
+ },
+ "hugo": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://gohugo.io/favicon.ico",
+  "image": "https://gohugo.io/featured.png"
+ },
+ "figma-design": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://static.figma.com/app/icon/2/touch-76.png",
+  "image": "https://cdn.sanity.io/images/599r6htc/regionalized/b08d37520f7d5ad8d6562975b5932dd2d9a862bb-1200x630.gif?w=1200&q=70&fit=max&auto=format"
+ },
+ "canva-design": {
+  "verifie": "2026-12-01",
+  "status": 403
+ },
+ "midjourney": {
+  "verifie": "2026-12-01",
+  "status": 403
+ },
+ "adobe-firefly": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://firefly.adobe.com/releases/1725de76fd7bd85df44481885f4d7c3ca9762fa6/assets/fi_touch_icon_16-Dlzyk32p.png"
+ },
+ "v0-vercel": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://v0.app/assets/apple-icon.png",
+  "image": "https://v0.app/chat/api/og"
+ },
+ "lovable": {
+  "verifie": "2026-12-01",
+  "status": 403
+ },
+ "bolt-new": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://bolt.new/static/apple-touch-icon.png",
+  "image": "https://bolt.new/static/social_preview_index-v2.png"
+ },
+ "shadcn-ui": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://ui.shadcn.com/apple-touch-icon.png",
+  "image": "https://ui.shadcn.com/og?title=The%20Foundation%20for%20your%20Design%20System&description=Composable%2C%20accessible%20components%20with%20thoughtful%20defaults.%20Build%20your%20own%20component%20library%20with%20code%20you%20can%20customize%2C%20extend%2C%20and%20make%20your%20own."
+ },
+ "material-ui": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://mui.com/static/apple-touch-icon.png",
+  "image": "https://mui.com/static/social-previews/home-preview.jpg"
+ },
+ "lucide": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://lucide.dev/favicon.ico",
+  "image": "https://lucide.dev/og.png"
+ },
+ "font-awesome": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://fontawesome.com/images/favicon/apple-touch-icon.png",
+  "image": "https://img.fortawesome.com/1ce05b4b/open-graph-general.png"
+ },
+ "runway": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png",
+  "image": "https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v3.webp"
+ },
+ "kling-ai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://s16-kling.klingai.com/kos/s101/nlav112918/kling-homepage-aio/logo-180x180.png",
+  "image": "https://s16-kling.klingai.com/kos/s101/nlav112918/kling-web/kling-logo-payment-en.png"
+ },
+ "vercel": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-57x57.png",
+  "image": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-home-not-x.png"
+ },
+ "netlify": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.netlify.com/favicon/v2/apple-touch-icon.png",
+  "image": "https://www.netlify.com/images/og-image-default.png"
+ },
+ "deno-deploy": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://deno.com/logo.svg?__frsh_c=2c7be834343e725c25fa21f2d98d4350fa3b3f96",
+  "image": "https://deno.com/images/deploy/og-image.webp"
+ },
+ "zeabur": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://zeabur.com/apple-touch-icon.png",
+  "image": "https://cdn.zeabur.com/og/en-US.png?version=20250731"
+ },
+ "coolify": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://coolify.io/apple-touch-icon.png",
+  "image": "https://cdn.coollabs.io/og-images/coolify.png"
+ },
+ "scaleway": {
+  "verifie": "2026-12-01",
+  "status": 403
+ },
+ "runpod": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://cdn.prod.website-files.com/69ce570adca53340abab8376/69e08b4ced16e020149fc61d_favicon_www_runpod_io_256x256.png",
+  "image": "https://cdn.prod.website-files.com/69ce570adca53340abab8376/6abaa3be2c46313e45a8397c_home%20page%20thumbnail.webp"
+ },
+ "vast-ai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://vast.ai/icon.png",
+  "image": "https://vast.ai/home/Vast_Social_Banner.png"
+ },
+ "lambda-cloud": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://lambda.com/hubfs/raw_assets/33/public/@projects/Lambda%20Marketing%20Website/lambda-theme/assets/static/img/apple-touch-icon-180x180.png",
+  "image": "https://lambda.com/hubfs/OPENGRAPH%20-%20Main-1.png"
+ },
+ "ngrok": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://ngrok.com/apple-touch-icon.png",
+  "image": "https://ngrok.com/assets/home/og-image.png"
+ },
+ "pinggy": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://pinggy.io/assets/favicon2.ico",
+  "image": "https://pinggy.io/assets/pinggy_og_img.jpg"
+ },
+ "netbird": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://netbird.io/apple-icon.png?apple-icon.33360920.png"
+ },
+ "caddy": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://caddyserver.com/resources/images/favicon.png?v=fef9d0c",
+  "image": "https://caddyserver.com/resources/images/open-graph-square.png?v=fef9d0c"
+ },
+ "wireguard": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.wireguard.com/img/icons/apple-touch-icon-57.png",
+  "image": "https://www.wireguard.com/img/icons/og-logo.png?a=obiDa7ee"
+ },
+ "headscale": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://headscale.net/favicon.ico"
+ },
+ "anthropic-building-effective-agents": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "image": "https://assets.claude.com/62ee69f140ef8421d0390ef6f39e411d785b0be1.jpg"
+ },
+ "anthropic-effective-context-engineering": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "image": "https://assets.claude.com/f30ee982765baffdf3c90058e6e9bafe9f1e5542.jpg"
+ },
+ "openai-practical-guide-building-agents": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "claude-docs-prompt-engineering-overview": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://platform.claude.com/apple-touch-icon.png",
+  "image": "https://platform.claude.com/web-api/og/docs/en/build-with-claude/prompt-engineering/overview?design-rev=5"
+ },
+ "openai-api-prompt-engineering-guide": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://developers.openai.com/favicon.png",
+  "image": "https://developers.openai.com/og/api/docs/guides/prompt-engineering.png"
+ },
+ "prompt-engineering-guide-dair-ai": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.promptingguide.ai/144-favicon-dark.svg"
+ },
+ "hugging-face-agents-course": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/learn/agents-course/unit0/introduction.png"
+ },
+ "microsoft-ai-agents-for-beginners": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/microsoft.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/microsoft/ai-agents-for-beginners"
+ },
+ "awesome-mcp-servers-punkpeye": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/punkpeye.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/punkpeye/awesome-mcp-servers"
+ },
+ "awesome-claude-code-hesreallyhim": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/hesreallyhim.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/hesreallyhim/awesome-claude-code"
+ },
+ "awesome-llm-apps-shubhamsaboo": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/Shubhamsaboo.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps"
+ },
+ "epoch-ai-data-on-ai-models": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://epoch.ai/favicon.svg",
+  "image": "https://epoch.ai/assets/images/datahub/thumbnails/ai-models-thumbnail.png"
+ },
+ "aws-activate": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png"
+ },
+ "mistral-3-modeles-ouverts": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/mistralai.png"
+ },
+ "deepseek-v4-poids-ouverts": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/deepseek-ai.png"
+ },
+ "sentence-transformers": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/huggingface.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/huggingface/sentence-transformers"
+ },
+ "paddleocr": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/PaddlePaddle.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/PaddlePaddle/PaddleOCR"
+ },
+ "tesseract-ocr": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/tesseract-ocr.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/tesseract-ocr/tesseract"
+ },
+ "colpali": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/illuin-tech.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/illuin-tech/colpali"
+ },
+ "vllm": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/vllm-project.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/vllm-project/vllm"
+ },
+ "sglang": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/sgl-project.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/sgl-project/sglang"
+ },
+ "mlx-apple": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/ml-explore.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/ml-explore/mlx"
+ },
+ "lm-evaluation-harness": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/EleutherAI.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/EleutherAI/lm-evaluation-harness"
+ },
+ "livebench": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://livebench.ai/logo192.png"
+ },
+ "llama-factory": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/hiyouga.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/hiyouga/LlamaFactory"
+ },
+ "axolotl": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/axolotl-ai-cloud.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/axolotl-ai-cloud/axolotl"
+ },
+ "trl-hugging-face": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/huggingface.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/huggingface/trl"
+ },
+ "heretic-abliteration": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://github.com/p-e-w.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/p-e-w/heretic"
+ },
+ "dolphin-3-cognitive-computations": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/dphn.png"
+ },
+ "anthropic-claude-plugins-official": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "vercel-agent-skills": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "huggingface-skills": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "expo-skills": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "stripe-ai-skills": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "microsoft-skills": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "openai-plugins": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "composiohq-awesome-claude-skills": {
+  "verifie": "2026-12-01",
+  "status": 200
+ },
+ "replicate-plateforme": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://static.replicateassets.com/fe/f515dbec1576c6e88f37269da331708cba8aac28/favicon-CKiqAkf2.png"
+ },
+ "cloudflare-pages": {
+  "verifie": "2026-12-01",
+  "status": 200,
+  "logo": "https://www.cloudflare.com/favicon.ico",
+  "image": "https://www.cloudflare.com/preview.png"
  }
 }

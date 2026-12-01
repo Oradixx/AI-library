@@ -1,4 +1,5 @@
 amicro-dev
+canva-design
 claude-ai
 claude-code-credit-offert-claim-credit
 claude-in-chrome
@@ -8,11 +9,15 @@ datacamp
 designeer-xyz
 driftbase-app
 le-chat-mistral
+lovable
 meta-ai
+midjourney
+openclaw-test-audit-skill
 perplexity
 perplexity-pro-edu
 ported2browser-com
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
+scaleway
 snowflake
 uber-software-factory
