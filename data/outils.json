@@ -827,6 +827,10 @@
    {
     "label": "Appli de bureau Claude Code",
     "url": "https://code.claude.com/docs/en/desktop-quickstart"
+   },
+   {
+    "label": "Extension VS Code officielle",
+    "url": "https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code"
    }
   ],
   "notes": "Advisor, Code Mode, opusplan."
@@ -23860,5 +23864,3157 @@
   ],
   "coeur": false,
   "lot": 12
+ },
+ {
+  "nom": "Kilo Code",
+  "theme": "Agents de code et harnais (CLI)",
+  "url": "https://kilo.ai",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Agent de code open source disponible en extension VS Code et JetBrains et en CLI. Il modifie le code et lance des commandes à partir d'une consigne, avec le fournisseur de modèle choisi. Le dépôt Kilo-Org/kilocode est sous licence MIT.",
+  "offre": "Extension et CLI gratuites ; on paie l'usage du modèle au tarif du fournisseur. Formules payantes (Teams, Kilo Pass) : tarifs variables selon les sources, à vérifier sur kilocode.ai/pricing. Selon un guide tiers, le palier « Auto Free » peut router vers des fournisseurs qui journalisent les prompts : pas de code confidentiel.",
+  "licence": "MIT",
+  "tags": [
+   "agent-de-code",
+   "vs-code",
+   "cli",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "kilo-code",
+  "accroche": "Agent de code open source en extension VS Code, JetBrains et CLI, au modèle de votre choix",
+  "usage": [
+   "Corriger un bug dans un dépôt existant depuis VS Code",
+   "Lancer un agent de code dans le terminal",
+   "Comparer plusieurs fournisseurs de modèles sur une même tâche"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "OpenHands",
+  "theme": "Agents de code et harnais (CLI)",
+  "url": "https://openhands.dev",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Agent de développement open source qui écrit, modifie et exécute du code à partir d'une consigne. Il propose une interface web, une CLI et une API REST, et fonctionne avec votre propre clé de modèle. Le dépôt OpenHands/OpenHands est sous licence MIT.",
+  "offre": "Version auto-hébergée (Agent Canvas) gratuite et MIT, pour un utilisateur avec sa clé de modèle. Cloud hébergé avec palier gratuit limité : une source tierce indique 10 conversations par jour, non confirmé. Les tarifs payants ne sont pas vérifiés : voir openhands.dev/pricing. L'offre Enterprise auto-hébergée n'est pas forcément sous MIT.",
+  "licence": "MIT",
+  "tags": [
+   "agent-de-code",
+   "web",
+   "api",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "openhands",
+  "accroche": "Agent de développement open source avec interface web, CLI et API REST",
+  "usage": [
+   "Confier à un agent la correction d'une issue GitHub",
+   "Lancer une tâche de code en local avec sa propre clé de modèle",
+   "Automatiser des modifications de code via l'API REST"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "CrewAI",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://www.crewai.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Framework Python open source pour construire des équipes d'agents : chaque agent reçoit un rôle, un objectif et des outils, puis les tâches s'enchaînent en séquence ou selon une hiérarchie. Le dépôt crewAIInc/crewAI est sous licence MIT.",
+  "offre": "Bibliothèque MIT gratuite. Une offre cloud/entreprise payante existe ; ses tarifs n'ont pas été vérifiés pendant cette recherche : à confirmer sur crewai.com.",
+  "licence": "MIT",
+  "tags": [
+   "framework",
+   "python",
+   "multi-agents",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "crewai",
+  "accroche": "Framework Python pour orchestrer des équipes d'agents aux rôles définis",
+  "usage": [
+   "Enchaîner un agent de recherche et un agent de rédaction",
+   "Prototyper une équipe d'agents avec outils et mémoire",
+   "Orchestrer une analyse de documents en plusieurs étapes"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Google ADK",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://google.github.io/adk-docs/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Kit de développement open source de Google pour créer des agents, les composer en équipes multi-agents et leur ajouter des outils. Le dépôt google/adk-python est sous licence Apache-2.0 et dépasse 22 000 étoiles.",
+  "offre": "Bibliothèque libre et gratuite. Le coût réel vient des appels au modèle et de l'hébergement de l'agent.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "framework",
+   "google",
+   "multi-agents",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "google-adk",
+  "accroche": "Kit open source de Google pour créer des agents d'IA, outils et multi-agents inclus",
+  "usage": [
+   "Créer un agent de support avec outils et garde-fous",
+   "Composer un agent superviseur qui délègue à des sous-agents",
+   "Préparer un agent avant mise en production"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "PydanticAI",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://ai.pydantic.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Framework Python open source de l'équipe Pydantic pour créer des agents d'IA dont les sorties sont validées par des types Pydantic. Il gère les outils et les dépendances des agents. Le dépôt pydantic/pydantic-ai est sous licence MIT.",
+  "offre": "Bibliothèque libre (MIT) et gratuite. Les coûts réels viennent des modèles utilisés.",
+  "licence": "MIT",
+  "tags": [
+   "framework",
+   "python",
+   "typage",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "pydantic-ai",
+  "accroche": "Framework Python typé pour agents d'IA, avec sorties validées par Pydantic",
+  "usage": [
+   "Extraire des données structurées d'un document avec validation de schéma",
+   "Construire un agent Python typé qui appelle des API",
+   "Écrire des tests d'agent avec des entrées contrôlées"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Microsoft Agent Framework",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://github.com/microsoft/agent-framework",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Framework open source de Microsoft pour créer des agents et des workflows multi-agents en Python et .NET. La version 1.0 est sortie en avril 2026 ; il sert de successeur à AutoGen et Semantic Kernel, avec des assistants de migration. Le dépôt est sous licence MIT.",
+  "offre": "Logiciel libre sans coût de licence ; le coût réel vient des modèles et services Azure utilisés. Le nombre d'étoiles du dépôt au moment de la vérification (83) n'est pas fiable et n'a pas servi d'argument.",
+  "licence": "MIT",
+  "tags": [
+   "framework",
+   "microsoft",
+   "dotnet",
+   "multi-agents"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "microsoft-agent-framework",
+  "accroche": "Framework Microsoft open source pour agents et workflows multi-agents en Python et .NET",
+  "usage": [
+   "Migrer un projet AutoGen ou Semantic Kernel vers un socle maintenu",
+   "Orchestrer des agents .NET dans une application d'entreprise",
+   "Construire un workflow multi-agents en Python"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Conductor",
+  "theme": "Orchestrateurs et cockpits d'agents",
+  "url": "https://conductor.build",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Application macOS propriétaire qui fait tourner plusieurs agents de code en parallèle, notamment Claude Code et Codex, chacun dans un worktree git et une branche séparée. Elle permet de suivre les agents, relire leurs changements et les fusionner. Les agents ne se coordonnent pas entre eux.",
+  "offre": "Palier gratuit avec espaces de travail locaux et vos propres abonnements aux modèles ; palier Pro indiqué à 50 $/mois sur conductor.build/pricing. Un annuaire donne une autre grille : vérifier sur la page officielle. macOS uniquement.",
+  "licence": "",
+  "tags": [
+   "orchestration",
+   "worktree",
+   "macos",
+   "agents-de-code"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "conductor",
+  "accroche": "App Mac gratuite pour lancer des agents de code en parallèle, chacun dans son worktree",
+  "usage": [
+   "Confier trois corrections de bug à trois agents en parallèle",
+   "Relire et fusionner la branche produite par chaque agent",
+   "Comparer Claude Code et Codex sur une même tâche"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Langfuse",
+  "theme": "Coûts, cache et fiabilité",
+  "url": "https://langfuse.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme open source d'observabilité pour applications LLM : traces, suivi des coûts et des tokens, évaluations et gestion de prompts. Le cœur est sous licence MIT, les dossiers ee/ relèvent d'une licence séparée. Elle est auto-hébergeable ou disponible en cloud.",
+  "offre": "Cloud : palier Hobby gratuit à 50 000 unités par mois ; Core avec 100 000 unités incluses puis 8 $ par tranche de 100 000 unités supplémentaires ; Pro indiqué à 199 $/mois par une source tierce (tarifs à vérifier sur langfuse.com/pricing). Auto-hébergement MIT gratuit ; l'édition Enterprise (SSO, RBAC) est payante.",
+  "licence": "MIT",
+  "tags": [
+   "observabilite",
+   "tracing",
+   "couts",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "langfuse",
+  "accroche": "Traces, évaluations et coûts des appels LLM, open source et auto-hébergeable",
+  "usage": [
+   "Suivre le coût par requête d'un agent en production",
+   "Déboguer une chaîne d'appels d'agent à partir de ses traces",
+   "Comparer deux versions de prompt avec des évaluations"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Context7",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://context7.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Serveur MCP (dépôt upstash/context7-mcp, licence MIT) qui fournit à un agent la documentation récente de bibliothèques et de frameworks, pour limiter les réponses fondées sur des API obsolètes. Il s'ajoute aux clients MCP comme Claude Code ou Cursor.",
+  "offre": "Palier gratuit limité à 1 000 appels par mois selon des sources tierces (une ancienne documentation indiquait 60 requêtes par heure) : à vérifier sur context7.com/plans. Clé d'API optionnelle, limites plus basses sans clé. Pro indiqué à 10 $ par siège et par mois par une source tierce.",
+  "licence": "MIT",
+  "tags": [
+   "mcp",
+   "documentation",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "context7",
+  "accroche": "Serveur MCP qui apporte à l'agent la documentation à jour des bibliothèques",
+  "usage": [
+   "Obtenir la syntaxe actuelle d'une API React ou Next.js",
+   "Vérifier une migration de version d'un SDK",
+   "Éviter qu'un agent invente un paramètre de bibliothèque"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "GitHub MCP Server",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://github.com/github/github-mcp-server",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Serveur MCP officiel de GitHub, sous licence MIT, qui donne à un agent accès aux dépôts, issues, pull requests, workflows et recherche de code. Il s'utilise en local ou à distance selon la configuration choisie.",
+  "offre": "Gratuit et open source ; l'usage dépend de votre compte GitHub et de ses permissions. Limiter les jetons d'accès au strict nécessaire.",
+  "licence": "MIT",
+  "tags": [
+   "mcp",
+   "github",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "github-mcp-server",
+  "accroche": "Serveur MCP officiel de GitHub : dépôts, issues, pull requests et workflows pour l'agent",
+  "usage": [
+   "Ouvrir une pull request depuis un agent de code",
+   "Trier et commenter les issues d'un dépôt",
+   "Chercher du code dans une organisation GitHub"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Playwright MCP",
+  "theme": "Outils d'agent, MCP et navigateur",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Serveur MCP de Microsoft, sous licence Apache-2.0, qui permet à un agent de piloter un navigateur via Playwright : navigation, clics, saisie et lecture de pages. Distinct de la bibliothèque Playwright déjà présente dans le catalogue.",
+  "offre": "Gratuit et open source ; le navigateur tourne sur votre machine. Attention aux pages web non fiables, qui peuvent contenir des injections de prompt.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "mcp",
+   "navigateur",
+   "test",
+   "open-source"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "playwright-mcp",
+  "accroche": "Serveur MCP de Microsoft qui permet à un agent de piloter un navigateur via Playwright",
+  "usage": [
+   "Tester un parcours d'inscription sur une application web",
+   "Remplir un formulaire en ligne à la place de l'utilisateur",
+   "Lire le contenu d'une page dynamique"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Cloudflare Sandbox SDK",
+  "theme": "Sandboxes",
+  "url": "https://developers.cloudflare.com/sandbox/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "SDK de Cloudflare qui crée des environnements Linux persistants et isolés pour exécuter du code d'agent, sur des conteneurs gérés par Cloudflare. Disponible en disponibilité générale depuis le 13 avril 2026, il s'appuie sur Workers et Durable Objects.",
+  "offre": "Nécessite le plan Workers Payant selon la documentation. Facturation au CPU actif, à la mémoire, au disque et à la sortie réseau pour les Containers ; Workers, Durable Objects et journaux sont facturés à part. Vérifier les tarifs unitaires sur la page de tarification Cloudflare.",
+  "licence": "",
+  "tags": [
+   "sandbox",
+   "conteneur",
+   "cloudflare",
+   "edge"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "cloudflare-sandbox-sdk",
+  "accroche": "Environnements Linux isolés sur Cloudflare, en version générale depuis avril 2026",
+  "usage": [
+   "Exécuter du code d'agent à la périphérie du réseau",
+   "Donner à un agent Workers un terminal Linux persistant",
+   "Tester du code généré dans un conteneur jetable"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Together AI",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://www.together.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme d'API pour des modèles open source (Qwen, GLM, Kimi, gpt-oss, Gemma et autres), facturés au million de jetons. Elle propose aussi le traitement par lots, le fine-tuning SFT et DPO et des clusters GPU.",
+  "offre": "Facturation à l'usage au million de jetons, selon le modèle ; API Batch pour les traitements asynchrones. Tarifs détaillés sur la page officielle.",
+  "licence": "",
+  "tags": [
+   "api",
+   "open-source",
+   "inférence"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "together-ai",
+  "accroche": "API pour modèles open source, facturée au million de jetons, avec fine-tuning",
+  "usage": [
+   "Appeler un modèle open source depuis une application sans gérer de GPU",
+   "Lancer un fine-tuning SFT ou DPO sur un modèle open source",
+   "Traiter un gros volume de requêtes via l'API Batch"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Amazon Bedrock",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://aws.amazon.com/bedrock/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Service AWS qui donne accès à des modèles de plusieurs éditeurs, dont Claude d'Anthropic et les modèles Cohere, depuis l'infrastructure AWS. Il propose aussi des agents gérés, comme Claude Managed Agents en préversion.",
+  "offre": "Facturation à l'usage selon le modèle. Tarifs par modèle et par région sur la page officielle ; le AWS Free Tier couvre d'autres services.",
+  "licence": "",
+  "tags": [
+   "api",
+   "aws",
+   "entreprise"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "amazon-bedrock",
+  "accroche": "Accès AWS à des modèles de plusieurs éditeurs, dont Claude, par une seule API",
+  "usage": [
+   "Appeler Claude depuis un compte AWS déjà utilisé par l'entreprise",
+   "Comparer plusieurs modèles d'éditeurs derrière une même API",
+   "Déployer un agent géré sur l'infrastructure AWS"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Microsoft Foundry (Azure OpenAI)",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+  "tarif": [
+   "Payant",
+   "Essai"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme Microsoft pour construire des applications et des agents IA. Elle donne accès aux modèles d'Azure OpenAI in Foundry Models et au service d'agents Foundry Agent Service, avec un plan de contrôle pour les gérer.",
+  "offre": "La plateforme est gratuite à utiliser ; les fonctions et modèles consommés sont facturés à leur tarif normal. Essai Azure gratuit jusqu'à 30 jours.",
+  "licence": "",
+  "tags": [
+   "azure",
+   "api",
+   "entreprise"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "microsoft-foundry-azure-openai",
+  "accroche": "Plateforme Microsoft pour modèles Azure OpenAI et agents IA gérés",
+  "usage": [
+   "Déployer un modèle OpenAI dans une région Azure pour une entreprise",
+   "Créer un agent géré relié aux outils Microsoft",
+   "Suivre et gouverner les modèles depuis le plan de contrôle Foundry"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Google Vertex AI",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://cloud.google.com/vertex-ai",
+  "tarif": [
+   "Payant",
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme Google Cloud pour utiliser les modèles Gemini et d'autres modèles d'IA depuis un projet Google Cloud, avec gestion des accès, de la facturation et des régions. La facturation se fait à l'usage.",
+  "offre": "Facturation à l'usage selon le modèle. Le programme Google Cloud Free offre 300 $ de crédits (page officielle), réservés aux nouveaux clients.",
+  "licence": "",
+  "tags": [
+   "api",
+   "google",
+   "entreprise"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "google-vertex-ai",
+  "accroche": "Plateforme Google Cloud pour appeler des modèles Gemini avec gestion d'entreprise",
+  "usage": [
+   "Appeler Gemini depuis une application hébergée sur Google Cloud",
+   "Garder les données et les accès dans un projet d'entreprise",
+   "Utiliser les crédits offerts du programme Google Cloud pour tester"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Vercel AI Gateway",
+  "theme": "Routeurs et proxys LLM",
+  "url": "https://vercel.com/ai-gateway",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle unique vers plus de 400 modèles d'OpenAI, d'Anthropic, de Google, de xAI et de modèles ouverts. Si un fournisseur tombe, elle bascule sur le même modèle chez un autre fournisseur ; les tokens sont facturés au tarif du fournisseur.",
+  "offre": "Crédits gratuits chaque mois pour un sous-ensemble de modèles, avec limites de débit plus basses ; ensuite, crédits à acheter. Sans frais de plateforme sur les tokens.",
+  "licence": "",
+  "tags": [
+   "passerelle",
+   "api",
+   "routage"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "vercel-ai-gateway",
+  "accroche": "Passerelle unique vers 400+ modèles, sans majoration et avec bascule automatique",
+  "usage": [
+   "Changer de modèle sans modifier le code de l'application",
+   "Basculer vers un autre fournisseur pendant une panne",
+   "Suivre la dépense par modèle depuis le tableau de bord"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Cloudflare AI Gateway",
+  "theme": "Routeurs et proxys LLM",
+  "url": "https://developers.cloudflare.com/ai-gateway/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle de Cloudflare placée devant les API de modèles, avec analyses, logs, cache, limitation de débit, nouvelles tentatives et bascule de modèle. Les fonctions de base sont gratuites sur tous les forfaits.",
+  "offre": "Fonctions de base gratuites sur tous les forfaits ; logs limités à 100 000 au total en forfait Workers Free ; frais de 5 % sur les crédits Unified Billing.",
+  "licence": "",
+  "tags": [
+   "passerelle",
+   "cloudflare",
+   "cache"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "cloudflare-ai-gateway",
+  "accroche": "Passerelle Cloudflare pour suivre, mettre en cache et limiter les appels aux modèles",
+  "usage": [
+   "Mettre en cache les réponses identiques pour réduire la facture",
+   "Limiter le débit d'appels d'une application publique",
+   "Voir le coût et les logs de chaque requête"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Claude Max",
+  "theme": "Abonnements IA et offres grand public",
+  "url": "https://claude.com/pricing",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Formule Max de Claude à 100 $ par mois, au-dessus de Pro : elle offre 5 fois plus d'usage sur les limites de 5 heures et de la semaine, avec les mêmes fonctionnalités que Pro.",
+  "offre": "100 $ par mois. 5 fois l'usage de Pro, sur des limites toutes les 5 heures et chaque semaine. Page officielle : claude.com/pricing.",
+  "licence": "",
+  "tags": [
+   "abonnement",
+   "anthropic",
+   "claude-code"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "claude-max",
+  "accroche": "Formule Claude à 100 $/mois, avec 5 fois l'usage de Pro",
+  "usage": [
+   "Coder de longues sessions avec Claude Code sans atteindre la limite",
+   "Traiter de longues analyses de documents sans couper le travail",
+   "Travailler toute la journée sur des projets Claude"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Biome",
+  "theme": "Outils dev et productivité",
+  "url": "https://biomejs.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Biome regroupe formatage, lint et tri des imports pour JavaScript, TypeScript, JSX et JSON dans un binaire natif et un seul fichier de configuration. Il sert d'alternative à la combinaison Prettier et ESLint.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "javascript",
+   "linter",
+   "formatage"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "biome",
+  "accroche": "Formateur et linteur JavaScript et TypeScript en un seul outil rapide",
+  "usage": [
+   "Remplacer Prettier et ESLint dans un projet JavaScript par un seul outil",
+   "Lancer le lint et le formatage en CI avec une commande unique",
+   "Trier et corriger automatiquement les imports d'un projet TypeScript"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Prettier",
+  "theme": "Outils dev et productivité",
+  "url": "https://prettier.io",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Prettier réécrit le code selon un style unique pour JavaScript, TypeScript, CSS, HTML, JSON et Markdown, sans débat sur la mise en forme. Il s'intègre à l'éditeur, aux hooks de commit et à la CI.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "formatage",
+   "javascript",
+   "style"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "prettier",
+  "accroche": "Formateur de code qui impose un style unique pour toute l'équipe",
+  "usage": [
+   "Formater chaque fichier à la sauvegarde dans VS Code",
+   "Vérifier en CI que le code d'une équipe respecte le même style",
+   "Formater des fichiers Markdown et YAML d'un dépôt de documentation"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "pnpm",
+  "theme": "Outils dev et productivité",
+  "url": "https://pnpm.io",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "pnpm installe les dépendances Node.js depuis un store unique partagé entre les projets, en créant des liens plutôt que des copies. Il gère aussi les workspaces des monorepos.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "node",
+   "paquets",
+   "monorepo"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "pnpm",
+  "accroche": "Gestionnaire de paquets Node.js qui partage un store entre tous les projets",
+  "usage": [
+   "Installer les dépendances d'un monorepo avec des workspaces",
+   "Réduire l'espace disque quand plusieurs projets utilisent les mêmes versions",
+   "Accélérer une CI Node.js grâce à un cache du store"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "TypeScript",
+  "theme": "Langages, runtimes et bibliothèques",
+  "url": "https://www.typescriptlang.org",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "TypeScript ajoute un typage statique à JavaScript et compile vers du JavaScript standard. Le compilateur tsc détecte les erreurs avant l'exécution et alimente l'autocomplétion des éditeurs.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "javascript",
+   "types",
+   "compilateur"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "typescript",
+  "accroche": "Surcouche typée de JavaScript qui compile vers du JavaScript standard",
+  "usage": [
+   "Typer une API Node.js pour détecter les erreurs à la compilation",
+   "Vérifier avec tsc --noEmit le code produit par un assistant IA avant de l'exécuter",
+   "Partager les types entre un backend et un frontend dans un monorepo"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Python",
+  "theme": "Langages, runtimes et bibliothèques",
+  "url": "https://www.python.org",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Python est un langage interprété à syntaxe lisible, avec une bibliothèque standard étendue et l'écosystème pip. Il domine la data science, le machine learning et le développement de scripts et d'API.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "PSF-2.0",
+  "tags": [
+   "langage",
+   "data",
+   "scripts"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "python",
+  "accroche": "Langage interprété de référence pour la data, l'IA et les scripts",
+  "usage": [
+   "Écrire des scripts d'automatisation et des outils en ligne de commande",
+   "Développer une API avec FastAPI ou Flask",
+   "Traiter des données et entraîner des modèles de machine learning"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Go",
+  "theme": "Langages, runtimes et bibliothèques",
+  "url": "https://go.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Go est un langage compilé à typage statique, avec ramasse-miettes et concurrence native par goroutines. Il produit des binaires autonomes et sert à écrire serveurs, CLI et outils d'infrastructure.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "langage",
+   "backend",
+   "compilé"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "go",
+  "accroche": "Langage compilé de Google pour les services réseau et les outils CLI",
+  "usage": [
+   "Écrire un service HTTP ou un worker qui traite beaucoup de requêtes en parallèle",
+   "Produire un binaire CLI unique à distribuer sans dépendances",
+   "Développer un outil d'infrastructure comme ceux de l'écosystème Docker ou Kubernetes"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Rust",
+  "theme": "Langages, runtimes et bibliothèques",
+  "url": "https://www.rust-lang.org",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Rust garantit la sécurité mémoire à la compilation grâce à son système de propriété, sans ramasse-miettes. L'outil cargo gère dépendances, compilation et tests.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT OR Apache-2.0",
+  "tags": [
+   "langage",
+   "système",
+   "performance"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "rust",
+  "accroche": "Langage système rapide qui garantit la sûreté mémoire à la compilation",
+  "usage": [
+   "Écrire un outil CLI rapide distribué en binaire unique",
+   "Réécrire un module critique en performance ou en sécurité mémoire",
+   "Compiler une extension Python ou Node.js native avec PyO3 ou napi-rs"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Redis",
+  "theme": "Data, bases et backend",
+  "url": "https://redis.io",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Redis stocke des structures de données en mémoire (chaînes, hachages, listes, flux) et sert de cache, de file de messages ou de magasin de sessions. Depuis la version 8, il est aussi publié sous licence AGPLv3.",
+  "offre": "Édition open source auto-hébergeable, sous un choix de licences dont AGPLv3 ; Redis Cloud est une offre hébergée payante.",
+  "licence": "AGPL-3.0",
+  "tags": [
+   "cache",
+   "clé-valeur",
+   "mémoire"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "redis",
+  "accroche": "Base clé-valeur en mémoire pour cache, files de messages et sessions",
+  "usage": [
+   "Mettre en cache les réponses d'une API ou d'un modèle IA pour réduire les appels",
+   "Stocker l'état court terme d'une conversation ou d'un agent",
+   "Faire circuler des tâches entre une API et des workers"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "SQLite",
+  "theme": "Data, bases et backend",
+  "url": "https://sqlite.org",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "SQLite est un moteur SQL complet intégré directement à l'application : toute la base tient dans un fichier et aucun serveur n'est nécessaire. Il est distribué dans le domaine public et inclus dans la bibliothèque standard de Python.",
+  "offre": "Logiciel gratuit, domaine public, sans offre payante.",
+  "licence": "",
+  "tags": [
+   "sql",
+   "embarquée",
+   "fichier"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "sqlite",
+  "accroche": "Moteur SQL embarqué dans un simple fichier, sans serveur à administrer",
+  "usage": [
+   "Stocker la mémoire locale d'un agent IA dans un fichier .db",
+   "Prototyper une application web sans installer de serveur de base de données",
+   "Interroger un export de données avec du SQL grâce à la CLI sqlite3"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Supabase",
+  "theme": "Data, bases et backend",
+  "url": "https://supabase.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Supabase fournit une base PostgreSQL avec API générée automatiquement, authentification, stockage de fichiers, fonctions et abonnements temps réel. Le code de la plateforme est open source et peut être auto-hébergé.",
+  "offre": "Plan Free avec quotas (2 projets actifs, mise en pause après une semaine d'inactivité selon des guides tiers) ; plan Pro à 25 $/mois de base avec dépassements facturés.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "postgres",
+   "backend",
+   "auth"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "supabase",
+  "accroche": "PostgreSQL hébergé avec authentification, stockage, API et temps réel",
+  "usage": [
+   "Donner à une application IA une base, une connexion utilisateur et un stockage sans backend à coder",
+   "Stocker des embeddings avec pgvector et les interroger depuis une API",
+   "Ajouter une connexion par e-mail ou OAuth à un prototype"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "LangChain",
+  "theme": "RAG, recherche et bases vectorielles",
+  "url": "https://www.langchain.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "LangChain fournit des composants pour bâtir des applications LLM : modèles interchangeables, outils, chargeurs de documents, découpage, magasins vectoriels et chaînes de récupération. Le cœur est libre ; LangSmith, service de suivi, est une offre séparée.",
+  "offre": "Bibliothèque libre (MIT) ; LangSmith (suivi, évaluation) est une offre séparée, avec des formules payantes.",
+  "licence": "MIT",
+  "tags": [
+   "rag",
+   "llm",
+   "agents"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "langchain",
+  "accroche": "Framework Python et JavaScript pour chaînes LLM, RAG et outils d'agent",
+  "usage": [
+   "Construire un pipeline RAG : chargement de PDF, découpage, embeddings puis recherche",
+   "Orchestrer des appels d'outils dans un agent avec LangGraph",
+   "Changer de fournisseur de modèle sans réécrire l'application"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Pinecone",
+  "theme": "RAG, recherche et bases vectorielles",
+  "url": "https://www.pinecone.io",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Pinecone est une base vectorielle hébergée qui stocke des embeddings et renvoie les voisins les plus proches, avec filtres par métadonnées. Le service est géré : aucun index à administrer ni serveur à dimensionner.",
+  "offre": "Plan Starter sans minimum mensuel, avec quotas (1 projet et 5 index serverless selon la documentation) ; plan Builder à 20 $/mois selon des sources tierces ; formules supérieures payantes.",
+  "licence": "",
+  "tags": [
+   "vectoriel",
+   "embeddings",
+   "rag"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "pinecone",
+  "accroche": "Base vectorielle hébergée pour la recherche sémantique à grande échelle",
+  "usage": [
+   "Indexer des fragments de documentation pour un assistant RAG",
+   "Retrouver des contenus similaires à partir d'un embedding",
+   "Filtrer les résultats par client ou par date grâce aux métadonnées"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Terraform",
+  "theme": "DevOps et infra",
+  "url": "https://developer.hashicorp.com/terraform",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Terraform décrit l'infrastructure (réseaux, bases de données, clusters) dans des fichiers HCL versionnés et calcule les changements avant leur application. Des fournisseurs couvrent AWS, Google Cloud, Azure et de nombreux autres services.",
+  "offre": "CLI utilisable gratuitement, sous licence BUSL 1.1 (non open source) ; HCP Terraform propose un palier gratuit puis des formules payantes facturées par ressource gérée.",
+  "licence": "",
+  "tags": [
+   "iac",
+   "cloud",
+   "hcl"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "terraform",
+  "accroche": "Infrastructure cloud décrite en code déclaratif et versionné",
+  "usage": [
+   "Créer un réseau, une base et un cluster dans des fichiers versionnés",
+   "Prévisualiser les changements avec terraform plan avant de les appliquer en CI",
+   "Gérer plusieurs environnements avec des modules réutilisables"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Helm",
+  "theme": "DevOps et infra",
+  "url": "https://helm.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Helm empaquette les applications Kubernetes sous forme de charts paramétrables. Une commande installe, met à jour ou annule une release, avec des fichiers de valeurs propres à chaque environnement.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "kubernetes",
+   "déploiement",
+   "charts"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "helm",
+  "accroche": "Gestionnaire de paquets pour déployer des applications sur Kubernetes",
+  "usage": [
+   "Installer un chart PostgreSQL ou Redis sur un cluster de test",
+   "Déployer la même application en staging et en production avec des fichiers de valeurs distincts",
+   "Revenir à la release précédente après un déploiement raté avec helm rollback"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "tmux",
+  "theme": "Terminal et shell",
+  "url": "https://github.com/tmux/tmux",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "tmux fait tourner plusieurs terminaux dans une même fenêtre, découpés en panneaux et en fenêtres, et garde les sessions actives quand le terminal est fermé. On s'y reconnecte ensuite depuis une autre machine.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "ISC",
+  "tags": [
+   "terminal",
+   "multiplexeur",
+   "ssh"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "tmux",
+  "accroche": "Multiplexeur de terminal : sessions, fenêtres et panneaux qui survivent aux déconnexions",
+  "usage": [
+   "Garder un agent de code en cours sur un serveur distant après une déconnexion SSH",
+   "Afficher l'éditeur, les logs et un shell côte à côte",
+   "Partager une session de terminal pour travailler à deux"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Neovim",
+  "theme": "Terminal et shell",
+  "url": "https://neovim.io",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Neovim est une version modernisée de Vim, configurable en Lua, avec une API pour les plugins et un client natif du Language Server Protocol. Il s'utilise entièrement dans le terminal, y compris sur un serveur distant.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "",
+  "tags": [
+   "éditeur",
+   "terminal",
+   "lua"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "neovim",
+  "accroche": "Éditeur modal du terminal, configurable en Lua et compatible LSP",
+  "usage": [
+   "Éditer du code sur un serveur distant en SSH",
+   "Brancher un serveur LSP pour l'autocomplétion et les diagnostics",
+   "Ajouter un plugin d'assistant IA directement dans l'éditeur"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Zellij",
+  "theme": "Terminal et shell",
+  "url": "https://zellij.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Zellij gère sessions, onglets et panneaux dans le terminal, avec des dispositions (layouts) déclarées dans un fichier KDL et une barre d'aide visible par défaut. Il est écrit en Rust.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "terminal",
+   "multiplexeur",
+   "rust"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "zellij",
+  "accroche": "Multiplexeur de terminal moderne avec layouts et barre d'aide intégrées",
+  "usage": [
+   "Enregistrer une disposition de travail réutilisable pour chaque projet",
+   "Lancer plusieurs agents de code dans des panneaux distincts",
+   "Remplacer tmux par un outil dont les raccourcis sont affichés à l'écran"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Ghostty",
+  "theme": "Mac : applications",
+  "url": "https://ghostty.org",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Ghostty est un émulateur de terminal natif pour macOS et Linux, écrit en Zig, avec rendu accéléré par le GPU. Son code est publié sous licence MIT.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "terminal",
+   "macos",
+   "gpu"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "ghostty",
+  "accroche": "Émulateur de terminal natif et rapide, accéléré par le GPU",
+  "usage": [
+   "Remplacer Terminal.app pour un usage quotidien avec plusieurs onglets",
+   "Faire tourner Claude Code ou un autre agent dans un terminal rapide",
+   "Configurer le terminal avec un simple fichier texte versionné"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "iTerm2",
+  "theme": "Mac : applications",
+  "url": "https://iterm2.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "iTerm2 est un émulateur de terminal pour macOS qui gère panneaux, onglets, profils par projet, recherche dans l'historique et intégration du shell. Il est publié sous licence GPL v2.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "GPL-2.0",
+  "tags": [
+   "terminal",
+   "macos",
+   "profils"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "iterm2",
+  "accroche": "Terminal macOS de longue date, riche en profils, panneaux et recherche",
+  "usage": [
+   "Découper l'écran en panneaux pour lancer serveur, tests et logs",
+   "Ouvrir un profil par projet avec les bons répertoires et variables",
+   "Rechercher une erreur dans l'historique d'un long build"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Docker Desktop",
+  "theme": "Mac : applications",
+  "url": "https://www.docker.com/products/docker-desktop/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Docker Desktop installe le moteur Docker, une interface graphique et des outils de conteneurs sur Mac et Windows, avec Kubernetes local en option. Il est gratuit pour les usages personnels, éducatifs et les petites entreprises.",
+  "offre": "Gratuit pour usage personnel, éducatif, open source non commercial et petites entreprises (moins de 250 salariés et moins de 10 M$ de chiffre d'affaires) ; abonnements Pro, Team ou Business au-delà.",
+  "licence": "",
+  "tags": [
+   "conteneurs",
+   "docker",
+   "macos"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "docker-desktop",
+  "accroche": "Interface et moteur de conteneurs pour Mac et Windows",
+  "usage": [
+   "Lancer une base PostgreSQL de test dans un conteneur",
+   "Construire une image pour déployer un agent IA sur un serveur",
+   "Vérifier un docker-compose en local avant la CI"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Hammerspoon",
+  "theme": "Mac : applications",
+  "url": "https://hammerspoon.org",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Hammerspoon exécute des scripts Lua pour automatiser macOS : raccourcis globaux, gestion des fenêtres, réaction aux événements système et pilotage de certaines applications. La configuration est un simple fichier texte.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "macos",
+   "automatisation",
+   "lua"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "hammerspoon",
+  "accroche": "Automatisation de macOS par scripts Lua : raccourcis, fenêtres, événements",
+  "usage": [
+   "Déplacer et redimensionner les fenêtres avec des raccourcis clavier",
+   "Déclencher une action quand un écran externe est connecté",
+   "Lancer un script de test ou une commande IA depuis un raccourci global"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Docusaurus",
+  "theme": "Sites et générateurs de docs",
+  "url": "https://docusaurus.io",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Docusaurus construit un site de documentation statique à partir de fichiers Markdown et MDX, avec versions, traduction, recherche et pages React intégrées. Le projet est maintenu par Meta et publié sous licence MIT.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "documentation",
+   "react",
+   "markdown"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "docusaurus",
+  "accroche": "Générateur de documentation en React avec versions, traduction et recherche",
+  "usage": [
+   "Publier la documentation d'une bibliothèque avec plusieurs versions",
+   "Rédiger une documentation technique multilingue en Markdown",
+   "Insérer une page interactive React au milieu d'une documentation"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "VitePress",
+  "theme": "Sites et générateurs de docs",
+  "url": "https://vitepress.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "VitePress transforme des pages Markdown en site statique rapide, basé sur Vite et Vue, avec recherche locale et thème par défaut. Il succède à VuePress pour la documentation de projets Vue et TypeScript.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "MIT",
+  "tags": [
+   "documentation",
+   "vue",
+   "markdown"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "vitepress",
+  "accroche": "Site de documentation rapide en Markdown, basé sur Vite et Vue",
+  "usage": [
+   "Documenter une bibliothèque TypeScript avec une recherche locale",
+   "Publier des notes techniques en Markdown sur GitHub Pages",
+   "Migrer une documentation VuePress vieillissante"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Hugo",
+  "theme": "Sites et générateurs de docs",
+  "url": "https://gohugo.io",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Hugo compile un site statique à partir de fichiers Markdown et de modèles, avec thèmes, taxonomies et pages multilingues. Il est écrit en Go et publié sous licence Apache 2.0.",
+  "offre": "Logiciel libre, sans offre payante.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "ssg",
+   "markdown",
+   "go"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "hugo",
+  "accroche": "Générateur de sites statiques écrit en Go, très rapide à compiler",
+  "usage": [
+   "Publier un blog ou un site de documentation sans base de données",
+   "Générer la documentation d'un projet à partir de modèles et de thèmes",
+   "Construire un site multilingue à partir de Markdown"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Figma",
+  "theme": "Design et UI",
+  "url": "https://www.figma.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Figma est l'outil de référence pour concevoir des interfaces, des prototypes et des systèmes de design à plusieurs. La formule Starter est gratuite avec un accès limité ; les formules Professional et supérieures ajoutent des crédits IA mensuels par siège.",
+  "offre": "Starter gratuit (accès limité) ; Professional à partir de 16 $/mois par siège full, avec 3 000 crédits IA/mois (tarif affiché sur la page, facturation annuelle)",
+  "licence": "",
+  "tags": [
+   "design",
+   "maquettes",
+   "prototypage"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "figma-design",
+  "accroche": "Outil collaboratif de conception d'interfaces, de prototypes et de systèmes de design",
+  "usage": [
+   "Dessiner des maquettes d'application et les partager avec une équipe en temps réel",
+   "Maintenir une bibliothèque de composants et de styles commune à plusieurs projets",
+   "Préparer des prototypes cliquables et transmettre les specs aux développeurs"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Canva",
+  "theme": "Design et UI",
+  "url": "https://www.canva.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Canva permet de créer rapidement visuels, présentations, posts et documents à partir de modèles, avec des fonctions de génération d'images et de texte par IA. Très utilisé par les non-designers et les équipes marketing, avec un plan gratuit et des formules payantes.",
+  "offre": "Plan gratuit ; formule Pro payante, à partir d'environ 13 $/mois selon une source secondaire (prix non vérifié sur la page officielle, inaccessible depuis le script)",
+  "licence": "",
+  "tags": [
+   "design",
+   "visuels",
+   "présentations"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "canva-design",
+  "accroche": "Création de visuels, présentations et posts sociaux à partir de modèles, avec IA",
+  "usage": [
+   "Créer des posts et visuels pour les réseaux sociaux à partir de modèles",
+   "Préparer une présentation avec des images générées par IA",
+   "Produire des supports marketing partagés entre plusieurs personnes"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Midjourney",
+  "theme": "Design et UI",
+  "url": "https://www.midjourney.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Midjourney génère des images à partir de texte, très utilisé pour les moodboards, les illustrations et l'exploration de direction artistique. Les sources consultées indiquent qu'il n'a pas de formule gratuite : l'accès passe par un abonnement.",
+  "offre": "Abonnement requis ; entrée autour de 10 $/mois selon des sources secondaires (un autre comparatif cite 30 $/mois pour Standard : tarif non vérifié sur la page officielle, bloquée par anti-robot)",
+  "licence": "",
+  "tags": [
+   "images",
+   "génération",
+   "illustration"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "midjourney",
+  "accroche": "Génération d'images par IA réputée pour la qualité esthétique et la direction artistique",
+  "usage": [
+   "Explorer une direction artistique et composer des moodboards",
+   "Générer des illustrations pour une présentation ou un site",
+   "Créer des variations à partir d'une image de référence"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Adobe Firefly",
+  "theme": "Design et UI",
+  "url": "https://firefly.adobe.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Firefly est la suite d'IA générative d'Adobe pour images, vidéos et effets. Les comparatifs 2026 le citent pour la sécurité de ses sorties en usage commercial. Une offre gratuite existe avec un nombre limité de crédits mensuels, et les formules payantes en ajoutent davantage.",
+  "offre": "Offre gratuite (25 crédits/mois selon une source secondaire) ; formules payantes à partir de 9,99 $/mois pour 2 000 crédits (source secondaire ; la page des tarifs, rendue en JavaScript, n'a pas pu être lue)",
+  "licence": "",
+  "tags": [
+   "images",
+   "vidéo",
+   "adobe"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "adobe-firefly",
+  "accroche": "Générateur d'images, vidéos et effets par IA d'Adobe, fonctionnant à base de crédits",
+  "usage": [
+   "Générer des visuels destinés à un usage commercial",
+   "Étendre ou retoucher une image existante avec des outils d'IA",
+   "Créer de courtes séquences vidéo à partir d'un texte"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "v0 (Vercel)",
+  "theme": "Design et UI",
+  "url": "https://v0.app",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "v0, de Vercel, crée des interfaces web à partir d'un texte ou d'une image et produit du code prêt à intégrer dans un projet. Le plan gratuit inclut des crédits à l'inscription et des crédits quotidiens ; l'offre Plus est payante par utilisateur.",
+  "offre": "Gratuit : 5 $ de crédits à l'inscription et 2 $ de crédits quotidiens par utilisateur ; Plus à 30 $/utilisateur/mois avec 30 $ de crédits mensuels inclus (page officielle)",
+  "licence": "",
+  "tags": [
+   "génération ui",
+   "react",
+   "prototypage"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "v0-vercel",
+  "accroche": "Génère des interfaces web React à partir d'une description, avec code à intégrer",
+  "usage": [
+   "Prototyper une page d'accueil à partir d'une description",
+   "Transformer une maquette en composants React à intégrer dans un projet",
+   "Itérer sur un écran existant par une conversation"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Lovable",
+  "theme": "Design et UI",
+  "url": "https://lovable.dev",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Lovable génère une application web à partir d'une description en langage naturel, avec son interface et sa logique, puis la modifie par conversation. Le plan gratuit donne des crédits de construction quotidiens dans une limite mensuelle ; les formules Pro et Business ajoutent des crédits mensuels.",
+  "offre": "Plan gratuit : 5 crédits de construction par jour (30 max par mois) et 20 crédits Cloud par mois ; formules Pro et Business à crédits mensuels, montants non relevés (intégration Supabase incluse à partir du plan Pro selon un comparatif)",
+  "licence": "",
+  "tags": [
+   "génération d'app",
+   "prototypage",
+   "vibe coding"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "lovable",
+  "accroche": "Crée une application web complète à partir d'une conversation, puis la fait évoluer",
+  "usage": [
+   "Prototyper un outil interne ou un MVP à partir d'une description",
+   "Créer un site vitrine avec formulaire et base de données",
+   "Faire évoluer une application existante en langage naturel"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Bolt.new",
+  "theme": "Design et UI",
+  "url": "https://bolt.new",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Bolt.new crée une application web à partir d'une description et la fait tourner dans le navigateur pour la prévisualiser et la modifier. Le plan Free donne un quota mensuel de tokens avec des limites quotidiennes ; les formules Pro et Teams sont payantes.",
+  "offre": "Free : 1 million de tokens par mois avec limites quotidiennes, sans carte bancaire ; Pro à 25 $/mois ; Teams à 30 $/membre/mois (page officielle)",
+  "licence": "",
+  "tags": [
+   "génération d'app",
+   "prototypage",
+   "code"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "bolt-new",
+  "accroche": "Génère, exécute et prévisualise une application web à partir d'un prompt",
+  "usage": [
+   "Prototyper une application web en quelques prompts",
+   "Préparer une démonstration client à partir d'une idée",
+   "Corriger ou étendre un petit projet existant par prompt"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "shadcn/ui",
+  "theme": "Design et UI",
+  "url": "https://ui.shadcn.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "shadcn/ui est une collection de composants d'interface React, bâtie sur Radix UI et Tailwind CSS. Le code des composants est copié dans le projet plutôt qu'importé comme dépendance, ce qui permet de les modifier librement. Le dépôt GitHub compte environ 129 000 étoiles.",
+  "offre": "Licence MIT, sans tarif sur le dépôt GitHub",
+  "licence": "MIT",
+  "tags": [
+   "composants",
+   "react",
+   "tailwind"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "shadcn-ui",
+  "accroche": "Composants React copiés dans votre projet, stylés avec Tailwind CSS",
+  "usage": [
+   "Construire un tableau de bord ou un formulaire React avec des composants accessibles",
+   "Adapter les composants à une charte graphique sans les réécrire",
+   "Constituer un design system de départ à partir de composants copiés"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Material UI (MUI)",
+  "theme": "Design et UI",
+  "url": "https://mui.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Material UI (MUI) fournit des composants React prêts à l'emploi selon les principes Material Design, avec système de thèmes et personnalisation. Le dépôt principal compte environ 99 000 étoiles GitHub et est publié sous licence MIT.",
+  "offre": "Licence MIT pour le dépôt principal, sans tarif indiqué sur le dépôt GitHub",
+  "licence": "MIT",
+  "tags": [
+   "composants",
+   "react",
+   "material design"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "material-ui",
+  "accroche": "Bibliothèque de composants React suivant les principes Material Design",
+  "usage": [
+   "Créer une application d'administration avec tableaux et formulaires",
+   "Appliquer un thème de marque à des composants prêts à l'emploi",
+   "Prototyper rapidement un écran React"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Lucide",
+  "theme": "Design et UI",
+  "url": "https://lucide.dev",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Lucide propose plus de 2 000 icônes SVG au trait, disponibles en paquets pour les projets web et en fichiers SVG. Le dépôt GitHub compte environ 26 000 étoiles et la licence est ISC.",
+  "offre": "Licence ISC, sans tarif",
+  "licence": "ISC",
+  "tags": [
+   "icônes",
+   "svg",
+   "composants"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "lucide",
+  "accroche": "Bibliothèque d'icônes SVG open source, cohérente et légère",
+  "usage": [
+   "Ajouter des icônes cohérentes à une interface web",
+   "Utiliser le même jeu d'icônes dans une application et un site",
+   "Exporter un SVG pour une maquette ou une documentation"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Font Awesome",
+  "theme": "Design et UI",
+  "url": "https://fontawesome.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Font Awesome fournit des icônes vectorielles pour le web et les applications. La version gratuite est open source ; les formules payantes ajoutent les icônes Pro, des kits personnalisés et de l'hébergement. Le dépôt GitHub compte environ 77 000 étoiles.",
+  "offre": "Plan Free gratuit ; formules Starter, Solo et Team payantes (Team affiché à 16 $/mois, facturation annuelle) ; icônes Pro incluses à partir du plan Starter",
+  "licence": "",
+  "tags": [
+   "icônes",
+   "polices",
+   "web"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "font-awesome",
+  "accroche": "Bibliothèque d'icônes pour le web, version libre et formules payantes",
+  "usage": [
+   "Ajouter des icônes à une interface sans télécharger chaque SVG",
+   "Utiliser un kit d'icônes Pro pour une charte graphique",
+   "Intégrer des icônes dans un site WordPress"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Runway",
+  "theme": "Design et UI",
+  "url": "https://runwayml.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Runway propose des outils de génération et d'édition vidéo par IA, dont la création de plans à partir de texte ou d'image. L'offre gratuite donne 125 crédits uniques ; les formules payantes fournissent des crédits mensuels ou annuels.",
+  "offre": "Free : 125 crédits uniques ; formules Standard (12 $/mois affiché), Pro (28 $/mois) et Max (76 $/mois) ; le prix dépend de la facturation mensuelle ou annuelle (page officielle)",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "génération",
+   "montage"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "runway",
+  "accroche": "Génération et retouche de vidéos par IA, fonctionnant à base de crédits",
+  "usage": [
+   "Générer un plan vidéo court pour un réseau social",
+   "Retoucher ou étendre une séquence vidéo existante",
+   "Tester des plans à partir d'une image de référence"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Kling AI",
+  "theme": "Design et UI",
+  "url": "https://klingai.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Kling est un générateur de vidéos par IA à partir de texte ou d'image, cité parmi les outils vidéo les plus utilisés en 2026. Son offre gratuite donne des crédits quotidiens ; les formules payantes en ajoutent davantage.",
+  "offre": "Offre gratuite avec crédits quotidiens (66 selon une source secondaire) ; entrée payante autour de 8 à 10 $/mois selon des sources secondaires (tarifs non vérifiés : la page officielle est rendue en JavaScript)",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "génération",
+   "image vers vidéo"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "kling-ai",
+  "accroche": "Génération de vidéos par IA à partir de texte ou d'image, avec crédits gratuits",
+  "usage": [
+   "Créer des clips courts pour une publication",
+   "Animer une image de produit ou une illustration",
+   "Tester plusieurs versions d'une scène avant un tournage"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Vercel",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://vercel.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme de déploiement pour sites et applications web, conçue notamment pour Next.js, avec déploiement automatique depuis un dépôt Git. Le plan Hobby est gratuit ; le plan Pro est facturé 20 $ par mois.",
+  "offre": "Plan Hobby à 0 $ par mois ; plan Pro à 20 $ par mois avec 20 $ de crédit d'usage inclus (page officielle). Limites du plan Hobby non détaillées ici.",
+  "licence": "",
+  "tags": [
+   "frontend",
+   "paas",
+   "nextjs"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "vercel",
+  "accroche": "Déploiement de sites et d'applications front-end depuis un dépôt Git",
+  "usage": [
+   "Mettre en ligne un site Next.js depuis un dépôt GitHub",
+   "Publier un prototype front-end sans serveur à administrer",
+   "Ajouter des fonctions serverless à une application web"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Netlify",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.netlify.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme d'hébergement pour sites statiques et applications front-end, déployés depuis un dépôt Git, avec une URL de prévisualisation pour chaque modification et des fonctions serverless. Le plan Free est gratuit sans durée limitée.",
+  "offre": "Plan Free gratuit sans durée limitée ; plan Personal à 9 $ par mois avec crédits rechargeables (page officielle).",
+  "licence": "",
+  "tags": [
+   "frontend",
+   "jamstack",
+   "hebergement"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "netlify",
+  "accroche": "Hébergement de sites statiques et de fonctions, déployés depuis Git",
+  "usage": [
+   "Publier un site statique depuis un dépôt Git",
+   "Partager une URL de prévisualisation pour chaque modification",
+   "Ajouter une fonction serverless à un site statique"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Deno Deploy",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://deno.com/deploy",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme serverless qui exécute des applications JavaScript et TypeScript sur le runtime Deno, avec mise à l'échelle automatique et compatibilité avec Node et npm. Elle propose un palier gratuit dont les quotas ne sont pas repris ici.",
+  "offre": "Palier gratuit ; quotas et tarifs des formules payantes non relevés dans la page officielle consultée.",
+  "licence": "",
+  "tags": [
+   "serverless",
+   "typescript",
+   "deno"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "deno-deploy",
+  "accroche": "Hébergement serverless d'applications JavaScript et TypeScript sur Deno",
+  "usage": [
+   "Héberger une API TypeScript sans administrer de serveur",
+   "Déployer un webhook écrit en Deno",
+   "Servir une petite application Node ou npm"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Zeabur",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://zeabur.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme de déploiement pour applications, bases de données et services, qui fonctionne sur son infrastructure ou sur des serveurs que l'utilisateur possède. Le plan Free est gratuit avec un serveur personnel géré ; le plan Dev coûte 5 $ par mois après 14 jours d'essai.",
+  "offre": "Plan Free à 0 $ par mois avec 1 serveur possédé par l'utilisateur ; plan Dev à 5 $ par mois après 14 jours d'essai (page officielle).",
+  "licence": "",
+  "tags": [
+   "paas",
+   "deploiement",
+   "vps"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "zeabur",
+  "accroche": "PaaS pour déployer applications et bases de données sur ses propres serveurs",
+  "usage": [
+   "Déployer une application web et sa base sur un VPS acheté ailleurs",
+   "Gérer depuis un tableau de bord un serveur personnel",
+   "Tester un service gratuitement avant de passer au plan Dev"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Coolify",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://coolify.io",
+  "tarif": [
+   "Open source",
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme open source installée sur un serveur de l'utilisateur pour déployer applications, bases de données et services, avec certificats SSL Let's Encrypt automatiques et déploiement depuis Git. Une version cloud payante existe en plus de l'auto-hébergement.",
+  "offre": "Logiciel gratuit en auto-hébergement (Apache-2.0) ; version Cloud payante, tarif non vérifié sur la page officielle ici.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "paas",
+   "auto-hebergement",
+   "vps"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "coolify",
+  "accroche": "PaaS auto-hébergé open source pour déployer sur son propre serveur",
+  "usage": [
+   "Remplacer Heroku sur un VPS loué chez un hébergeur européen",
+   "Faire tourner plusieurs applications sur un même serveur",
+   "Auto-héberger une base PostgreSQL avec sauvegardes"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Scaleway",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.scaleway.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Fournisseur cloud français qui loue des instances virtuelles facturées à l'heure, avec stockage et réseau séparés. Une instance éteinte cesse d'être facturée, sauf l'adresse IPv4 flexible, qui reste facturée tant qu'elle n'est pas supprimée.",
+  "offre": "Pas d'offre gratuite permanente relevée ; facturation à l'heure, stockage facturé à part.",
+  "licence": "",
+  "tags": [
+   "vps",
+   "europe",
+   "cloud"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "scaleway",
+  "accroche": "Serveurs virtuels d'un hébergeur français, facturés à l'heure",
+  "usage": [
+   "Héberger un serveur Linux ou un site sur une machine virtuelle en Europe",
+   "Tester une application puis supprimer l'instance",
+   "Installer un VPN ou un service personnel sur un petit serveur"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "RunPod",
+  "theme": "GPU et calcul",
+  "url": "https://www.runpod.io",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme de location de GPU à la demande, avec des pods facturés à la seconde et une offre serverless pour servir des modèles. Pour lancer une instance à la demande, il faut disposer de crédits couvrant au moins une heure.",
+  "offre": "Pas d'offre gratuite relevée ; facturation à la seconde ; crédits prépayés requis. Tarifs variables selon les pages officielles.",
+  "licence": "",
+  "tags": [
+   "gpu",
+   "cloud",
+   "serverless"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "runpod",
+  "accroche": "Location de GPU à la seconde pour entraîner ou servir des modèles",
+  "usage": [
+   "Affiner un modèle open source sur un H100 loué à l'heure",
+   "Servir un modèle d'image ou de langage en serverless",
+   "Lancer un notebook GPU pour une expérience ponctuelle"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Vast.ai",
+  "theme": "GPU et calcul",
+  "url": "https://vast.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Marché en ligne où des hébergeurs proposent des GPU à louer, avec des prix fixés par chaque hébergeur selon l'offre et la demande. La compute est facturée à la seconde pendant que l'instance tourne, et le stockage en continu.",
+  "offre": "Pas d'offre gratuite relevée ; prix variables selon l'hébergeur ; instance réservée à tarif réduit avec prépaiement selon la doc officielle.",
+  "licence": "",
+  "tags": [
+   "gpu",
+   "location",
+   "marche"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "vast-ai",
+  "accroche": "Marché de GPU loués à la seconde auprès d'hébergeurs indépendants",
+  "usage": [
+   "Louer un GPU à bas prix pour un entraînement ponctuel",
+   "Comparer des offres de RTX 4090 ou A100 selon leur prix",
+   "Réserver une instance à prix réduit pour une longue tâche"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Lambda Cloud",
+  "theme": "GPU et calcul",
+  "url": "https://lambda.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Fournisseur de cloud GPU qui loue des instances à la demande, comme des H100, des B200 et des A100 selon ses pages officielles, ainsi que des clusters pour l'entraînement. Les tarifs horaires ne sont pas repris ici, car les pages consultées ne concordaient pas.",
+  "offre": "Pas d'offre gratuite relevée ; facturation à l'usage ; tarifs à vérifier sur la page officielle.",
+  "licence": "",
+  "tags": [
+   "gpu",
+   "cloud",
+   "entrainement"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "lambda-cloud",
+  "accroche": "Instances GPU à la demande pour entraîner et servir des modèles",
+  "usage": [
+   "Louer un H100 pour affiner un modèle open source",
+   "Lancer une instance B200 pour un entraînement ponctuel",
+   "Déployer un serveur d'inférence sur une instance GPU dédiée"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "ngrok",
+  "theme": "Réseau et exposition",
+  "url": "https://ngrok.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Service qui crée un tunnel sécurisé pour exposer un port local sur une adresse publique, utile pour tester un webhook ou montrer une application en développement. Le plan Free inclut 5 $ de crédit unique et des limites de points de terminaison et de trafic.",
+  "offre": "Plan Free : 5 $ de crédit unique, 3 points de terminaison en ligne, 1 Go de transfert et 20 000 requêtes HTTP/S (page officielle). Formules payantes au-delà (Hobbyist, etc.).",
+  "licence": "",
+  "tags": [
+   "tunnel",
+   "webhook",
+   "exposition"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "ngrok",
+  "accroche": "Tunnel qui expose un service local sur une URL publique",
+  "usage": [
+   "Recevoir un webhook Stripe ou GitHub sur sa machine",
+   "Montrer une application locale à un client",
+   "Tester une application mobile contre un backend local"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Pinggy",
+  "theme": "Réseau et exposition",
+  "url": "https://pinggy.io",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Service de tunnels qui expose un service local en HTTP, TCP ou UDP via SSH, y compris derrière un NAT ou un pare-feu, sans droits administrateur. L'offre gratuite est limitée à un appareil, et la page officielle mentionne une URL persistante de 7 jours.",
+  "offre": "Gratuit pour un appareil ; URL persistante de 7 jours mentionnée sur la page d'accueil ; domaine personnalisé proposé, tarif non relevé.",
+  "licence": "",
+  "tags": [
+   "tunnel",
+   "ssh",
+   "exposition"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "pinggy",
+  "accroche": "Tunnel par SSH qui publie un service local sans rien installer",
+  "usage": [
+   "Partager un site local sans installer de logiciel",
+   "Accéder en SSH à une machine derrière un NAT",
+   "Tester un webhook avec une URL temporaire"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "NetBird",
+  "theme": "Réseau et exposition",
+  "url": "https://netbird.io",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Réseau privé maillé basé sur WireGuard, qui relie postes et serveurs avec une gestion des accès par utilisateur. Le plan gratuit couvre jusqu'à 5 utilisateurs et 100 machines, et le code est open source.",
+  "offre": "Plan Free à 0 € jusqu'à 5 utilisateurs et 100 machines ; plan Team à 6 € par utilisateur et par mois (page officielle). Modules du serveur de gestion sous AGPLv3, auto-hébergeables.",
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "vpn",
+   "reseau",
+   "wireguard"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "netbird",
+  "accroche": "Réseau privé maillé basé sur WireGuard, gratuit jusqu'à 5 utilisateurs",
+  "usage": [
+   "Relier un NAS à la maison à un ordinateur portable",
+   "Accéder à un serveur de développement sans l'exposer sur Internet",
+   "Connecter les machines d'une petite équipe à un réseau privé"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Caddy",
+  "theme": "Réseau et exposition",
+  "url": "https://caddyserver.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Serveur web et reverse proxy qui obtient et renouvelle automatiquement les certificats HTTPS de ses domaines. Il se configure avec un Caddyfile lisible ou en JSON.",
+  "offre": "Logiciel libre (Apache-2.0), sans coût d'utilisation.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "reverse-proxy",
+   "https",
+   "serveur-web"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "caddy",
+  "accroche": "Serveur web et reverse proxy avec HTTPS automatique",
+  "usage": [
+   "Mettre un service local en HTTPS avec un nom de domaine",
+   "Servir un site statique avec un certificat automatique",
+   "Répartir le trafic d'un domaine entre plusieurs applications"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "WireGuard",
+  "theme": "Réseau et exposition",
+  "url": "https://www.wireguard.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Protocole et logiciel de VPN qui chiffre le trafic avec des clés publiques et relie des machines par des tunnels point à point. Il est léger, avec une configuration courte, et sert de base à plusieurs réseaux privés.",
+  "offre": "Logiciel libre sans coût (GPL-2.0).",
+  "licence": "GPL-2.0-only",
+  "tags": [
+   "vpn",
+   "tunnel",
+   "reseau-prive"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "wireguard",
+  "accroche": "Protocole de VPN rapide et simple pour relier des machines entre elles",
+  "usage": [
+   "Relier un serveur personnel à un ordinateur portable",
+   "Créer un tunnel vers un réseau domestique",
+   "Ajouter un VPN simple à un VPS"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Headscale",
+  "theme": "Réseau et exposition",
+  "url": "https://headscale.net",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Implémentation auto-hébergeable du serveur de contrôle de Tailscale, qui gère les appareils et les clés d'un réseau privé maillé à la place du service Tailscale. Il s'installe sur un serveur que l'utilisateur fournit.",
+  "offre": "Logiciel libre sans coût ; l'utilisateur fournit et exploite le serveur.",
+  "licence": "BSD-3-Clause",
+  "tags": [
+   "vpn",
+   "tailscale",
+   "auto-hebergement"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "headscale",
+  "accroche": "Serveur de contrôle open source compatible avec les clients Tailscale",
+  "usage": [
+   "Héberger son réseau maillé sans compte Tailscale",
+   "Relier des appareils domestiques à un VPS",
+   "Gérer les accès d'un réseau privé sur sa propre infrastructure"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Building effective agents (Anthropic)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Article d'Anthropic qui distingue les workflows (code qui orchestre les LLM) des agents (LLM qui pilotent eux-mêmes leur démarche) et recommande de commencer par la solution la plus simple. Il décrit les patrons de base : chaînage, routage, parallélisation, orchestrateur et évaluateur.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "agents",
+   "architecture",
+   "anthropic"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "anthropic-building-effective-agents",
+  "accroche": "Texte de référence d'Anthropic : workflows contre agents, et quand ne pas en construire",
+  "usage": [
+   "Décider si un besoin mérite un agent ou un simple workflow avant de coder",
+   "Revoir l'architecture d'un agent qui se complique sans raison",
+   "Former une équipe aux patrons de conception d'agents"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Effective context engineering for AI agents (Anthropic)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Article d'Anthropic qui élargit le prompt engineering à l'ensemble de ce qui entre dans la fenêtre de contexte : instructions, outils, mémoire externe, récupération à la demande et sous-agents. Il explique le « context rot » : plus le contexte grossit, moins le modèle retrouve fidèlement ce qu'il contient.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "contexte",
+   "agents",
+   "anthropic"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "anthropic-effective-context-engineering",
+  "accroche": "Comment garder le contexte d'un agent petit, utile et à jour sur une tâche longue",
+  "usage": [
+   "Concevoir le jeu d'outils et les instructions d'un agent de code",
+   "Décider quoi garder en mémoire externe pour une tâche longue",
+   "Diagnostiquer un agent qui oublie ou se perd dans un long échange"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "A practical guide to building agents (OpenAI)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Guide PDF publié par OpenAI en 2025 sur la construction d'agents. Il décrit les trois briques d'un agent (modèle, outils, instructions), conseille de valider le cas d'usage avant de construire, et rappelle qu'une solution déterministe suffit parfois. Utile pour cadrer un projet avant d'écrire une ligne de code.",
+  "offre": "Les exemples visent l'écosystème OpenAI ; les idées sont transposables à d'autres fournisseurs.",
+  "licence": "",
+  "tags": [
+   "agents",
+   "openai",
+   "guide"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "openai-practical-guide-building-agents",
+  "accroche": "Guide PDF d'OpenAI : modèle, outils et instructions, et comment cadrer un cas d'usage",
+  "usage": [
+   "Cadrer un projet d'agent avec une équipe métier avant de développer",
+   "Choisir entre une logique déterministe et un agent pour un processus",
+   "Structurer les instructions et les outils d'un premier agent"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Prompt engineering overview (Claude Docs)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Page d'entrée de la documentation d'Anthropic sur le prompt engineering : quand l'utiliser, quelles techniques appliquer et un tutoriel pratique. Elle renvoie vers le guide des bonnes pratiques, plus détaillé, qui couvre la clarté, les exemples, la structuration en balises XML et les agents.",
+  "offre": "Le tutoriel a été écrit pour la famille Claude 3 : pour les modèles récents, suivre le guide des bonnes pratiques.",
+  "licence": "",
+  "tags": [
+   "prompt",
+   "claude",
+   "documentation"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "claude-docs-prompt-engineering-overview",
+  "accroche": "Documentation officielle d'Anthropic sur le prompt engineering, avec tutoriel pratique",
+  "usage": [
+   "Améliorer le prompt système d'un assistant Claude utilisé via l'API",
+   "Apprendre à structurer un prompt avec des balises et des exemples multiples",
+   "Former une équipe au prompting avec des exercices pratiques"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Prompt engineering (OpenAI API docs)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Guide officiel de l'API OpenAI sur le prompt engineering : écrire des instructions qui produisent de façon constante le résultat voulu. Il rappelle que les modèles de raisonnement et les modèles GPT ne se promptent pas toujours de la même manière. Utile pour qui intègre un modèle OpenAI dans une application.",
+  "offre": "Les anciens articles de l'aide OpenAI sont datés : préférer cette version pour l'API.",
+  "licence": "",
+  "tags": [
+   "prompt",
+   "openai",
+   "documentation"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "openai-api-prompt-engineering-guide",
+  "accroche": "Guide officiel d'OpenAI pour écrire des instructions qui donnent un résultat stable",
+  "usage": [
+   "Écrire le prompt d'une fonction d'extraction ou de classification",
+   "Adapter ses prompts en passant d'un modèle GPT à un modèle de raisonnement",
+   "Comparer ses prompts aux bonnes pratiques du fournisseur"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Prompt Engineering Guide (DAIR.AI)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://www.promptingguide.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Guide en ligne de DAIR.AI qui couvre le prompt engineering, le context engineering, le RAG et les agents, avec des résumés d'articles de recherche et des notebooks. Le contenu est publié sur GitHub sous forme de dépôt ouvert. Permet de passer des bases aux techniques avancées sans abonnement.",
+  "offre": "Guide gratuit ; DAIR.AI vend aussi des cours en ligne via son académie (payants).",
+  "licence": "",
+  "tags": [
+   "prompt",
+   "rag",
+   "recherche"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "prompt-engineering-guide-dair-ai",
+  "accroche": "Guide ouvert et complet sur le prompt engineering, le RAG et les agents, avec dépôt GitHub",
+  "usage": [
+   "Retrouver une technique de prompting (chaîne de pensée, few-shot) avec ses références",
+   "Suivre les articles de recherche récents sur les agents",
+   "Faire un parcours autodidacte avec les notebooks du dépôt"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Agents Course (Hugging Face)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://huggingface.co/learn/agents-course",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Cours gratuit de Hugging Face en cinq unités, des bases des agents jusqu'à la construction d'un agent évalué sur le benchmark GAIA. Chaque unité combine cours écrit, quiz et exercices. Permet de pratiquer de bout en bout sur l'écosystème ouvert de Hugging Face.",
+  "offre": "Prérequis : Python, bases du prompting et compte Hugging Face gratuit. Certification annoncée gratuite : vérifier sur la page du cours.",
+  "licence": "",
+  "tags": [
+   "cours",
+   "agents",
+   "hugging-face"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "hugging-face-agents-course",
+  "accroche": "Cours gratuit de Hugging Face : comprendre, utiliser et construire des agents IA",
+  "usage": [
+   "Apprendre les agents de zéro avec des exercices et des quiz",
+   "Se familiariser avec l'évaluation d'un agent sur un benchmark",
+   "Obtenir une certification d'agents annoncée comme gratuite"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "AI Agents for Beginners (Microsoft)",
+  "theme": "Articles, études et méthodes",
+  "url": "https://github.com/microsoft/ai-agents-for-beginners",
+  "tarif": [
+   "Open source",
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Cours open source de Microsoft hébergé sur GitHub : leçons sur l'usage d'outils, le RAG agentique, la planification, les systèmes multi-agents et la mise en production. Chaque leçon contient du code Python à lancer. Le nombre de leçons varie selon les versions du dépôt.",
+  "offre": "Les exercices sont prévus pour Azure AI Foundry et les modèles GitHub : à adapter si l'on utilise un autre fournisseur.",
+  "licence": "",
+  "tags": [
+   "cours",
+   "agents",
+   "python"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "microsoft-ai-agents-for-beginners",
+  "accroche": "Cours open source de Microsoft sur les agents, avec du code Python à exécuter",
+  "usage": [
+   "Apprendre les patrons multi-agents avec du code à exécuter",
+   "Préparer la mise en production d'un agent (fiabilité, garde-fous)",
+   "Faire travailler un groupe sur un dépôt traduit dans plusieurs langues"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "awesome-mcp-servers (punkpeye)",
+  "theme": "Annuaires et listes de services",
+  "url": "https://github.com/punkpeye/awesome-mcp-servers",
+  "tarif": [
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Liste communautaire de serveurs MCP (Model Context Protocol) organisée par catégories. Elle recense des connecteurs pour des outils et services variés, des bases de données aux messageries. Le dépôt compte des dizaines de milliers d'étoiles sur GitHub : un bon point de départ pour trouver un connecteur avant de le tester.",
+  "offre": "Liste communautaire : vérifier chaque serveur (auteur, licence, permissions) avant de l'installer.",
+  "licence": "",
+  "tags": [
+   "mcp",
+   "liste",
+   "outils"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "awesome-mcp-servers-punkpeye",
+  "accroche": "Liste communautaire très étoilée de serveurs MCP, classés par catégorie",
+  "usage": [
+   "Trouver un serveur MCP pour un service précis",
+   "Comparer deux connecteurs avant d'en installer un",
+   "Repérer les serveurs à vérifier de près (auteur, licence, permissions)"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "awesome-claude-code",
+  "theme": "Annuaires et listes de services",
+  "url": "https://github.com/hesreallyhim/awesome-claude-code",
+  "tarif": [
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Liste communautaire sur GitHub, sans lien officiel avec Anthropic, qui recense les ressources pour Claude Code : skills, hooks, commandes slash, orchestrateurs d'agents et plugins. Une bonne porte d'entrée pour repérer une extension, à condition de la relire avant de l'installer.",
+  "offre": "Liste non officielle (ce n'est pas un projet d'Anthropic) : relire le code avant toute installation.",
+  "licence": "",
+  "tags": [
+   "claude-code",
+   "liste",
+   "skills"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "awesome-claude-code-hesreallyhim",
+  "accroche": "Liste communautaire de ressources pour Claude Code : skills, hooks, commandes et plugins",
+  "usage": [
+   "Trouver un hook ou une commande slash pour automatiser un flux de travail",
+   "Repérer des orchestrateurs d'agents à tester",
+   "Comparer des skills avant d'en installer une"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Awesome LLM Apps (Shubhamsaboo)",
+  "theme": "Annuaires et listes de services",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "tarif": [
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Dépôt GitHub qui regroupe plus de 100 applications open source d'agents IA, de RAG, de MCP et d'agents vocaux, chacune dans son propre dossier. On clone le dépôt puis on lance l'application voulue. Utile pour voir une architecture complète avant de la reprendre.",
+  "offre": "Chaque application a ses propres dépendances et clés d'API : lire le README du dossier avant de lancer.",
+  "licence": "",
+  "tags": [
+   "agents",
+   "rag",
+   "exemples"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "awesome-llm-apps-shubhamsaboo",
+  "accroche": "Collection de plus de 100 applications LLM et agents, prêtes à cloner et lancer",
+  "usage": [
+   "Lancer un agent de voyage ou de recherche comme point de départ",
+   "Comparer plusieurs architectures de RAG dans des dossiers séparés",
+   "Repérer un exemple d'intégration MCP"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Data on AI Models (Epoch AI)",
+  "theme": "Annuaires et listes de services",
+  "url": "https://epoch.ai/data/ai-models",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Base de données d'Epoch AI qui recense les modèles d'IA, avec des sous-ensembles « notables », « frontier » et « grande échelle ». Les données sont téléchargeables en CSV sous licence Creative Commons BY. Utile pour comparer les modèles dans le temps, notamment leur calcul d'entraînement.",
+  "offre": "La liste n'est pas exhaustive et peut prendre du retard sur les dernières sorties.",
+  "licence": "CC BY",
+  "tags": [
+   "modeles",
+   "donnees",
+   "suivi"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "epoch-ai-data-on-ai-models",
+  "accroche": "Base ouverte de modèles d'IA notables, téléchargeable en CSV",
+  "usage": [
+   "Comparer le calcul d'entraînement de modèles sortis à des dates différentes",
+   "Construire un tableau de suivi des modèles notables",
+   "Vérifier la date de sortie d'un modèle avant de le citer"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "AWS Activate",
+  "theme": "Opportunités et concours",
+  "url": "https://aws.amazon.com/startups/credits",
+  "tarif": [
+   "Crédits"
+  ],
+  "statut": "Noté",
+  "description": "Programme AWS de crédits pour startups. Le parcours « Founders » ouvre 1 000 $ de crédits aux startups autofinancées, et jusqu'à 5 000 $ pour certaines. Le parcours « Portfolio » s'adresse aux startups pré-Series B accompagnées par un fournisseur partenaire, comme un fonds ou un accélérateur.",
+  "offre": "Éligibilité : startup pré-Series B, site web, fondée depuis moins de 10 ans, compte AWS payant. Parcours Portfolio : il faut l'ID de l'organisation partenaire et candidater dans les 12 mois suivant la dernière levée. Les montants varient selon les pages AWS : vérifier avant de candidater.",
+  "licence": "",
+  "tags": [
+   "startup",
+   "crédits",
+   "cloud"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "aws-activate",
+  "accroche": "Crédits AWS pour startups : 1 000 $ au départ pour les fondateurs autofinancés",
+  "usage": [
+   "Financer les premiers mois d'hébergement et d'inférence d'une startup IA",
+   "Tester un modèle via Amazon Bedrock avant de s'engager",
+   "Demander les crédits Portfolio par l'intermédiaire d'un accélérateur partenaire"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Mistral 3 (modèles ouverts)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/mistralai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Mistral publie depuis décembre 2025 des modèles ouverts en versions base, instruct et raisonnement pour chaque taille, dont Mistral Large 3 (675 Mrd de paramètres au total). Les petits modèles sont sous Apache 2.0, mais d'autres relèvent de licences Mistral ou d'une MIT modifiée.",
+  "offre": "Poids téléchargeables sur Hugging Face. Les petites tailles tournent en local ; Large 3 demande un serveur multi-GPU. Vérifier la licence de chaque modèle avant un usage commercial.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "llm",
+   "open-weights",
+   "mistral"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "mistral-3-modeles-ouverts",
+  "accroche": "Gamme de LLM ouverts de Mistral, du petit modèle local au grand modèle MoE",
+  "usage": [
+   "Faire tourner un assistant local sur une machine avec GPU ou Mac récent",
+   "Traiter des documents confidentiels sans les envoyer à une API tierce",
+   "Servir un modèle ouvert en interne avec vLLM ou llama.cpp"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "DeepSeek V4 (poids ouverts)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/deepseek-ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "DeepSeek V4, publié le 24 avril 2026 en préversion, comprend V4-Pro (1,6 billion de paramètres) et V4-Flash (284 milliards), avec un contexte de 1 million de tokens. Les poids sont sur Hugging Face sous licence MIT.",
+  "offre": "Poids gratuits sous MIT. V4-Pro exige une infrastructure serveur très lourde ; V4-Flash est la version la plus accessible. L'API DeepSeek est une offre distincte (voir sa fiche).",
+  "licence": "MIT",
+  "tags": [
+   "llm",
+   "moe",
+   "open-weights"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "deepseek-v4-poids-ouverts",
+  "accroche": "Modèles MoE ouverts à contexte de 1 million de tokens, V4-Pro et V4-Flash",
+  "usage": [
+   "Héberger un modèle de raisonnement et de code sur des GPU avec vLLM ou SGLang",
+   "Comparer un modèle ouvert aux API fermées sur ses propres tâches",
+   "Déployer en interne un modèle sous licence MIT sans redevance"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Sentence-Transformers",
+  "theme": "Embeddings, OCR et documents",
+  "url": "https://github.com/huggingface/sentence-transformers",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Bibliothèque Python de Hugging Face pour générer des embeddings de phrases, des modèles de reranking et, depuis la version 6, des encodeurs multi-vecteurs de type ColBERT. Le dépôt est sous Apache 2.0 et donne accès à de nombreux modèles du Hub.",
+  "offre": "Gratuit. Les petits modèles tournent sur CPU ; un GPU est conseillé pour les plus gros.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "embeddings",
+   "reranking",
+   "python"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "sentence-transformers",
+  "accroche": "Bibliothèque Python pour embeddings, reranking et recherche sémantique",
+  "usage": [
+   "Indexer des documents pour une recherche sémantique locale",
+   "Reranker les résultats d'un RAG avec un cross-encoder",
+   "Charger un modèle de recherche visuelle de documents comme ColPali"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "PaddleOCR",
+  "theme": "Embeddings, OCR et documents",
+  "url": "https://github.com/PaddlePaddle/PaddleOCR",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Boîte à outils OCR de Baidu (PaddlePaddle) qui détecte et reconnaît le texte dans les images et les PDF, et peut en extraire la structure, comme les tableaux. Le dépôt est sous Apache 2.0 et dépassait 70 000 étoiles GitHub en mars 2026.",
+  "offre": "Gratuit. Fonctionne sur CPU, plus rapide sur GPU ; les modèles sont téléchargés au premier lancement.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "ocr",
+   "documents",
+   "pdf"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "paddleocr",
+  "accroche": "Chaîne OCR open source de Baidu pour extraire le texte d'images et de PDF",
+  "usage": [
+   "Numériser des factures ou formulaires scannés en texte exploitable",
+   "Extraire les tableaux d'un PDF scanné",
+   "Construire un pipeline OCR multilingue fonctionnant en local"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Tesseract OCR",
+  "theme": "Embeddings, OCR et documents",
+  "url": "https://github.com/tesseract-ocr/tesseract",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Moteur OCR open source qui reconnaît le texte imprimé dans de nombreuses langues, en ligne de commande ou via une bibliothèque. Le dépôt est sous Apache 2.0 ; c'est la référence de l'OCR libre depuis plus de 40 ans.",
+  "offre": "Gratuit, fonctionne sur CPU. Sur les documents complexes (tableaux, mises en page denses), les modèles OCR récents sont généralement plus précis.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "ocr",
+   "documents",
+   "cli"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "tesseract-ocr",
+  "accroche": "Moteur OCR libre et historique, base de nombreux outils de numérisation",
+  "usage": [
+   "Transformer un courrier scanné en texte recherchable",
+   "Prétraiter des images avant une extraction par LLM",
+   "Automatiser l'OCR sur un serveur sans GPU"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "ColPali",
+  "theme": "Embeddings, OCR et documents",
+  "url": "https://github.com/illuin-tech/colpali",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Méthode et bibliothèque d'Illuin Tech pour indexer des pages de documents comme des images, avec des embeddings multi-vecteurs et sans étape d'OCR. Le dépôt est sous licence MIT ; les modèles ColPali et ColQwen sont publiés sur Hugging Face.",
+  "offre": "Gratuit. Les modèles comptent plusieurs milliards de paramètres : un GPU est conseillé. Vérifier la licence de chaque checkpoint, qui peut différer du code.",
+  "licence": "MIT",
+  "tags": [
+   "rag",
+   "documents",
+   "vision"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "colpali",
+  "accroche": "Recherche dans des documents traités comme des images de pages, sans passer par l'OCR",
+  "usage": [
+   "Chercher dans des rapports PDF riches en graphiques et tableaux",
+   "Retrouver une page dans un corpus de scans sans OCR",
+   "Comparer un RAG texte et un RAG visuel sur un même corpus"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "vLLM",
+  "theme": "Moteurs d'inférence locale",
+  "url": "https://github.com/vllm-project/vllm",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Moteur d'inférence open source pour servir des LLM sur GPU, avec une gestion efficace du cache KV et une API compatible OpenAI. Le dépôt est sous licence Apache 2.0 et figure parmi les dépôts d'inférence les plus suivis sur GitHub.",
+  "offre": "Logiciel gratuit. Pensé pour les GPU NVIDIA et AMD ; le support Apple Silicon passe par des projets communautaires, non officiels.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "inférence",
+   "serveur",
+   "gpu"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "vllm",
+  "accroche": "Moteur d'inférence haute performance pour servir des LLM sur GPU",
+  "usage": [
+   "Servir un modèle ouvert à plusieurs utilisateurs sur un serveur GPU",
+   "Exposer une API compatible OpenAI à une application interne",
+   "Mesurer le débit d'un modèle avant une mise en production"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "SGLang",
+  "theme": "Moteurs d'inférence locale",
+  "url": "https://github.com/sgl-project/sglang",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Moteur d'inférence open source pour LLM et modèles multimodaux, doté d'un langage de programmation pour enchaîner plusieurs appels de modèle. Le dépôt est sous Apache 2.0 et est régulièrement comparé à vLLM dans les comparatifs 2026.",
+  "offre": "Logiciel gratuit. Surtout utilisé sur GPU NVIDIA ; la mise en place demande des compétences serveur.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "inférence",
+   "serveur",
+   "structured-output"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "sglang",
+  "accroche": "Moteur d'inférence LLM rapide, avec langage de programmation pour appels multiples",
+  "usage": [
+   "Servir un modèle avec sorties structurées (JSON) à fort débit",
+   "Faire tourner un agent qui enchaîne de nombreux appels de modèle",
+   "Comparer le débit face à vLLM sur son propre matériel"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "MLX (Apple)",
+  "theme": "Moteurs d'inférence locale",
+  "url": "https://github.com/ml-explore/mlx",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Framework de calcul open source d'Apple pour les puces Apple Silicon, qui exploite la mémoire unifiée du Mac. Sous licence MIT, il sert de base à des bibliothèques de LLM et de modèles multimodaux pour Mac, comme mlx-vlm déjà présent au catalogue.",
+  "offre": "Gratuit. Fonctionne uniquement sur Mac Apple Silicon ; la taille des modèles chargeables est limitée par la mémoire unifiée de la machine.",
+  "licence": "MIT",
+  "tags": [
+   "mac",
+   "inférence",
+   "apple"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "mlx-apple",
+  "accroche": "Framework de calcul d'Apple pour faire tourner et entraîner des modèles sur Mac",
+  "usage": [
+   "Faire tourner un LLM local sur un Mac à puce M",
+   "Affiner un petit modèle directement sur Mac",
+   "Développer une application native qui appelle un modèle sur Apple Silicon"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "lm-evaluation-harness (EleutherAI)",
+  "theme": "Mesure et benchmarks",
+  "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Framework d'évaluation d'EleutherAI qui lance un modèle sur des suites de benchmarks standard, via le paquet lm-eval, et produit des scores reproductibles. Sous licence MIT, il est décrit par plusieurs sources comme le cadre d'évaluation académique le plus utilisé.",
+  "offre": "Gratuit. Les benchmarks lourds demandent du GPU et du temps de calcul ; certaines tâches exigent des données à télécharger ou une clé d'API.",
+  "licence": "MIT",
+  "tags": [
+   "évaluation",
+   "benchmark",
+   "python"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "lm-evaluation-harness",
+  "accroche": "Outil open source pour évaluer des LLM sur des suites de benchmarks standard",
+  "usage": [
+   "Comparer deux modèles ouverts sur une même suite de tests",
+   "Vérifier qu'un fine-tuning n'a pas dégradé les scores de base",
+   "Produire des scores reproductibles pour un rapport de recherche"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "LiveBench",
+  "theme": "Benchmarks de référence",
+  "url": "https://livebench.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Benchmark qui publie chaque mois de nouvelles questions tirées de jeux de données, d'articles arXiv et d'actualités, pour limiter la contamination. Les réponses ont une vérité terrain objective et sont notées automatiquement, sans juge LLM ; le code et les données sont sous Apache 2.0.",
+  "offre": "Consultation gratuite des classements. Les sources divergent sur le classement actuel : vérifier directement sur le site avant toute décision.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "benchmark",
+   "raisonnement",
+   "code"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "livebench",
+  "accroche": "Benchmark mis à jour chaque mois, à réponses vérifiables et sans juge LLM",
+  "usage": [
+   "Comparer des modèles de code ou de raisonnement sur des questions récentes",
+   "Vérifier qu'un score n'est pas dû à la contamination des tests",
+   "Suivre l'évolution des modèles sur des tâches mises à jour"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "LLaMA-Factory",
+  "theme": "Fine-tuning et ML",
+  "url": "https://github.com/hiyouga/LlamaFactory",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Cadre open source de fine-tuning de LLM, notamment en LoRA et QLoRA, piloté en ligne de commande ou par une interface web. Le dépôt est sous Apache 2.0 et dépassait 60 000 étoiles GitHub en mars 2026.",
+  "offre": "Logiciel gratuit. Le fine-tuning demande un GPU NVIDIA avec assez de mémoire ; la liste des modèles pris en charge évolue vite.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "fine-tuning",
+   "lora",
+   "entraînement"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "llama-factory",
+  "accroche": "Outils pour affiner plus de 100 LLM, en ligne de commande ou via interface web",
+  "usage": [
+   "Affiner un petit modèle ouvert sur des données de support en LoRA",
+   "Lancer un entraînement sans écrire de code via l'interface web",
+   "Comparer plusieurs méthodes de fine-tuning sur un même jeu de données"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Axolotl",
+  "theme": "Fine-tuning et ML",
+  "url": "https://github.com/axolotl-ai-cloud/axolotl",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Outil open source de fine-tuning de LLM piloté par fichiers YAML, couvrant le fine-tuning supervisé, le LoRA et l'entraînement multi-GPU. Le dépôt est sous Apache 2.0 et comptait plus de 11 000 étoiles GitHub en mars 2026.",
+  "offre": "Logiciel gratuit. Un GPU est nécessaire pour entraîner ; la configuration YAML demande de la rigueur pour éviter les erreurs silencieuses.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "fine-tuning",
+   "yaml",
+   "gpu"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "axolotl",
+  "accroche": "Outil de fine-tuning de LLM piloté par fichiers YAML, en local ou sur GPU cloud",
+  "usage": [
+   "Décrire un fine-tuning dans un fichier YAML versionné",
+   "Entraîner un modèle sur plusieurs GPU d'un même serveur",
+   "Reproduire un entraînement publié à partir de sa configuration"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "TRL (Hugging Face)",
+  "theme": "Fine-tuning et ML",
+  "url": "https://github.com/huggingface/trl",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Bibliothèque officielle de Hugging Face pour post-entraîner des modèles : fine-tuning supervisé, optimisation directe des préférences (DPO) et apprentissage par renforcement, à partir de transformers. Le dépôt est sous licence Apache 2.0.",
+  "offre": "Gratuit. Demande Python et un GPU pour les modèles de taille réelle ; modèles et jeux de données viennent du Hub Hugging Face.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "post-entraînement",
+   "dpo",
+   "python"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "trl-hugging-face",
+  "accroche": "Bibliothèque Hugging Face pour post-entraîner des LLM (SFT, DPO)",
+  "usage": [
+   "Aligner un modèle ouvert sur des préférences avec DPO",
+   "Ajouter une étape de renforcement à un modèle existant",
+   "Écrire un script d'entraînement Python reproductible"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Heretic",
+  "theme": "IA non censurée (abliterated)",
+  "url": "https://github.com/p-e-w/heretic",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Outil open source qui réduit automatiquement les refus d'un modèle de langage par abliteration directionnelle, en minimisant à la fois le nombre de refus et la divergence KL par rapport au modèle d'origine. Il s'applique aux modèles transformer ; les modèles produits gardent la licence de leur base.",
+  "offre": "Logiciel gratuit sous AGPL-3.0. Demande un GPU capable de charger le modèle. Les modèles dérivés restent soumis à la licence et aux usages autorisés de leur base.",
+  "licence": "AGPL-3.0",
+  "tags": [
+   "abliteration",
+   "llm",
+   "recherche"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "heretic-abliteration",
+  "accroche": "Outil qui réduit automatiquement les refus d'un LLM par abliteration",
+  "usage": [
+   "Produire une variante locale d'un modèle de recherche qui refuse moins souvent",
+   "Mesurer le nombre de refus avant et après une abliteration",
+   "Étudier les mécanismes de sécurité d'un modèle ouvert"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Dolphin 3.0 (Cognitive Computations)",
+  "theme": "IA non censurée (abliterated)",
+  "url": "https://huggingface.co/dphn",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Famille de modèles texte fine-tunés par Cognitive Computations, déclinée en Dolphin 3.0 sur des bases Llama 3.1 et 3.2, Qwen 2.5 et Mistral 24B. L'auteur indique que le déployeur règle le prompt système et l'alignement ; la licence dépend du modèle de base.",
+  "offre": "Téléchargement gratuit sur Hugging Face. Aucun garde-fou intégré : le déployeur en porte la responsabilité. Vérifier la licence de la variante (Llama, Qwen ou Mistral).",
+  "licence": "",
+  "tags": [
+   "texte",
+   "fine-tuning",
+   "local"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "dolphin-3-cognitive-computations",
+  "accroche": "Famille de modèles texte réglables par le prompt système, sans alignement imposé",
+  "usage": [
+   "Tester un modèle texte local au comportement réglable par le prompt système",
+   "Comparer un modèle de base avec son fine-tuning Dolphin",
+   "Servir un modèle texte sans garde-fous intégrés, sous la responsabilité du déployeur"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "claude-plugins-official (Anthropic)",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/anthropics/claude-plugins-official",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Dépôt géré par Anthropic qui sert de place de marché officielle de Claude Code : les plugins d'Anthropic y sont listés et s'installent avec une seule commande. Le dépôt indique que les plugins tiers passent désormais par claude.ai/directory/manage.",
+  "offre": "Déjà ajouté par défaut dans Claude Code ; installation avec /plugin install <nom>@claude-plugins-official. Vérifier la confiance accordée à chaque plugin avant installation (le dépôt le rappelle : Anthropic ne contrôle pas le contenu des plugins tiers).",
+  "licence": "Apache-2.0",
+  "tags": [
+   "plugins",
+   "claude-code",
+   "marketplace"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "anthropic-claude-plugins-official",
+  "accroche": "Marketplace officielle d'Anthropic pour installer des plugins Claude Code",
+  "usage": [
+   "Installer un plugin officiel de Claude Code depuis la marketplace par défaut",
+   "Parcourir les plugins via /plugin > Discover",
+   "Vérifier quels plugins sont des plugins Anthropic internes et lesquels sont externes"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "vercel-labs/agent-skills",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Collection de skills officielles de Vercel au format Agent Skills. Le README décrit notamment react-best-practices (40+ règles en 8 catégories, React et Next.js), vercel-optimize (audit de coût et de performance d'un projet Vercel) et web-design-guidelines (100+ règles d'accessibilité, performance et UX).",
+  "offre": "Installation via le CLI skills (npx skills add vercel-labs/agent-skills) ou via la marketplace de l'agent. Le dépôt n'affiche pas de licence dans l'API GitHub : vérifier les conditions avant réutilisation commerciale.",
+  "licence": "",
+  "tags": [
+   "skills",
+   "react",
+   "nextjs",
+   "vercel"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "vercel-agent-skills",
+  "accroche": "Skills officielles Vercel : performance React/Next.js, audit Vercel, revue d'interface",
+  "usage": [
+   "Relire un composant React ou une page Next.js avant fusion avec les règles de performance",
+   "Auditer un projet Vercel sur ses coûts, caches et routes lentes",
+   "Contrôler l'accessibilité et l'UX d'une interface avant mise en production"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "huggingface/skills",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/huggingface/skills",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Collection de skills officielle de Hugging Face au format SKILL.md pour Claude Code, Codex, Gemini CLI et Cursor. La skill de départ, hf-cli, enseigne les commandes du CLI hf ; d'autres skills couvrent l'entraînement avec TRL ou Unsloth, les Spaces et les applications Gradio.",
+  "offre": "Enregistrer le dépôt comme marketplace (/plugin marketplace add huggingface/skills) puis installer hf-cli ; autres skills via hf skills add <nom>. Il existe de nombreux forks tiers : utiliser le dépôt officiel.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "skills",
+   "hugging-face",
+   "ml"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "huggingface-skills",
+  "accroche": "Skills officielles Hugging Face : CLI hf, entraînement de modèles, Spaces et Gradio",
+  "usage": [
+   "Donner à l'agent les commandes hf pour chercher des modèles, gérer des datasets et lancer des Spaces",
+   "Faire entraîner ou évaluer un modèle avec TRL ou Unsloth depuis l'agent",
+   "Créer une application Gradio déployable sur Hugging Face"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "expo/skills",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/expo/skills",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Skills officielles de l'équipe Expo pour les agents IA, qui donnent des repères sur les APIs Expo, les workflows EAS et les contraintes React Native, iOS et Android. Le README précise que la documentation Expo, Expo CLI et EAS CLI restent la source de référence.",
+  "offre": "Pour Claude Code ou Codex, installer le plugin depuis la marketplace officielle ; pour Cursor ou OpenCode, utiliser le CLI skills (npx skills add expo/skills --skill '*'). Les copies tierces sur skills.sh ne sont pas officielles.",
+  "licence": "MIT",
+  "tags": [
+   "skills",
+   "expo",
+   "react-native",
+   "mobile"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "expo-skills",
+  "accroche": "Skills officielles Expo : construire, déployer, mettre à niveau et déboguer une app Expo",
+  "usage": [
+   "Construire une interface native avec les bons composants Expo",
+   "Mettre à niveau un projet vers une nouvelle version du SDK Expo",
+   "Déployer une app via EAS ou tester sur simulateur distant"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "stripe/ai (skills Stripe)",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/stripe/ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Dépôt officiel de Stripe regroupant plugins et skills pour agents IA, avec des skills qui aident l'agent à appliquer les bonnes pratiques Stripe, à construire des Stripe Apps et à consulter la documentation. Le dépôt signale aussi la dépréciation de plusieurs paquets npm de l'ancien toolkit.",
+  "offre": "Le CLI Stripe détecte les agents installés et lance les commandes adaptées ; installation manuelle via npx skills add stripe/ai (les skills installées ainsi ne se mettent pas à jour seules). Les paquets @stripe/agent-toolkit et @stripe/mcp sont dépréciés : préférer le serveur MCP hébergé de Stripe.",
+  "licence": "MIT",
+  "tags": [
+   "skills",
+   "stripe",
+   "paiement"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "stripe-ai-skills",
+  "accroche": "Skills officielles Stripe : bonnes pratiques de paiement, Stripe Apps et documentation",
+  "usage": [
+   "Intégrer un paiement Stripe en suivant les bonnes pratiques de l'éditeur",
+   "Construire une Stripe App depuis un agent de code",
+   "Consulter la documentation Stripe depuis l'agent sans quitter le projet"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "microsoft/skills",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/microsoft/skills",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Collection de skills de Microsoft pour agents de code, orientée SDK Azure et Microsoft AI Foundry, avec des AGENTS.md et des configurations MCP. Le README indique un dépôt en cours de développement et renvoie vers un explorateur de skills.",
+  "offre": "Installation via npx skills add microsoft/skills (assistant de sélection). Le README le présente comme « work in progress » : tester les skills avant usage en production.",
+  "licence": "MIT",
+  "tags": [
+   "skills",
+   "azure",
+   "microsoft"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "microsoft-skills",
+  "accroche": "Skills Microsoft pour les SDK Azure et Microsoft Foundry, avec installation via skills.sh",
+  "usage": [
+   "Coder avec un SDK Azure en suivant les conventions Microsoft",
+   "Installer les skills d'Azure ou de Foundry pour Copilot, Claude Code ou un autre agent",
+   "Mettre en place un AGENTS.md et une configuration MCP pour un projet Azure"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "openai/plugins",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/openai/plugins",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Collection de plugins d'exemple pour Codex publiée par OpenAI : chaque plugin a un manifeste .codex-plugin/plugin.json et peut contenir des skills, des fichiers MCP et des hooks. Le dépôt fournit une marketplace par défaut et cite des plugins Figma, Notion, Expo, Netlify et Remotion.",
+  "offre": "Le dépôt ne donne pas de licence dans l'API GitHub. Il remplace l'ancien dépôt openai/skills, déclaré déprécié dans son README. Vérifier chaque plugin avant installation.",
+  "licence": "",
+  "tags": [
+   "plugins",
+   "codex",
+   "openai"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "openai-plugins",
+  "accroche": "Dépôt officiel d'OpenAI de plugins Codex, avec skills, MCP et marketplace",
+  "usage": [
+   "Installer un plugin Figma ou Notion dans Codex depuis la marketplace officielle",
+   "Prendre un plugin officiel comme modèle pour écrire un plugin Codex à soi",
+   "Ajouter des skills Expo ou Netlify à un projet Codex"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "ComposioHQ/awesome-claude-skills",
+  "theme": "Skills et plugins choisis",
+  "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Liste commentée de skills Claude, de ressources et d'outils, maintenue par Composio. Le dépôt sert d'annuaire pour trouver des skills par thème et se présente comme une liste « awesome » (format de liste curée sur GitHub).",
+  "offre": "Liste de liens : chaque skill citée reste un projet tiers, à vérifier avant installation. Le README affiche une licence Apache-2.0 dans son badge, mais l'API GitHub ne renvoie pas de licence : vérifier le fichier LICENSE.",
+  "licence": "",
+  "tags": [
+   "liste",
+   "skills",
+   "claude"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "composiohq-awesome-claude-skills",
+  "accroche": "Liste curée de skills Claude, de ressources et d'outils pour personnaliser Claude",
+  "usage": [
+   "Chercher une skill par thème avant d'écrire la sienne",
+   "Repérer des skills de la communauté à tester",
+   "Suivre les nouveautés de l'écosystème des skills Claude"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Replicate",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://replicate.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme qui exécute par API des modèles ouverts d'image, de vidéo, d'audio et de texte, sans gérer de GPU. On peut aussi y publier son propre modèle, empaqueté avec l'outil open source Cog.",
+  "offre": "Facturation à l'usage (temps de calcul ou par sortie selon le modèle) : vérifier le prix de chaque modèle sur sa page.",
+  "licence": "",
+  "tags": [
+   "api",
+   "modèles ouverts",
+   "image"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "replicate-plateforme",
+  "accroche": "Lancer des milliers de modèles ouverts par API, payé à l'usage",
+  "usage": [
+   "Générer des images ou des vidéos avec un modèle ouvert sans GPU",
+   "Déployer son propre modèle derrière une API"
+  ],
+  "coeur": false,
+  "lot": 13
+ },
+ {
+  "nom": "Cloudflare Pages",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://pages.cloudflare.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Service de Cloudflare qui publie un site statique ou un front-end (Astro, Next.js, Vite…) à chaque push Git, avec aperçu par branche, HTTPS et fonctions serverless via Workers.",
+  "offre": "Plan gratuit avec limites de builds mensuels ; formules payantes pour plus de builds. Cloudflare pousse désormais Workers pour les nouveaux projets.",
+  "licence": "",
+  "tags": [
+   "hébergement",
+   "statique",
+   "cloudflare"
+  ],
+  "source": "Recherche des incontournables",
+  "post": "",
+  "slug": "cloudflare-pages",
+  "accroche": "Hébergement de sites statiques et front-ends sur le réseau de Cloudflare",
+  "usage": [
+   "Publier un site ou une documentation à chaque push",
+   "Avoir une URL d'aperçu par branche"
+  ],
+  "coeur": false,
+  "lot": 13
  }
 ]
