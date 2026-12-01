@@ -1,4 +1,4 @@
-# AI library : index complet (837 outils)
+# AI library : index complet (863 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -8,11 +8,13 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - CowAgent — Agent personnel permanent pour déléguer des tâches, à évaluer avant adoption. Gratuit, Open source. https://github.com/zhayujie/CowAgent (cowagent)
 - ElizaOS — Framework pour créer des bots IA présents sur Telegram, Discord et X. Gratuit, Open source. https://github.com/elizaOS/eliza (elizaos)
+- Fo (Wajo) — Assistant IA qui passe des appels, réserve, réclame des remboursements et paie à votre place. Freemium. https://wajo.ai (fo-wajo)
 - Gemini Spark — Agent personnel de Google, inclus à partir de l'abonnement Google AI Pro. Payant. https://gemini.google.com (gemini-spark)
 - Grok Bot — Bot permanent de xAI qui travaille sur son propre ordinateur dans le cloud. Payant. https://x.ai (grok-bot)
 - Hermes Agent — Agent personnel permanent avec mémoire, tâches planifiées et accès par messagerie. Gratuit, Open source. https://github.com/NousResearch/hermes-agent (hermes-agent)
 - Hermes Agent Plugin Hackathon — Hackathon de Nous Research pour créer des plugins Hermes Agent. Gratuit. https://hermes-agent.nousresearch.com (hermes-agent-plugin-hackathon)
 - HermesWatcher : 9 plugins Hermes — Sélection de neuf plugins qui étendent Hermes Agent. Gratuit. (hermeswatcher-9-plugins-hermes)
+- Instinct — Assistant personnel qu'on contacte par SMS ou appel, sans application. Gratuit. https://instinct.com (instinct)
 - IronClaw — Agent personnel léger de NEAR AI, cloisonné par un bac à sable WebAssembly. Gratuit, Open source. https://github.com/nearai/ironclaw (ironclaw)
 - Letta (ex-MemGPT) — Agent dont la mémoire à long terme est organisée en niveaux. Gratuit, Open source. https://github.com/letta-ai/letta (letta-ex-memgpt)
 - Migration Grok Bot → MausBot → OpenBot : leçons — Leçons d'une migration entre agents personnels, centrée sur les webhooks. Gratuit. (migration-grok-bot-mausbot-openbot-lecons)
@@ -26,9 +28,11 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - OpenJarvis — Assistant personnel qui résume vos e-mails, suit votre calendrier et fait votre veille. Gratuit, Open source. https://github.com/open-jarvis/OpenJarvis (openjarvis)
 - OpenMausBot — Équipe de bots qui s'appuie sur les CLI de Claude, Codex et Grok. Gratuit, Open source. (openmausbot)
 - OpenMuse (CopilotKit) — Version auto-hébergée de Meta Muse, publiée par CopilotKit. Gratuit, Open source. https://github.com/CopilotKit/openmuse (openmuse-copilotkit)
+- Orchid — Assistant personnel dans iMessage et SMS qui gère e-mails, agenda et déplacements. Freemium. https://orchid.ai (orchid)
 - PicoClaw — Agent personnel de Sipeed conçu pour tourner sur des cartes électroniques bon marché. Gratuit, Open source. https://github.com/sipeed/picoclaw (picoclaw)
 - Retours OpenBot vs Hermes — Retour d'usage d'une personne qui utilise OpenBot et Hermes au quotidien. Gratuit. (retours-openbot-vs-hermes)
 - Setup IA 100 % gratuit (Hermes + OpenCode) — Exemple de configuration IA gratuite autour de Hermes Agent et OpenCode. Gratuit. (setup-ia-100-gratuit-hermes-opencode)
+- Truffle¹ — Ordinateur personnel qui fait tourner votre IA entièrement en local et apprend de vos journées. Payant. https://truffle.net (truffle)
 - ZeroClaw — Agent personnel léger en Rust qui demande votre accord avant d'agir. Gratuit, Open source. https://github.com/zeroclaw-labs/zeroclaw (zeroclaw)
 
 ### Orchestrateurs et cockpits d'agents
@@ -150,6 +154,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Arize Phoenix — Traçage et évaluation de workflows IA. Gratuit, Open source. https://github.com/Arize-ai/phoenix (arize-phoenix)
 - GPTCache — Cache sémantique de réponses de LLM. Gratuit, Open source. https://github.com/zilliztech/GPTCache (gptcache)
+- LangSmith Engine — Transforme les exécutions réelles d'un agent en pistes d'amélioration. Payant. https://www.langchain.com/langsmith/engine (langsmith-engine)
 - LLMLingua (Microsoft) — Compression de prompts qui garde les faits utiles. Gratuit, Open source. https://github.com/microsoft/LLMLingua (llmlingua-microsoft)
 - Portkey AI Gateway — Passerelle d'API LLM avec cache et règles partagées. Gratuit, Open source. https://github.com/Portkey-AI/gateway (portkey-ai-gateway)
 - pybreaker — Disjoncteur qui stoppe les appels à un service en panne. Gratuit, Open source. https://github.com/danielfm/pybreaker (pybreaker)
@@ -212,6 +217,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Arete-27B (Nous Research) — Version de Qwen3.8-27B post-entraînée par Nous Research. Gratuit, Open source. https://nousresearch.com (arete-27b-nous-research)
 - Bonsai 2 27B — Modèle 27B utilisable seulement via le fork PrismML ou MTPLX. Gratuit, Open source. (bonsai-2-27b)
+- Ergo (Amazon) — Modèle ouvert d'Amazon : MoE de 1,1 billion de paramètres, 55 milliards actifs. Gratuit. https://huggingface.co/Amazon-FMR/Ergo (ergo-amazon)
 - Gemma 4 12B — Modèle Gemma 4 de Google en version 12B, à surveiller pour un usage local. Gratuit, Open source. https://ai.google.dev/gemma (gemma-4-12b)
 - Gemma 4 26B-A4B QAT — Modèle MoE local de Google, rapide sur une puce M5. Gratuit, Open source. https://ai.google.dev/gemma (gemma-4-26b-a4b-qat)
 - gpt-oss 20B — Modèle ouvert d'OpenAI pour un usage local, surtout en anglais. Gratuit, Open source. https://huggingface.co/openai/gpt-oss-20b (gpt-oss-20b)
@@ -347,6 +353,20 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ## API et offres
 
+### Assistants IA grand public
+
+- ChatGPT — L'assistant conversationnel d'OpenAI, sur le web, ordinateur et mobile. Freemium. https://chatgpt.com (chatgpt)
+- Claude — L'assistant d'Anthropic, réputé pour l'écriture, le code et les longs documents. Freemium. https://claude.ai (claude-ai)
+- DeepSeek (chat) — L'assistant gratuit de DeepSeek, fondé sur ses modèles ouverts. Gratuit. https://chat.deepseek.com (deepseek-chat)
+- Gemini — L'assistant de Google, relié à la recherche et aux applications Google. Freemium. https://gemini.google.com (gemini)
+- Grok — L'assistant de xAI, relié aux publications de X. Freemium. https://grok.com (grok)
+- Kimi — L'assistant de Moonshot AI, à l'aise avec les longs contextes. Freemium. https://www.kimi.com (kimi)
+- Le Chat (Mistral) — L'assistant de Mistral AI, entreprise française. Freemium. https://chat.mistral.ai (le-chat-mistral)
+- Meta AI — L'assistant de Meta, intégré à WhatsApp, Instagram et Messenger. Gratuit. https://www.meta.ai (meta-ai)
+- Microsoft Copilot — L'assistant grand public de Microsoft, intégré à Windows et Edge. Freemium. https://copilot.microsoft.com (microsoft-copilot)
+- Perplexity — Moteur de réponses qui cite ses sources. Freemium. https://www.perplexity.ai (perplexity)
+- Qwen Chat — L'assistant d'Alibaba, fondé sur les modèles Qwen. Gratuit. https://chat.qwen.ai (qwen-chat)
+
 ### Fournisseurs d'API et modèles cloud
 
 - Abliteration.ai — Modèles non censurés avec quotas, audit et règles de modération pour les équipes. Payant. https://abliteration.ai (abliteration-ai)
@@ -354,6 +374,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - AiSpace — Accès à DeepSeek V4.1 Flash sans compte ni clé API. Gratuit. (aispace)
 - Anthropic API — API d'Anthropic pour appeler Claude depuis vos applications, payée à l'usage. Payant. https://console.anthropic.com (anthropic-api)
 - BeatAPI — API bêta gratuite pour appeler DeepSeek, GLM, Gemini et JEV. Gratuit. https://beatapi.io (beatapi)
+- Bel-0 (Belfort Labs) — Premier LLM chiffré de bout en bout : le serveur ne voit jamais ni la question ni la réponse. Gratuit. https://bel.belfortlabs.com (bel-0-belfort)
 - Cerebras — Service d'inférence rapide avec un quota gratuit par jour. Freemium. https://cloud.cerebras.ai (cerebras)
 - Cloudflare Workers AI — Modèles d'IA exécutés sur le réseau de Cloudflare, appelables depuis vos Workers. Gratuit. https://developers.cloudflare.com/workers-ai/ (cloudflare-workers-ai)
 - Cohere — API de Cohere pour générer du texte et chercher dans des documents. Freemium. https://cohere.com (cohere)
@@ -479,7 +500,6 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### GPU et calcul
 
-- awesome-free-compute-2026 — Liste d'offres de calcul gratuit à consulter avant de payer un serveur. Gratuit. (awesome-free-compute-2026)
 - Google Colab — Notebooks Python en ligne de Google, avec accès possible à un GPU T4. Gratuit. https://colab.research.google.com (google-colab)
 - Kaggle — Notebooks gratuits avec GPU, jeux de données et compétitions de data science. Gratuit. https://www.kaggle.com (kaggle)
 - Lightning AI — Studios de développement en ligne avec GPU et crédits mensuels offerts. Freemium. https://lightning.ai (lightning-ai)
@@ -516,7 +536,6 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Hishel — Cache HTTP avec revalidation pour httpx. Gratuit, Open source. https://github.com/karpetrosyan/hishel (hishel)
 - learn.ratishfolio.com — Ressources d'apprentissage réunies sur un même site. Gratuit. https://learn.ratishfolio.com (learn-ratishfolio-com)
 - Melty MCP — Serveur MCP qui crée un mashup musical à partir d'un prompt. Gratuit. (melty-mcp)
-- mkdir.directory — Annuaire d'outils pour développeurs. Gratuit. https://mkdir.directory (mkdir-directory)
 - Moonlight (patch HiDPI) — Diffuse les jeux d'un PC vers un Mac avec une image nette. Gratuit. https://moonlight-stream.org (moonlight-patch-hidpi)
 - Omarchy sur Mac — Portage de la distribution Linux Omarchy sur MacBook Air M4. Gratuit. https://omarchy.org (omarchy-sur-mac)
 - Plexo — Combine plusieurs connexions Internet pour un même téléchargement. Gratuit. https://github.com/anmolkapil/plexo (plexo)
@@ -527,6 +546,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - remark-math / KaTeX — Affiche des formules mathématiques écrites en Markdown sur une page web. Gratuit. https://github.com/remarkjs/remark-math (remark-math-katex)
 - requests-cache — Cache HTTP pour les scripts Python. Gratuit, Open source. https://github.com/requests-cache/requests-cache (requests-cache)
 - systemdesign.io — Site pour apprendre le system design, la conception d'architectures logicielles. Gratuit. https://systemdesign.io (systemdesign-io)
+- Tacit (casque à parole silencieuse) — Casque qui lit les mouvements des lèvres pour écrire ou parler à son IA sans un bruit. Payant. https://www.tacit.ai (tacit-headphones)
 - Tov — Langage qui s'écrit comme TypeScript, annoncé plus rapide que Rust. Gratuit. https://tov.sh (tov)
 - tsc-rs — Compilateur TypeScript réécrit en Rust par des agents IA. Gratuit. (tsc-rs)
 - usefulshelf.co — Sélection d'outils utiles rangés comme sur une étagère. Gratuit. https://usefulshelf.co (usefulshelf-co)
@@ -575,6 +595,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Haystack — Framework Python de deepset pour assembler des pipelines RAG et de recherche. Gratuit, Open source. https://haystack.deepset.ai (haystack)
 - LightRAG — Méthode RAG qui ajoute un graphe de connaissances léger à la recherche. Gratuit, Open source. https://github.com/HKUDS/LightRAG (lightrag)
 - LlamaIndex — Framework pour connecter ses données à un LLM et les interroger. Gratuit, Open source. https://www.llamaindex.ai (llamaindex)
+- MeMo : Memory as a Model — Remplacer le RAG par un petit modèle-mémoire entraîné sur ses documents. Gratuit, Open source. https://arxiv.org/abs/2605.15156 (memo-memory-as-a-model)
 - Microsoft GraphRAG — Méthode de Microsoft qui construit un graphe et des résumés hiérarchiques pour le RAG. Gratuit, Open source. https://github.com/microsoft/graphrag (microsoft-graphrag)
 - Milvus — Base vectorielle open source conçue pour de grands volumes de données. Gratuit, Open source. https://milvus.io (milvus)
 - OpenAI File Search — Outil d'OpenAI qui permet à un modèle de chercher dans des fichiers fournis. Payant. https://platform.openai.com/docs/guides/tools-file-search (openai-file-search)
@@ -597,6 +618,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Kubernetes / GKE — Orchestre des conteneurs sur un cluster, auto-géré ou confié à Google via GKE. Gratuit, Open source. https://kubernetes.io (kubernetes-gke)
 - miniforge — Installe conda configuré sur le canal communautaire conda-forge, sans Anaconda. Gratuit, Open source. https://github.com/conda-forge/miniforge (miniforge)
 - OrbStack — Fait tourner conteneurs Docker et machines virtuelles Linux sur Mac. Gratuit, Open source. https://orbstack.dev (orbstack)
+- Preflight — Scanne un projet avant déploiement et signale ce qui ferait honte en production. Gratuit, Open source. https://preflight.sh (preflight-sh)
 - PyPI — Index public où l'on publie et installe les paquets Python. Gratuit, Open source. https://pypi.org (pypi)
 - Quarto — Transforme notebooks et documents Markdown en articles, rapports, sites ou présentations. Gratuit, Open source. https://quarto.org (quarto)
 - Ruff — Linter et formateur pour Python, écrit en Rust. Gratuit, Open source. https://docs.astral.sh/ruff/ (ruff)
@@ -755,6 +777,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - lintapple — Skill de lint pour agents, qui demande Node 22 ou plus récent. Gratuit. https://github.com/gholtzap/lintapple (lintapple)
 - mattpocock/skills — Skills de Matt Pocock pour agents de code : TDD, débogage, revue, passation. Gratuit. https://github.com/mattpocock/skills (mattpocock-skills)
 - mattpocock/skills : handoff — Skill qui prépare une passation avant d'ouvrir une nouvelle conversation. Gratuit, Open source. https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff (mattpocock-skills-handoff)
+- OpenAEO (Jam) — Skill d'agent pour être recommandé par les IA (optimisation pour les moteurs de réponse). Gratuit. https://openaeo.spreadjam.com (openaeo)
 - OpenClaw test-audit skill — Skill qui repère les tests inutiles et les supprime sans perdre de couverture. Gratuit, Open source. https://github.com/openclaw/openclaw/blob/main/.agents/skills/test-audit/SKILL.md (openclaw-test-audit-skill)
 - Opus plans → Sonnet builds → Fable tests — Chaîne où Opus planifie, Sonnet construit et Fable teste dans Claude Code. Gratuit. (opus-plans-sonnet-builds-fable-tests)
 - Ponytail — Empêche Claude d'écrire du code inutile dans vos projets. Gratuit, Open source. https://github.com/DietrichGebert/ponytail (ponytail)
@@ -904,8 +927,10 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Comment les ingénieurs d'Anthropic promptent Claude Code — Les pratiques de prompt des ingénieurs d'Anthropic sur Claude Code. Gratuit. (comment-les-ingenieurs-d-anthropic-promptent-claude-code)
 - Construire des sites avec Claude Fable 5.2 (tutos) — Tutoriels pour construire des sites avec Claude Fable. Gratuit. (construire-des-sites-avec-claude-fable-5-2-tutos)
 - CyrilXBT : première équipe d'agents avec Opus 5.5 — Retour d'expérience sur une équipe de sous-agents avec Opus. Gratuit. (cyrilxbt-premiere-equipe-d-agents-avec-opus-5-5)
+- Des prompts « un peu délirants » pour agents de code — Demander l'impossible à son agent : 100× plus rapide, moitié moins de code, invariants prouvés. Gratuit. (prompts-un-peu-delirants-poteto)
 - e-means dans FAISS — Cours sur e-means dans FAISS, la bibliothèque de recherche vectorielle de Meta. Gratuit. (e-means-dans-faiss)
 - Felix Rieseberg : être plus ambitieux avec l'IA — Réflexion sur une utilisation plus ambitieuse de l'IA. Gratuit. https://felixrieseberg.com (felix-rieseberg-etre-plus-ambitieux-avec-l-ia)
+- Frandroid : 128 Go de RAM pour l'IA locale, ça sert vraiment ? — Test de 20 modèles ouverts sur un Nvidia RTX Spark de 128 Go. Gratuit. https://www.frandroid.com/culture-tech/intelligence-artificielle/3347869_128-go-de-ram-pour-lia-locale-ca-sert-vraiment-on-a-teste-20-modeles-sur-un-nvidia-rtx-spark (article-frandroid-128-go-ia-locale-rtx-spark)
 - FrankYouChill : stack d'agent personnel — Panorama d'une stack pour un agent IA personnel. Gratuit. (frankyouchill-stack-d-agent-personnel)
 - FrankYouChill : stack d'agents open source — Panorama d'une stack open source pour développer des agents. Gratuit. (frankyouchill-stack-d-agents-open-source)
 - FrankYouChill : stack d'infra d'agents — Panorama de l'infrastructure nécessaire pour faire tourner des agents. Gratuit. (frankyouchill-stack-d-infra-d-agents)
@@ -943,18 +968,22 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Uber : la « software factory » d'agents — Comment Uber fait tourner et évalue un million d'appels de skills par mois. Gratuit. https://www.uber.com/blog/efficient-software-factory/ (uber-software-factory)
 - Vasuman : article à coller dans Claude Code — Article conçu pour être collé directement dans Claude Code. Gratuit. (vasuman-article-a-coller-dans-claude-code)
 - Your Grok Bot Is Burning Money : Harness Fixes It — Séparer écriture, décision, règles et essaim pour un agent moins cher. Gratuit. https://x.com/irongiantXBT/status/2122662343306059780 (your-grok-bot-is-burning-money-harness-fixes-it)
+- Zero App OS : un OS de 113 Ko en assembleur qui fait tourner un LLM — Un noyau en assembleur pur qui démarre sans disque, fait tourner un LLM de 2,5 Go et écrit ses propres applis. Gratuit. (zero-app-os-llm-assembleur)
 - « Code execution with MCP » (Anthropic) — Comment Anthropic a divisé par 75 le contexte d'outils d'un agent en lui faisant écrire du code. Gratuit. https://www.anthropic.com/engineering/code-execution-with-mcp (code-execution-with-mcp-anthropic)
 - « Superintelligence is Arriving » (Alexandr Wang) — Essai d'Alexandr Wang sur l'arrivée de la superintelligence et l'année à venir. Gratuit. https://x.com/alexandr_wang/status/2124636606959345776 (superintelligence-is-arriving-alexandr-wang)
 - « The End of Harness Engineering » — Article qui soutient que seul le jeu d'évaluation reste un travail humain. Gratuit. (the-end-of-harness-engineering)
 
-### Listes et catalogues
+### Annuaires et listes de services
 
 - agents-radar — Suit les dépôts IA en tendance pour repérer de nouveaux projets. Gratuit. https://github.com/duanyytop/agents-radar (agents-radar)
+- awesome-free-compute-2026 — Liste d'offres de calcul gratuit à consulter avant de payer un serveur. Gratuit. (awesome-free-compute-2026)
 - Carte des ADE (« hot crazy matrix ») — Près de 45 environnements de développement agentiques placés sur une carte. Gratuit. https://x.com/mattgapp/status/2126899169080361141 (carte-des-ade-hot-crazy-matrix)
 - Carte des API d'IA non censurées (Paul Klay) — Une trentaine d'API non censurées comparées par prix et nombre de modèles. Gratuit. https://x.com/PaulKlayVC/status/2126649928545874221 (carte-api-ia-non-censurees)
+- Free VPS (freevps.surge.sh) — Annuaire de 21 hébergeurs gratuits pour bots, sites et serveurs, avec le piège de chacun. Gratuit. https://freevps.surge.sh (freevps-surge-sh)
 - free-llm-api-resources (cheahjs) — Liste d'API de modèles de langage accessibles gratuitement. Gratuit. https://github.com/jtig37/free-llm-api-resources (free-llm-api-resources-cheahjs)
 - HackLLM : jailbreaks — 125 prompts de jailbreak par modèle, plus un annuaire des LLM gratuits et non censurés. Gratuit. https://hackllm.biz/jailbreaks (hackllm-jailbreaks)
 - Hermes Agent docs : fallback providers — Documentation de Hermes Agent sur les fournisseurs de secours et les pools de clés. Gratuit. https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers (hermes-agent-docs-fallback-providers)
+- mkdir.directory — Annuaire d'outils pour développeurs. Gratuit. https://mkdir.directory (mkdir-directory)
 
 ### Opportunités et concours
 

@@ -2966,7 +2966,7 @@
  },
  {
   "nom": "awesome-free-compute-2026",
-  "theme": "GPU et calcul",
+  "theme": "Annuaires et listes de services",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10756,7 +10756,7 @@
  },
  {
   "nom": "free-llm-api-resources (cheahjs)",
-  "theme": "Listes et catalogues",
+  "theme": "Annuaires et listes de services",
   "url": "https://github.com/jtig37/free-llm-api-resources",
   "tarif": [
    "Gratuit"
@@ -10781,7 +10781,7 @@
  },
  {
   "nom": "agents-radar",
-  "theme": "Listes et catalogues",
+  "theme": "Annuaires et listes de services",
   "url": "https://github.com/duanyytop/agents-radar",
   "tarif": [
    "Gratuit"
@@ -10806,7 +10806,7 @@
  },
  {
   "nom": "Hermes Agent docs : fallback providers",
-  "theme": "Listes et catalogues",
+  "theme": "Annuaires et listes de services",
   "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers",
   "tarif": [
    "Gratuit"
@@ -13604,7 +13604,7 @@
  },
  {
   "nom": "mkdir.directory",
-  "theme": "Outils dev et productivité",
+  "theme": "Annuaires et listes de services",
   "url": "https://mkdir.directory",
   "tarif": [
    "Gratuit"
@@ -20042,6 +20042,10 @@
    {
     "label": "EXL3 pour Mac et 16 Go de VRAM (grant-ai)",
     "url": "https://huggingface.co/grant-ai/Inkling-2-Mini-EXL3"
+   },
+   {
+    "label": "GGUF compressé de 18,9 à 8,4 Go, vision incluse (Ora Computing)",
+    "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF"
    }
   ]
  },
@@ -20654,7 +20658,7 @@
  },
  {
   "nom": "HackLLM : jailbreaks",
-  "theme": "Listes et catalogues",
+  "theme": "Annuaires et listes de services",
   "url": "https://hackllm.biz/jailbreaks",
   "tarif": [
    "Gratuit"
@@ -21668,7 +21672,7 @@
  },
  {
   "nom": "Carte des ADE (« hot crazy matrix »)",
-  "theme": "Listes et catalogues",
+  "theme": "Annuaires et listes de services",
   "url": "https://x.com/mattgapp/status/2126899169080361141",
   "tarif": [
    "Gratuit"
@@ -21696,7 +21700,7 @@
  },
  {
   "nom": "Carte des API d'IA non censurées (Paul Klay)",
-  "theme": "Listes et catalogues",
+  "theme": "Annuaires et listes de services",
   "url": "https://x.com/PaulKlayVC/status/2126649928545874221",
   "tarif": [
    "Gratuit"
@@ -22912,5 +22916,721 @@
   ],
   "slug": "abliteration-ai",
   "lot": 10
+ },
+ {
+  "nom": "Fo (Wajo)",
+  "theme": "Agents personnels permanents",
+  "url": "https://wajo.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "description": "Assistant hébergé par Wajo, pensé pour les tâches du monde réel : il a son propre numéro de téléphone et sa propre adresse e-mail, décroche les appels et répond aux messages, ajoute l'utilisateur à une conférence si besoin et dispose de sa propre carte pour payer. Il demande une validation avant toute dépense.",
+  "offre": "Lancement accompagné d'une opération promotionnelle (1 M$ distribués aux inscrits, selon l'annonce). Tarifs non publiés sur la page d'accueil. Un agent qui paie et appelle en votre nom : vérifier les conditions avant de lui confier une carte.",
+  "licence": "",
+  "tags": [
+   "assistant",
+   "always-on",
+   "téléphone",
+   "paiement"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/shivanipod/status/2127825056449388811",
+  "slug": "fo-wajo",
+  "accroche": "Assistant IA qui passe des appels, réserve, réclame des remboursements et paie à votre place",
+  "usage": [
+   "Confier un appel à un service client ou une réservation",
+   "Donner le numéro de Fo à la place du sien pour filtrer appels et spam",
+   "Faire réclamer un remboursement sans relancer soi-même"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Instinct",
+  "theme": "Agents personnels permanents",
+  "url": "https://instinct.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "description": "Assistant personnel sur invitation : on lui écrit ou on l'appelle, et il utilise un téléphone et un ordinateur comme le ferait une personne (commandes, réservations, courses, envoi de fleurs). Il se connecte à la messagerie, aux e-mails et au calendrier pour agir de façon proactive.",
+  "offre": "Bêta privée sur invitation, gratuite pour l'instant sans prix publié (sources tierces). Les conditions d'utilisation dégagent la responsabilité de l'éditeur pour les actions non voulues : relire avant de connecter ses comptes.",
+  "licence": "",
+  "tags": [
+   "assistant",
+   "always-on",
+   "sms"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "instinct",
+  "accroche": "Assistant personnel qu'on contacte par SMS ou appel, sans application",
+  "usage": [
+   "Faire commander des courses ou des ingrédients par SMS",
+   "Réserver un train ou un terrain de sport sans ouvrir d'appli",
+   "Déléguer de petites tâches du quotidien à un agent toujours joignable"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Orchid",
+  "theme": "Agents personnels permanents",
+  "url": "https://orchid.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "description": "Assistant hébergé qui vit dans les messages (iMessage ou SMS) : il se connecte aux outils de l'utilisateur, rédige des réponses aux e-mails, organise les rendez-vous, prépare les réunions et les voyages, retient les préférences et agit après validation. Plusieurs personnes peuvent partager le même agent.",
+  "offre": "Fonctionne sur les serveurs d'Orchid, pas en auto-hébergement. Tarifs à vérifier sur le site.",
+  "licence": "",
+  "tags": [
+   "assistant",
+   "always-on",
+   "imessage"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "orchid",
+  "accroche": "Assistant personnel dans iMessage et SMS qui gère e-mails, agenda et déplacements",
+  "usage": [
+   "Faire trier et rédiger ses e-mails depuis iMessage",
+   "Organiser un rendez-vous ou un voyage par message",
+   "Lancer des routines récurrentes (préparation de réunion, rappels)"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Truffle¹",
+  "theme": "Agents personnels permanents",
+  "url": "https://truffle.net",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "À tester",
+  "description": "Petit ordinateur dédié qui exécute l'IA sur l'appareil, se connecte aux applications de l'utilisateur et, chaque nuit, entraîne son propre modèle sur la journée écoulée. L'idée : un assistant permanent dont les données ne quittent pas la maison.",
+  "offre": "Matériel vendu en précommande ; prix sur le site.",
+  "licence": "",
+  "tags": [
+   "matériel",
+   "local",
+   "always-on"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/itsalltruffles/status/2127462674107859063",
+  "slug": "truffle",
+  "accroche": "Ordinateur personnel qui fait tourner votre IA entièrement en local et apprend de vos journées",
+  "usage": [
+   "Avoir un assistant toujours allumé sans envoyer ses données dans le cloud",
+   "Personnaliser un modèle local à partir de son propre usage"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "ChatGPT",
+  "theme": "Assistants IA grand public",
+  "url": "https://chatgpt.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant d'OpenAI pour discuter, rédiger, analyser des fichiers et des images, chercher sur le web et lancer des recherches approfondies. Il propose aussi la voix, la génération d'images et des projets pour garder le contexte d'un travail.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "openai",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "chatgpt",
+  "accroche": "L'assistant conversationnel d'OpenAI, sur le web, ordinateur et mobile",
+  "usage": [
+   "Rédiger ou reformuler un texte",
+   "Analyser un PDF, un tableau ou une image",
+   "Faire une recherche web sourcée"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Claude",
+  "theme": "Assistants IA grand public",
+  "url": "https://claude.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant d'Anthropic sur le web, ordinateur et mobile : rédaction, analyse de longs documents, code, artefacts interactifs, projets avec contexte partagé et connecteurs vers les outils de travail.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "anthropic",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "claude-ai",
+  "accroche": "L'assistant d'Anthropic, réputé pour l'écriture, le code et les longs documents",
+  "usage": [
+   "Analyser un long document ou un contrat",
+   "Créer une page ou un petit outil interactif (artefact)",
+   "Travailler un projet sur la durée avec ses fichiers"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Gemini",
+  "theme": "Assistants IA grand public",
+  "url": "https://gemini.google.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant de Google qui s'appuie sur la recherche Google et s'intègre à Gmail, Docs, Drive et Android. Il traite texte, images, audio et vidéo, et propose une recherche approfondie.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "google",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "gemini",
+  "accroche": "L'assistant de Google, relié à la recherche et aux applications Google",
+  "usage": [
+   "Résumer ses e-mails ou un document Drive",
+   "Poser une question qui demande des résultats de recherche récents",
+   "Analyser une vidéo ou une image"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Le Chat (Mistral)",
+  "theme": "Assistants IA grand public",
+  "url": "https://chat.mistral.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant de la société française Mistral AI : conversation, recherche web, analyse de documents, génération d'images et agents. Option intéressante pour qui préfère un fournisseur européen.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "mistral",
+   "chat",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "le-chat-mistral",
+  "accroche": "L'assistant de Mistral AI, entreprise française",
+  "usage": [
+   "Utiliser un assistant d'un fournisseur européen",
+   "Analyser des documents et chercher sur le web"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Perplexity",
+  "theme": "Assistants IA grand public",
+  "url": "https://www.perplexity.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant orienté recherche : chaque réponse s'appuie sur des pages web citées, avec un mode de recherche approfondie et le choix entre plusieurs modèles.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "recherche",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "perplexity",
+  "accroche": "Moteur de réponses qui cite ses sources",
+  "usage": [
+   "Obtenir une réponse rapide avec ses sources",
+   "Préparer une synthèse documentée sur un sujet"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Grok",
+  "theme": "Assistants IA grand public",
+  "url": "https://grok.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant de xAI, intégré à X et disponible sur le web et mobile, qui peut s'appuyer sur les publications de X en temps réel, chercher sur le web et générer des images.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "xai",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "grok",
+  "accroche": "L'assistant de xAI, relié aux publications de X",
+  "usage": [
+   "Suivre ce qui se dit sur X à propos d'un sujet",
+   "Discuter et chercher sur le web"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Microsoft Copilot",
+  "theme": "Assistants IA grand public",
+  "url": "https://copilot.microsoft.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant de Microsoft disponible sur le web, Windows, Edge et mobile : conversation, recherche web, génération d'images et lecture de pages ouvertes dans le navigateur.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "microsoft",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "microsoft-copilot",
+  "accroche": "L'assistant grand public de Microsoft, intégré à Windows et Edge",
+  "usage": [
+   "Poser une question depuis Windows ou Edge",
+   "Résumer la page web ouverte"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "DeepSeek (chat)",
+  "theme": "Assistants IA grand public",
+  "url": "https://chat.deepseek.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Interface de conversation de DeepSeek, gratuite, avec un mode de raisonnement et la recherche web. Les modèles sous-jacents sont aussi publiés en poids ouverts.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "deepseek",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "deepseek-chat",
+  "accroche": "L'assistant gratuit de DeepSeek, fondé sur ses modèles ouverts",
+  "usage": [
+   "Utiliser gratuitement un modèle de raisonnement",
+   "Comparer avec les assistants payants"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Kimi",
+  "theme": "Assistants IA grand public",
+  "url": "https://www.kimi.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Assistant de Moonshot AI : conversation, recherche web, analyse de longs documents et modes agentiques. Les modèles Kimi sont aussi publiés en poids ouverts.",
+  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "licence": "",
+  "tags": [
+   "moonshot",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "kimi",
+  "accroche": "L'assistant de Moonshot AI, à l'aise avec les longs contextes",
+  "usage": [
+   "Analyser un très long document",
+   "Lancer une recherche web en plusieurs étapes"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Qwen Chat",
+  "theme": "Assistants IA grand public",
+  "url": "https://chat.qwen.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Interface de conversation d'Alibaba pour essayer les modèles Qwen : texte, images, recherche web et génération de code.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "qwen",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "qwen-chat",
+  "accroche": "L'assistant d'Alibaba, fondé sur les modèles Qwen",
+  "usage": [
+   "Tester les modèles Qwen avant de les faire tourner en local",
+   "Discuter et générer du code gratuitement"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Meta AI",
+  "theme": "Assistants IA grand public",
+  "url": "https://www.meta.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Assistant de Meta disponible sur le web et dans WhatsApp, Instagram et Messenger : conversation, recherche et génération d'images.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "meta",
+   "chat"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "meta-ai",
+  "accroche": "L'assistant de Meta, intégré à WhatsApp, Instagram et Messenger",
+  "usage": [
+   "Poser une question directement dans WhatsApp",
+   "Générer une image depuis une conversation"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Free VPS (freevps.surge.sh)",
+  "theme": "Annuaires et listes de services",
+  "url": "https://freevps.surge.sh",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Liste vérifiée de 21 offres d'hébergement à 0 $ (VPS, environnements de dev, conteneurs, serveurs de bots et de jeux) : ce qu'on obtient, la contrepartie, si une carte est demandée, et un pas-à-pas d'installation avec un prompt à donner à son agent.",
+  "offre": "Vérifié le 30 novembre 2026 selon la page ; 7 offres sans carte. Les offres gratuites changent souvent.",
+  "licence": "",
+  "tags": [
+   "vps",
+   "gratuit",
+   "annuaire"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/k2sbhai/status/2127667542777102589",
+  "slug": "freevps-surge-sh",
+  "accroche": "Annuaire de 21 hébergeurs gratuits pour bots, sites et serveurs, avec le piège de chacun",
+  "usage": [
+   "Trouver un VPS gratuit sans carte bancaire",
+   "Comparer les limites d'Oracle Cloud, Google Cloud, Fly.io ou Railway",
+   "Faire installer un serveur par son agent avec le prompt fourni"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Ergo (Amazon)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "description": "Modèle à poids ouverts publié par Amazon : mixture d'experts de 1,1 billion de paramètres dont 55 milliards actifs par token, orienté code. Il peut être affiné, modifié et intégré à des produits commerciaux, sur son propre matériel ou via Bedrock.",
+  "offre": "Taille réservée aux serveurs multi-GPU. Licence propre à Amazon (« other » sur Hugging Face) : lire les conditions.",
+  "licence": "Licence Amazon",
+  "tags": [
+   "modèle ouvert",
+   "moe",
+   "amazon"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/JeffBezos/status/2127828099622695164",
+  "slug": "ergo-amazon",
+  "accroche": "Modèle ouvert d'Amazon : MoE de 1,1 billion de paramètres, 55 milliards actifs",
+  "usage": [
+   "Héberger un très gros modèle ouvert sur son infrastructure",
+   "Affiner un modèle pour un produit commercial",
+   "L'utiliser via Amazon Bedrock sans l'héberger"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Bel-0 (Belfort Labs)",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://bel.belfortlabs.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Aperçu de recherche d'un chat chiffré : la question est chiffrée sur l'appareil, le modèle (Llama 3.1 8B) calcule directement sur les données chiffrées grâce au chiffrement totalement homomorphe, et la réponse revient chiffrée. Seul l'utilisateur détient la clé.",
+  "offre": "Très lent pour l'instant (1,7 token/s sur des B200, selon l'annonce). Bel-1, annoncé 20 fois plus rapide, est prévu l'an prochain.",
+  "licence": "",
+  "tags": [
+   "confidentialité",
+   "chiffrement",
+   "recherche"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/laurensdp/status/2127403163921899857",
+  "slug": "bel-0-belfort",
+  "accroche": "Premier LLM chiffré de bout en bout : le serveur ne voit jamais ni la question ni la réponse",
+  "usage": [
+   "Tester une IA pour des données sensibles sans faire confiance au serveur",
+   "Comprendre le chiffrement homomorphe appliqué aux LLM"
+  ],
+  "coeur": false,
+  "lot": 11,
+  "liens": [
+   {
+    "label": "L'article de WIRED",
+    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+   }
+  ]
+ },
+ {
+  "nom": "MeMo : Memory as a Model",
+  "theme": "RAG, recherche et bases vectorielles",
+  "url": "https://arxiv.org/abs/2605.15156",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À lire",
+  "description": "Méthode de recherche (ICML 2026) : au lieu d'une base vectorielle, on entraîne un petit modèle-mémoire sur le corpus, et un LLM principal gelé l'interroge en trois étapes pour en extraire les faits. Sur NarrativeQA, 53,6 % avec Gemini 3 Flash comme modèle principal ; changer de LLM principal ne demande pas de réentraîner la mémoire.",
+  "offre": "Demande d'entraîner un modèle (Qwen2.5-14B dans l'article). Des praticiens rappellent que ces mémoires généralisent mal : à tester avant de jeter son index vectoriel.",
+  "licence": "",
+  "tags": [
+   "rag",
+   "mémoire",
+   "recherche"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/CrazyShyyt/status/2125859848965534161",
+  "slug": "memo-memory-as-a-model",
+  "accroche": "Remplacer le RAG par un petit modèle-mémoire entraîné sur ses documents",
+  "usage": [
+   "Comparer une alternative au RAG sur de longs documents",
+   "Garder la même mémoire en changeant de modèle principal"
+  ],
+  "coeur": false,
+  "lot": 11,
+  "liens": [
+   {
+    "label": "Code sur GitHub",
+    "url": "https://github.com/arunv3rma/MeMo"
+   }
+  ]
+ },
+ {
+  "nom": "Preflight",
+  "theme": "DevOps et infra",
+  "url": "https://preflight.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "description": "Outil en ligne de commande qui analyse le code avant de déployer : clé d'API laissée dans le code, variable d'environnement manquante, certificat expiré, page sans titre ni métadonnées, favicon ou page 404 absents. Il connaît 73 services et les principaux frameworks, tourne en local ou en CI, et existe en skill d'agent.",
+  "offre": "Le code ne quitte pas la machine, pas de compte. Installation par Homebrew, npm, Go, Docker ou curl.",
+  "licence": "MIT",
+  "tags": [
+   "déploiement",
+   "sécurité",
+   "vibe coding"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/neerajjj6785/status/2127056557800411443",
+  "slug": "preflight-sh",
+  "accroche": "Scanne un projet avant déploiement et signale ce qui ferait honte en production",
+  "usage": [
+   "Lancer « preflight scan » avant chaque mise en ligne",
+   "L'ajouter à la CI d'un projet fait avec un agent",
+   "Donner la skill à son agent pour qu'il vérifie seul"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "LangSmith Engine",
+  "theme": "Coûts, cache et fiabilité",
+  "url": "https://www.langchain.com/langsmith/engine",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Module de LangSmith (LangChain) qui analyse les exécutions d'un agent en production pour en tirer des enseignements et améliorer les versions suivantes : repérer les échecs récurrents, proposer des corrections et mesurer les progrès.",
+  "offre": "Produit commercial de LangChain ; tarif sur le site.",
+  "licence": "",
+  "tags": [
+   "observabilité",
+   "évaluation",
+   "agents"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/LangChain/status/2085783426775265484",
+  "slug": "langsmith-engine",
+  "accroche": "Transforme les exécutions réelles d'un agent en pistes d'amélioration",
+  "usage": [
+   "Suivre la qualité d'un agent après sa mise en production",
+   "Repérer les cas où l'agent échoue le plus souvent"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Tacit (casque à parole silencieuse)",
+  "theme": "Outils dev et productivité",
+  "url": "https://www.tacit.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Casque doté de capteurs radio qui lisent les mouvements des lèvres, de la langue et de la mâchoire : on articule sans son, et le texte devient une saisie, une requête à une IA ou une commande. La rapidité de la voix avec la discrétion du clavier.",
+  "offre": "Livraison annoncée pour l'automne 2027.",
+  "licence": "",
+  "tags": [
+   "matériel",
+   "saisie",
+   "voix"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/tbenst/status/2127779433050501417",
+  "slug": "tacit-headphones",
+  "accroche": "Casque qui lit les mouvements des lèvres pour écrire ou parler à son IA sans un bruit",
+  "usage": [
+   "Dicter dans un open space ou les transports sans être entendu",
+   "Piloter son ordinateur ou son IA à la voix silencieuse"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "OpenAEO (Jam)",
+  "theme": "Skills et plugins choisis",
+  "url": "https://openaeo.spreadjam.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "description": "Skill pour Claude Code qui audite la visibilité d'une marque dans les réponses des IA : ce que les clients demandent aux assistants, quels concurrents sont recommandés et pourquoi, ce que l'IA dit de faux sur l'entreprise, quelles sources influencent les réponses, puis un plan d'action priorisé.",
+  "offre": "Téléchargement conditionné : il faut coller le lien du post et suivre le compte de Jam.",
+  "licence": "",
+  "tags": [
+   "aeo",
+   "marketing",
+   "skill"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/spreadjam/status/2127504549909078019",
+  "slug": "openaeo",
+  "accroche": "Skill d'agent pour être recommandé par les IA (optimisation pour les moteurs de réponse)",
+  "usage": [
+   "Savoir si les assistants IA recommandent son produit",
+   "Corriger ce que les IA disent de faux sur son entreprise"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Frandroid : 128 Go de RAM pour l'IA locale, ça sert vraiment ?",
+  "theme": "Articles, études et méthodes",
+  "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3347869_128-go-de-ram-pour-lia-locale-ca-sert-vraiment-on-a-teste-20-modeles-sur-un-nvidia-rtx-spark",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Article de Frandroid (Ulrich Rozier) qui teste une nuit durant 20 modèles à poids ouverts sur une machine Nvidia RTX Spark de 128 Go, pour répondre à une question : faut-il vraiment dépenser 8 000 € en mémoire pour faire de l'IA locale ?",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "ia locale",
+   "matériel",
+   "test"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/UlrichRozier/status/2127706289232863570",
+  "slug": "article-frandroid-128-go-ia-locale-rtx-spark",
+  "accroche": "Test de 20 modèles ouverts sur un Nvidia RTX Spark de 128 Go",
+  "usage": [
+   "Décider de la quantité de mémoire utile avant d'acheter une machine",
+   "Comparer les modèles ouverts testés sur une même machine"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Zero App OS : un OS de 113 Ko en assembleur qui fait tourner un LLM",
+  "theme": "Articles, études et méthodes",
+  "url": "",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Démonstration : un noyau de 115 Ko écrit à la main en assembleur x86-64 démarre sans Linux ni disque, charge un modèle MiniCPM de 2,5 Go, lui fait écrire une application (Flappy Bird, Tetris) en assembleur, l'assemble et la lance dans un bac à sable. En cas de plantage, l'erreur est renvoyée au modèle qui corrige le code en 0,3 s.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "assembleur",
+   "curiosité",
+   "llm sur cpu"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/superalesha/status/2127470584405565897",
+  "slug": "zero-app-os-llm-assembleur",
+  "accroche": "Un noyau en assembleur pur qui démarre sans disque, fait tourner un LLM de 2,5 Go et écrit ses propres applis",
+  "usage": [
+   "Voir jusqu'où peut aller un LLM sur CPU sans système d'exploitation",
+   "S'inspirer de la boucle « erreur matérielle → correction par le modèle »"
+  ],
+  "coeur": false,
+  "lot": 11
+ },
+ {
+  "nom": "Des prompts « un peu délirants » pour agents de code",
+  "theme": "Articles, études et méthodes",
+  "url": "",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Conseil d'un ingénieur : formuler des demandes très ambitieuses à son agent de code (rendre le code 100 fois plus rapide, supprimer la moitié de la base sans rien casser, transformer chaque bug corrigé en test de propriété, trouver et prouver les invariants implicites) pour obtenir des résultats que des demandes prudentes ne donnent pas.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "prompt",
+   "agents de code",
+   "méthode"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/poteto/status/2126754224843473374",
+  "slug": "prompts-un-peu-delirants-poteto",
+  "accroche": "Demander l'impossible à son agent : 100× plus rapide, moitié moins de code, invariants prouvés",
+  "usage": [
+   "Trouver des idées de demandes ambitieuses pour un agent de code",
+   "Transformer l'historique des bugs en tests de propriété"
+  ],
+  "coeur": false,
+  "lot": 11
  }
 ]

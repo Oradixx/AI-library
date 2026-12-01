@@ -30,6 +30,7 @@
   "nom": "API et offres",
   "couleur": "#9a3019",
   "themes": [
+   "Assistants IA grand public",
    "Fournisseurs d'API et modèles cloud",
    "Routeurs et proxys LLM",
    "Abonnements IA et offres grand public",
@@ -80,7 +81,7 @@
   "couleur": "#6e3c1c",
   "themes": [
    "Articles, études et méthodes",
-   "Listes et catalogues",
+   "Annuaires et listes de services",
    "Opportunités et concours",
    "Écartés"
   ]
