@@ -8,6 +8,8 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 - Page d'accueil : 3 coups de cœur par rayon (`"coeur": true` dans les données).
 - Fiche par outil : description, cas d'usage, offre, liens d'accès, outils du même sous-thème. Lien direct : `#outil=<slug>`, ou la page de partage `outil/<slug>/` (aperçu avec image sur X, Slack…).
 - Comparaison de deux outils : depuis une fiche, « Comparer avec » propose les outils du même thème (ou du même rayon) et les aligne ligne par ligne. Lien direct : `#outil=<slug>&avec=<slug>`.
+- Rayons en chapitres : un rayon s'ouvre sur son sommaire (un chapitre par thème, ses trois meilleurs titres, « Ouvrir le chapitre »). L'onglet « Tout » (`#rayon=…&theme=*`) garde la liste complète ; une recherche ou un filtre affiche directement les résultats.
+- Les modèles et services non censurés ou abliterated sont regroupés dans un thème à part, « IA non censurée (abliterated) », avec le tag `non censuré` (et `18+` pour les contenus adultes).
 - Ma pile : « Mettre de côté » dans une fiche range l'outil dans une pile gardée dans le navigateur (localStorage, rien n'est envoyé). La pile se partage par lien (`#pile=a,b,c`, ouvert en lecture avec « Tout ajouter à ma pile ») et se copie en Markdown.
 - Recherche : les noms qui correspondent passent en tête (« Meilleurs résultats ») ; tirets et points valent des espaces ; un mot de 1 ou 2 lettres ne compte qu'en début de mot.
 - Fiche d'un outil payant ou freemium : « Alternatives gratuites » du même thème. « Signaler une erreur » ouvre un formulaire GitHub pré-rempli.

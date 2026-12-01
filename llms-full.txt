@@ -1,4 +1,4 @@
-# AI library : index complet (863 outils)
+# AI library : index complet (873 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -217,12 +217,12 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Arete-27B (Nous Research) — Version de Qwen3.8-27B post-entraînée par Nous Research. Gratuit, Open source. https://nousresearch.com (arete-27b-nous-research)
 - Bonsai 2 27B — Modèle 27B utilisable seulement via le fork PrismML ou MTPLX. Gratuit, Open source. (bonsai-2-27b)
+- Edge0 (modèles sur l'appareil) — Modèles ouverts de 120 et 145 milliards de paramètres pensés pour tourner sur un PC ou un portable. Gratuit. https://edge0.ai (edge0)
 - Ergo (Amazon) — Modèle ouvert d'Amazon : MoE de 1,1 billion de paramètres, 55 milliards actifs. Gratuit. https://huggingface.co/Amazon-FMR/Ergo (ergo-amazon)
 - Gemma 4 12B — Modèle Gemma 4 de Google en version 12B, à surveiller pour un usage local. Gratuit, Open source. https://ai.google.dev/gemma (gemma-4-12b)
 - Gemma 4 26B-A4B QAT — Modèle MoE local de Google, rapide sur une puce M5. Gratuit, Open source. https://ai.google.dev/gemma (gemma-4-26b-a4b-qat)
 - gpt-oss 20B — Modèle ouvert d'OpenAI pour un usage local, surtout en anglais. Gratuit, Open source. https://huggingface.co/openai/gpt-oss-20b (gpt-oss-20b)
 - Inkling 2 Mini — Petit modèle ouvert pensé pour le code agentique sur un portable. Gratuit, Open source. https://thinkingmachines.ai/news/inkling-2-mini/ (inkling-2-mini)
-- Inkling 2 Mini Uncensored (GGUF) — Inkling 2 Mini sans refus, prêt pour llama.cpp et Atomic Chat. Gratuit, Open source. https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF (inkling-2-mini-uncensored-gguf)
 - Jackrong v2 — Modèle local présenté comme une distillation de « Claude 4.6 Opus ». Gratuit, Open source. (jackrong-v2)
 - LFM2.5-2.6B (Liquid) — Petit modèle de Liquid pour extraire des informations de textes. Gratuit, Open source. https://www.liquid.ai/models (lfm2-5-2-6b-liquid)
 - LFM3-1.7B (Liquid) — Petit modèle de Liquid à tester comme extracteur de données. Gratuit, Open source. https://www.liquid.ai/models (lfm3-1-7b-liquid)
@@ -279,6 +279,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - OCRia-nano-1 (LlamaIndex) — OCR minuscule qui lit tableaux et mises en page sur un simple CPU. Gratuit. https://huggingface.co/llamaindex/OCRia-nano-1 (ocria-nano-1-llamaindex)
 - oruk — API qui transcrit la parole et reconnaît les émotions dans la voix. Freemium. https://oruk.ai (oruk)
 - Unlimited OCR (Baidu) — Modèle OCR de Baidu qui extrait le texte de PDF scannés. Gratuit, Open source. (unlimited-ocr-baidu)
+- Unlimited-SVG (Baidu) — Petit modèle qui transforme n'importe quelle image en SVG modifiable, en local. Gratuit, Open source. https://huggingface.co/baidu/Unlimited-SVG (unlimited-svg-baidu)
 - VoiceStudio — Appli locale pour cloner des voix, doubler des vidéos et transcrire. Gratuit, Open source. https://github.com/debpalash/VoiceStudio (voicestudio)
 - Youtu-Parsing-Omni (Tencent) — Modèle de Tencent qui convertit des documents en données structurées. Gratuit, Open source. https://modelscope.ai/models/tencent-community/Youtu-Parsing-Omni (youtu-parsing-omni-tencent)
 
@@ -342,6 +343,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### Fine-tuning et ML
 
+- CounterStrike-1K (jeu de données) — 1 000 heures de parties pro de CS2 annotées pour entraîner des modèles du monde. Gratuit. https://arnieramesh.com/counterstrike/ (counterstrike-1k)
 - FAISS — Bibliothèque de Meta pour chercher rapidement des vecteurs similaires. Open source. https://github.com/facebookresearch/faiss (faiss)
 - Hugging Face / transformers — Plateforme de partage de modèles et bibliothèque Python pour les utiliser. Gratuit, Open source. https://huggingface.co (hugging-face-transformers)
 - LIME — Bibliothèque Python qui explique les prédictions une par une, quel que soit le modèle. Open source. https://github.com/marcotcr/lime (lime)
@@ -350,6 +352,24 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - SHAP — Bibliothèque Python qui explique les prédictions d'un modèle avec les valeurs de Shapley. Open source. https://github.com/shap/shap (shap)
 - TensorFlow — Bibliothèque de Google pour créer et entraîner des modèles d'apprentissage profond. Open source. https://www.tensorflow.org (tensorflow)
 - Unsloth (Studio, Desktop) — Outil pour affiner rapidement un modèle avec LoRA et l'exporter en GGUF. Gratuit, Open source. https://unsloth.ai (unsloth-studio-desktop)
+
+### IA non censurée (abliterated)
+
+- Abliteration.ai — Modèles non censurés avec quotas, audit et règles de modération pour les équipes. Payant. https://abliteration.ai (abliteration-ai)
+- Carte des API d'IA non censurées (Paul Klay) — Une trentaine d'API non censurées comparées par prix et nombre de modèles. Gratuit. https://x.com/PaulKlayVC/status/2126649928545874221 (carte-api-ia-non-censurees)
+- Dagon Inference — Inférence non censurée payée à la requête en USDC, sans compte. Crédits. https://dagon.so (dagon-inference)
+- Experiential Labs — Plateforme qui propose gratuitement une version non censurée de Qwen3.8 Flash Next. Gratuit. https://platform.experientiallabs.ai (experiential-labs)
+- HackLLM : jailbreaks — 125 prompts de jailbreak par modèle, plus un annuaire des LLM gratuits et non censurés. Gratuit. https://hackllm.biz/jailbreaks (hackllm-jailbreaks)
+- Heabsy — Inférence compatible OpenAI et Anthropic, avec un modèle peu censuré pour la cybersécurité. Payant. https://heabsy.com (heabsy)
+- Inkling 2 Mini Uncensored (GGUF) — Inkling 2 Mini sans refus, prêt pour llama.cpp et Atomic Chat. Gratuit, Open source. https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF (inkling-2-mini-uncensored-gguf)
+- Modèles abliterated / uncensored (spark-x2.6-4b, Gemma 4, DeepSeek, GLM, Qwen) — Signets de modèles ouverts modifiés pour ne plus refuser de répondre. Gratuit, Open source. (modeles-abliterated-uncensored-spark-x2-6-4b-gemma-4-deepsee)
+- Modèles non censurés gratuits (hft.md) — Annuaire de 103 modèles non censurés, classés par score et par machine. Gratuit. https://hft.md/uncensored-ai/ (hft-md-uncensored-ai)
+- NODECODE Cyber v1 (DeepSeek abliterated) — Version de DeepSeek sans filtre, orientée cybersécurité. tarif non précisé. (nodecode-cyber-v1-deepseek-abliterated)
+- RouterHub — Une clé pour les modèles de pointe et des DeepSeek et GLM abliterated. Crédits. https://routerhub.si (routerhub)
+- Uncensored NSFW AI (annuaire 18+) — Annuaire réservé aux adultes de 58 outils d'image et de vidéo sans restriction. Gratuit. https://uncensored-nsfw-ai.pages.dev (uncensored-nsfw-ai-annuaire)
+- UncensoredLLM.ai — Des centaines de modèles non censurés derrière une clé compatible OpenAI et Anthropic. Crédits. https://uncensoredllm.ai (uncensoredllm-ai)
+- unrestricted.sh — Des modèles abliterated prêts pour les agents de code, compatibles OpenAI et Anthropic. Payant. https://unrestricted.sh (unrestricted-sh)
+- Venice AI — Modèles non censurés avec un mode de confidentialité choisi pour chaque modèle. Freemium. https://venice.ai (venice-ai)
 
 ## API et offres
 
@@ -369,7 +389,6 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### Fournisseurs d'API et modèles cloud
 
-- Abliteration.ai — Modèles non censurés avec quotas, audit et règles de modération pour les équipes. Payant. https://abliteration.ai (abliteration-ai)
 - ADCode — Éditeur de code gratuit, financé par la publicité, avec plusieurs modèles intégrés. Gratuit. (adcode)
 - AiSpace — Accès à DeepSeek V4.1 Flash sans compte ni clé API. Gratuit. (aispace)
 - Anthropic API — API d'Anthropic pour appeler Claude depuis vos applications, payée à l'usage. Payant. https://console.anthropic.com (anthropic-api)
@@ -378,11 +397,9 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Cerebras — Service d'inférence rapide avec un quota gratuit par jour. Freemium. https://cloud.cerebras.ai (cerebras)
 - Cloudflare Workers AI — Modèles d'IA exécutés sur le réseau de Cloudflare, appelables depuis vos Workers. Gratuit. https://developers.cloudflare.com/workers-ai/ (cloudflare-workers-ai)
 - Cohere — API de Cohere pour générer du texte et chercher dans des documents. Freemium. https://cohere.com (cohere)
-- Dagon Inference — Inférence non censurée payée à la requête en USDC, sans compte. Crédits. https://dagon.so (dagon-inference)
 - DeepAI Code — Chat de code de DeepAI avec une allocation gratuite chaque jour. Gratuit. https://deepai.org/chat/ai-code (deepai-code)
 - DeepSeek API — API officielle de DeepSeek pour utiliser ses modèles, facturés au token. Payant. https://platform.deepseek.com (deepseek-api)
 - Dolphin API — API pour DeepSeek V4.1 Flash, avec un coupon de crédits offerts. Crédits. (dolphin-api)
-- Experiential Labs — Plateforme qui propose gratuitement une version non censurée de Qwen3.8 Flash Next. Gratuit. https://platform.experientiallabs.ai (experiential-labs)
 - Fireworks AI — Plateforme d'inférence qui offre pour un temps le fine-tuning de Muse Glimmer 30B. Freemium. https://fireworks.ai/pricing (fireworks-ai)
 - Freebuff — Accès gratuit à DeepSeek pendant des heures offertes chaque jour. Gratuit. https://freebuff.com (freebuff)
 - freeinference.org (Harvard) — Service gratuit lié à Harvard qui donne accès à plusieurs modèles. Gratuit. https://freeinference.org (freeinference-org-harvard)
@@ -395,7 +412,6 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Grok (xAI) — Modèles et assistant conversationnel de xAI, accessibles en appli et par API. Freemium. https://x.ai (grok-xai)
 - Groq — Service d'inférence rapide pour des modèles ouverts comme Llama. Freemium. https://console.groq.com (groq)
 - Hal-X THX-01 API — API gratuite pour interroger le modèle de décision THX-01. Gratuit. https://api.hal-x.ai/docs/thx-01 (hal-x-thx-01-api)
-- Heabsy — Inférence compatible OpenAI et Anthropic, avec un modèle peu censuré pour la cybersécurité. Payant. https://heabsy.com (heabsy)
 - Hugging Face Inference — Inférence sans serveur pour appeler des modèles hébergés sur Hugging Face. Freemium. https://huggingface.co/inference-api (hugging-face-inference)
 - Inception Mercury — Modèles de langage par diffusion d'Inception, utilisables notamment dans OpenBot. Payant. https://www.inceptionlabs.ai (inception-mercury)
 - Infron — Accès gratuit à DeepSeek V4.1 Flash avec un quota quotidien de requêtes. Gratuit. https://infron.ai (infron)
@@ -419,12 +435,9 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Qwen4-Max — Grand modèle MoE de Qwen, accessible seulement en cloud et par API payante. Payant. https://qwen.ai (qwen4-max)
 - RedPill — Une API qui prouve, réponse par réponse, que le modèle tourne en enclave. Crédits. https://redpill.ai (redpill-ai)
 - River AI — Fournisseur d'API qui offre des crédits pour utiliser DeepSeek V4.1 Flash. Crédits. https://river.ai (river-ai)
-- RouterHub — Une clé pour les modèles de pointe et des DeepSeek et GLM abliterated. Crédits. https://routerhub.si (routerhub)
 - SambaNova — Service d'inférence rapide, avec un quota quotidien par modèle. Gratuit. https://cloud.sambanova.ai (sambanova)
+- ScaleDown (modèles spécialisés) — Petits modèles spécialisés par API : compresser, résumer, extraire, classer. Freemium. https://scaledown.ai (scaledown-cdm)
 - Token Harbor — Fournisseur d'API qui offre une allocation gratuite sans carte bancaire. Gratuit. https://tokenharbor.ai (token-harbor)
-- UncensoredLLM.ai — Des centaines de modèles non censurés derrière une clé compatible OpenAI et Anthropic. Crédits. https://uncensoredllm.ai (uncensoredllm-ai)
-- unrestricted.sh — Des modèles abliterated prêts pour les agents de code, compatibles OpenAI et Anthropic. Payant. https://unrestricted.sh (unrestricted-sh)
-- Venice AI — Modèles non censurés avec un mode de confidentialité choisi pour chaque modèle. Freemium. https://venice.ai (venice-ai)
 - WorkBuddy — Accès gratuit à DeepSeek V4.1 Flash avec des limites souples. Freemium. https://workbuddy.ai (workbuddy)
 - xAI API — API pour utiliser les modèles Grok de xAI dans ses applications. Crédits. https://x.ai/api (xai-api)
 - Yeta — Plateforme qui donne accès à DeepSeek V4.1 Flash par API, avec crédits à l'inscription. Crédits. https://platform.yeta.ai (yeta)
@@ -929,6 +942,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - CyrilXBT : première équipe d'agents avec Opus 5.5 — Retour d'expérience sur une équipe de sous-agents avec Opus. Gratuit. (cyrilxbt-premiere-equipe-d-agents-avec-opus-5-5)
 - Des prompts « un peu délirants » pour agents de code — Demander l'impossible à son agent : 100× plus rapide, moitié moins de code, invariants prouvés. Gratuit. (prompts-un-peu-delirants-poteto)
 - e-means dans FAISS — Cours sur e-means dans FAISS, la bibliothèque de recherche vectorielle de Meta. Gratuit. (e-means-dans-faiss)
+- Entraîner un LoRA Inkling 2 Mini pour écrire des tweets humains — Un LoRA de 3,4 Md de paramètres entraîné gratuitement bat Opus sur le naturel des tweets. Gratuit. (lora-inkling-tweets-tinker)
 - Felix Rieseberg : être plus ambitieux avec l'IA — Réflexion sur une utilisation plus ambitieuse de l'IA. Gratuit. https://felixrieseberg.com (felix-rieseberg-etre-plus-ambitieux-avec-l-ia)
 - Frandroid : 128 Go de RAM pour l'IA locale, ça sert vraiment ? — Test de 20 modèles ouverts sur un Nvidia RTX Spark de 128 Go. Gratuit. https://www.frandroid.com/culture-tech/intelligence-artificielle/3347869_128-go-de-ram-pour-lia-locale-ca-sert-vraiment-on-a-teste-20-modeles-sur-un-nvidia-rtx-spark (article-frandroid-128-go-ia-locale-rtx-spark)
 - FrankYouChill : stack d'agent personnel — Panorama d'une stack pour un agent IA personnel. Gratuit. (frankyouchill-stack-d-agent-personnel)
@@ -966,6 +980,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Simon Høiberg : qualité Opus avec Qwen 27B — Approche pour rapprocher un petit modèle de la qualité d'Opus. Gratuit. (simon-hiberg-qualite-opus-avec-qwen-27b)
 - Steering de neurones sur Qwen3.5 4B — Expérience de pilotage de neurones sur un modèle Qwen. Gratuit. (steering-de-neurones-sur-qwen3-5-4b)
 - Uber : la « software factory » d'agents — Comment Uber fait tourner et évalue un million d'appels de skills par mois. Gratuit. https://www.uber.com/blog/efficient-software-factory/ (uber-software-factory)
+- Un modèle de 1 T sur 8 Go de VRAM : le savoir stocké hors des poids — Expérience : un « cerveau » léger en VRAM, la connaissance générée par du code ailleurs. Gratuit. (llm-savoir-hors-des-poids-1t-8go)
 - Vasuman : article à coller dans Claude Code — Article conçu pour être collé directement dans Claude Code. Gratuit. (vasuman-article-a-coller-dans-claude-code)
 - Your Grok Bot Is Burning Money : Harness Fixes It — Séparer écriture, décision, règles et essaim pour un agent moins cher. Gratuit. https://x.com/irongiantXBT/status/2122662343306059780 (your-grok-bot-is-burning-money-harness-fixes-it)
 - Zero App OS : un OS de 113 Ko en assembleur qui fait tourner un LLM — Un noyau en assembleur pur qui démarre sans disque, fait tourner un LLM de 2,5 Go et écrit ses propres applis. Gratuit. (zero-app-os-llm-assembleur)
@@ -978,10 +993,8 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - agents-radar — Suit les dépôts IA en tendance pour repérer de nouveaux projets. Gratuit. https://github.com/duanyytop/agents-radar (agents-radar)
 - awesome-free-compute-2026 — Liste d'offres de calcul gratuit à consulter avant de payer un serveur. Gratuit. (awesome-free-compute-2026)
 - Carte des ADE (« hot crazy matrix ») — Près de 45 environnements de développement agentiques placés sur une carte. Gratuit. https://x.com/mattgapp/status/2126899169080361141 (carte-des-ade-hot-crazy-matrix)
-- Carte des API d'IA non censurées (Paul Klay) — Une trentaine d'API non censurées comparées par prix et nombre de modèles. Gratuit. https://x.com/PaulKlayVC/status/2126649928545874221 (carte-api-ia-non-censurees)
 - Free VPS (freevps.surge.sh) — Annuaire de 21 hébergeurs gratuits pour bots, sites et serveurs, avec le piège de chacun. Gratuit. https://freevps.surge.sh (freevps-surge-sh)
 - free-llm-api-resources (cheahjs) — Liste d'API de modèles de langage accessibles gratuitement. Gratuit. https://github.com/jtig37/free-llm-api-resources (free-llm-api-resources-cheahjs)
-- HackLLM : jailbreaks — 125 prompts de jailbreak par modèle, plus un annuaire des LLM gratuits et non censurés. Gratuit. https://hackllm.biz/jailbreaks (hackllm-jailbreaks)
 - Hermes Agent docs : fallback providers — Documentation de Hermes Agent sur les fournisseurs de secours et les pools de clés. Gratuit. https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers (hermes-agent-docs-fallback-providers)
 - mkdir.directory — Annuaire d'outils pour développeurs. Gratuit. https://mkdir.directory (mkdir-directory)
 

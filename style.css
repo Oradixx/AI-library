@@ -425,6 +425,15 @@ main:focus { outline: none; }
 /* Sous-thèmes : des intercalaires posés sur un filet, distincts des pastilles de tarif. */
 .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 16px; border-bottom: 1px solid var(--or-filet); }
 .tabs:empty { display: none; }
+/* Sommaire d'un rayon : un chapitre par thème, ses trois meilleurs titres et l'accès au chapitre complet. */
+.chapitres { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 28px 32px; margin-top: 24px; }
+.chapitre { display: flex; flex-direction: column; gap: 6px; padding-top: 14px; border-top: 1px solid var(--or-filet); }
+.chapitre h3 { margin: 0; font: 700 1.1rem/1.25 var(--sc); letter-spacing: 0.03em; }
+.chapitre h3 button { display: flex; align-items: baseline; gap: 10px; padding: 0; border: 0; background: none; color: var(--or-clair); font: inherit; text-align: left; cursor: pointer; }
+.chapitre h3 button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.chapitre .num { color: var(--lin-3); font: 500 0.9rem "Alegreya Sans", sans-serif; font-variant-numeric: tabular-nums; }
+.chapitre .entries { flex: 1; }
+.chapitre > .link-btn { align-self: flex-start; }
 .tab {
   position: relative;
   min-height: 40px;
@@ -742,3 +751,5 @@ footer p { max-width: 58ch; margin: 0; color: var(--lin-3); font-size: 0.92rem; 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+.chapitre .entry .tags { display: none; }
+.chapitre .entry a { grid-template-columns: 40px minmax(0, 1fr); }

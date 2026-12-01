@@ -89,7 +89,7 @@ function filtered(ignoreRayon = false, ignoreTarifs = false) {
   const wanted = CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
   return items.filter((it) => {
     if (!ignoreRayon && state.rayon && (rayonOf[it.theme] || {}).nom !== state.rayon) return false;
-    if (!ignoreRayon && state.theme && it.theme !== state.theme) return false;
+    if (!ignoreRayon && chap() && it.theme !== chap()) return false;
     if (!showOut && it.statut === "Écarté") return false;
     if (source && !(it.source || "").includes(source)) return false;
     if (!ignoreTarifs && wanted.length && !(it.tarif || []).some((t) => wanted.includes(t))) return false;
@@ -209,7 +209,7 @@ function sizeSpines() {
 
 // Chaque pastille dit combien d'outils elle donnerait dans la vue en cours (rayon, recherche, autres filtres).
 function renderChips() {
-  const scope = filtered(true, true).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!state.theme || it.theme === state.theme) && (state.vue !== "nouveautes" || it.lot === maxLot));
+  const scope = filtered(true, true).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!chap() || it.theme === chap()) && (state.vue !== "nouveautes" || it.lot === maxLot));
   $("chips").innerHTML = CHIPS.map((c) => {
     const n = scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t))).length;
     return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(c.label)}, ${plural(n, "outil", "outils")}">${esc(c.label)} <span class="n" aria-hidden="true">${n}</span></button>`;
@@ -247,24 +247,39 @@ function emptyState(where) {
     ${ailleurs ? `<button class="link-btn" type="button" data-partout>Chercher « ${esc(state.q)} » dans toute la bibliothèque (${ailleurs})</button> ` : ""}<button class="link-btn" type="button" data-clear>Retirer les filtres</button></div>`;
 }
 
+// Un rayon s'ouvre sur son sommaire : un chapitre par thème, avec ses meilleurs titres, plutôt qu'une liste de 150 lignes.
+// « Tout » (theme=*) garde la liste complète groupée ; une recherche ou un filtre affiche directement les lignes trouvées.
+const chap = () => (state.theme === "*" ? "" : state.theme);
 function viewRayon() {
   const r = rayons.find((x) => x.nom === state.rayon);
   const base = filtered(true).filter((it) => rayonOf[it.theme].nom === r.nom);
-  const list = sorted(state.theme ? base.filter((it) => it.theme === state.theme) : base);
+  const list = sorted(chap() ? base.filter((it) => it.theme === chap()) : base);
   const tcount = (t) => base.filter((it) => it.theme === t).length;
-  const multi = r.themes.filter(tcount).length > 1;
-  const tabs = !multi ? "" : [`<button class="tab" type="button" data-theme="" aria-pressed="${!state.theme}">Tout <small>${base.length}</small></button>`,
-    ...r.themes.filter(tcount).map((t) => `<button class="tab" type="button" data-theme="${esc(t)}" aria-pressed="${state.theme === t}">${esc(t)} <small>${tcount(t)}</small></button>`)].join("");
-  let body;
+  const themes = r.themes.filter(tcount);
+  const multi = themes.length > 1;
+  const sommaire = multi && !state.theme && !filtersActive();
+  const tab = (val, label, n) => `<button class="tab" type="button" data-theme="${esc(val)}" aria-pressed="${state.theme === val}">${esc(label)}${n == null ? "" : ` <small>${n}</small>`}</button>`;
+  const tabs = !multi ? "" : [tab("", filtersActive() ? "Résultats" : "Sommaire", filtersActive() ? base.length : null),
+    ...themes.map((t) => tab(t, t, tcount(t))), filtersActive() ? "" : tab("*", "Tout", base.length)].join("");
+  let body, order;
   if (!list.length) body = emptyState(" dans ce rayon");
+  else if (sommaire) {
+    const chapitres = themes.map((t) => [t, sorted(base.filter((it) => it.theme === t))]);
+    body = `<div class="chapitres">${chapitres.map(([t, g], i) => `<section class="chapitre">
+      <h3><button type="button" data-theme="${esc(t)}"><span class="num">${i + 1}</span>${esc(t)}</button></h3>
+      <ul class="entries">${g.slice(0, 3).map((it) => row(it, [], true)).join("")}</ul>
+      <button class="link-btn" type="button" data-theme="${esc(t)}">${g.length > 3 ? `Ouvrir le chapitre (${g.length})` : "Ouvrir le chapitre"}</button>
+    </section>`).join("")}</div>`;
+    order = chapitres.flatMap(([, g]) => g.slice(0, 3));
+  }
   else if (state.tarifs.size > 1) body = chipGroups(list).map(([label, g, skip]) => groupBlock(label, g, skip)).join("");
-  else if (state.theme || !multi || $("tri").value === "nom") body = `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`;
+  else if (chap() || !multi || $("tri").value === "nom") body = `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`;
   else body = r.themes.map((t) => list.filter((it) => it.theme === t)).filter((g) => g.length).map((g) => groupBlock(g[0].theme, g)).join("");
   $("list").innerHTML = `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(r.nom)}</h2>
     <button class="link-btn" type="button" data-home>Revenir à la sélection</button></div>
-    <div class="tabs" role="group" aria-label="Sous-thèmes">${tabs}</div>${body}`;
-  $("count").textContent = `${plural(list.length, "outil", "outils")} dans ${r.nom}`;
-  lastList = state.theme || $("tri").value === "nom" ? list : r.themes.flatMap((t) => list.filter((it) => it.theme === t));
+    <div class="tabs" role="group" aria-label="Chapitres">${tabs}</div>${body}`;
+  $("count").textContent = sommaire ? `${plural(base.length, "outil", "outils")} dans ${r.nom}, en ${themes.length} chapitres` : `${plural(list.length, "outil", "outils")} dans ${r.nom}`;
+  lastList = order || (chap() || $("tri").value === "nom" ? list : r.themes.flatMap((t) => list.filter((it) => it.theme === t)));
 }
 
 // Plusieurs tarifs choisis : une section par tarif (le plus rare d'abord), pour que chacun reste visible.
@@ -340,7 +355,7 @@ function viewNouveautes() {
 // Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
 const TITRE = document.title;
 function setTitle() {
-  document.title = state.rayon ? `${state.theme || state.rayon} — AI library` : state.vue === "nouveautes" ? "Nouveautés — AI library" : state.vue === "pile" ? "Ma pile — AI library" : state.q ? `« ${state.q} » — AI library` : TITRE;
+  document.title = state.rayon ? `${chap() || state.rayon} — AI library` : state.vue === "nouveautes" ? "Nouveautés — AI library" : state.vue === "pile" ? "Ma pile — AI library" : state.q ? `« ${state.q} » — AI library` : TITRE;
 }
 function render() {
   setTitle();

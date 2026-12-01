@@ -11810,7 +11810,7 @@
  },
  {
   "nom": "Experiential Labs",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://platform.experientiallabs.ai",
   "tarif": [
    "Gratuit"
@@ -11821,7 +11821,8 @@
   "licence": "",
   "tags": [
    "api",
-   "gratuit"
+   "gratuit",
+   "non censuré"
   ],
   "source": "Signets X",
   "post": "https://x.com/k2sbhai/status/2108431635326877997",
@@ -12766,19 +12767,20 @@
  },
  {
   "nom": "Modèles abliterated / uncensored (spark-x2.6-4b, Gemma 4, DeepSeek, GLM, Qwen)",
-  "theme": "Modèles locaux (LLM)",
+  "theme": "IA non censurée (abliterated)",
   "url": "",
   "tarif": [
    "Gratuit",
    "Open source"
   ],
-  "statut": "Écarté",
+  "statut": "Noté",
   "description": "Plusieurs signets de modèles sans refus.",
   "offre": "",
   "licence": "",
   "tags": [
    "llm",
-   "local"
+   "local",
+   "non censuré"
   ],
   "source": "Documents et fil + Signets X",
   "post": "https://x.com/Israfilv2/status/2119452019832541504",
@@ -18949,20 +18951,20 @@
  },
  {
   "nom": "NODECODE Cyber v1 (DeepSeek abliterated)",
-  "theme": "Écartés",
+  "theme": "IA non censurée (abliterated)",
   "url": "",
   "tarif": [],
-  "statut": "Écarté",
+  "statut": "Noté",
   "description": "Modèle sans filtre.",
   "offre": "",
   "licence": "",
   "tags": [
-   "écarté"
+   "non censuré"
   ],
   "source": "Signets X",
   "post": "https://x.com/painn_x/status/2118645833759379667",
   "slug": "nodecode-cyber-v1-deepseek-abliterated",
-  "accroche": "Modèle de langage sans filtre, mis de côté",
+  "accroche": "Version de DeepSeek sans filtre, orientée cybersécurité",
   "usage": [
    "Identifier un modèle sans garde-fous",
    "Comprendre pourquoi il est écarté"
@@ -20051,7 +20053,7 @@
  },
  {
   "nom": "Inkling 2 Mini Uncensored (GGUF)",
-  "theme": "Modèles locaux (LLM)",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
   "tarif": [
    "Gratuit",
@@ -20063,7 +20065,8 @@
   "licence": "",
   "tags": [
    "modèle local",
-   "gguf"
+   "gguf",
+   "non censuré"
   ],
   "source": "Signets X",
   "post": "https://x.com/atomic_chat_hq/status/2124147181418602912",
@@ -20658,7 +20661,7 @@
  },
  {
   "nom": "HackLLM : jailbreaks",
-  "theme": "Annuaires et listes de services",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://hackllm.biz/jailbreaks",
   "tarif": [
    "Gratuit"
@@ -21700,7 +21703,7 @@
  },
  {
   "nom": "Carte des API d'IA non censurées (Paul Klay)",
-  "theme": "Annuaires et listes de services",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://x.com/PaulKlayVC/status/2126649928545874221",
   "tarif": [
    "Gratuit"
@@ -22650,7 +22653,7 @@
  },
  {
   "nom": "UncensoredLLM.ai",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://uncensoredllm.ai",
   "tarif": [
    "Crédits"
@@ -22676,7 +22679,7 @@
  },
  {
   "nom": "Venice AI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://venice.ai",
   "tarif": [
    "Freemium"
@@ -22704,7 +22707,7 @@
  },
  {
   "nom": "RouterHub",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://routerhub.si",
   "tarif": [
    "Crédits"
@@ -22758,7 +22761,7 @@
  },
  {
   "nom": "Heabsy",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://heabsy.com",
   "tarif": [
    "Payant"
@@ -22769,7 +22772,8 @@
   "licence": "",
   "tags": [
    "api",
-   "cybersécurité"
+   "cybersécurité",
+   "non censuré"
   ],
   "source": "Signets X",
   "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
@@ -22784,7 +22788,7 @@
  },
  {
   "nom": "Dagon Inference",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://dagon.so",
   "tarif": [
    "Crédits"
@@ -22838,7 +22842,7 @@
  },
  {
   "nom": "unrestricted.sh",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://unrestricted.sh",
   "tarif": [
    "Payant"
@@ -22877,7 +22881,8 @@
   "tags": [
    "api",
    "tee",
-   "confidentialité"
+   "confidentialité",
+   "non censuré"
   ],
   "source": "Signets X",
   "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
@@ -22892,7 +22897,7 @@
  },
  {
   "nom": "Abliteration.ai",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "IA non censurée (abliterated)",
   "url": "https://abliteration.ai",
   "tarif": [
    "Payant"
@@ -23632,5 +23637,228 @@
   ],
   "coeur": false,
   "lot": 11
+ },
+ {
+  "nom": "Modèles non censurés gratuits (hft.md)",
+  "theme": "IA non censurée (abliterated)",
+  "url": "https://hft.md/uncensored-ai/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Annuaire de 103 modèles ouverts non censurés (doublons et versions inutiles retirés), classés selon les scores du classement UGI. On choisit sa machine (carte graphique de 8 à 48 Go, Mac de 16 à 128 Go, ou sans GPU) pour voir ce qui tourne dessus, puis on copie une commande pour lancer le modèle ; 52 sont aussi accessibles par API.",
+  "offre": "Le site sert aussi de vitrine à un livre payant sur le trading avec Claude. Scores d'octobre 2026.",
+  "licence": "",
+  "tags": [
+   "non censuré",
+   "annuaire",
+   "local"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/RitOnchain/status/2120219246596857872",
+  "slug": "hft-md-uncensored-ai",
+  "accroche": "Annuaire de 103 modèles non censurés, classés par score et par machine",
+  "usage": [
+   "Trouver un modèle non censuré qui tient sur sa machine",
+   "Comparer les modèles selon le classement UGI"
+  ],
+  "coeur": false,
+  "lot": 12
+ },
+ {
+  "nom": "Uncensored NSFW AI (annuaire 18+)",
+  "theme": "IA non censurée (abliterated)",
+  "url": "https://uncensored-nsfw-ai.pages.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Annuaire de 58 outils d'IA pour l'image et la vidéo qui acceptent les contenus pour adultes. Le site vérifie l'âge à l'entrée et affirme exclure tout ce qui implique des mineurs, des personnes réelles sans consentement ou des applications de déshabillage.",
+  "offre": "18+ seulement. Accès conditionné au suivi du compte X de l'auteur. Respecter la loi de son pays et le consentement des personnes.",
+  "licence": "",
+  "tags": [
+   "non censuré",
+   "18+",
+   "image",
+   "annuaire"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Asennige/status/2127318187050189137",
+  "slug": "uncensored-nsfw-ai-annuaire",
+  "accroche": "Annuaire réservé aux adultes de 58 outils d'image et de vidéo sans restriction",
+  "usage": [
+   "Repérer les outils d'image qui acceptent les contenus adultes"
+  ],
+  "coeur": false,
+  "lot": 12
+ },
+ {
+  "nom": "Edge0 (modèles sur l'appareil)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://edge0.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "description": "Famille de modèles d'Edge0 conçus pour l'exécution locale : les poids des experts sont lus depuis le SSD pour ne garder qu'une petite part en mémoire. Les modèles de langage Edge0-145B et 120B sont publiés en poids ouverts, avec des modèles de voix (reconnaissance et synthèse) pour téléphones, portables ou objets.",
+  "offre": "Les performances (environ 50 tokens/s sur 16 Go, mieux que DeepSeek V4 Flash) viennent d'un post enthousiaste : à vérifier. Licence propre à Edge0 sur Hugging Face.",
+  "licence": "Licence Edge0",
+  "tags": [
+   "modèle ouvert",
+   "local",
+   "moe"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/AgentSparko/status/2127659371769294926",
+  "slug": "edge0",
+  "accroche": "Modèles ouverts de 120 et 145 milliards de paramètres pensés pour tourner sur un PC ou un portable",
+  "usage": [
+   "Faire tourner un très gros modèle sur une carte graphique de 16 Go",
+   "Utiliser l'IA hors ligne, sans coût par requête"
+  ],
+  "coeur": false,
+  "lot": 12,
+  "liens": [
+   {
+    "label": "Modèles sur Hugging Face",
+    "url": "https://huggingface.co/Edge0"
+   }
+  ]
+ },
+ {
+  "nom": "Unlimited-SVG (Baidu)",
+  "theme": "Embeddings, OCR et documents",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "description": "Modèle MoE de Baidu (3,34 milliards de paramètres, 0,5 milliard actifs) construit sur DeepSeek-OCR, qui convertit une image en fichier SVG structuré et modifiable. Une image de 2048 × 2048 est compressée en 1 024 jetons visuels sans découpage.",
+  "offre": "Des versions GGUF et MLX existent (communauté).",
+  "licence": "MIT",
+  "tags": [
+   "svg",
+   "vision",
+   "local"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/aitrackerbot/status/2127586476217033116",
+  "slug": "unlimited-svg-baidu",
+  "accroche": "Petit modèle qui transforme n'importe quelle image en SVG modifiable, en local",
+  "usage": [
+   "Vectoriser un logo ou une icône à partir d'une image",
+   "Obtenir un SVG modifiable plutôt qu'une image figée"
+  ],
+  "coeur": false,
+  "lot": 12
+ },
+ {
+  "nom": "ScaleDown (modèles spécialisés)",
+  "theme": "Fournisseurs d'API et modèles cloud",
+  "url": "https://scaledown.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "description": "Quatre modèles à décodage contraint, chacun conçu pour une seule tâche (compression, résumé, extraction de champs, classification), servis par une même API. Plus rapides et moins chers qu'un grand modèle généraliste pour ces tâches répétitives, avec une sortie qui respecte le format demandé.",
+  "offre": "0,05 $ par million de tokens, 50 millions de tokens offerts sans carte ; gratuit tout le mois de décembre 2026 selon l'annonce.",
+  "licence": "",
+  "tags": [
+   "api",
+   "extraction",
+   "classification"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/svpino/status/2127766578678968760",
+  "slug": "scaledown-cdm",
+  "accroche": "Petits modèles spécialisés par API : compresser, résumer, extraire, classer",
+  "usage": [
+   "Extraire des champs structurés de documents à grande échelle",
+   "Classer ou résumer des textes pour quelques centimes",
+   "Compresser un contexte avant de l'envoyer à un grand modèle"
+  ],
+  "coeur": false,
+  "lot": 12
+ },
+ {
+  "nom": "CounterStrike-1K (jeu de données)",
+  "theme": "Fine-tuning et ML",
+  "url": "https://arnieramesh.com/counterstrike/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Jeu de données de recherche (NeurIPS 2026) : plus de 1 000 heures de parties professionnelles de Counter-Strike 2 sur 8 cartes, filmées depuis 10 points de vue synchronisés, avec actions, états, événements, profondeur, masques, caméras, poses et boîtes englobantes.",
+  "offre": "Article, code et données annoncés « bientôt » sur la page au 1er décembre 2026.",
+  "licence": "",
+  "tags": [
+   "dataset",
+   "world model",
+   "recherche"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/arnie_hacker/status/2127784040229134502",
+  "slug": "counterstrike-1k",
+  "accroche": "1 000 heures de parties pro de CS2 annotées pour entraîner des modèles du monde",
+  "usage": [
+   "Entraîner un modèle du monde ou d'action multi-agents",
+   "Étudier la coordination d'équipe à partir de données réelles"
+  ],
+  "coeur": false,
+  "lot": 12
+ },
+ {
+  "nom": "Entraîner un LoRA Inkling 2 Mini pour écrire des tweets humains",
+  "theme": "Articles, études et méthodes",
+  "url": "",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Retour d'expérience : un LoRA d'Inkling 2 Mini entraîné pour 0 $ sur Tinker, à partir de 619 vrais tweets de 64 comptes, évalué par trois détecteurs d'IA locaux et une règle logique. Selon l'auteur, il paraît plus humain qu'Opus 5.5 sur 10 essais sur 10.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "fine-tuning",
+   "lora",
+   "inkling"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/jacob_posel/status/2127470258923712881",
+  "slug": "lora-inkling-tweets-tinker",
+  "accroche": "Un LoRA de 3,4 Md de paramètres entraîné gratuitement bat Opus sur le naturel des tweets",
+  "usage": [
+   "S'inspirer de la méthode pour affiner un petit modèle sur un style",
+   "Utiliser des détecteurs d'IA comme juge pendant l'entraînement"
+  ],
+  "coeur": false,
+  "lot": 12
+ },
+ {
+  "nom": "Un modèle de 1 T sur 8 Go de VRAM : le savoir stocké hors des poids",
+  "theme": "Articles, études et méthodes",
+  "url": "",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Fil enthousiaste autour d'une expérience : un développeur a construit un LLM dont 97 % des octets stockés sont initialisés par du code généré par Gemini 4 Neon. Seule une petite partie « qui raisonne » doit tenir en mémoire graphique, ce qui laisse espérer des modèles géants sur une carte de 8 Go.",
+  "offre": "Expérience isolée, présentée avec beaucoup d'enthousiasme : rien n'est encore utilisable.",
+  "licence": "",
+  "tags": [
+   "recherche",
+   "local",
+   "curiosité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/AgentSparko/status/2127751188669940169",
+  "slug": "llm-savoir-hors-des-poids-1t-8go",
+  "accroche": "Expérience : un « cerveau » léger en VRAM, la connaissance générée par du code ailleurs",
+  "usage": [
+   "Suivre les pistes pour faire tourner de très gros modèles sur du matériel grand public"
+  ],
+  "coeur": false,
+  "lot": 12
  }
 ]
