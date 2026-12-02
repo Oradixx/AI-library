@@ -481,6 +481,9 @@ main:focus { outline: none; }
 .vedettes .thumb { width: 112px; height: 63px; }
 .vedettes .coeur-mark { display: none; }
 .coeur-mark { white-space: nowrap; margin-left: 6px; color: var(--or-clair); font: 500 0.85rem var(--sc); letter-spacing: 0.04em; }
+/* Produit qui regroupe ses offres et extensions : la mention reste visible même quand les pastilles sont masquées. */
+.famille-mark { white-space: nowrap; margin-left: 6px; color: var(--lin-2); font-size: 0.85rem; }
+.fiche .famille { margin: -4px 0 10px; color: var(--lin-2); }
 /* Lecture sans image : le monogramme prend le format de la miniature, la rangée reste alignée. */
 .entry.reading .mono { width: 96px; height: 54px; border-radius: 3px; font-size: 1.5rem; }
 .thumb { width: 96px; height: 54px; border-radius: 3px; object-fit: cover; background: #36251a; }

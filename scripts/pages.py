@@ -51,16 +51,30 @@ PAGE = """<!doctype html>
 """
 
 
+PAR_SLUG = {e["slug"]: e for e in DATA}
+ENFANTS = {}
+for _e in DATA:
+    if _e.get("famille") in PAR_SLUG and _e.get("statut") != "Écarté":
+        ENFANTS.setdefault(_e["famille"], []).append(_e)
+
+
 def corps(e):
-    """Contenu lisible de la fiche : description, cas d'usage, offre, liens."""
+    """Contenu lisible de la fiche : famille, description, cas d'usage, offre, déclinaisons, liens."""
     h = html.escape
     out = []
+    p = PAR_SLUG.get(e.get("famille") or "")
+    if p:
+        out.append(f'<p>Fait partie de <a href="../{h(p["slug"])}/">{h(p["nom"])}</a>.</p>')
     if e.get("description"):
         out.append(f"<h2>À quoi ça sert</h2><p>{h(e['description'])}</p>")
     if e.get("usage"):
         out.append("<h2>Cas d'usage</h2><ul>" + "".join(f"<li>{h(u)}</li>" for u in e["usage"]) + "</ul>")
     if e.get("offre"):
         out.append(f"<h2>Offre et points d'attention</h2><p>{h(e['offre'])}</p>")
+    kids = sorted(ENFANTS.get(e["slug"], []), key=lambda k: k["nom"].lower())
+    if kids:
+        out.append("<h2>Offres, extensions et déclinaisons</h2><ul>" + "".join(
+            f'<li><a href="../{h(k["slug"])}/">{h(k["nom"])}</a> — {h(k.get("accroche") or "")}</li>' for k in kids) + "</ul>")
     liens = [(e.get("url"), "Site officiel"), (e.get("post") if e.get("post") != e.get("url") else "", "Post X")]
     liens += [(l.get("url"), l.get("label")) for l in e.get("liens", [])]
     liens = [(u, t) for u, t in liens if u and u.startswith("http")]
@@ -98,7 +112,7 @@ Fiche d'un outil pour un humain : {base}#outil=<slug>.
 
 - [Index compact]({base}llms-full.txt) : une ligne par outil, rangé par rayon et par thème (environ 40 000 tokens).
 - [Fiches complètes]({base}data/outils.json) : JSON, un objet par outil (slug, nom, theme, url, liens, tarif, description,
-  accroche, usage, offre, licence, tags). Gros fichier : le filtrer plutôt que le lire en entier.
+  accroche, usage, offre, licence, tags, famille = slug du produit parent d'une offre ou extension). Gros fichier : le filtrer plutôt que le lire en entier.
 - [Rayons et thèmes]({base}data/rayons.json)
 
 ## Rayons
@@ -130,7 +144,8 @@ def llms():
                 accroche = (e.get("accroche") or e.get("description") or "").rstrip(".")
                 tarif = ", ".join(e.get("tarif") or []) or "tarif non précisé"
                 lien = f" {e['url']}" if e.get("url") else ""
-                lignes.append(f"- {e['nom']} — {accroche}. {tarif}.{lien} ({e['slug']})")
+                fam = f" Déclinaison de {PAR_SLUG[e['famille']]['nom']}." if e.get("famille") in PAR_SLUG else ""
+                lignes.append(f"- {e['nom']} — {accroche}. {tarif}.{fam}{lien} ({e['slug']})")
         lignes.append("")
     (ROOT / "llms-full.txt").write_text("\n".join(lignes))
 

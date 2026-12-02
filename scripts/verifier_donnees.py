@@ -1,7 +1,8 @@
 """Contrôle le catalogue avant toute publication : une fiche mal formée ne doit jamais casser le site.
 
 Usage : python3 scripts/verifier_donnees.py   (code de sortie 1 s'il y a une erreur)
-Erreurs bloquantes : thème inconnu, slug manquant ou en double, nom vide, tarif inconnu, url non http(s), lot non entier.
+Erreurs bloquantes : thème inconnu, slug manquant ou en double, nom vide, tarif inconnu, url non http(s), lot non entier,
+famille (produit parent) inconnue, écartée ou elle-même déclinaison.
 Avertissements : licence écrite sous une variante, fiche sans lien.
 """
 import json
@@ -49,6 +50,21 @@ def verifier(outils, rayons):
             avert.append(f"{qui} : licence « {it['licence']} » → écrire « {LICENCES[it['licence']]} »")
         if not it.get("url") and not it.get("post"):
             avert.append(f"{qui} : ni url ni post")
+    # Famille : le produit parent existe, n'est ni la fiche elle-même, ni une déclinaison, ni écarté.
+    par_slug = {it.get("slug"): it for it in outils}
+    for it in outils:
+        f = it.get("famille")
+        if not f:
+            continue
+        p = par_slug.get(f)
+        if not p:
+            erreurs.append(f"{it.get('slug')} : famille « {f} » inconnue")
+        elif f == it.get("slug"):
+            erreurs.append(f"{f} : famille pointe sur elle-même")
+        elif p.get("famille"):
+            erreurs.append(f"{it.get('slug')} : famille « {f} » est elle-même une déclinaison (pas de chaîne)")
+        elif p.get("statut") == "Écarté":
+            erreurs.append(f"{it.get('slug')} : famille « {f} » est écartée")
     return erreurs, avert
 
 

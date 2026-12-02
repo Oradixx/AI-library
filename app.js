@@ -71,13 +71,14 @@ const pushHash = () => history.pushState(null, "", hashFor());
 const queryWords = () => norm(state.q).split(/\s+/).filter(Boolean);
 const hit = (hay, w) => (w.length > 2 ? hay.includes(w) : new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(hay));
 // Pertinence : nom exact, puis nom qui commence par la requête, puis mots dans le nom, les tags, l'accroche.
-function score(it) {
+function score(it, nomSeul = false) {
   const q = norm(state.q).trim(), words = queryWords();
   if (!q) return 0;
   let s = it._nom === q ? 1000 : it._nom.startsWith(q) ? 500 : 0;
   for (const w of words) {
     if (new RegExp(`(^| )${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(it._nom)) s += 120;
     else if (it._nom.includes(w)) s += 60;
+    if (nomSeul) continue;
     if (it._tags.includes(w)) s += 30;
     if (hit(it._acc, w)) s += 15;
   }
@@ -108,6 +109,24 @@ function sorted(list) {
 }
 const plural = (n, one, many) => `${n} ${n > 1 ? many : one}`;
 const filtersActive = () => state.q || state.tarifs.size || $("source").value;
+
+// ---------- Familles ----------
+// Une offre, une extension ou une déclinaison porte « famille » (slug du produit) : elle vit dans la fiche du produit
+// au lieu de prendre une ligne à côté. Elle réapparaît seule quand le produit n'est pas dans la liste affichée
+// (filtre Étudiant, autre chapitre) ou quand la recherche la vise mieux que lui (« claude pro » → Claude Pro).
+let enfants = {};
+const ecartesVisibles = () => $("ecartes").checked;
+const declinaisons = (it) => (enfants[it.slug] || []).filter((k) => k.statut !== "Écarté" || ecartesVisibles());
+const memeFamille = (a, b) => a.famille === b.slug || b.famille === a.slug || (!!a.famille && a.famille === b.famille);
+// memeTheme : dans un rayon, chaque chapitre se lit seul (le produit doit être dans le même thème pour absorber l'offre).
+function grouper(list, memeTheme = false) {
+  const present = new Map(list.map((it) => [it.slug, it]));
+  return list.filter((it) => {
+    const p = it.famille && present.get(it.famille);
+    if (!p || (memeTheme && p.theme !== it.theme)) return true;
+    return !!state.q && score(it, true) > score(p, true); // le nom seul départage : « copilot » garde la famille groupée
+  });
+}
 
 // ---------- Rendu des petits éléments ----------
 function logo(it, size = "") {
@@ -149,7 +168,7 @@ function row(it, skip, plain = false) {
   const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
   return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
     ${visual}
-    <span><span class="nom">${esc(it.nom)}</span>${it.coeur ? ' <span class="coeur-mark">Coup de cœur</span>' : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
+    <span><span class="nom">${esc(it.nom)}</span>${it.coeur ? ' <span class="coeur-mark">Coup de cœur</span>' : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => k.nom).join(", "))}">+ ${plural(declinaisons(it).length, "déclinaison", "déclinaisons")}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it, 3, [...(Array.isArray(skip) ? skip : []), "Gratuit"])}</span>
   </a></li>`;
 }
@@ -211,14 +230,14 @@ function sizeSpines() {
 function renderChips() {
   const scope = filtered(true, true).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!chap() || it.theme === chap()) && (state.vue !== "nouveautes" || it.lot === maxLot));
   $("chips").innerHTML = CHIPS.map((c) => {
-    const n = scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t))).length;
+    const n = grouper(scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t))), !!state.rayon).length;
     return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(c.label)}, ${plural(n, "outil", "outils")}">${esc(c.label)} <span class="n" aria-hidden="true">${n}</span></button>`;
   }).join("");
 }
 
 function viewSelection() {
   const blocks = rayons.map((r) => {
-    const all = items.filter((it) => rayonOf[it.theme].nom === r.nom && it.statut !== "Écarté");
+    const all = grouper(items.filter((it) => rayonOf[it.theme].nom === r.nom && it.statut !== "Écarté"), true);
     const top = sorted(all.filter((it) => it.coeur)).slice(0, 3);
     const fill = sorted(all.filter((it) => !it.coeur && it.statut === "À tester")).slice(0, 3 - top.length);
     return `<section>
@@ -242,7 +261,7 @@ const joinFr = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} et ${l.at(-1
 function emptyState(where) {
   const filters = [...CHIPS.filter((c) => state.tarifs.has(c.id)).map((c) => c.label), $("source").value && $("source").selectedOptions[0].text].filter(Boolean);
   const what = (state.q ? ` à la recherche « ${state.q} »` : "") + (filters.length ? ` avec ${filters.length > 1 ? "les filtres" : "le filtre"} ${joinFr(filters)}` : "");
-  const ailleurs = where && state.q ? filtered(true).length : 0;
+  const ailleurs = where && state.q ? grouper(filtered(true)).length : 0;
   return `<div class="empty"><p>Aucun outil ne correspond${where}${esc(what)}.</p>
     ${ailleurs ? `<button class="link-btn" type="button" data-partout>Chercher « ${esc(state.q)} » dans toute la bibliothèque (${ailleurs})</button> ` : ""}<button class="link-btn" type="button" data-clear>Retirer les filtres</button></div>`;
 }
@@ -252,7 +271,8 @@ function emptyState(where) {
 const chap = () => (state.theme === "*" ? "" : state.theme);
 function viewRayon() {
   const r = rayons.find((x) => x.nom === state.rayon);
-  const base = filtered(true).filter((it) => rayonOf[it.theme].nom === r.nom);
+  if (state.theme && state.theme !== "*" && !r.themes.includes(state.theme)) state.theme = ""; // ancien lien vers un thème renommé
+  const base = grouper(filtered(true).filter((it) => rayonOf[it.theme].nom === r.nom), true);
   const list = sorted(chap() ? base.filter((it) => it.theme === chap()) : base);
   const tcount = (t) => base.filter((it) => it.theme === t).length;
   const themes = r.themes.filter(tcount);
@@ -296,7 +316,7 @@ function chipGroups(list) {
 }
 
 function viewResults() {
-  const list = sorted(filtered(true));
+  const list = grouper(sorted(filtered(true)));
   if (!list.length) {
     $("list").innerHTML = emptyState("");
     $("count").textContent = "0 résultat";
@@ -341,7 +361,7 @@ const pileMarkdown = () => pile.map((s) => bySlug[s]).filter(Boolean)
 const pileBtn = (it) => `<button class="btn" type="button" data-pile="${esc(it.slug)}" aria-pressed="${inPile(it.slug)}">${inPile(it.slug) ? "Retirer de ma pile" : "Mettre de côté"}</button>`;
 
 function viewNouveautes() {
-  const list = sorted(filtered(true).filter((it) => it.lot === maxLot));
+  const list = grouper(sorted(filtered(true).filter((it) => it.lot === maxLot)));
   $("list").innerHTML = !list.length ? `<div class="rayon-head"><h2>Nouveautés</h2></div>${emptyState(" parmi les nouveautés")}` : `<div class="rayon-head"><h2>Nouveautés</h2><p>Les derniers outils et lectures ajoutés au catalogue.</p>
     <button class="link-btn" type="button" data-home>Revenir à la sélection</button></div>` +
     rayons.map((r) => {
@@ -402,8 +422,11 @@ function openFiche(slug, push = true) {
   // Outil payant ou freemium : trois voisins du même thème entièrement gratuits, open source ou offerts aux étudiants.
   const libre = (x) => (x.tarif || []).some((t) => ["Gratuit", "Open source", "Étudiant"].includes(t)) && !(x.tarif || []).includes("Payant");
   const gratuits = (it.tarif || []).some((t) => t === "Payant" || t === "Freemium") && !(it.tarif || []).includes("Gratuit")
-    ? sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && libre(x))).slice(0, 3) : [];
-  const alts = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !gratuits.includes(x))).slice(0, 5);
+    ? sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.famille && !memeFamille(x, it) && libre(x))).slice(0, 3) : [];
+  const alts = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.famille && !memeFamille(x, it) && !gratuits.includes(x))).slice(0, 5);
+  const parent = it.famille && bySlug[it.famille];
+  const kids = sorted(declinaisons(it));
+  const soeurs = parent ? sorted(declinaisons(parent).filter((k) => k.slug !== it.slug)) : [];
   const f = $("fiche");
   f.style.setProperty("--bind", colorOf(it));
   const links = accessList(it);
@@ -415,11 +438,14 @@ function openFiche(slug, push = true) {
     </header>
     <div class="body">
       ${it.accroche ? `<p class="acc">${esc(it.accroche)}</p>` : ""}
+      ${parent ? `<p class="famille">Fait partie de <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(parent.nom)}</a></p>` : ""}
       <div class="tags">${pills(it, 4)}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? '<span class="pill s-coeur">Coup de cœur</span>' : ""}</div>
       <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">Copier le lien de la fiche</button>${pileBtn(it)}</div>
       ${utileDesc(it) ? `<h3>À quoi ça sert</h3><p>${esc(it.description)}</p>` : ""}
       ${(it.usage || []).length ? `<h3>Cas d'usage</h3><ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
       ${it.offre ? `<h3>Offre et points d'attention</h3><p class="offre">${esc(it.offre)}</p>` : ""}
+      ${kids.length ? `<h3>Offres, extensions et déclinaisons</h3><ul class="entries vedettes">${kids.map((k) => row(k, [], true)).join("")}</ul>` : ""}
+      ${soeurs.length ? `<h3>Dans la même famille</h3><div class="alts">${soeurs.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
       ${img ? `<img class="apercu" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
       ${comparePicker(it)}
       ${gratuits.length ? `<h3>Alternatives gratuites</h3><ul class="entries vedettes">${gratuits.map((a) => row(a, ["Gratuit"], true)).join("")}</ul>` : ""}
@@ -665,6 +691,7 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     data = data.filter((it) => rayonOf[it.theme] || console.warn(`Fiche ignorée, thème inconnu : ${it.slug} (${it.theme})`));
     items = data.map((it) => ({ ...it, coeur: !!it.coeur, _nom: norm(it.nom).trim(), _tags: norm((it.tags || []).join(" ")), _acc: norm(it.accroche), _hay: norm([it.nom, it.accroche, it.description, it.offre, it.theme, it.licence, ...(it.usage || []), ...(it.tags || [])].join(" ")) }));
     for (const it of items) bySlug[it.slug] = it;
+    for (const it of items) if (it.famille && bySlug[it.famille]) (enfants[it.famille] ||= []).push(it);
     maxLot = Math.max(1, ...items.map((it) => it.lot || 1));
     readHash();
     render();

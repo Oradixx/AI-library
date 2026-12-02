@@ -31,10 +31,9 @@
   "nom": "API et offres",
   "couleur": "#9a3019",
   "themes": [
-   "Assistants IA grand public",
+   "Assistants IA et abonnements",
    "Fournisseurs d'API et modèles cloud",
    "Routeurs et proxys LLM",
-   "Abonnements IA et offres grand public",
    "Offres étudiantes et packs"
   ]
  },

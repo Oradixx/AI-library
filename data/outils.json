@@ -1001,7 +1001,8 @@
    "Migrer ses habitudes Gemini CLI vers agy"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "antigravity-ide-appli-agy"
  },
  {
   "nom": "Gemini CLI",
@@ -1058,7 +1059,7 @@
   "lot": 1
  },
  {
-  "nom": "GitHub Copilot (Free)",
+  "nom": "GitHub Copilot",
   "theme": "Agents de code et harnais (CLI)",
   "url": "https://github.com/features/copilot",
   "tarif": [
@@ -1106,7 +1107,8 @@
    "Utiliser Copilot hors de l'éditeur de code"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "github-copilot-free"
  },
  {
   "nom": "cagent",
@@ -1349,7 +1351,8 @@
    "Automatiser des démarches répétitives dans le navigateur"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-ai"
  },
  {
   "nom": "claude-code-router",
@@ -2212,7 +2215,7 @@
  },
  {
   "nom": "Claude Pro",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://claude.ai",
   "tarif": [
    "Payant"
@@ -2235,11 +2238,12 @@
    "Coder avec Claude Code sur le même abonnement"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-ai"
  },
  {
   "nom": "Google AI Plus",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://one.google.com/ai",
   "tarif": [
    "Étudiant",
@@ -2263,11 +2267,12 @@
    "Profiter d'un an offert en tant qu'étudiant"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini"
  },
  {
   "nom": "Google AI Pro / Ultra",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://one.google.com/ai",
   "tarif": [
    "Payant"
@@ -2290,11 +2295,12 @@
    "Activer l'agent Gemini Spark inclus dès Google AI Pro"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini"
  },
  {
   "nom": "Gemini Notebook (ex-NotebookLM)",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://notebooklm.google.com",
   "tarif": [
    "Gratuit",
@@ -2318,11 +2324,12 @@
    "Réviser un cours à partir de ses notes"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini"
  },
  {
   "nom": "Gemini Deep Research",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://gemini.google.com",
   "tarif": [
    "Étudiant"
@@ -2345,11 +2352,12 @@
    "Préparer un dossier documenté avec ses sources"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini"
  },
  {
   "nom": "ChatGPT Plus étudiant",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Offres étudiantes et packs",
   "url": "https://chatgpt.com",
   "tarif": [
    "Étudiant"
@@ -2370,7 +2378,8 @@
    "Comparer avec les offres étudiantes disponibles en France"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "chatgpt"
  },
  {
   "nom": "Oracle Cloud Always Free",
@@ -9674,7 +9683,8 @@
    "Générer des tests pour une fonction"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "github-copilot-free"
  },
  {
   "nom": "google.geminicodeassist",
@@ -9700,7 +9710,8 @@
    "Générer du code à partir d'un commentaire"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini-cli"
  },
  {
   "nom": "google.gemini-cli-vscode-ide-companion",
@@ -9725,7 +9736,8 @@
    "Relire les modifications proposées dans le diff de VS Code"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini-cli"
  },
  {
   "nom": "prompt-deeper",
@@ -11972,7 +11984,8 @@
    "Tester un contexte annoncé d'un million de tokens"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "google-ai-studio-gemini-api"
  },
  {
   "nom": "Cursor Pro étudiant",
@@ -11997,7 +12010,8 @@
    "Vérifier l'offre en cours sur la page étudiante de Cursor"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "cursor"
  },
  {
   "nom": "Claude for Education",
@@ -12022,7 +12036,8 @@
    "Vérifier si son université a un partenariat avec Anthropic"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-ai"
  },
  {
   "nom": "Perplexity Pro (.edu)",
@@ -12050,7 +12065,8 @@
    "Préparer un exposé à partir de recherches sourcées"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "perplexity"
  },
  {
   "nom": "GitHub Copilot via Student Pack",
@@ -12075,7 +12091,8 @@
    "Vérifier que les activations ont repris avant de faire la demande"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "github-copilot-free"
  },
  {
   "nom": "Claude Max pour mainteneurs open source",
@@ -12100,7 +12117,8 @@
    "Vérifier les critères de dépôts dépendants et de PR fusionnées"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-ai"
  },
  {
   "nom": "OpenAI Codex for OSS",
@@ -12125,7 +12143,8 @@
    "Déléguer à Codex des tâches de maintenance sur ses dépôts"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "codex-cli"
  },
  {
   "nom": "Programmes startups (OpenAI, Anthropic, Google Cloud, NVIDIA Inception)",
@@ -12204,7 +12223,8 @@
    "Comprendre comment réclamer un crédit depuis Claude Code"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-code"
  },
  {
   "nom": "Cloudflare (Durable Objects pour Codex)",
@@ -19664,7 +19684,8 @@
    "Faire coder sans toucher sa machine"
   ],
   "slug": "cursor-cloud-agents",
-  "lot": 2
+  "lot": 2,
+  "famille": "cursor"
  },
  {
   "nom": "Algrow (MCP YouTube)",
@@ -23040,7 +23061,7 @@
  },
  {
   "nom": "ChatGPT",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://chatgpt.com",
   "tarif": [
    "Freemium"
@@ -23067,7 +23088,7 @@
  },
  {
   "nom": "Claude",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://claude.ai",
   "tarif": [
    "Freemium"
@@ -23094,7 +23115,7 @@
  },
  {
   "nom": "Gemini",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://gemini.google.com",
   "tarif": [
    "Freemium"
@@ -23121,7 +23142,7 @@
  },
  {
   "nom": "Le Chat (Mistral)",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://chat.mistral.ai",
   "tarif": [
    "Freemium"
@@ -23148,7 +23169,7 @@
  },
  {
   "nom": "Perplexity",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://www.perplexity.ai",
   "tarif": [
    "Freemium"
@@ -23174,7 +23195,7 @@
  },
  {
   "nom": "Grok",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://grok.com",
   "tarif": [
    "Freemium"
@@ -23200,7 +23221,7 @@
  },
  {
   "nom": "Microsoft Copilot",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://copilot.microsoft.com",
   "tarif": [
    "Freemium"
@@ -23226,7 +23247,7 @@
  },
  {
   "nom": "DeepSeek (chat)",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://chat.deepseek.com",
   "tarif": [
    "Gratuit"
@@ -23252,7 +23273,7 @@
  },
  {
   "nom": "Kimi",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://www.kimi.com",
   "tarif": [
    "Freemium"
@@ -23278,7 +23299,7 @@
  },
  {
   "nom": "Qwen Chat",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://chat.qwen.ai",
   "tarif": [
    "Gratuit"
@@ -23304,7 +23325,7 @@
  },
  {
   "nom": "Meta AI",
-  "theme": "Assistants IA grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://www.meta.ai",
   "tarif": [
    "Gratuit"
@@ -24393,7 +24414,7 @@
  },
  {
   "nom": "Claude Max",
-  "theme": "Abonnements IA et offres grand public",
+  "theme": "Assistants IA et abonnements",
   "url": "https://claude.com/pricing",
   "tarif": [
    "Payant"
@@ -24417,7 +24438,8 @@
    "Travailler toute la journée sur des projets Claude"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "claude-ai"
  },
  {
   "nom": "Biome",
@@ -26759,7 +26781,8 @@
    "Vérifier quels plugins sont des plugins Anthropic internes et lesquels sont externes"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "claude-code"
  },
  {
   "nom": "vercel-labs/agent-skills",
@@ -26933,7 +26956,8 @@
    "Ajouter des skills Expo ou Netlify à un projet Codex"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "codex-cli"
  },
  {
   "nom": "ComposioHQ/awesome-claude-skills",

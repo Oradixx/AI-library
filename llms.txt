@@ -11,14 +11,14 @@ Fiche d'un outil pour un humain : https://oradixx.github.io/AI-library/#outil=<s
 
 - [Index compact](https://oradixx.github.io/AI-library/llms-full.txt) : une ligne par outil, rangé par rayon et par thème (environ 40 000 tokens).
 - [Fiches complètes](https://oradixx.github.io/AI-library/data/outils.json) : JSON, un objet par outil (slug, nom, theme, url, liens, tarif, description,
-  accroche, usage, offre, licence, tags). Gros fichier : le filtrer plutôt que le lire en entier.
+  accroche, usage, offre, licence, tags, famille = slug du produit parent d'une offre ou extension). Gros fichier : le filtrer plutôt que le lire en entier.
 - [Rayons et thèmes](https://oradixx.github.io/AI-library/data/rayons.json)
 
 ## Rayons
 
 - Agents : Agents personnels permanents, Orchestrateurs et cockpits d'agents, Agents de code et harnais (CLI), Frameworks et runtimes d'agents, Mémoire d'agent, Coûts, cache et fiabilité, Outils d'agent, MCP et navigateur, Sandboxes
 - Modèles : Modèles locaux (LLM), Modèles de décision et classement, Embeddings, OCR et documents, Moteurs d'inférence locale, Mesure et benchmarks, Benchmarks de référence, Fine-tuning et ML, IA non censurée (abliterated)
-- API et offres : Assistants IA grand public, Fournisseurs d'API et modèles cloud, Routeurs et proxys LLM, Abonnements IA et offres grand public, Offres étudiantes et packs
+- API et offres : Assistants IA et abonnements, Fournisseurs d'API et modèles cloud, Routeurs et proxys LLM, Offres étudiantes et packs
 - Héberger : Hébergement, VPS et PaaS, GPU et calcul, Réseau et exposition
 - Construire : Outils dev et productivité, Langages, runtimes et bibliothèques, Data, bases et backend, RAG, recherche et bases vectorielles, DevOps et infra, Terminal et shell, Mac : applications, Extensions VS Code, Sites et générateurs de docs
 - Design : Design et UI
