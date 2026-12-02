@@ -21,7 +21,7 @@ Fiche d'un outil pour un humain : https://oradixx.github.io/AI-library/#outil=<s
 - API et offres : Assistants IA et abonnements, Fournisseurs d'API et modèles cloud, Routeurs et proxys LLM, Offres étudiantes et packs
 - Héberger : Hébergement, VPS et PaaS, GPU et calcul, Réseau et exposition
 - Construire : Outils dev et productivité, Langages, runtimes et bibliothèques, Data, bases et backend, RAG, recherche et bases vectorielles, DevOps et infra, Terminal et shell, Mac : applications, Extensions VS Code, Sites et générateurs de docs
-- Design : Design et UI
+- Design : Outils de design et maquettes, Créer une interface ou une appli par IA, Bibliothèques de composants, Icônes, couleurs et ressources graphiques, Inspiration et références, Image, vidéo et motion par IA
 - Skills : Skills et plugins choisis, Catalogue des 1 116 skills
 - Lire et apprendre : Articles, études et méthodes, Annuaires et listes de services, Opportunités et concours, Écartés
 

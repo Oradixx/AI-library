@@ -783,64 +783,79 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ## Design
 
-### Design et UI
+### Outils de design et maquettes
+
+- Canva — Création de visuels, présentations et posts sociaux à partir de modèles, avec IA. Freemium. https://www.canva.com (canva-design)
+- Figma — Outil collaboratif de conception d'interfaces, de prototypes et de systèmes de design. Freemium. https://www.figma.com (figma-design)
+- gui (brijr) — Outil open source où un agent conçoit des interfaces, avec Paper. Gratuit. https://github.com/brijr/gui (gui-brijr)
+- Paper — Outil de design où des agents IA travaillent sur les maquettes. Gratuit. https://paper.design (paper)
+
+### Créer une interface ou une appli par IA
+
+- Bolt.new — Génère, exécute et prévisualise une application web à partir d'un prompt. Freemium. https://bolt.new (bolt-new)
+- Construct (Tobia Donadon) — Skills et bibliothèque de design pour qu'un agent produise de meilleures maquettes. Freemium. https://www.tobiadonadon.com/projects/construct (construct-tobia-donadon)
+- elayadesign AI designer skill — Skill open source qui fait concevoir des landing pages par l'IA. Gratuit. https://github.com/elayadesign (elayadesign-ai-designer-skill)
+- Lovable — Crée une application web complète à partir d'une conversation, puis la fait évoluer. Freemium. https://lovable.dev (lovable)
+- v0 (Vercel) — Génère des interfaces web React à partir d'une description, avec code à intégrer. Freemium. https://v0.app (v0-vercel)
+
+### Bibliothèques de composants
 
 - Aceternity UI — Composants React animés avec Tailwind et Framer Motion. Freemium. https://ui.aceternity.com (aceternity-ui)
-- Adobe Firefly — Générateur d'images, vidéos et effets par IA d'Adobe, fonctionnant à base de crédits. Freemium. https://firefly.adobe.com (adobe-firefly)
 - affectui.com — Bibliothèque de plus de 220 composants et écrans d'interface. Gratuit. https://affectui.com (affectui-com)
-- Amicro.dev — Ressource design pour ceux qui créent des sites avec l'IA. Gratuit. https://amicro.dev (amicro-dev)
 - Astryx — Design system React personnalisable. Gratuit. https://astryx.atmeta.com (astryx)
 - BoardUI — Composants d'interface pour produits modernes. Freemium. https://boardui.com (boardui)
-- Bolt.new — Génère, exécute et prévisualise une application web à partir d'un prompt. Freemium. https://bolt.new (bolt-new)
-- Brosses : dessiner des chaînes — Astuce pour dessiner des chaînes avec des brosses. Gratuit. (brosses-dessiner-des-chaines)
-- Canva — Création de visuels, présentations et posts sociaux à partir de modèles, avec IA. Freemium. https://www.canva.com (canva-design)
-- ComfyUI (challenge Open Source Higgsfield) — Interface en nœuds pour générer des images et des vidéos par IA. Gratuit. https://www.comfy.org (comfyui-challenge-open-source-higgsfield)
-- Construct (Tobia Donadon) — Skills et bibliothèque de design pour qu'un agent produise de meilleures maquettes. Freemium. https://www.tobiadonadon.com/projects/construct (construct-tobia-donadon)
-- designeer.xyz — Outils de design pour éviter le rendu générique des interfaces faites par IA. Gratuit. https://designeer.xyz (designeer-xyz)
-- designeng.tools — Sélection d'outils de design engineering, entre maquette et code. Gratuit. https://designeng.tools (designeng-tools)
-- elayadesign AI designer skill — Skill open source qui fait concevoir des landing pages par l'IA. Gratuit. https://github.com/elayadesign (elayadesign-ai-designer-skill)
-- Figma — Outil collaboratif de conception d'interfaces, de prototypes et de systèmes de design. Freemium. https://www.figma.com (figma-design)
-- Font Awesome — Bibliothèque d'icônes pour le web, version libre et formules payantes. Freemium, Open source. https://fontawesome.com (font-awesome)
-- gui (brijr) — Outil open source où un agent conçoit des interfaces, avec Paper. Gratuit. https://github.com/brijr/gui (gui-brijr)
-- Higgsfield — Plateforme de génération d'images et de vidéos par IA. Gratuit. https://higgsfield.ai (higgsfield)
-- homerun.app — Exemple de site refait avec Opus 5.5 et Higgsfield. Gratuit. https://homerun.app (homerun-app)
-- HorizonX — Bibliothèque d'assets d'interface haut de gamme. Freemium. https://horizonx.so (horizonx)
-- HyperFrames — Produit des vidéos de démo à partir de code. Gratuit. https://github.com/heygen-com/hyperframes (hyperframes)
-- Implicit-surface 3D (GLSL) — Modèle 3D en 27 ko de GLSL, généré par un LLM. Gratuit. (implicit-surface-3d-glsl)
-- inspora.design — Inspiration d'interfaces pour les vibecoders qui créent avec l'IA. Gratuit. https://inspora.design (inspora-design)
-- insposite.com — Sites web sélectionnés pour trouver l'inspiration. Gratuit. https://insposite.com (insposite-com)
 - kite.new — Système de composants et de design tokens pour des interfaces cohérentes. Gratuit. https://kite.new (kite-new)
-- Kling AI — Génération de vidéos par IA à partir de texte ou d'image, avec crédits gratuits. Freemium. https://klingai.com (kling-ai)
-- layro.dev — Mises en page gratuites à réutiliser pour ses sites. Gratuit. https://layro.dev (layro-dev)
-- Lovable — Crée une application web complète à partir d'une conversation, puis la fait évoluer. Freemium. https://lovable.dev (lovable)
-- Lucide — Bibliothèque d'icônes SVG open source, cohérente et légère. Gratuit, Open source. https://lucide.dev (lucide)
-- ManimGX — Moteur d'animation 3D en Rust, conçu pour être piloté par des agents. Gratuit. https://github.com/academa-labs/manimgx (manimgx)
 - Material UI (MUI) — Bibliothèque de composants React suivant les principes Material Design. Gratuit, Open source. https://mui.com (material-ui)
-- Midjourney — Génération d'images par IA réputée pour la qualité esthétique et la direction artistique. Payant. https://www.midjourney.com (midjourney)
-- Motion Lab — Méthode pour réaliser des vidéos de démonstration. Gratuit. (motion-lab)
-- MotionVideo — Galerie de motion design avec prompts, MCP et skill pour agents de code. Freemium. https://motionvideo.xyz (motionvideo)
 - Obsidian UI — Composants React animés à intégrer dans un site. Freemium. https://obsidianui.dev (obsidian-ui)
 - opensourceui.in — Composants d'interface open source à intégrer dans ses projets. Gratuit. https://opensourceui.in (opensourceui-in)
-- Opus 5.5 pour le motion design — Article sur le motion design avec Opus 5.5 à la place d'After Effects. Gratuit. (opus-5-5-pour-le-motion-design)
-- palletism.art — Palettes de couleurs pour ses projets de design. Gratuit. https://palletism.art (palletism-art)
-- Paper — Outil de design où des agents IA travaillent sur les maquettes. Gratuit. https://paper.design (paper)
 - Plonk — Composants React proposés avec quatre personnalités au choix. Gratuit. (plonk)
-- Portfolio 0z5a.github.io — Portfolio avec une page d'accueil agréable à parcourir. Gratuit. (portfolio-0z5a-github-io)
-- Portfolio d'Arthur Garnier — Portfolio frontend soigné, bonne référence pour refaire le sien. Gratuit. https://arthuuur.com (portfolio-arthur-garnier)
-- Portfolio hancore.dev — Portfolio en ligne à consulter comme source d'inspiration. Gratuit. https://hancore.dev (portfolio-hancore-dev)
-- promo-video-generator — Génère des vidéos promotionnelles pour présenter un produit. Gratuit. https://github.com/visser23/promo-video-generator (promo-video-generator)
-- rareui.com — Ressources d'interface pour sortir du rendu générique de l'IA. Gratuit. https://rareui.com (rareui-com)
-- Remotion — Crée des vidéos par programmation avec des composants React. Gratuit. https://www.remotion.dev (remotion)
 - ruixen.com — Bibliothèque de composants UI pensée pour travailler avec Claude. Gratuit. https://ruixen.com (ruixen-com)
-- Runway — Génération et retouche de vidéos par IA, fonctionnant à base de crédits. Freemium. https://runwayml.com (runway)
 - shadcn/ui — Composants React copiés dans votre projet, stylés avec Tailwind CSS. Gratuit, Open source. https://ui.shadcn.com (shadcn-ui)
+- ui.watermelon.sh — Bibliothèque de composants d'interface pour projets web. Gratuit. https://ui.watermelon.sh (ui-watermelon-sh)
+- uiarc.dev — Bibliothèque de composants d'interface au style original. Gratuit. https://uiarc.dev (uiarc-dev)
+
+### Icônes, couleurs et ressources graphiques
+
+- Amicro.dev — Ressource design pour ceux qui créent des sites avec l'IA. Gratuit. https://amicro.dev (amicro-dev)
+- Brosses : dessiner des chaînes — Astuce pour dessiner des chaînes avec des brosses. Gratuit. (brosses-dessiner-des-chaines)
+- designeer.xyz — Outils de design pour éviter le rendu générique des interfaces faites par IA. Gratuit. https://designeer.xyz (designeer-xyz)
+- Font Awesome — Bibliothèque d'icônes pour le web, version libre et formules payantes. Freemium, Open source. https://fontawesome.com (font-awesome)
+- HorizonX — Bibliothèque d'assets d'interface haut de gamme. Freemium. https://horizonx.so (horizonx)
+- Lucide — Bibliothèque d'icônes SVG open source, cohérente et légère. Gratuit, Open source. https://lucide.dev (lucide)
+- palletism.art — Palettes de couleurs pour ses projets de design. Gratuit. https://palletism.art (palletism-art)
+- rareui.com — Ressources d'interface pour sortir du rendu générique de l'IA. Gratuit. https://rareui.com (rareui-com)
 - skill-issue.in — Ressource de design pour améliorer ses interfaces. Gratuit. https://skill-issue.in (skill-issue-in)
 - stickitupx — Outil gratuit en ligne pour créer des stickers. Gratuit. https://stickitupx.vercel.app (stickitupx)
 - transitions.dev — Collection de transitions d'interface fluides. Gratuit. https://transitions.dev (transitions-dev)
-- ui.watermelon.sh — Bibliothèque de composants d'interface pour projets web. Gratuit. https://ui.watermelon.sh (ui-watermelon-sh)
-- uiarc.dev — Bibliothèque de composants d'interface au style original. Gratuit. https://uiarc.dev (uiarc-dev)
+
+### Inspiration et références
+
+- designeng.tools — Sélection d'outils de design engineering, entre maquette et code. Gratuit. https://designeng.tools (designeng-tools)
+- homerun.app — Exemple de site refait avec Opus 5.5 et Higgsfield. Gratuit. https://homerun.app (homerun-app)
+- inspora.design — Inspiration d'interfaces pour les vibecoders qui créent avec l'IA. Gratuit. https://inspora.design (inspora-design)
+- insposite.com — Sites web sélectionnés pour trouver l'inspiration. Gratuit. https://insposite.com (insposite-com)
+- layro.dev — Mises en page gratuites à réutiliser pour ses sites. Gratuit. https://layro.dev (layro-dev)
+- Portfolio 0z5a.github.io — Portfolio avec une page d'accueil agréable à parcourir. Gratuit. (portfolio-0z5a-github-io)
+- Portfolio d'Arthur Garnier — Portfolio frontend soigné, bonne référence pour refaire le sien. Gratuit. https://arthuuur.com (portfolio-arthur-garnier)
+- Portfolio hancore.dev — Portfolio en ligne à consulter comme source d'inspiration. Gratuit. https://hancore.dev (portfolio-hancore-dev)
 - underrated.space — Sélection de ressources design peu connues. Gratuit. https://underrated.space (underrated-space)
-- v0 (Vercel) — Génère des interfaces web React à partir d'une description, avec code à intégrer. Freemium. https://v0.app (v0-vercel)
+
+### Image, vidéo et motion par IA
+
+- Adobe Firefly — Générateur d'images, vidéos et effets par IA d'Adobe, fonctionnant à base de crédits. Freemium. https://firefly.adobe.com (adobe-firefly)
+- ComfyUI (challenge Open Source Higgsfield) — Interface en nœuds pour générer des images et des vidéos par IA. Gratuit. https://www.comfy.org (comfyui-challenge-open-source-higgsfield)
+- Higgsfield — Plateforme de génération d'images et de vidéos par IA. Gratuit. https://higgsfield.ai (higgsfield)
+- HyperFrames — Produit des vidéos de démo à partir de code. Gratuit. https://github.com/heygen-com/hyperframes (hyperframes)
+- Implicit-surface 3D (GLSL) — Modèle 3D en 27 ko de GLSL, généré par un LLM. Gratuit. (implicit-surface-3d-glsl)
+- Kling AI — Génération de vidéos par IA à partir de texte ou d'image, avec crédits gratuits. Freemium. https://klingai.com (kling-ai)
+- ManimGX — Moteur d'animation 3D en Rust, conçu pour être piloté par des agents. Gratuit. https://github.com/academa-labs/manimgx (manimgx)
+- Midjourney — Génération d'images par IA réputée pour la qualité esthétique et la direction artistique. Payant. https://www.midjourney.com (midjourney)
+- Motion Lab — Méthode pour réaliser des vidéos de démonstration. Gratuit. (motion-lab)
+- MotionVideo — Galerie de motion design avec prompts, MCP et skill pour agents de code. Freemium. https://motionvideo.xyz (motionvideo)
+- Opus 5.5 pour le motion design — Article sur le motion design avec Opus 5.5 à la place d'After Effects. Gratuit. (opus-5-5-pour-le-motion-design)
+- promo-video-generator — Génère des vidéos promotionnelles pour présenter un produit. Gratuit. https://github.com/visser23/promo-video-generator (promo-video-generator)
+- Remotion — Crée des vidéos par programmation avec des composants React. Gratuit. https://www.remotion.dev (remotion)
+- Runway — Génération et retouche de vidéos par IA, fonctionnant à base de crédits. Freemium. https://runwayml.com (runway)
 
 ## Skills
 

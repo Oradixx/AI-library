@@ -10256,7 +10256,7 @@
  },
  {
   "nom": "uiarc.dev",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://uiarc.dev",
   "tarif": [
    "Gratuit"
@@ -10281,7 +10281,7 @@
  },
  {
   "nom": "affectui.com",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://affectui.com",
   "tarif": [
    "Gratuit"
@@ -10306,7 +10306,7 @@
  },
  {
   "nom": "Remotion",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://www.remotion.dev",
   "tarif": [
    "Gratuit"
@@ -10332,7 +10332,7 @@
  },
  {
   "nom": "HyperFrames",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/heygen-com/hyperframes",
   "tarif": [
    "Gratuit"
@@ -10357,7 +10357,7 @@
  },
  {
   "nom": "Motion Lab",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -13833,7 +13833,7 @@
  },
  {
   "nom": "inspora.design",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://inspora.design",
   "tarif": [
    "Gratuit"
@@ -13858,7 +13858,7 @@
  },
  {
   "nom": "layro.dev",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://layro.dev",
   "tarif": [
    "Gratuit"
@@ -13883,7 +13883,7 @@
  },
  {
   "nom": "ui.watermelon.sh",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://ui.watermelon.sh",
   "tarif": [
    "Gratuit"
@@ -13908,7 +13908,7 @@
  },
  {
   "nom": "underrated.space",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://underrated.space",
   "tarif": [
    "Gratuit"
@@ -13933,7 +13933,7 @@
  },
  {
   "nom": "designeer.xyz",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://designeer.xyz",
   "tarif": [
    "Gratuit"
@@ -13958,7 +13958,7 @@
  },
  {
   "nom": "designeng.tools",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://designeng.tools",
   "tarif": [
    "Gratuit"
@@ -13983,7 +13983,7 @@
  },
  {
   "nom": "insposite.com",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://insposite.com",
   "tarif": [
    "Gratuit"
@@ -14008,7 +14008,7 @@
  },
  {
   "nom": "opensourceui.in",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://opensourceui.in",
   "tarif": [
    "Gratuit"
@@ -14033,7 +14033,7 @@
  },
  {
   "nom": "ruixen.com",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://ruixen.com",
   "tarif": [
    "Gratuit"
@@ -14058,7 +14058,7 @@
  },
  {
   "nom": "rareui.com",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://rareui.com",
   "tarif": [
    "Gratuit"
@@ -14083,7 +14083,7 @@
  },
  {
   "nom": "palletism.art",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://palletism.art",
   "tarif": [
    "Gratuit"
@@ -14108,7 +14108,7 @@
  },
  {
   "nom": "Plonk",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14134,7 +14134,7 @@
  },
  {
   "nom": "Amicro.dev",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://amicro.dev",
   "tarif": [
    "Gratuit"
@@ -14159,7 +14159,7 @@
  },
  {
   "nom": "skill-issue.in",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://skill-issue.in",
   "tarif": [
    "Gratuit"
@@ -14184,7 +14184,7 @@
  },
  {
   "nom": "stickitupx",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://stickitupx.vercel.app",
   "tarif": [
    "Gratuit"
@@ -14209,7 +14209,7 @@
  },
  {
   "nom": "kite.new",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://kite.new",
   "tarif": [
    "Gratuit"
@@ -14234,7 +14234,7 @@
  },
  {
   "nom": "gui (brijr)",
-  "theme": "Design et UI",
+  "theme": "Outils de design et maquettes",
   "url": "https://github.com/brijr/gui",
   "tarif": [
    "Gratuit"
@@ -14259,7 +14259,7 @@
  },
  {
   "nom": "Paper",
-  "theme": "Design et UI",
+  "theme": "Outils de design et maquettes",
   "url": "https://paper.design",
   "tarif": [
    "Gratuit"
@@ -14284,7 +14284,7 @@
  },
  {
   "nom": "homerun.app",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://homerun.app",
   "tarif": [
    "Gratuit"
@@ -14309,7 +14309,7 @@
  },
  {
   "nom": "Higgsfield",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://higgsfield.ai",
   "tarif": [
    "Gratuit"
@@ -14334,7 +14334,7 @@
  },
  {
   "nom": "elayadesign AI designer skill",
-  "theme": "Design et UI",
+  "theme": "Créer une interface ou une appli par IA",
   "url": "https://github.com/elayadesign",
   "tarif": [
    "Gratuit"
@@ -14359,7 +14359,7 @@
  },
  {
   "nom": "ManimGX",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/academa-labs/manimgx",
   "tarif": [
    "Gratuit"
@@ -14384,7 +14384,7 @@
  },
  {
   "nom": "promo-video-generator",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/visser23/promo-video-generator",
   "tarif": [
    "Gratuit"
@@ -14409,7 +14409,7 @@
  },
  {
   "nom": "Opus 5.5 pour le motion design",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14435,7 +14435,7 @@
  },
  {
   "nom": "ComfyUI (challenge Open Source Higgsfield)",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://www.comfy.org",
   "tarif": [
    "Gratuit"
@@ -14461,7 +14461,7 @@
  },
  {
   "nom": "Implicit-surface 3D (GLSL)",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14487,7 +14487,7 @@
  },
  {
   "nom": "Portfolio hancore.dev",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://hancore.dev",
   "tarif": [
    "Gratuit"
@@ -14513,7 +14513,7 @@
  },
  {
   "nom": "Portfolio 0z5a.github.io",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14539,7 +14539,7 @@
  },
  {
   "nom": "Brosses : dessiner des chaînes",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -19117,7 +19117,7 @@
  },
  {
   "nom": "HorizonX",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://horizonx.so",
   "tarif": [
    "Freemium"
@@ -19142,7 +19142,7 @@
  },
  {
   "nom": "transitions.dev",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://transitions.dev",
   "tarif": [
    "Gratuit"
@@ -19168,7 +19168,7 @@
  },
  {
   "nom": "BoardUI",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://boardui.com",
   "tarif": [
    "Freemium"
@@ -19193,7 +19193,7 @@
  },
  {
   "nom": "Obsidian UI",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://obsidianui.dev",
   "tarif": [
    "Freemium"
@@ -19219,7 +19219,7 @@
  },
  {
   "nom": "Aceternity UI",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://ui.aceternity.com",
   "tarif": [
    "Freemium"
@@ -19245,7 +19245,7 @@
  },
  {
   "nom": "Astryx",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://astryx.atmeta.com",
   "tarif": [
    "Gratuit"
@@ -20161,7 +20161,7 @@
  },
  {
   "nom": "Construct (Tobia Donadon)",
-  "theme": "Design et UI",
+  "theme": "Créer une interface ou une appli par IA",
   "url": "https://www.tobiadonadon.com/projects/construct",
   "tarif": [
    "Freemium"
@@ -20327,7 +20327,7 @@
  },
  {
   "nom": "MotionVideo",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://motionvideo.xyz",
   "tarif": [
    "Freemium"
@@ -20356,7 +20356,7 @@
  },
  {
   "nom": "Portfolio d'Arthur Garnier",
-  "theme": "Design et UI",
+  "theme": "Inspiration et références",
   "url": "https://arthuuur.com",
   "tarif": [
    "Gratuit"
@@ -25135,7 +25135,7 @@
  },
  {
   "nom": "Figma",
-  "theme": "Design et UI",
+  "theme": "Outils de design et maquettes",
   "url": "https://www.figma.com",
   "tarif": [
    "Freemium"
@@ -25163,7 +25163,7 @@
  },
  {
   "nom": "Canva",
-  "theme": "Design et UI",
+  "theme": "Outils de design et maquettes",
   "url": "https://www.canva.com",
   "tarif": [
    "Freemium"
@@ -25191,7 +25191,7 @@
  },
  {
   "nom": "Midjourney",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://www.midjourney.com",
   "tarif": [
    "Payant"
@@ -25219,7 +25219,7 @@
  },
  {
   "nom": "Adobe Firefly",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://firefly.adobe.com",
   "tarif": [
    "Freemium"
@@ -25247,7 +25247,7 @@
  },
  {
   "nom": "v0 (Vercel)",
-  "theme": "Design et UI",
+  "theme": "Créer une interface ou une appli par IA",
   "url": "https://v0.app",
   "tarif": [
    "Freemium"
@@ -25275,7 +25275,7 @@
  },
  {
   "nom": "Lovable",
-  "theme": "Design et UI",
+  "theme": "Créer une interface ou une appli par IA",
   "url": "https://lovable.dev",
   "tarif": [
    "Freemium"
@@ -25303,7 +25303,7 @@
  },
  {
   "nom": "Bolt.new",
-  "theme": "Design et UI",
+  "theme": "Créer une interface ou une appli par IA",
   "url": "https://bolt.new",
   "tarif": [
    "Freemium"
@@ -25331,7 +25331,7 @@
  },
  {
   "nom": "shadcn/ui",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://ui.shadcn.com",
   "tarif": [
    "Gratuit",
@@ -25360,7 +25360,7 @@
  },
  {
   "nom": "Material UI (MUI)",
-  "theme": "Design et UI",
+  "theme": "Bibliothèques de composants",
   "url": "https://mui.com",
   "tarif": [
    "Gratuit",
@@ -25389,7 +25389,7 @@
  },
  {
   "nom": "Lucide",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://lucide.dev",
   "tarif": [
    "Gratuit",
@@ -25418,7 +25418,7 @@
  },
  {
   "nom": "Font Awesome",
-  "theme": "Design et UI",
+  "theme": "Icônes, couleurs et ressources graphiques",
   "url": "https://fontawesome.com",
   "tarif": [
    "Freemium",
@@ -25447,7 +25447,7 @@
  },
  {
   "nom": "Runway",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://runwayml.com",
   "tarif": [
    "Freemium"
@@ -25475,7 +25475,7 @@
  },
  {
   "nom": "Kling AI",
-  "theme": "Design et UI",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://klingai.com",
   "tarif": [
    "Freemium"
