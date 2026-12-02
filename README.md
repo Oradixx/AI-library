@@ -27,6 +27,7 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 - `data/outils.json` : un objet par outil (`slug`, `nom`, `theme`, `url`, `tarif`, `statut`, `description`, `accroche`, `usage`, `offre`, `licence`, `tags`, `source`, `post`, `coeur`, `image_post`, `liens` : liens complémentaires `[{"label", "url"}]` affichés en boutons dans la fiche, `notes` : réglages et remarques de travail, jamais affichés, `famille` : slug du produit dont la fiche est une offre, une extension ou une déclinaison ; elle est alors rangée sous ce produit dans les listes et réapparaît quand la recherche la vise).
   Règle des tarifs : `Gratuit` seulement si tout est gratuit, sans plafond ni offre payante ; gratuit avec quota ou formule payante = `Freemium` ; coupon ou crédits ponctuels = `Crédits` ; période d'essai = `Essai` ; licence libre = `Open source` en plus.
 - `data/alias.json` : anciens slugs de fiches fusionnées → fiche gardée (liens de partage et `#outil=` continuent de marcher).
+- `data/alias-themes.json` : anciens noms de chapitres → nouveau chapitre ("" = sommaire du rayon), pour que les vieux liens `#theme=` restent valides.
 - `scripts/verifier_donnees.py` : contrôle du catalogue (thèmes, slugs, tarifs, adresses, alias), lancé en tête du workflow ; une erreur bloque la publication.
 - `data/medias.json` : état des liens, images de partage et logos, produits par `scripts/enrich.py`.
 - `data/liens-en-echec.txt` : liens qui ne répondaient pas lors de la dernière vérification.

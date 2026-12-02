@@ -79,6 +79,11 @@ def main():
             erreurs.append(f"alias {vieux} → {neuf} : fiche cible inconnue")
         if vieux in slugs:
             erreurs.append(f"alias {vieux} : ce slug existe encore dans le catalogue")
+    themes = {t for r in rayons for t in r["themes"]}
+    at = ROOT / "data/alias-themes.json"
+    for vieux, neuf in (json.loads(at.read_text(encoding="utf-8")) if at.exists() else {}).items():
+        if neuf and neuf not in themes:
+            erreurs.append(f"alias de thème {vieux} → {neuf} : thème cible inconnu")
     for a in avert:
         print("avertissement :", a)
     for e in erreurs:

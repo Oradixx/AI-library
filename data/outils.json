@@ -1,7 +1,7 @@
 [
  {
   "nom": "Hermes Agent",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/NousResearch/hermes-agent",
   "tarif": [
    "Gratuit",
@@ -30,7 +30,7 @@
  },
  {
   "nom": "OpenClaw",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/openclaw/openclaw",
   "tarif": [
    "Gratuit",
@@ -57,7 +57,7 @@
  },
  {
   "nom": "ZeroClaw",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/zeroclaw-labs/zeroclaw",
   "tarif": [
    "Gratuit",
@@ -87,7 +87,7 @@
  },
  {
   "nom": "nanobot",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/HKUDS/nanobot",
   "tarif": [
    "Gratuit",
@@ -115,7 +115,7 @@
  },
  {
   "nom": "NanoClaw",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/nanocoai/nanoclaw",
   "tarif": [
    "Gratuit",
@@ -143,7 +143,7 @@
  },
  {
   "nom": "IronClaw",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/nearai/ironclaw",
   "tarif": [
    "Gratuit",
@@ -171,7 +171,7 @@
  },
  {
   "nom": "PicoClaw",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/sipeed/picoclaw",
   "tarif": [
    "Gratuit",
@@ -199,7 +199,7 @@
  },
  {
   "nom": "CowAgent",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/zhayujie/CowAgent",
   "tarif": [
    "Gratuit",
@@ -227,7 +227,7 @@
  },
  {
   "nom": "Letta (ex-MemGPT)",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/letta-ai/letta",
   "tarif": [
    "Gratuit",
@@ -255,7 +255,7 @@
  },
  {
   "nom": "OpenJarvis",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/open-jarvis/OpenJarvis",
   "tarif": [
    "Gratuit",
@@ -282,7 +282,7 @@
  },
  {
   "nom": "ElizaOS",
-  "theme": "Agents personnels permanents",
+  "theme": "Frameworks et runtimes d'agents",
   "url": "https://github.com/elizaOS/eliza",
   "tarif": [
    "Gratuit",
@@ -310,7 +310,7 @@
  },
  {
   "nom": "Open Interpreter",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/openinterpreter/open-interpreter",
   "tarif": [
    "Gratuit",
@@ -338,7 +338,7 @@
  },
  {
   "nom": "Open Duet (Anil-matcha)",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -366,7 +366,7 @@
  },
  {
   "nom": "OpenDot (ndunl075)",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -391,7 +391,7 @@
  },
  {
   "nom": "OpenDots (CopilotKit)",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/CopilotKit/OpenDots",
   "tarif": [
    "Gratuit"
@@ -416,7 +416,7 @@
  },
  {
   "nom": "OpenAI dots",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://openai.com",
   "tarif": [
    "Payant"
@@ -441,7 +441,7 @@
  },
  {
   "nom": "Gemini Spark",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://gemini.google.com",
   "tarif": [
    "Payant"
@@ -467,7 +467,7 @@
  },
  {
   "nom": "Grok Bot",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://x.ai",
   "tarif": [
    "Payant"
@@ -493,7 +493,7 @@
  },
  {
   "nom": "OpenMausBot",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -520,7 +520,7 @@
  },
  {
   "nom": "T3 Code",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://t3.codes",
   "tarif": [
    "Gratuit",
@@ -554,7 +554,7 @@
  },
  {
   "nom": "t3boat",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://t3boat.paukraft.com",
   "tarif": [
    "Open source"
@@ -581,7 +581,7 @@
  },
  {
   "nom": "Timon",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/ai-timon/timon",
   "tarif": [
    "Gratuit",
@@ -610,7 +610,7 @@
  },
  {
   "nom": "OpenBot (openbot.run)",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://openbot.run",
   "tarif": [
    "Freemium"
@@ -638,7 +638,7 @@
  },
  {
   "nom": "Oh My OpenAgent",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/code-yeongyu/oh-my-openagent",
   "tarif": [
    "Gratuit",
@@ -666,7 +666,7 @@
  },
  {
   "nom": "Bernstein",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/sipyourdrink-ltd/bernstein",
   "tarif": [
    "Gratuit",
@@ -692,7 +692,7 @@
  },
  {
   "nom": "OrchestrAI",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/samshapley/OrchestrAI",
   "tarif": [
    "Gratuit",
@@ -718,7 +718,7 @@
  },
  {
   "nom": "um-agent-coder",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -744,7 +744,7 @@
  },
  {
   "nom": "keel (Avid)",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -771,7 +771,7 @@
  },
  {
   "nom": "better-vault",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "RAG, recherche et bases vectorielles",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -799,7 +799,7 @@
  },
  {
   "nom": "Claude Code",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://code.claude.com",
   "tarif": [
    "Payant"
@@ -837,7 +837,7 @@
  },
  {
   "nom": "OpenCode",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://opencode.ai",
   "tarif": [
    "Gratuit",
@@ -864,7 +864,7 @@
  },
  {
   "nom": "Crush",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/charmbracelet/crush",
   "tarif": [
    "Gratuit",
@@ -891,7 +891,7 @@
  },
  {
   "nom": "Codex CLI",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/openai/codex",
   "tarif": [
    "Payant",
@@ -925,7 +925,7 @@
  },
  {
   "nom": "Pi",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/earendil-works/pi",
   "tarif": [
    "Gratuit",
@@ -951,7 +951,7 @@
  },
  {
   "nom": "Antigravity (IDE, appli, agy)",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://antigravity.google",
   "tarif": [
    "Étudiant"
@@ -978,7 +978,7 @@
  },
  {
   "nom": "Antigravity CLI (agy)",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://antigravity.google",
   "tarif": [
    "Étudiant"
@@ -1006,7 +1006,7 @@
  },
  {
   "nom": "Gemini CLI",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/google-gemini/gemini-cli",
   "tarif": [
    "Gratuit",
@@ -1033,7 +1033,7 @@
  },
  {
   "nom": "Kiro",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://kiro.dev",
   "tarif": [
    "Crédits"
@@ -1060,7 +1060,7 @@
  },
  {
   "nom": "GitHub Copilot",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/features/copilot",
   "tarif": [
    "Gratuit"
@@ -1085,7 +1085,7 @@
  },
  {
   "nom": "GitHub Copilot CLI",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/github/copilot-cli",
   "tarif": [
    "Freemium"
@@ -1112,7 +1112,7 @@
  },
  {
   "nom": "cagent",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Frameworks et runtimes d'agents",
   "url": "https://github.com/docker/cagent",
   "tarif": [
    "Gratuit",
@@ -1139,7 +1139,7 @@
  },
  {
   "nom": "Cursor",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://cursor.com",
   "tarif": [
    "Freemium"
@@ -1165,7 +1165,7 @@
  },
  {
   "nom": "Mistral Vibe",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://mistral.ai",
   "tarif": [
    "Essai",
@@ -1193,7 +1193,7 @@
  },
  {
   "nom": "Grok CLI",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/superagent-ai/grok-cli",
   "tarif": [
    "Payant"
@@ -1219,7 +1219,7 @@
  },
  {
   "nom": "Cline",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://cline.bot",
   "tarif": [
    "Gratuit",
@@ -1246,7 +1246,7 @@
  },
  {
   "nom": "Aider",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://aider.chat",
   "tarif": [
    "Gratuit",
@@ -1273,7 +1273,7 @@
  },
  {
   "nom": "Goose",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/block/goose",
   "tarif": [
    "Gratuit",
@@ -1301,7 +1301,7 @@
  },
  {
   "nom": "Qwen Code",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/QwenLM/qwen-code",
   "tarif": [
    "Gratuit",
@@ -1328,7 +1328,7 @@
  },
  {
   "nom": "Claude in Chrome",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://claude.ai/chrome",
   "tarif": [
    "Payant"
@@ -1650,7 +1650,7 @@
  },
  {
   "nom": "OpenCode Zen",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://opencode.ai/zen",
   "tarif": [
    "Freemium"
@@ -1677,7 +1677,7 @@
  },
  {
   "nom": "OpenCode Go",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://opencode.ai",
   "tarif": [
    "Payant"
@@ -1702,7 +1702,7 @@
  },
  {
   "nom": "OpenRouter",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://openrouter.ai",
   "tarif": [
    "Freemium"
@@ -1729,7 +1729,7 @@
  },
  {
   "nom": "Google AI Studio (Gemini API)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://aistudio.google.com",
   "tarif": [
    "Freemium"
@@ -1756,7 +1756,7 @@
  },
  {
   "nom": "DeepSeek API",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://platform.deepseek.com",
   "tarif": [
    "Payant"
@@ -1781,7 +1781,7 @@
  },
  {
   "nom": "Groq",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://console.groq.com",
   "tarif": [
    "Freemium"
@@ -1807,7 +1807,7 @@
  },
  {
   "nom": "Cerebras",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://cloud.cerebras.ai",
   "tarif": [
    "Freemium"
@@ -1833,7 +1833,7 @@
  },
  {
   "nom": "Mistral La Plateforme",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://console.mistral.ai",
   "tarif": [
    "Gratuit"
@@ -1860,7 +1860,7 @@
  },
  {
   "nom": "NVIDIA NIM",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://build.nvidia.com",
   "tarif": [
    "Crédits"
@@ -1886,7 +1886,7 @@
  },
  {
   "nom": "Cloudflare Workers AI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://developers.cloudflare.com/workers-ai/",
   "tarif": [
    "Gratuit"
@@ -1911,7 +1911,7 @@
  },
  {
   "nom": "Ollama Cloud",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://ollama.com",
   "tarif": [
    "Freemium"
@@ -1936,7 +1936,7 @@
  },
  {
   "nom": "Nous Portal",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://portal.nousresearch.com",
   "tarif": [
    "Freemium"
@@ -1961,7 +1961,7 @@
  },
  {
   "nom": "GitHub Models",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://docs.github.com/en/github-models",
   "tarif": [
    "Freemium"
@@ -1987,7 +1987,7 @@
  },
  {
   "nom": "Hugging Face Inference",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://huggingface.co/inference-api",
   "tarif": [
    "Freemium"
@@ -2012,7 +2012,7 @@
  },
  {
   "nom": "Cohere",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://cohere.com",
   "tarif": [
    "Freemium"
@@ -2038,7 +2038,7 @@
  },
  {
   "nom": "SambaNova",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://cloud.sambanova.ai",
   "tarif": [
    "Gratuit"
@@ -2063,7 +2063,7 @@
  },
  {
   "nom": "Anthropic API",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://console.anthropic.com",
   "tarif": [
    "Payant"
@@ -2089,7 +2089,7 @@
  },
  {
   "nom": "Qwen4-Max",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://qwen.ai",
   "tarif": [
    "Payant"
@@ -2114,7 +2114,7 @@
  },
  {
   "nom": "Kimi K3",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://platform.moonshot.ai",
   "tarif": [
    "Payant"
@@ -2140,7 +2140,7 @@
  },
  {
   "nom": "GLM-5.3",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://z.ai",
   "tarif": [
    "Gratuit"
@@ -2165,7 +2165,7 @@
  },
  {
   "nom": "Grok (xAI)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://x.ai",
   "tarif": [
    "Freemium"
@@ -2190,7 +2190,7 @@
  },
  {
   "nom": "Inception Mercury",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://www.inceptionlabs.ai",
   "tarif": [
    "Payant"
@@ -2357,7 +2357,7 @@
  },
  {
   "nom": "ChatGPT Plus étudiant",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://chatgpt.com",
   "tarif": [
    "Étudiant"
@@ -2875,7 +2875,7 @@
  },
  {
   "nom": "Kaggle",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://www.kaggle.com",
   "tarif": [
    "Gratuit"
@@ -2900,7 +2900,7 @@
  },
  {
   "nom": "Modal",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://modal.com",
   "tarif": [
    "Crédits"
@@ -2927,7 +2927,7 @@
  },
  {
   "nom": "Lightning AI",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://lightning.ai",
   "tarif": [
    "Freemium"
@@ -2952,7 +2952,7 @@
  },
  {
   "nom": "Google Colab",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://colab.research.google.com",
   "tarif": [
    "Gratuit"
@@ -2979,7 +2979,7 @@
  },
  {
   "nom": "awesome-free-compute-2026",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -3004,7 +3004,7 @@
  },
  {
   "nom": "Tailscale",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://tailscale.com",
   "tarif": [
    "Freemium"
@@ -3030,7 +3030,7 @@
  },
  {
   "nom": "Cloudflare Tunnel",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://www.cloudflare.com/products/tunnel/",
   "tarif": [
    "Gratuit"
@@ -3056,7 +3056,7 @@
  },
  {
   "nom": "Cloudflare WARP",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://one.one.one.one",
   "tarif": [
    "Gratuit"
@@ -3081,7 +3081,7 @@
  },
  {
   "nom": "Nginx",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://nginx.org",
   "tarif": [
    "Open source"
@@ -3108,7 +3108,7 @@
  },
  {
   "nom": "nftables",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://netfilter.org/projects/nftables/",
   "tarif": [
    "Open source"
@@ -3133,7 +3133,7 @@
  },
  {
   "nom": "fail2ban",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://github.com/fail2ban/fail2ban",
   "tarif": [
    "Open source"
@@ -3158,7 +3158,7 @@
  },
  {
   "nom": "Cloudflare Workers / Durable Objects",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://workers.cloudflare.com",
   "tarif": [
    "Freemium"
@@ -3186,7 +3186,7 @@
  },
  {
   "nom": "n8n",
-  "theme": "Réseau et exposition",
+  "theme": "Frameworks et runtimes d'agents",
   "url": "https://n8n.io",
   "tarif": [
    "Gratuit",
@@ -3214,7 +3214,7 @@
  },
  {
   "nom": "GitHub Student Developer Pack",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://education.github.com/pack",
   "tarif": [
    "Étudiant"
@@ -3240,7 +3240,7 @@
  },
  {
   "nom": "JetBrains (licence étudiante)",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://www.jetbrains.com/community/education/",
   "tarif": [
    "Étudiant"
@@ -3267,7 +3267,7 @@
  },
  {
   "nom": "GitKraken",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://www.gitkraken.com",
   "tarif": [
    "Étudiant"
@@ -3294,7 +3294,7 @@
  },
  {
   "nom": "DataCamp",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://www.datacamp.com",
   "tarif": [
    "Étudiant"
@@ -3320,7 +3320,7 @@
  },
  {
   "nom": "Weights & Biases",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://wandb.ai",
   "tarif": [
    "Étudiant"
@@ -3347,7 +3347,7 @@
  },
  {
   "nom": "MotherDuck",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Data, bases et backend",
   "url": "https://motherduck.com",
   "tarif": [
    "Freemium"
@@ -3373,7 +3373,7 @@
  },
  {
   "nom": "Snowflake",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Data, bases et backend",
   "url": "https://www.snowflake.com",
   "tarif": [
    "Essai"
@@ -3399,7 +3399,7 @@
  },
  {
   "nom": "Databricks Free Edition",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Data, bases et backend",
   "url": "https://www.databricks.com/learn/free-edition",
   "tarif": [
    "Freemium"
@@ -3425,7 +3425,7 @@
  },
  {
   "nom": "IBM watsonx",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://www.ibm.com/watsonx",
   "tarif": [
    "Essai"
@@ -4190,7 +4190,7 @@
  },
  {
   "nom": "Decision Index 0.3.1 (multimodalart)",
-  "theme": "Modèles de décision et classement",
+  "theme": "Benchmarks et classements",
   "url": "https://huggingface.co/multimodalart",
   "tarif": [
    "Gratuit",
@@ -4242,7 +4242,7 @@
  },
  {
   "nom": "EmbeddingGemma 2",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://huggingface.co/ggml-org/embeddinggemma-2-GGUF",
   "tarif": [
    "Gratuit",
@@ -4269,7 +4269,7 @@
  },
  {
   "nom": "Unlimited OCR (Baidu)",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -4297,7 +4297,7 @@
  },
  {
   "nom": "BERT multilingue",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://huggingface.co/bert-base-multilingual-cased",
   "tarif": [
    "Gratuit",
@@ -4324,7 +4324,7 @@
  },
  {
   "nom": "Docling (IBM)",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/docling-project/docling",
   "tarif": [
    "Gratuit",
@@ -4351,7 +4351,7 @@
  },
  {
   "nom": "MarkItDown (Microsoft)",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/microsoft/markitdown",
   "tarif": [
    "Gratuit",
@@ -4378,7 +4378,7 @@
  },
  {
   "nom": "llama.cpp / llama-server",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/ggml-org/llama.cpp",
   "tarif": [
    "Gratuit",
@@ -4406,7 +4406,7 @@
  },
  {
   "nom": "Ollama",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://ollama.com",
   "tarif": [
    "Gratuit",
@@ -4434,7 +4434,7 @@
  },
  {
   "nom": "oMLX",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://omlx.ai",
   "tarif": [
    "Gratuit",
@@ -4462,7 +4462,7 @@
  },
  {
   "nom": "MTPLX",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/youssofal/mtplx",
   "tarif": [
    "Gratuit",
@@ -4489,7 +4489,7 @@
  },
  {
   "nom": "LM Studio",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://lmstudio.ai",
   "tarif": [
    "Gratuit"
@@ -4515,7 +4515,7 @@
  },
  {
   "nom": "Pulsar / Splash",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -4542,7 +4542,7 @@
  },
  {
   "nom": "m5-bridge",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -4568,7 +4568,7 @@
  },
  {
   "nom": "Local Model Explorer",
-  "theme": "Mesure et benchmarks",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://huggingface.co/spaces/LocalLLaMA/local-model-explorer",
   "tarif": [
    "Gratuit",
@@ -4594,7 +4594,7 @@
  },
  {
   "nom": "llmfit",
-  "theme": "Mesure et benchmarks",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/AlexsJones/llmfit",
   "tarif": [
    "Gratuit"
@@ -4620,7 +4620,7 @@
  },
  {
   "nom": "LocalMaxxing",
-  "theme": "Mesure et benchmarks",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://localmaxxing.com",
   "tarif": [
    "Freemium"
@@ -4649,7 +4649,7 @@
  },
  {
   "nom": "mac-llm-bench",
-  "theme": "Mesure et benchmarks",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/enescingoz/mac-llm-bench",
   "tarif": [
    "Gratuit"
@@ -4674,7 +4674,7 @@
  },
  {
   "nom": "omlx.ai/benchmarks",
-  "theme": "Mesure et benchmarks",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://omlx.ai/benchmarks",
   "tarif": [
    "Gratuit"
@@ -4699,7 +4699,7 @@
  },
  {
   "nom": "llama-bench",
-  "theme": "Mesure et benchmarks",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/ggml-org/llama.cpp",
   "tarif": [
    "Gratuit"
@@ -4725,7 +4725,7 @@
  },
  {
   "nom": "BFCL",
-  "theme": "Mesure et benchmarks",
+  "theme": "Benchmarks et classements",
   "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
   "tarif": [
    "Gratuit"
@@ -4750,7 +4750,7 @@
  },
  {
   "nom": "SiliconBench (arXiv 2609.19169)",
-  "theme": "Mesure et benchmarks",
+  "theme": "Études, recherche et alertes",
   "url": "https://arxiv.org/abs/2609.19169",
   "tarif": [
    "Gratuit"
@@ -4775,7 +4775,7 @@
  },
  {
   "nom": "FineEnvs / multi-harness-rl",
-  "theme": "Mesure et benchmarks",
+  "theme": "Études, recherche et alertes",
   "url": "https://github.com/adithya-s-k/FineEnvs",
   "tarif": [
    "Gratuit"
@@ -4801,7 +4801,7 @@
  },
  {
   "nom": "Harness Learning (arXiv 2609.35738)",
-  "theme": "Mesure et benchmarks",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -4827,7 +4827,7 @@
  },
  {
   "nom": "Artificial Analysis",
-  "theme": "Mesure et benchmarks",
+  "theme": "Benchmarks et classements",
   "url": "https://artificialanalysis.ai",
   "tarif": [
    "Gratuit"
@@ -4852,7 +4852,7 @@
  },
  {
   "nom": "caffeinate -i",
-  "theme": "Mesure et benchmarks",
+  "theme": "Terminal et shell",
   "url": "https://ss64.com/mac/caffeinate.html",
   "tarif": [
    "Gratuit"
@@ -4878,7 +4878,7 @@
  },
  {
   "nom": "Unsloth (Studio, Desktop)",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://unsloth.ai",
   "tarif": [
    "Gratuit",
@@ -4906,7 +4906,7 @@
  },
  {
   "nom": "Hugging Face / transformers",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://huggingface.co",
   "tarif": [
    "Gratuit",
@@ -4933,7 +4933,7 @@
  },
  {
   "nom": "PyTorch",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://pytorch.org",
   "tarif": [
    "Open source"
@@ -4959,7 +4959,7 @@
  },
  {
   "nom": "TensorFlow",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://www.tensorflow.org",
   "tarif": [
    "Open source"
@@ -4985,7 +4985,7 @@
  },
  {
   "nom": "SHAP",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://github.com/shap/shap",
   "tarif": [
    "Open source"
@@ -5011,7 +5011,7 @@
  },
  {
   "nom": "LIME",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://github.com/marcotcr/lime",
   "tarif": [
    "Open source"
@@ -5037,7 +5037,7 @@
  },
  {
   "nom": "FAISS",
-  "theme": "Fine-tuning et ML",
+  "theme": "RAG, recherche et bases vectorielles",
   "url": "https://github.com/facebookresearch/faiss",
   "tarif": [
    "Open source"
@@ -5064,7 +5064,7 @@
  },
  {
   "nom": "Manim / ManimGX",
-  "theme": "Fine-tuning et ML",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://www.manim.community",
   "tarif": [
    "Open source"
@@ -6019,7 +6019,7 @@
  },
  {
   "nom": "Playwright",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://playwright.dev",
   "tarif": [
    "Gratuit",
@@ -6046,7 +6046,7 @@
  },
  {
   "nom": "Browser Use",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://browser-use.com",
   "tarif": [
    "Gratuit",
@@ -6073,7 +6073,7 @@
  },
  {
   "nom": "Stagehand",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://www.stagehand.dev",
   "tarif": [
    "Gratuit",
@@ -6099,7 +6099,7 @@
  },
  {
   "nom": "agent-browser",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://github.com/vercel-labs/agent-browser",
   "tarif": [
    "Gratuit",
@@ -6125,7 +6125,7 @@
  },
  {
   "nom": "Browserbase",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://www.browserbase.com",
   "tarif": [
    "Freemium"
@@ -6151,7 +6151,7 @@
  },
  {
   "nom": "Chrome DevTools MCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "tarif": [
    "Gratuit",
@@ -6178,7 +6178,7 @@
  },
  {
   "nom": "Midscene.js",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://midscenejs.com",
   "tarif": [
    "Gratuit",
@@ -6205,7 +6205,7 @@
  },
  {
   "nom": "FastMCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://gofastmcp.com",
   "tarif": [
    "Gratuit",
@@ -6232,7 +6232,7 @@
  },
  {
   "nom": "Composio",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://composio.dev",
   "tarif": [
    "Freemium"
@@ -6257,7 +6257,7 @@
  },
  {
   "nom": "Nango",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://www.nango.dev",
   "tarif": [
    "Freemium"
@@ -6283,7 +6283,7 @@
  },
  {
   "nom": "Pipedream Connect",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://pipedream.com",
   "tarif": [
    "Freemium"
@@ -6308,7 +6308,7 @@
  },
  {
   "nom": "TinyFish",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://www.tinyfish.ai",
   "tarif": [
    "Freemium"
@@ -6333,7 +6333,7 @@
  },
  {
   "nom": "ToolHive",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://github.com/stacklok/toolhive",
   "tarif": [
    "Gratuit",
@@ -6359,7 +6359,7 @@
  },
  {
   "nom": "Apify MCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://apify.com",
   "tarif": [
    "Freemium"
@@ -6384,7 +6384,7 @@
  },
  {
   "nom": "Docker MCP Gateway",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://github.com/docker/mcp-gateway",
   "tarif": [
    "Gratuit",
@@ -6410,7 +6410,7 @@
  },
  {
   "nom": "Zapier MCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://zapier.com/mcp",
   "tarif": [
    "Freemium"
@@ -6435,7 +6435,7 @@
  },
  {
   "nom": "Workato Enterprise MCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://www.workato.com",
   "tarif": [
    "Payant"
@@ -6460,7 +6460,7 @@
  },
  {
   "nom": "cua-driver (Computer Use)",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://github.com/trycua/cua",
   "tarif": [
    "Gratuit",
@@ -6487,7 +6487,7 @@
  },
  {
   "nom": "Ghidra + MCP Ghidra",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://ghidra-sre.org",
   "tarif": [
    "Gratuit",
@@ -6514,7 +6514,7 @@
  },
  {
   "nom": "Phone Harness (plugin Hermes)",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://github.com/phone-harness/phone-harness",
   "tarif": [
    "Gratuit",
@@ -6541,7 +6541,7 @@
  },
  {
   "nom": "Hermes X Bookmarks",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6566,7 +6566,7 @@
  },
  {
   "nom": "Hermes Sheets",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6591,7 +6591,7 @@
  },
  {
   "nom": "Hermes Whiteboard",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6616,7 +6616,7 @@
  },
  {
   "nom": "Hermes Shortcuts",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6642,7 +6642,7 @@
  },
  {
   "nom": "Hermes Home Assistant / Content Engine / ImageGen / YouTube Dock",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6668,7 +6668,7 @@
  },
  {
   "nom": "E2B",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://e2b.dev",
   "tarif": [
    "Freemium"
@@ -6694,7 +6694,7 @@
  },
  {
   "nom": "Daytona",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://www.daytona.io",
   "tarif": [
    "Freemium",
@@ -6720,7 +6720,7 @@
  },
  {
   "nom": "Firecracker",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://firecracker-microvm.github.io",
   "tarif": [
    "Gratuit",
@@ -6747,7 +6747,7 @@
  },
  {
   "nom": "gVisor",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://gvisor.dev",
   "tarif": [
    "Gratuit",
@@ -6773,7 +6773,7 @@
  },
  {
   "nom": "Docker Sandboxes",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://docs.docker.com/ai/sandboxes/",
   "tarif": [
    "Gratuit"
@@ -6798,7 +6798,7 @@
  },
  {
   "nom": "Coder",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://coder.com",
   "tarif": [
    "Gratuit",
@@ -6825,7 +6825,7 @@
  },
  {
   "nom": "CubeSandbox",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://github.com/TencentCloud/CubeSandbox",
   "tarif": [
    "Gratuit"
@@ -6850,7 +6850,7 @@
  },
  {
   "nom": "Modal Sandboxes",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://modal.com",
   "tarif": [
    "Crédits"
@@ -6875,7 +6875,7 @@
  },
  {
   "nom": "Blaxel Sandboxes",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://blaxel.ai",
   "tarif": [
    "Freemium"
@@ -6900,7 +6900,7 @@
  },
  {
   "nom": "Wasmer",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://wasmer.io",
   "tarif": [
    "Gratuit",
@@ -6927,7 +6927,7 @@
  },
  {
   "nom": "Anthropic Sandbox Runtime",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://github.com/anthropic-experimental/sandbox-runtime",
   "tarif": [
    "Gratuit",
@@ -6954,7 +6954,7 @@
  },
  {
   "nom": "OpenAI-hosted Sandboxes",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://platform.openai.com/docs",
   "tarif": [
    "Payant"
@@ -7266,7 +7266,7 @@
  },
  {
   "nom": "ACP (Agent Client Protocol)",
-  "theme": "Frameworks et runtimes d'agents",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://agentclientprotocol.com",
   "tarif": [
    "Gratuit",
@@ -7292,7 +7292,7 @@
  },
  {
   "nom": "MCP (Model Context Protocol)",
-  "theme": "Frameworks et runtimes d'agents",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://modelcontextprotocol.io",
   "tarif": [
    "Gratuit",
@@ -7733,7 +7733,7 @@
  },
  {
   "nom": "OpenFisca",
-  "theme": "Data, bases et backend",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://openfisca.org",
   "tarif": [
    "Gratuit",
@@ -7760,7 +7760,7 @@
  },
  {
   "nom": "FAERS",
-  "theme": "Data, bases et backend",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://open.fda.gov",
   "tarif": [
    "Gratuit"
@@ -7786,7 +7786,7 @@
  },
  {
   "nom": "Grand débat national (open data)",
-  "theme": "Data, bases et backend",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://www.data.gouv.fr",
   "tarif": [
    "Gratuit"
@@ -7812,7 +7812,7 @@
  },
  {
   "nom": "Docker",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://www.docker.com",
   "tarif": [
    "Gratuit",
@@ -7839,7 +7839,7 @@
  },
  {
   "nom": "OrbStack",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://orbstack.dev",
   "tarif": [
    "Gratuit",
@@ -7866,7 +7866,7 @@
  },
  {
   "nom": "Kubernetes / GKE",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://kubernetes.io",
   "tarif": [
    "Gratuit",
@@ -7893,7 +7893,7 @@
  },
  {
   "nom": "GitHub Actions",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://github.com/features/actions",
   "tarif": [
    "Gratuit",
@@ -7920,7 +7920,7 @@
  },
  {
   "nom": "GHCR",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://ghcr.io",
   "tarif": [
    "Gratuit",
@@ -7947,7 +7947,7 @@
  },
  {
   "nom": "PyPI",
-  "theme": "DevOps et infra",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://pypi.org",
   "tarif": [
    "Gratuit",
@@ -7974,7 +7974,7 @@
  },
  {
   "nom": "Jira",
-  "theme": "DevOps et infra",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://www.atlassian.com/software/jira",
   "tarif": [
    "Gratuit",
@@ -8001,7 +8001,7 @@
  },
  {
   "nom": "Git",
-  "theme": "DevOps et infra",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://git-scm.com",
   "tarif": [
    "Gratuit",
@@ -8028,7 +8028,7 @@
  },
  {
   "nom": "gh (GitHub CLI)",
-  "theme": "DevOps et infra",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://cli.github.com",
   "tarif": [
    "Gratuit",
@@ -8055,7 +8055,7 @@
  },
  {
   "nom": "Homebrew",
-  "theme": "DevOps et infra",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://brew.sh",
   "tarif": [
    "Gratuit",
@@ -8082,7 +8082,7 @@
  },
  {
   "nom": "uv",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://github.com/astral-sh/uv",
   "tarif": [
    "Gratuit",
@@ -8109,7 +8109,7 @@
  },
  {
   "nom": "miniforge",
-  "theme": "DevOps et infra",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://github.com/conda-forge/miniforge",
   "tarif": [
    "Gratuit",
@@ -8136,7 +8136,7 @@
  },
  {
   "nom": "Node.js",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://nodejs.org",
   "tarif": [
    "Gratuit",
@@ -8164,7 +8164,7 @@
  },
  {
   "nom": "Vitest",
-  "theme": "DevOps et infra",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://vitest.dev",
   "tarif": [
    "Gratuit",
@@ -8191,7 +8191,7 @@
  },
  {
   "nom": "ESLint",
-  "theme": "DevOps et infra",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://eslint.org",
   "tarif": [
    "Gratuit",
@@ -8218,7 +8218,7 @@
  },
  {
   "nom": "Ruff",
-  "theme": "DevOps et infra",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://docs.astral.sh/ruff/",
   "tarif": [
    "Gratuit",
@@ -8245,7 +8245,7 @@
  },
  {
   "nom": "Quarto",
-  "theme": "DevOps et infra",
+  "theme": "Sites, docs et publication web",
   "url": "https://quarto.org",
   "tarif": [
    "Gratuit",
@@ -8272,7 +8272,7 @@
  },
  {
   "nom": "Zotero",
-  "theme": "DevOps et infra",
+  "theme": "Sites, docs et publication web",
   "url": "https://www.zotero.org",
   "tarif": [
    "Gratuit",
@@ -8299,7 +8299,7 @@
  },
  {
   "nom": "VS Code",
-  "theme": "Mac : applications",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://code.visualstudio.com",
   "tarif": [
    "Gratuit"
@@ -8326,7 +8326,7 @@
  },
  {
   "nom": "IntelliJ IDEA",
-  "theme": "Mac : applications",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://www.jetbrains.com/idea/",
   "tarif": [
    "Étudiant"
@@ -8352,7 +8352,7 @@
  },
  {
   "nom": "RStudio",
-  "theme": "Mac : applications",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://posit.co",
   "tarif": [
    "Gratuit"
@@ -8378,7 +8378,7 @@
  },
  {
   "nom": "Warp",
-  "theme": "Mac : applications",
+  "theme": "Terminal et shell",
   "url": "https://www.warp.dev",
   "tarif": [
    "Freemium"
@@ -8404,7 +8404,7 @@
  },
  {
   "nom": "Raycast",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://www.raycast.com",
   "tarif": [
    "Freemium"
@@ -8430,7 +8430,7 @@
  },
  {
   "nom": "TablePlus",
-  "theme": "Mac : applications",
+  "theme": "Data, bases et backend",
   "url": "https://tableplus.com",
   "tarif": [
    "Freemium"
@@ -8456,7 +8456,7 @@
  },
  {
   "nom": "DBeaver Community",
-  "theme": "Mac : applications",
+  "theme": "Data, bases et backend",
   "url": "https://dbeaver.io",
   "tarif": [
    "Gratuit",
@@ -8485,7 +8485,7 @@
  },
  {
   "nom": "MongoDB Compass",
-  "theme": "Mac : applications",
+  "theme": "Data, bases et backend",
   "url": "https://www.mongodb.com/products/compass",
   "tarif": [
    "Gratuit"
@@ -8511,7 +8511,7 @@
  },
  {
   "nom": "AlDente",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://apphousekitchen.com",
   "tarif": [
    "Freemium"
@@ -8537,7 +8537,7 @@
  },
  {
   "nom": "Ice",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/jordanbaird/Ice",
   "tarif": [
    "Gratuit"
@@ -8563,7 +8563,7 @@
  },
  {
   "nom": "Maccy",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://maccy.app",
   "tarif": [
    "Gratuit"
@@ -8589,7 +8589,7 @@
  },
  {
   "nom": "KeyClu",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://sergii.tatarenkov.name/keyclu/",
   "tarif": [
    "Gratuit"
@@ -8614,7 +8614,7 @@
  },
  {
   "nom": "Boring Notch",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/TheBoredTeam/boring.notch",
   "tarif": [
    "Gratuit"
@@ -8639,7 +8639,7 @@
  },
  {
   "nom": "AppCleaner",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://freemacsoft.net/appcleaner/",
   "tarif": [
    "Gratuit"
@@ -8665,7 +8665,7 @@
  },
  {
   "nom": "Syntax Highlight",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/sbarex/SourceCodeSyntaxHighlight",
   "tarif": [
    "Gratuit"
@@ -8691,7 +8691,7 @@
  },
  {
   "nom": "IINA",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://iina.io",
   "tarif": [
    "Gratuit"
@@ -8717,7 +8717,7 @@
  },
  {
   "nom": "CapCut",
-  "theme": "Mac : applications",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://www.capcut.com",
   "tarif": [
    "Freemium"
@@ -8743,7 +8743,7 @@
  },
  {
   "nom": "Amphetamine",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://apps.apple.com/app/amphetamine/id937984704",
   "tarif": [
    "Gratuit"
@@ -8769,7 +8769,7 @@
  },
  {
   "nom": "wBlock",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/0xCUB3/wBlock",
   "tarif": [
    "Gratuit"
@@ -8794,7 +8794,7 @@
  },
  {
   "nom": "AeroSpace",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/nikitabobko/AeroSpace",
   "tarif": [
    "Gratuit"
@@ -8820,7 +8820,7 @@
  },
  {
   "nom": "Loop",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/MrKai77/Loop",
   "tarif": [
    "Gratuit"
@@ -8846,7 +8846,7 @@
  },
  {
   "nom": "Karabiner-Elements",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://karabiner-elements.pqrs.org",
   "tarif": [
    "Gratuit"
@@ -8872,7 +8872,7 @@
  },
  {
   "nom": "Shottr",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://shottr.cc",
   "tarif": [
    "Freemium"
@@ -8898,7 +8898,7 @@
  },
  {
   "nom": "Microsoft 365",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://www.microsoft.com/microsoft-365",
   "tarif": [
    "Étudiant"
@@ -8924,7 +8924,7 @@
  },
  {
   "nom": "AltStore PAL",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://altstore.io",
   "tarif": [
    "Gratuit"
@@ -8950,7 +8950,7 @@
  },
  {
   "nom": "Delta",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/rileytestut/Delta",
   "tarif": [
    "Gratuit"
@@ -8976,7 +8976,7 @@
  },
  {
   "nom": "Safe Exam Browser",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://safeexambrowser.org",
   "tarif": [
    "Gratuit"
@@ -9002,7 +9002,7 @@
  },
  {
   "nom": "Google Chrome",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://www.google.com/chrome/",
   "tarif": [
    "Gratuit"
@@ -9028,7 +9028,7 @@
  },
  {
   "nom": "Microsoft Edge",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://www.microsoft.com/edge",
   "tarif": [
    "Gratuit"
@@ -9741,7 +9741,7 @@
  },
  {
   "nom": "prompt-deeper",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -9767,7 +9767,7 @@
  },
  {
   "nom": "tri-signets",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -9793,7 +9793,7 @@
  },
  {
   "nom": "which-skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -9819,7 +9819,7 @@
  },
  {
   "nom": "alleger-projet",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -9845,7 +9845,7 @@
  },
  {
   "nom": "Impeccable (pbakaus)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/pbakaus/impeccable",
   "tarif": [
    "Gratuit"
@@ -9871,7 +9871,7 @@
  },
  {
   "nom": "Hallmark (nutlope)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/nutlope/hallmark",
   "tarif": [
    "Gratuit"
@@ -9897,7 +9897,7 @@
  },
  {
   "nom": "mattpocock/skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/mattpocock/skills",
   "tarif": [
    "Gratuit"
@@ -9923,7 +9923,7 @@
  },
  {
   "nom": "cloudflare/security-audit-skill",
-  "theme": "Skills et plugins choisis",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/cloudflare/security-audit-skill",
   "tarif": [
    "Gratuit"
@@ -9950,7 +9950,7 @@
  },
  {
   "nom": "diagram-design",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/cathrynlavery/diagram-design",
   "tarif": [
    "Gratuit"
@@ -9975,7 +9975,7 @@
  },
  {
   "nom": "ppt-master",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/hugohe3/ppt-master",
   "tarif": [
    "Gratuit"
@@ -10000,7 +10000,7 @@
  },
  {
   "nom": "lintapple",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/gholtzap/lintapple",
   "tarif": [
    "Gratuit"
@@ -10025,7 +10025,7 @@
  },
  {
   "nom": "Anatomy (wheresryan22)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Contenu, marketing et métiers",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10051,7 +10051,7 @@
  },
  {
   "nom": "Socratic tutor (Jane Street)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10077,7 +10077,7 @@
  },
  {
   "nom": "ECC (en bloc)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/affaan-m/ECC",
   "tarif": [
    "Gratuit"
@@ -10102,7 +10102,7 @@
  },
  {
   "nom": "Outils « Mac éveillé » modifiant settings.json",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10127,7 +10127,7 @@
  },
  {
   "nom": "career-ops",
-  "theme": "Skills et plugins choisis",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://github.com/santifer/career-ops",
   "tarif": [
    "Gratuit"
@@ -10152,7 +10152,7 @@
  },
  {
   "nom": "ai-job-search",
-  "theme": "Skills et plugins choisis",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://github.com/ai-job-search-dev/ai-job-search",
   "tarif": [
    "Gratuit"
@@ -10178,7 +10178,7 @@
  },
  {
   "nom": "AIHOT",
-  "theme": "Skills et plugins choisis",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://github.com/KKKKhazix/AIHOT",
   "tarif": [
    "Gratuit"
@@ -10204,7 +10204,7 @@
  },
  {
   "nom": "/prune-tests",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10230,7 +10230,7 @@
  },
  {
   "nom": "Limestone : règle de précédence AGENTS.md",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://arxiv.org/abs/2610.30571",
   "tarif": [
    "Gratuit"
@@ -10256,7 +10256,7 @@
  },
  {
   "nom": "uiarc.dev",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://uiarc.dev",
   "tarif": [
    "Gratuit"
@@ -10281,7 +10281,7 @@
  },
  {
   "nom": "affectui.com",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://affectui.com",
   "tarif": [
    "Gratuit"
@@ -10382,7 +10382,7 @@
  },
  {
   "nom": "Astro / Starlight",
-  "theme": "Sites et générateurs de docs",
+  "theme": "Sites, docs et publication web",
   "url": "https://starlight.astro.build",
   "tarif": [
    "Gratuit",
@@ -10409,7 +10409,7 @@
  },
  {
   "nom": "MkDocs Material",
-  "theme": "Sites et générateurs de docs",
+  "theme": "Sites, docs et publication web",
   "url": "https://squidfunk.github.io/mkdocs-material/",
   "tarif": [
    "Gratuit",
@@ -10436,7 +10436,7 @@
  },
  {
   "nom": "Jev + Kimi K3",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10461,7 +10461,7 @@
  },
  {
   "nom": "« The End of Harness Engineering »",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10488,7 +10488,7 @@
  },
  {
   "nom": "Hoodie : Loops & Graphs",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10514,7 +10514,7 @@
  },
  {
   "nom": "Hoodie : rédacteur ≠ relecteur",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10542,7 +10542,7 @@
  },
  {
   "nom": "RAG vs Graph RAG vs Agentic RAG",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10569,7 +10569,7 @@
  },
  {
   "nom": "e-means dans FAISS",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10595,7 +10595,7 @@
  },
  {
   "nom": "Jev + Opus 5.5 (−69 %)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -10620,7 +10620,7 @@
  },
  {
   "nom": "Advisor de Claude Code",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://code.claude.com/docs",
   "tarif": [
    "Gratuit"
@@ -10645,7 +10645,7 @@
  },
  {
   "nom": "Reddit r/LocalAIStack : réglages Qwen3.6",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://www.reddit.com/r/LocalAIStack/",
   "tarif": [
    "Gratuit"
@@ -10672,7 +10672,7 @@
  },
  {
   "nom": "Ban Anthropic des jetons d'abonnement tiers",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "https://cybersecuritynews.com/claude-ends-openclaw-subscriptions/",
   "tarif": [
    "Gratuit"
@@ -10697,7 +10697,7 @@
  },
  {
   "nom": "Bans Google Antigravity via outils tiers",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "https://github.com/google-gemini/gemini-cli/discussions/20632",
   "tarif": [
    "Gratuit"
@@ -10722,7 +10722,7 @@
  },
  {
   "nom": "OpenBot vs Hermes Agent (CopilotKit)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://www.copilotkit.ai/blog/openbot-vs-hermes-agent",
   "tarif": [
    "Gratuit"
@@ -10747,7 +10747,7 @@
  },
  {
   "nom": "Best self-hosted AI agents 2026 (SSD Nodes)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://www.ssdnodes.com/learn/best-self-hosted-ai-agents",
   "tarif": [
    "Gratuit"
@@ -10772,7 +10772,7 @@
  },
  {
   "nom": "free-llm-api-resources (cheahjs)",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://github.com/jtig37/free-llm-api-resources",
   "tarif": [
    "Gratuit"
@@ -10797,7 +10797,7 @@
  },
  {
   "nom": "agents-radar",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://github.com/duanyytop/agents-radar",
   "tarif": [
    "Gratuit"
@@ -10822,7 +10822,7 @@
  },
  {
   "nom": "Hermes Agent docs : fallback providers",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers",
   "tarif": [
    "Gratuit"
@@ -10848,7 +10848,7 @@
  },
  {
   "nom": "Pane (runpane.com)",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://runpane.com",
   "tarif": [
    "Gratuit",
@@ -10876,7 +10876,7 @@
  },
  {
   "nom": "herdr / Herdr GPUI",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://herdrui.dev",
   "tarif": [
    "Gratuit",
@@ -10903,7 +10903,7 @@
  },
  {
   "nom": "orchestrator.inc",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://orchestrator.inc",
   "tarif": [
    "Freemium"
@@ -10929,7 +10929,7 @@
  },
  {
   "nom": "insideout.sh",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://insideout.sh",
   "tarif": [
    "Freemium"
@@ -10954,7 +10954,7 @@
  },
  {
   "nom": "Paperclip",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/paperclipai/paperclip",
   "tarif": [
    "Gratuit",
@@ -10981,7 +10981,7 @@
  },
  {
   "nom": "Cua Spaces SDK",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Frameworks et runtimes d'agents",
   "url": "https://cua.ai",
   "tarif": [
    "Freemium"
@@ -11006,7 +11006,7 @@
  },
  {
   "nom": "Strawberry 1.0",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "",
   "tarif": [
    "Payant"
@@ -11032,7 +11032,7 @@
  },
  {
   "nom": "Midas",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "",
   "tarif": [
    "Payant"
@@ -11057,7 +11057,7 @@
  },
  {
   "nom": "Unharnessed",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11083,7 +11083,7 @@
  },
  {
   "nom": "insomnia",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -11112,7 +11112,7 @@
  },
  {
   "nom": "OpenMuse (CopilotKit)",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/CopilotKit/openmuse",
   "tarif": [
    "Gratuit",
@@ -11138,7 +11138,7 @@
  },
  {
   "nom": "open-grokbot",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://anonymous.4open.science/r/open-grokbot",
   "tarif": [
    "Gratuit",
@@ -11164,7 +11164,7 @@
  },
  {
   "nom": "Retours OpenBot vs Hermes",
-  "theme": "Agents personnels permanents",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11190,7 +11190,7 @@
  },
  {
   "nom": "Migration Grok Bot → MausBot → OpenBot : leçons",
-  "theme": "Agents personnels permanents",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11217,7 +11217,7 @@
  },
  {
   "nom": "Setup IA 100 % gratuit (Hermes + OpenCode)",
-  "theme": "Agents personnels permanents",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11243,7 +11243,7 @@
  },
  {
   "nom": "Hermes Agent Plugin Hackathon",
-  "theme": "Agents personnels permanents",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://hermes-agent.nousresearch.com",
   "tarif": [
    "Gratuit"
@@ -11268,7 +11268,7 @@
  },
  {
   "nom": "HermesWatcher : 9 plugins Hermes",
-  "theme": "Agents personnels permanents",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11295,7 +11295,7 @@
  },
  {
   "nom": "Yeta",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://platform.yeta.ai",
   "tarif": [
    "Crédits"
@@ -11321,7 +11321,7 @@
  },
  {
   "nom": "BeatAPI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://beatapi.io",
   "tarif": [
    "Gratuit"
@@ -11348,7 +11348,7 @@
  },
  {
   "nom": "Infron",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://infron.ai",
   "tarif": [
    "Gratuit"
@@ -11374,7 +11374,7 @@
  },
  {
   "nom": "River AI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://river.ai",
   "tarif": [
    "Crédits"
@@ -11400,7 +11400,7 @@
  },
  {
   "nom": "Freebuff",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://freebuff.com",
   "tarif": [
    "Gratuit"
@@ -11426,7 +11426,7 @@
  },
  {
   "nom": "WorkBuddy",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://workbuddy.ai",
   "tarif": [
    "Freemium"
@@ -11452,7 +11452,7 @@
  },
  {
   "nom": "Qoder",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://qoder.com",
   "tarif": [
    "Gratuit"
@@ -11479,7 +11479,7 @@
  },
  {
   "nom": "Token Harbor",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://tokenharbor.ai",
   "tarif": [
    "Gratuit"
@@ -11505,7 +11505,7 @@
  },
  {
   "nom": "IteraCompute",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "",
   "tarif": [
    "Freemium"
@@ -11532,7 +11532,7 @@
  },
  {
   "nom": "Intern Discovery",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11559,7 +11559,7 @@
  },
  {
   "nom": "Dolphin API",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "",
   "tarif": [
    "Crédits"
@@ -11587,7 +11587,7 @@
  },
  {
   "nom": "ADCode",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11613,7 +11613,7 @@
  },
  {
   "nom": "AiSpace",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11639,7 +11639,7 @@
  },
  {
   "nom": "zro.moonmath.ai",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://zro.moonmath.ai",
   "tarif": [
    "Gratuit"
@@ -11666,7 +11666,7 @@
  },
  {
   "nom": "freeinference.org (Harvard)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://freeinference.org",
   "tarif": [
    "Gratuit"
@@ -11693,7 +11693,7 @@
  },
  {
   "nom": "Qiniu Cloud (conatus-free)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://qiniu.com",
   "tarif": [
    "Gratuit"
@@ -11720,7 +11720,7 @@
  },
  {
   "nom": "Fireworks AI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://fireworks.ai/pricing",
   "tarif": [
    "Freemium"
@@ -11746,7 +11746,7 @@
  },
  {
   "nom": "ZCode (Z.ai)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://zcode.z.ai/en",
   "tarif": [
    "Gratuit"
@@ -11772,7 +11772,7 @@
  },
  {
   "nom": "DeepAI Code",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://deepai.org/chat/ai-code",
   "tarif": [
    "Gratuit"
@@ -11798,7 +11798,7 @@
  },
  {
   "nom": "NVIDIA NIM : Kimi K3.1, DeepSeek V4.1 Flash, GLM 5.3 Flash",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://build.nvidia.com",
   "tarif": [
    "Gratuit"
@@ -11826,7 +11826,7 @@
  },
  {
   "nom": "Experiential Labs",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://platform.experientiallabs.ai",
   "tarif": [
    "Gratuit"
@@ -11854,7 +11854,7 @@
  },
  {
   "nom": "Hal-X THX-01 API",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://api.hal-x.ai/docs/thx-01",
   "tarif": [
    "Gratuit"
@@ -11881,7 +11881,7 @@
  },
  {
   "nom": "Frontier Access",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://whop.com/frontierhq/frontier-access",
   "tarif": [
    "Payant"
@@ -11908,7 +11908,7 @@
  },
  {
   "nom": "xAI API",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://x.ai/api",
   "tarif": [
    "Crédits"
@@ -11935,7 +11935,7 @@
  },
  {
   "nom": "OpenAI API (crédits d'essai)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://platform.openai.com",
   "tarif": [
    "Crédits"
@@ -11962,7 +11962,7 @@
  },
  {
   "nom": "Gemini 4 Hydrogen (gratuit dans AI Studio)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://aistudio.google.com",
   "tarif": [
    "Gratuit"
@@ -11989,7 +11989,7 @@
  },
  {
   "nom": "Cursor Pro étudiant",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://cursor.com/students",
   "tarif": [
    "Étudiant"
@@ -12015,7 +12015,7 @@
  },
  {
   "nom": "Claude for Education",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://www.anthropic.com/education",
   "tarif": [
    "Étudiant"
@@ -12041,7 +12041,7 @@
  },
  {
   "nom": "Perplexity Pro (.edu)",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://www.perplexity.ai",
   "tarif": [
    "Étudiant"
@@ -12070,7 +12070,7 @@
  },
  {
   "nom": "GitHub Copilot via Student Pack",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://education.github.com",
   "tarif": [
    "Étudiant"
@@ -12096,7 +12096,7 @@
  },
  {
   "nom": "Claude Max pour mainteneurs open source",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://claude.com/contact-sales/claude-for-oss",
   "tarif": [
    "Gratuit"
@@ -12122,7 +12122,7 @@
  },
  {
   "nom": "OpenAI Codex for OSS",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://openai.com/form/codex-open-source-fund/",
   "tarif": [
    "Crédits"
@@ -12148,7 +12148,7 @@
  },
  {
   "nom": "Programmes startups (OpenAI, Anthropic, Google Cloud, NVIDIA Inception)",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://cloud.google.com/startup",
   "tarif": [
    "Crédits"
@@ -12174,7 +12174,7 @@
  },
  {
   "nom": "Article « Hidden Free Tiers of Every Major AI Lab »",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://x.com/zefirium/status/2077025191561961519",
   "tarif": [
    "Gratuit"
@@ -12202,7 +12202,7 @@
  },
  {
   "nom": "Claude Code : crédit offert (/claim-credit)",
-  "theme": "Offres étudiantes et packs",
+  "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://claude.ai/code",
   "tarif": [
    "Crédits"
@@ -12255,7 +12255,7 @@
  },
  {
   "nom": "Learn to Cloud",
-  "theme": "Hébergement, VPS et PaaS",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://learntocloud.guide",
   "tarif": [
    "Gratuit"
@@ -12471,7 +12471,7 @@
  },
  {
   "nom": "Évaluation de Jev pour classer des tweets (Agoratlas)",
-  "theme": "Modèles de décision et classement",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://agoratlas.com/blog/evaluation-du-mod%C3%A8le-jev-pour-la-classification-de-tweets",
   "tarif": [
    "Gratuit",
@@ -12498,7 +12498,7 @@
  },
  {
   "nom": "Unsloth : entraîner son propre modèle de décision",
-  "theme": "Modèles de décision et classement",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://unsloth.ai/docs/basics/train-your-own-decision-model-with-unsloth",
   "tarif": [
    "Gratuit",
@@ -12525,7 +12525,7 @@
  },
  {
   "nom": "Jev harness PDF (Diogo Almeida)",
-  "theme": "Modèles de décision et classement",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -12791,7 +12791,7 @@
  },
  {
   "nom": "Modèles abliterated / uncensored (spark-x2.6-4b, Gemma 4, DeepSeek, GLM, Qwen)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -12820,7 +12820,7 @@
  },
  {
   "nom": "DeepInfer (DeepSeek)",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/deepseek-ai/DeepInfer",
   "tarif": [
    "Gratuit",
@@ -12846,7 +12846,7 @@
  },
  {
   "nom": "Strata",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/Niko1221/Strata",
   "tarif": [
    "Gratuit",
@@ -12872,7 +12872,7 @@
  },
  {
   "nom": "glm-flash-lite",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/sybil-solutions/glm-flash-lite",
   "tarif": [
    "Gratuit",
@@ -12899,7 +12899,7 @@
  },
  {
   "nom": "AirLLM",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/lyogavin/airllm",
   "tarif": [
    "Gratuit",
@@ -12927,7 +12927,7 @@
  },
  {
   "nom": "oMLX 0.7.1.dev1",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/jundot/omlx/releases/tag/v0.7.1.dev1",
   "tarif": [
    "Gratuit",
@@ -12954,7 +12954,7 @@
  },
  {
   "nom": "mlx-vlm",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/Blaizzy/mlx-vlm",
   "tarif": [
    "Gratuit",
@@ -12980,7 +12980,7 @@
  },
  {
   "nom": "Google Foresight",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://developers.google.com/edge/foresight",
   "tarif": [
    "Gratuit",
@@ -13006,7 +13006,7 @@
  },
  {
   "nom": "inference-optimisation-skill",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
   "tarif": [
    "Gratuit",
@@ -13032,7 +13032,7 @@
  },
  {
   "nom": "Recette DeepSeek V4.1 Flash sur 2× DGX Spark",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -13060,7 +13060,7 @@
  },
  {
   "nom": "Compression 13B en moins de 1 Go (Samsung)",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -13087,7 +13087,7 @@
  },
  {
   "nom": "DigUp",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/ARahim3/DigUp",
   "tarif": [
    "Gratuit",
@@ -13115,7 +13115,7 @@
  },
  {
   "nom": "Youtu-Parsing-Omni (Tencent)",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://modelscope.ai/models/tencent-community/Youtu-Parsing-Omni",
   "tarif": [
    "Gratuit",
@@ -13142,7 +13142,7 @@
  },
  {
   "nom": "oruk",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://oruk.ai",
   "tarif": [
    "Freemium"
@@ -13168,7 +13168,7 @@
  },
  {
   "nom": "VoiceStudio",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/debpalash/VoiceStudio",
   "tarif": [
    "Gratuit",
@@ -13195,7 +13195,7 @@
  },
  {
   "nom": "REA (Reverse Engineer Anything)",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/morluto/rea",
   "tarif": [
    "Gratuit"
@@ -13220,7 +13220,7 @@
  },
  {
   "nom": "Ghidra (NSA)",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/NationalSecurityAgency/ghidra",
   "tarif": [
    "Gratuit"
@@ -13246,7 +13246,7 @@
  },
  {
   "nom": "fsearch",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/noahdunnagan/fsearch",
   "tarif": [
    "Gratuit"
@@ -13272,7 +13272,7 @@
  },
  {
   "nom": "Plexo",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://github.com/anmolkapil/plexo",
   "tarif": [
    "Gratuit"
@@ -13297,7 +13297,7 @@
  },
  {
   "nom": "Tov",
-  "theme": "Outils dev et productivité",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://tov.sh",
   "tarif": [
    "Gratuit"
@@ -13322,7 +13322,7 @@
  },
  {
   "nom": "tsc-rs",
-  "theme": "Outils dev et productivité",
+  "theme": "Langages, runtimes et paquets",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -13348,7 +13348,7 @@
  },
  {
   "nom": "remark-math / KaTeX",
-  "theme": "Outils dev et productivité",
+  "theme": "Sites, docs et publication web",
   "url": "https://github.com/remarkjs/remark-math",
   "tarif": [
    "Gratuit"
@@ -13374,7 +13374,7 @@
  },
  {
   "nom": "Moonlight (patch HiDPI)",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://moonlight-stream.org",
   "tarif": [
    "Gratuit"
@@ -13401,7 +13401,7 @@
  },
  {
   "nom": "Omarchy sur Mac",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://omarchy.org",
   "tarif": [
    "Gratuit"
@@ -13426,7 +13426,7 @@
  },
  {
   "nom": "refactoring.guru (design patterns)",
-  "theme": "Outils dev et productivité",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://refactoring.guru/design-patterns",
   "tarif": [
    "Gratuit"
@@ -13453,7 +13453,7 @@
  },
  {
   "nom": "systemdesign.io",
-  "theme": "Outils dev et productivité",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://systemdesign.io",
   "tarif": [
    "Gratuit"
@@ -13479,7 +13479,7 @@
  },
  {
   "nom": "firstprinciplesapproach.dev",
-  "theme": "Outils dev et productivité",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://firstprinciplesapproach.dev",
   "tarif": [
    "Gratuit"
@@ -13504,7 +13504,7 @@
  },
  {
   "nom": "fanout.sh",
-  "theme": "Outils dev et productivité",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://fanout.sh",
   "tarif": [
    "Gratuit"
@@ -13529,7 +13529,7 @@
  },
  {
   "nom": "buncho.live",
-  "theme": "Outils dev et productivité",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://buncho.live",
   "tarif": [
    "Gratuit"
@@ -13555,7 +13555,7 @@
  },
  {
   "nom": "bencho.dev",
-  "theme": "Outils dev et productivité",
+  "theme": "Benchmarks et classements",
   "url": "https://bencho.dev",
   "tarif": [
    "Gratuit"
@@ -13580,7 +13580,7 @@
  },
  {
   "nom": "usefulshelf.co",
-  "theme": "Outils dev et productivité",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://usefulshelf.co",
   "tarif": [
    "Gratuit"
@@ -13605,7 +13605,7 @@
  },
  {
   "nom": "learn.ratishfolio.com",
-  "theme": "Outils dev et productivité",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://learn.ratishfolio.com",
   "tarif": [
    "Gratuit"
@@ -13630,7 +13630,7 @@
  },
  {
   "nom": "mkdir.directory",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://mkdir.directory",
   "tarif": [
    "Gratuit"
@@ -13655,7 +13655,7 @@
  },
  {
   "nom": "context.dev",
-  "theme": "Outils dev et productivité",
+  "theme": "Coûts, cache et observation",
   "url": "https://context.dev",
   "tarif": [
    "Gratuit"
@@ -13680,7 +13680,7 @@
  },
  {
   "nom": "ported2browser.com",
-  "theme": "Outils dev et productivité",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://ported2browser.com",
   "tarif": [
    "Gratuit"
@@ -13705,7 +13705,7 @@
  },
  {
   "nom": "driftbase.app",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://driftbase.app",
   "tarif": [
    "Gratuit"
@@ -13730,7 +13730,7 @@
  },
  {
   "nom": "Melty MCP",
-  "theme": "Outils dev et productivité",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -13756,7 +13756,7 @@
  },
  {
   "nom": "Commute map (temps de trajet)",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -13782,7 +13782,7 @@
  },
  {
   "nom": "EloShapes",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://eloshapes.com",
   "tarif": [
    "Gratuit"
@@ -13807,7 +13807,7 @@
  },
  {
   "nom": "massgrave.dev (MAS)",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://massgrave.dev",
   "tarif": [
    "Gratuit"
@@ -13833,7 +13833,7 @@
  },
  {
   "nom": "inspora.design",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://inspora.design",
   "tarif": [
    "Gratuit"
@@ -13858,7 +13858,7 @@
  },
  {
   "nom": "layro.dev",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://layro.dev",
   "tarif": [
    "Gratuit"
@@ -13883,7 +13883,7 @@
  },
  {
   "nom": "ui.watermelon.sh",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://ui.watermelon.sh",
   "tarif": [
    "Gratuit"
@@ -13908,7 +13908,7 @@
  },
  {
   "nom": "underrated.space",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://underrated.space",
   "tarif": [
    "Gratuit"
@@ -13933,7 +13933,7 @@
  },
  {
   "nom": "designeer.xyz",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://designeer.xyz",
   "tarif": [
    "Gratuit"
@@ -13958,7 +13958,7 @@
  },
  {
   "nom": "designeng.tools",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://designeng.tools",
   "tarif": [
    "Gratuit"
@@ -13983,7 +13983,7 @@
  },
  {
   "nom": "insposite.com",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://insposite.com",
   "tarif": [
    "Gratuit"
@@ -14008,7 +14008,7 @@
  },
  {
   "nom": "opensourceui.in",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://opensourceui.in",
   "tarif": [
    "Gratuit"
@@ -14033,7 +14033,7 @@
  },
  {
   "nom": "ruixen.com",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://ruixen.com",
   "tarif": [
    "Gratuit"
@@ -14058,7 +14058,7 @@
  },
  {
   "nom": "rareui.com",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://rareui.com",
   "tarif": [
    "Gratuit"
@@ -14083,7 +14083,7 @@
  },
  {
   "nom": "palletism.art",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://palletism.art",
   "tarif": [
    "Gratuit"
@@ -14108,7 +14108,7 @@
  },
  {
   "nom": "Plonk",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14134,7 +14134,7 @@
  },
  {
   "nom": "Amicro.dev",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://amicro.dev",
   "tarif": [
    "Gratuit"
@@ -14159,7 +14159,7 @@
  },
  {
   "nom": "skill-issue.in",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://skill-issue.in",
   "tarif": [
    "Gratuit"
@@ -14184,7 +14184,7 @@
  },
  {
   "nom": "stickitupx",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://stickitupx.vercel.app",
   "tarif": [
    "Gratuit"
@@ -14209,7 +14209,7 @@
  },
  {
   "nom": "kite.new",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://kite.new",
   "tarif": [
    "Gratuit"
@@ -14234,7 +14234,7 @@
  },
  {
   "nom": "gui (brijr)",
-  "theme": "Outils de design et maquettes",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://github.com/brijr/gui",
   "tarif": [
    "Gratuit"
@@ -14259,7 +14259,7 @@
  },
  {
   "nom": "Paper",
-  "theme": "Outils de design et maquettes",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://paper.design",
   "tarif": [
    "Gratuit"
@@ -14284,7 +14284,7 @@
  },
  {
   "nom": "homerun.app",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://homerun.app",
   "tarif": [
    "Gratuit"
@@ -14334,7 +14334,7 @@
  },
  {
   "nom": "elayadesign AI designer skill",
-  "theme": "Créer une interface ou une appli par IA",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://github.com/elayadesign",
   "tarif": [
    "Gratuit"
@@ -14409,7 +14409,7 @@
  },
  {
   "nom": "Opus 5.5 pour le motion design",
-  "theme": "Image, vidéo et motion par IA",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14487,7 +14487,7 @@
  },
  {
   "nom": "Portfolio hancore.dev",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://hancore.dev",
   "tarif": [
    "Gratuit"
@@ -14513,7 +14513,7 @@
  },
  {
   "nom": "Portfolio 0z5a.github.io",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14539,7 +14539,7 @@
  },
  {
   "nom": "Brosses : dessiner des chaînes",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14565,7 +14565,7 @@
  },
  {
   "nom": "addyosmani/agent-skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/addyosmani/agent-skills",
   "tarif": [
    "Gratuit",
@@ -14591,7 +14591,7 @@
  },
  {
   "nom": "kepano/obsidian-skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/kepano/obsidian-skills",
   "tarif": [
    "Gratuit",
@@ -14617,7 +14617,7 @@
  },
  {
   "nom": "google/elephant-goldfish-model",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/google/elephant-goldfish-model",
   "tarif": [
    "Gratuit",
@@ -14644,7 +14644,7 @@
  },
  {
   "nom": "Ponytail",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/DietrichGebert/ponytail",
   "tarif": [
    "Gratuit",
@@ -14670,7 +14670,7 @@
  },
  {
   "nom": "last30days-skill",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/mvanhorn/last30days-skill",
   "tarif": [
    "Gratuit",
@@ -14697,7 +14697,7 @@
  },
  {
   "nom": "Humanizer",
-  "theme": "Skills et plugins choisis",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/blader/humanizer",
   "tarif": [
    "Gratuit",
@@ -14723,7 +14723,7 @@
  },
  {
   "nom": "Graphify",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/Graphify-Labs/graphify",
   "tarif": [
    "Gratuit",
@@ -14749,7 +14749,7 @@
  },
  {
   "nom": "taste-skill (senlindesign)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/senlindesign/taste-skill",
   "tarif": [
    "Gratuit",
@@ -14775,7 +14775,7 @@
  },
  {
   "nom": "TasteSkill v2 (Leonxlnx)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/Leonxlnx/taste-skill",
   "tarif": [
    "Gratuit",
@@ -14803,7 +14803,7 @@
  },
  {
   "nom": "Scrapling",
-  "theme": "Skills et plugins choisis",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://github.com/D4Vinci/Scrapling",
   "tarif": [
    "Gratuit",
@@ -14830,7 +14830,7 @@
  },
  {
   "nom": "gods-eye-view",
-  "theme": "Skills et plugins choisis",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/bilawalsidhu/gods-eye-view",
   "tarif": [
    "Gratuit",
@@ -14856,7 +14856,7 @@
  },
  {
   "nom": "andrej-karpathy-skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/forrestchang/andrej-karpathy-skills",
   "tarif": [
    "Gratuit",
@@ -14886,7 +14886,7 @@
  },
  {
   "nom": "mattpocock/skills : handoff",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff",
   "tarif": [
    "Gratuit",
@@ -14913,7 +14913,7 @@
  },
  {
   "nom": "janestreet/agent_skills (Socratic tutor)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/janestreet/agent_skills",
   "tarif": [
    "Gratuit",
@@ -14939,7 +14939,7 @@
  },
  {
   "nom": "OpenClaw test-audit skill",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/openclaw/openclaw/blob/main/.agents/skills/test-audit/SKILL.md",
   "tarif": [
    "Gratuit",
@@ -14965,7 +14965,7 @@
  },
  {
   "nom": "Caveman (skill)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -14990,7 +14990,7 @@
  },
  {
   "nom": "Headroom (proxy)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Coûts, cache et observation",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -15015,7 +15015,7 @@
  },
  {
   "nom": "Context Mode (MCP)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Coûts, cache et observation",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -15040,7 +15040,7 @@
  },
  {
   "nom": "Skillsync",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://skillsync.com",
   "tarif": [
    "Gratuit"
@@ -15065,7 +15065,7 @@
  },
  {
   "nom": "Statusline Claude Code coûteuse (gist)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Coûts, cache et observation",
   "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
   "tarif": [
    "Gratuit",
@@ -15091,7 +15091,7 @@
  },
  {
   "nom": "Prompt Lauren Tan : request.bind",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -15116,7 +15116,7 @@
  },
  {
   "nom": "Claude Code : un modèle par rôle",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -15142,7 +15142,7 @@
  },
  {
   "nom": "Opus plans → Sonnet builds → Fable tests",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -15167,7 +15167,7 @@
  },
  {
   "nom": "anthropics/skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/anthropics/skills",
   "tarif": [
    "Gratuit",
@@ -15198,7 +15198,7 @@
  },
  {
   "nom": "getsentry/sentry-for-ai",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/getsentry/sentry-for-ai",
   "tarif": [
    "Gratuit",
@@ -15224,7 +15224,7 @@
  },
  {
   "nom": "cloudflare/skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/cloudflare/skills",
   "tarif": [
    "Gratuit",
@@ -15251,7 +15251,7 @@
  },
  {
   "nom": "trailofbits/skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/trailofbits/skills",
   "tarif": [
    "Gratuit",
@@ -15278,7 +15278,7 @@
  },
  {
   "nom": "MicrosoftDocs/Agent-Skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/MicrosoftDocs/Agent-Skills",
   "tarif": [
    "Gratuit",
@@ -15305,7 +15305,7 @@
  },
  {
   "nom": "hashicorp/agent-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/hashicorp/agent-skills",
   "tarif": [
    "Gratuit",
@@ -15332,7 +15332,7 @@
  },
  {
   "nom": "firecrawl/firecrawl-claude-plugin",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/firecrawl/firecrawl-claude-plugin",
   "tarif": [
    "Gratuit",
@@ -15359,7 +15359,7 @@
  },
  {
   "nom": "awslabs/agent-plugins",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/awslabs/agent-plugins",
   "tarif": [
    "Gratuit",
@@ -15386,7 +15386,7 @@
  },
  {
   "nom": "microsoft/azure-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/microsoft/azure-skills",
   "tarif": [
    "Gratuit",
@@ -15413,7 +15413,7 @@
  },
  {
   "nom": "digitalocean-labs/do-app-platform-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/digitalocean-labs/do-app-platform-skills",
   "tarif": [
    "Gratuit",
@@ -15439,7 +15439,7 @@
  },
  {
   "nom": "pulumi/agent-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/pulumi/agent-skills",
   "tarif": [
    "Gratuit",
@@ -15466,7 +15466,7 @@
  },
  {
   "nom": "neondatabase-labs/ai-rules",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/neondatabase-labs/ai-rules",
   "tarif": [
    "Gratuit",
@@ -15492,7 +15492,7 @@
  },
  {
   "nom": "supabase/agent-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/supabase/agent-skills",
   "tarif": [
    "Gratuit",
@@ -15519,7 +15519,7 @@
  },
  {
   "nom": "planetscale/claude-plugin",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/planetscale/claude-plugin",
   "tarif": [
    "Gratuit",
@@ -15545,7 +15545,7 @@
  },
  {
   "nom": "ClickHouse/clickhouse",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/ClickHouse/clickhouse",
   "tarif": [
    "Gratuit",
@@ -15571,7 +15571,7 @@
  },
  {
   "nom": "remotion-dev/skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/remotion-dev/skills",
   "tarif": [
    "Gratuit",
@@ -15597,7 +15597,7 @@
  },
  {
   "nom": "WordPress/wordpress",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/WordPress/wordpress",
   "tarif": [
    "Gratuit",
@@ -15624,7 +15624,7 @@
  },
  {
   "nom": "figma",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/figma",
   "tarif": [
    "Gratuit",
@@ -15650,7 +15650,7 @@
  },
  {
   "nom": "google-gemini",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/google-gemini",
   "tarif": [
    "Gratuit",
@@ -15677,7 +15677,7 @@
  },
  {
   "nom": "stripe",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/stripe",
   "tarif": [
    "Gratuit",
@@ -15704,7 +15704,7 @@
  },
  {
   "nom": "better-auth",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/better-auth",
   "tarif": [
    "Gratuit",
@@ -15731,7 +15731,7 @@
  },
  {
   "nom": "fal-ai-community",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/fal-ai-community",
   "tarif": [
    "Gratuit",
@@ -15758,7 +15758,7 @@
  },
  {
   "nom": "sanity-io",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/sanity-io",
   "tarif": [
    "Gratuit",
@@ -15784,7 +15784,7 @@
  },
  {
   "nom": "tinybirdco",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/tinybirdco",
   "tarif": [
    "Gratuit",
@@ -15810,7 +15810,7 @@
  },
  {
   "nom": "callstackincubator",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/callstackincubator",
   "tarif": [
    "Gratuit",
@@ -15836,7 +15836,7 @@
  },
  {
   "nom": "typefully",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/typefully",
   "tarif": [
    "Gratuit",
@@ -15862,7 +15862,7 @@
  },
  {
   "nom": "replicate",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/replicate",
   "tarif": [
    "Gratuit",
@@ -15888,7 +15888,7 @@
  },
  {
   "nom": "ComposioHQ",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/ComposioHQ",
   "tarif": [
    "Gratuit",
@@ -15914,7 +15914,7 @@
  },
  {
   "nom": "trycourier",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/trycourier",
   "tarif": [
    "Gratuit",
@@ -15940,7 +15940,7 @@
  },
  {
   "nom": "VoltAgent/awesome-agent-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/VoltAgent/awesome-agent-skills",
   "tarif": [
    "Gratuit",
@@ -15966,7 +15966,7 @@
  },
  {
   "nom": "obra/superpowers",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/obra/superpowers",
   "tarif": [
    "Gratuit",
@@ -15993,7 +15993,7 @@
  },
  {
   "nom": "alirezarezvani/claude-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/alirezarezvani/claude-skills",
   "tarif": [
    "Gratuit",
@@ -16020,7 +16020,7 @@
  },
  {
   "nom": "wshobson/agents",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/wshobson/agents",
   "tarif": [
    "Gratuit",
@@ -16046,7 +16046,7 @@
  },
  {
   "nom": "NeoLabHQ/context-engineering-kit",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/NeoLabHQ/context-engineering-kit",
   "tarif": [
    "Gratuit",
@@ -16073,7 +16073,7 @@
  },
  {
   "nom": "Jeffallan/claude-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/Jeffallan/claude-skills",
   "tarif": [
    "Gratuit",
@@ -16100,7 +16100,7 @@
  },
  {
   "nom": "hamelsmu/evals-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/hamelsmu/evals-skills",
   "tarif": [
    "Gratuit",
@@ -16126,7 +16126,7 @@
  },
  {
   "nom": "shareAI-lab/learn-claude-code",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://github.com/shareAI-lab/learn-claude-code",
   "tarif": [
    "Gratuit",
@@ -16152,7 +16152,7 @@
  },
  {
   "nom": "tirth8205/code-review-graph",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/tirth8205/code-review-graph",
   "tarif": [
    "Gratuit",
@@ -16178,7 +16178,7 @@
  },
  {
   "nom": "testdino/playwright-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16204,7 +16204,7 @@
  },
  {
   "nom": "KahlilR23/cypress-agent-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/KahlilR23/cypress-agent-skill",
   "tarif": [
    "Gratuit",
@@ -16230,7 +16230,7 @@
  },
  {
   "nom": "JoeGaebel/outside-in-tdd",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16256,7 +16256,7 @@
  },
  {
   "nom": "angakh/pr-create-fetch",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16282,7 +16282,7 @@
  },
  {
   "nom": "safishamsi/graphify",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/safishamsi/graphify",
   "tarif": [
    "Gratuit",
@@ -16308,7 +16308,7 @@
  },
  {
   "nom": "addyosmani (accessibility)",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16334,7 +16334,7 @@
  },
  {
   "nom": "ghostsecurity",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/ghostsecurity",
   "tarif": [
    "Gratuit",
@@ -16361,7 +16361,7 @@
  },
  {
   "nom": "mukul975/Anthropic-Cybersecurity-Skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
   "tarif": [
    "Gratuit",
@@ -16387,7 +16387,7 @@
  },
  {
   "nom": "Eyadkelleh/awesome-claude-skills-security",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/Eyadkelleh/awesome-claude-skills-security",
   "tarif": [
    "Gratuit",
@@ -16413,7 +16413,7 @@
  },
  {
   "nom": "OWASP/www-project-agentic-skills-top-10",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Études, recherche et alertes",
   "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
   "tarif": [
    "Gratuit",
@@ -16439,7 +16439,7 @@
  },
  {
   "nom": "agamm/claude-code-owasp",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/agamm/claude-code-owasp",
   "tarif": [
    "Gratuit",
@@ -16465,7 +16465,7 @@
  },
  {
   "nom": "BehiSecc/VibeSec-Skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/BehiSecc/VibeSec-Skill",
   "tarif": [
    "Gratuit",
@@ -16491,7 +16491,7 @@
  },
  {
   "nom": "prompt-security/clawsec",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/prompt-security/clawsec",
   "tarif": [
    "Gratuit",
@@ -16517,7 +16517,7 @@
  },
  {
   "nom": "wrsmith108/varlock-claude-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/wrsmith108/varlock-claude-skill",
   "tarif": [
    "Gratuit",
@@ -16543,7 +16543,7 @@
  },
  {
   "nom": "jthack/ffuf_claude_skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/jthack/ffuf_claude_skill",
   "tarif": [
    "Gratuit",
@@ -16569,7 +16569,7 @@
  },
  {
   "nom": "agentward-ai/sanitize",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16595,7 +16595,7 @@
  },
  {
   "nom": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
   "tarif": [
    "Gratuit",
@@ -16622,7 +16622,7 @@
  },
  {
   "nom": "snyk/snyk-fix",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Sécurité et conformité",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16648,7 +16648,7 @@
  },
  {
   "nom": "LukasNiessen/terrashark",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/LukasNiessen/terrashark",
   "tarif": [
    "Gratuit",
@@ -16674,7 +16674,7 @@
  },
  {
   "nom": "foxj77/k8s-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -16701,7 +16701,7 @@
  },
  {
   "nom": "sigridjineth/hello-ansible-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/sigridjineth/hello-ansible-skills",
   "tarif": [
    "Gratuit",
@@ -16727,7 +16727,7 @@
  },
  {
   "nom": "phuryn/pm-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/phuryn/pm-skills",
   "tarif": [
    "Gratuit",
@@ -16754,7 +16754,7 @@
  },
  {
   "nom": "deanpeters/Product-Manager-Skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/deanpeters/Product-Manager-Skills",
   "tarif": [
    "Gratuit",
@@ -16780,7 +16780,7 @@
  },
  {
   "nom": "aaron-he-zhu/seo-geo-claude-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills",
   "tarif": [
    "Gratuit",
@@ -16806,7 +16806,7 @@
  },
  {
   "nom": "AgriciDaniel/claude-seo",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/AgriciDaniel/claude-seo",
   "tarif": [
    "Gratuit",
@@ -16832,7 +16832,7 @@
  },
  {
   "nom": "Eronred/aso-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/Eronred/aso-skills",
   "tarif": [
    "Gratuit",
@@ -16858,7 +16858,7 @@
  },
  {
   "nom": "coreyhaines31/marketingskills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/coreyhaines31/marketingskills",
   "tarif": [
    "Gratuit",
@@ -16884,7 +16884,7 @@
  },
  {
   "nom": "ognjengt/founder-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/ognjengt/founder-skills",
   "tarif": [
    "Gratuit",
@@ -16910,7 +16910,7 @@
  },
  {
   "nom": "EveryInc/charlie-cfo-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/EveryInc/charlie-cfo-skill",
   "tarif": [
    "Gratuit",
@@ -16936,7 +16936,7 @@
  },
  {
   "nom": "lawvable/awesome-legal-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/lawvable/awesome-legal-skills",
   "tarif": [
    "Gratuit",
@@ -16962,7 +16962,7 @@
  },
  {
   "nom": "browser-use/video-use",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/browser-use/video-use",
   "tarif": [
    "Gratuit",
@@ -16988,7 +16988,7 @@
  },
  {
   "nom": "splitbrain/ndemo",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/splitbrain/ndemo",
   "tarif": [
    "Gratuit",
@@ -17014,7 +17014,7 @@
  },
  {
   "nom": "digitalsamba/claude-code-video-toolkit",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/digitalsamba/claude-code-video-toolkit",
   "tarif": [
    "Gratuit",
@@ -17040,7 +17040,7 @@
  },
  {
   "nom": "mfranzon/render",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Image, vidéo et motion par IA",
   "url": "https://github.com/mfranzon/render",
   "tarif": [
    "Gratuit",
@@ -17066,7 +17066,7 @@
  },
  {
   "nom": "shi3z/sparkjs-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/shi3z/sparkjs-skill",
   "tarif": [
    "Gratuit",
@@ -17092,7 +17092,7 @@
  },
  {
   "nom": "Besty0728/Unity-Skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/Besty0728/Unity-Skills",
   "tarif": [
    "Gratuit",
@@ -17118,7 +17118,7 @@
  },
  {
   "nom": "jame581/GodotPrompter",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/jame581/GodotPrompter",
   "tarif": [
    "Gratuit",
@@ -17144,7 +17144,7 @@
  },
  {
   "nom": "htdt/godogen",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/htdt/godogen",
   "tarif": [
    "Gratuit",
@@ -17170,7 +17170,7 @@
  },
  {
   "nom": "VoltAgent/awesome-design-md",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/VoltAgent/awesome-design-md",
   "tarif": [
    "Gratuit",
@@ -17196,7 +17196,7 @@
  },
  {
   "nom": "smixs/creative-director-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/smixs/creative-director-skill",
   "tarif": [
    "Gratuit",
@@ -17222,7 +17222,7 @@
  },
  {
   "nom": "K-Dense-AI/scientific-agent-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
   "tarif": [
    "Gratuit",
@@ -17248,7 +17248,7 @@
  },
  {
   "nom": "Orchestra-Research/AI-research-SKILLs",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/Orchestra-Research/AI-research-SKILLs",
   "tarif": [
    "Gratuit",
@@ -17274,7 +17274,7 @@
  },
  {
   "nom": "SNL-UCSB/paper-writing-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -17300,7 +17300,7 @@
  },
  {
   "nom": "Imbad0202/academic-research-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/Imbad0202/academic-research-skills",
   "tarif": [
    "Gratuit",
@@ -17326,7 +17326,7 @@
  },
  {
   "nom": "duckdb/duckdb-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/duckdb/duckdb-skills",
   "tarif": [
    "Gratuit",
@@ -17352,7 +17352,7 @@
  },
  {
   "nom": "PSPDFKit-labs/nutrient-agent-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/PSPDFKit-labs/nutrient-agent-skill",
   "tarif": [
    "Gratuit",
@@ -17379,7 +17379,7 @@
  },
  {
   "nom": "kreuzberg-dev/kreuzberg",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/kreuzberg-dev/kreuzberg",
   "tarif": [
    "Gratuit",
@@ -17405,7 +17405,7 @@
  },
  {
   "nom": "farion1231/cc-switch",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/farion1231/cc-switch",
   "tarif": [
    "Gratuit",
@@ -17431,7 +17431,7 @@
  },
  {
   "nom": "czlonkowski/n8n-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/czlonkowski/n8n-skills",
   "tarif": [
    "Gratuit",
@@ -17457,7 +17457,7 @@
  },
  {
   "nom": "qdrant/qdrant-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -17483,7 +17483,7 @@
  },
  {
   "nom": "greensock/gsap-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/greensock/gsap-skills",
   "tarif": [
    "Gratuit",
@@ -17509,7 +17509,7 @@
  },
  {
   "nom": "SHADOWPR0/beautiful-prose",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/SHADOWPR0/beautiful_prose",
   "tarif": [
    "Gratuit",
@@ -17535,7 +17535,7 @@
  },
  {
   "nom": "wshuyi/x-article-publisher",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Contenu, marketing et métiers",
   "url": "",
   "tarif": [
    "Gratuit",
@@ -17561,7 +17561,7 @@
  },
  {
   "nom": "GarethManning/claude-education-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/GarethManning/claude-education-skills",
   "tarif": [
    "Gratuit",
@@ -17587,7 +17587,7 @@
  },
  {
   "nom": "ndpvt-web/deeptutor-claude-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/ndpvt-web/deeptutor-claude-skill",
   "tarif": [
    "Gratuit",
@@ -17613,7 +17613,7 @@
  },
  {
   "nom": "danielcregg/moodle-mcq",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/danielcregg/moodle-mcq",
   "tarif": [
    "Gratuit",
@@ -17639,7 +17639,7 @@
  },
  {
   "nom": "zarazhangrui/codebase-to-course",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://github.com/zarazhangrui/codebase-to-course",
   "tarif": [
    "Gratuit",
@@ -17665,7 +17665,7 @@
  },
  {
   "nom": "RoundTable02/tutor-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Recherche, sciences et pédagogie",
   "url": "https://github.com/RoundTable02/tutor-skills",
   "tarif": [
    "Gratuit",
@@ -17691,7 +17691,7 @@
  },
  {
   "nom": "jmagar/claude-homelab",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/jmagar/claude-homelab",
   "tarif": [
    "Gratuit",
@@ -17718,7 +17718,7 @@
  },
  {
   "nom": "twostraws/swiftui-agent-skill",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/twostraws/swiftui-agent-skill",
   "tarif": [
    "Gratuit",
@@ -17744,7 +17744,7 @@
  },
  {
   "nom": "actionbook/rust-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/actionbook/rust-skills",
   "tarif": [
    "Gratuit",
@@ -17770,7 +17770,7 @@
  },
  {
   "nom": "cloudai-x/threejs-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/cloudai-x/threejs-skills",
   "tarif": [
    "Gratuit",
@@ -17796,7 +17796,7 @@
  },
  {
   "nom": "travisvn/awesome-claude-skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/travisvn/awesome-claude-skills",
   "tarif": [
    "Gratuit",
@@ -17822,7 +17822,7 @@
  },
  {
   "nom": "alirezarezvani/claude-code-skill-factory",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/alirezarezvani/claude-code-skill-factory",
   "tarif": [
    "Gratuit",
@@ -17848,7 +17848,7 @@
  },
  {
   "nom": "Article : I found 1,116 Claude Code skills",
-  "theme": "Catalogue des 1 116 skills",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/Mr_Buzzoni/status/2047644016632557700",
   "tarif": [
    "Gratuit"
@@ -17876,7 +17876,7 @@
  },
  {
   "nom": "Claude Code team : vérification",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -17902,7 +17902,7 @@
  },
  {
   "nom": "Self-hosted Claude Managed Agents (bêta privée)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -17928,7 +17928,7 @@
  },
  {
   "nom": "Code Mode (doc officielle)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -17964,7 +17964,7 @@
  },
  {
   "nom": "PSA advisor Fable",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -17989,7 +17989,7 @@
  },
  {
   "nom": "Hoodie : harness zéro code en 5 min",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18017,7 +18017,7 @@
  },
  {
   "nom": "Simon Høiberg : qualité Opus avec Qwen 27B",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18043,7 +18043,7 @@
  },
  {
   "nom": "Lauren Tan : « All code is slop, except mine »",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18070,7 +18070,7 @@
  },
  {
   "nom": "Limestone : CLAUDE.md périmé",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18096,7 +18096,7 @@
  },
  {
   "nom": "FrankYouChill : stack d'agents open source",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18122,7 +18122,7 @@
  },
  {
   "nom": "FrankYouChill : stack d'agent personnel",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18148,7 +18148,7 @@
  },
  {
   "nom": "FrankYouChill : stack d'infra d'agents",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18174,7 +18174,7 @@
  },
  {
   "nom": "FrankYouChill : stack IA locale",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18200,7 +18200,7 @@
  },
  {
   "nom": "Second Brain Guide (Brucky)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18227,7 +18227,7 @@
  },
  {
   "nom": "How to Set Up Claude Once (Yarchi)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18254,7 +18254,7 @@
  },
  {
   "nom": "CyrilXBT : première équipe d'agents avec Opus 5.5",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18281,7 +18281,7 @@
  },
  {
   "nom": "Anthropic : formation de 2 h sur les agents Claude",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18307,7 +18307,7 @@
  },
  {
   "nom": "Anthropic : workshop Claude Code de 30 min",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18333,7 +18333,7 @@
  },
  {
   "nom": "Anthropic : agents qui se promptent eux-mêmes",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18360,7 +18360,7 @@
  },
  {
   "nom": "Comment les ingénieurs d'Anthropic promptent Claude Code",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18386,7 +18386,7 @@
  },
  {
   "nom": "Felix Rieseberg : être plus ambitieux avec l'IA",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "https://felixrieseberg.com",
   "tarif": [
    "Gratuit"
@@ -18411,7 +18411,7 @@
  },
  {
   "nom": "Karpathy : le fossé de compréhension des LLM",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18437,7 +18437,7 @@
  },
  {
   "nom": "Masterclass SEO d'Anthropic",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18464,7 +18464,7 @@
  },
  {
   "nom": "Claude Security",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18491,7 +18491,7 @@
  },
  {
   "nom": "Meta : LLM sans tokenizer",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18517,7 +18517,7 @@
  },
  {
   "nom": "300 agents Claude Code en parallèle avec vérification",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18544,7 +18544,7 @@
  },
  {
   "nom": "Codex configure un VPS et déploie un MCP en 15 min",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18569,7 +18569,7 @@
  },
  {
   "nom": "26 routeurs LLM injectent des outils malveillants",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18595,7 +18595,7 @@
  },
  {
   "nom": "Steering de neurones sur Qwen3.5 4B",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18620,7 +18620,7 @@
  },
  {
   "nom": "Opus 5.5 : 100 fichiers HTML créatifs",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18645,7 +18645,7 @@
  },
  {
   "nom": "Le Jev qui fait mieux qu'Hermes pour 0,00001 $",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18671,7 +18671,7 @@
  },
  {
   "nom": "Cloudflare vs Vercel : facture",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18696,7 +18696,7 @@
  },
  {
   "nom": "Prime Agent : 2 000 agents réécrivent OpenCode en Rust",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18721,7 +18721,7 @@
  },
  {
   "nom": "Construire des sites avec Claude Fable 5.2 (tutos)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18747,7 +18747,7 @@
  },
  {
   "nom": "Vasuman : article à coller dans Claude Code",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18774,7 +18774,7 @@
  },
  {
   "nom": "7 prompts Gemini pour améliorer un CV",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18799,7 +18799,7 @@
  },
  {
   "nom": "Claude Cowork postule à 50 offres en 30 min",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18824,7 +18824,7 @@
  },
  {
   "nom": "Mistral : AI Scientist Internship 2027",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97",
   "tarif": [
    "Gratuit"
@@ -18849,7 +18849,7 @@
  },
  {
   "nom": "Hackathons de novembre (Kiroween, Gemma 4 sur Kaggle, Epic AI Megajam…)",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -18874,7 +18874,7 @@
  },
  {
   "nom": "Muse Spark Open Kernel Challenge",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://openkernelchallenge.dev",
   "tarif": [
    "Gratuit"
@@ -18900,7 +18900,7 @@
  },
  {
   "nom": "Concours UE (AD5)",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://eu-careers.europa.eu",
   "tarif": [
    "Gratuit"
@@ -18926,7 +18926,7 @@
  },
  {
   "nom": "OpenAI problème n°109 (multiplication entière)",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://github.com/CrocSwap/integer-mult-bounds",
   "tarif": [
    "Gratuit"
@@ -18975,7 +18975,7 @@
  },
  {
   "nom": "NODECODE Cyber v1 (DeepSeek abliterated)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "",
   "tarif": [],
   "statut": "Noté",
@@ -19117,7 +19117,7 @@
  },
  {
   "nom": "HorizonX",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://horizonx.so",
   "tarif": [
    "Freemium"
@@ -19142,7 +19142,7 @@
  },
  {
   "nom": "transitions.dev",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://transitions.dev",
   "tarif": [
    "Gratuit"
@@ -19168,7 +19168,7 @@
  },
  {
   "nom": "BoardUI",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://boardui.com",
   "tarif": [
    "Freemium"
@@ -19193,7 +19193,7 @@
  },
  {
   "nom": "Obsidian UI",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://obsidianui.dev",
   "tarif": [
    "Freemium"
@@ -19219,7 +19219,7 @@
  },
  {
   "nom": "Aceternity UI",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://ui.aceternity.com",
   "tarif": [
    "Freemium"
@@ -19245,7 +19245,7 @@
  },
  {
   "nom": "Astryx",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://astryx.atmeta.com",
   "tarif": [
    "Gratuit"
@@ -19271,7 +19271,7 @@
  },
  {
   "nom": "LLMLingua (Microsoft)",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://github.com/microsoft/LLMLingua",
   "tarif": [
    "Gratuit",
@@ -19297,7 +19297,7 @@
  },
  {
   "nom": "rtk",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://github.com/rtk-ai/rtk",
   "tarif": [
    "Gratuit",
@@ -19323,7 +19323,7 @@
  },
  {
   "nom": "GPTCache",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://github.com/zilliztech/GPTCache",
   "tarif": [
    "Gratuit",
@@ -19349,7 +19349,7 @@
  },
  {
   "nom": "Portkey AI Gateway",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://github.com/Portkey-AI/gateway",
   "tarif": [
    "Gratuit",
@@ -19375,7 +19375,7 @@
  },
  {
   "nom": "Semantic Router",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Routeurs et proxys LLM",
   "url": "https://github.com/aurelio-labs/semantic-router",
   "tarif": [
    "Gratuit",
@@ -19401,7 +19401,7 @@
  },
  {
   "nom": "pybreaker",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/danielfm/pybreaker",
   "tarif": [
    "Gratuit",
@@ -19427,7 +19427,7 @@
  },
  {
   "nom": "Arize Phoenix",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://github.com/Arize-ai/phoenix",
   "tarif": [
    "Gratuit",
@@ -19506,7 +19506,7 @@
  },
  {
   "nom": "Prefect",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/PrefectHQ/prefect",
   "tarif": [
    "Gratuit",
@@ -19532,7 +19532,7 @@
  },
  {
   "nom": "Celery",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/celery/celery",
   "tarif": [
    "Gratuit",
@@ -19558,7 +19558,7 @@
  },
  {
   "nom": "APScheduler",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/agronholm/apscheduler",
   "tarif": [
    "Gratuit",
@@ -19584,7 +19584,7 @@
  },
  {
   "nom": "requests-cache",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/requests-cache/requests-cache",
   "tarif": [
    "Gratuit",
@@ -19610,7 +19610,7 @@
  },
  {
   "nom": "Hishel",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://github.com/karpetrosyan/hishel",
   "tarif": [
    "Gratuit",
@@ -19663,7 +19663,7 @@
  },
  {
   "nom": "Cursor Cloud Agents",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://cursor.com/agents",
   "tarif": [
    "Payant"
@@ -19689,7 +19689,7 @@
  },
  {
   "nom": "Algrow (MCP YouTube)",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://algrow.online",
   "tarif": [
    "Payant"
@@ -19715,7 +19715,7 @@
  },
  {
   "nom": "Claude Code : hook Stop et /loop",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://code.claude.com/docs",
   "tarif": [
    "Gratuit"
@@ -19740,7 +19740,7 @@
  },
  {
   "nom": "Your Grok Bot Is Burning Money : Harness Fixes It",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/irongiantXBT/status/2122662343306059780",
   "tarif": [
    "Gratuit"
@@ -19766,7 +19766,7 @@
  },
  {
   "nom": "300 Grok bots pour 0,02 $ par semaine : 20 dépôts",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://x.com/irongiantXBT/status/2122709093102285099",
   "tarif": [
    "Gratuit"
@@ -19790,7 +19790,7 @@
  },
  {
   "nom": "Harness, Loops, Graphs : les 7 niveaux (m4lka)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/m4lkxx/status/2114338456750997922",
   "tarif": [
    "Gratuit"
@@ -19816,7 +19816,7 @@
  },
  {
   "nom": "Prompt → Context → Harness → Loop → Graph : les 5 niveaux (Livsun)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/L1vsun/status/2116519560631205914",
   "tarif": [
    "Gratuit"
@@ -19842,7 +19842,7 @@
  },
  {
   "nom": "Harness, Loop, Graph : les 3 couches (Whitemon)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/0xWhitemon/status/2119430401701621865",
   "tarif": [
    "Gratuit"
@@ -19868,7 +19868,7 @@
  },
  {
   "nom": "Karpathy : 70 minutes sur l'usage des LLM",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://x.com/sh1zuki_web2/status/2123048947828613617",
   "tarif": [
    "Gratuit"
@@ -19892,7 +19892,7 @@
  },
  {
   "nom": "Karpathy : cours gratuit de 2 heures",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://x.com/0xkichiro/status/2122723009752387971",
   "tarif": [
    "Gratuit"
@@ -19915,7 +19915,7 @@
  },
  {
   "nom": "Anthropic : un harness Claude Code en 10 minutes",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://x.com/ReyAInami/status/2122727131159343557",
   "tarif": [
    "Gratuit"
@@ -19939,7 +19939,7 @@
  },
  {
   "nom": "Addy Osmani : Loop Engineering",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://addyosmani.com",
   "tarif": [
    "Gratuit"
@@ -19962,7 +19962,7 @@
  },
  {
   "nom": "Agentic Harness Engineering (Fudan, Peking)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -19985,7 +19985,7 @@
  },
  {
   "nom": "How To Print Money With GTA VI (guide YouTube)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://x.com/treyscalez/status/2122782441996009843",
   "tarif": [
    "Gratuit"
@@ -20010,7 +20010,7 @@
  },
  {
   "nom": "Aria",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://joinariapp.com",
   "tarif": [
    "Gratuit"
@@ -20078,7 +20078,7 @@
  },
  {
   "nom": "Inkling 2 Mini Uncensored (GGUF)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
   "tarif": [
    "Gratuit",
@@ -20106,7 +20106,7 @@
  },
  {
   "nom": "Hermes Agent : 9 étapes pour le rendre « super intelligent »",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/BkashJosi/status/2123432148028002386",
   "tarif": [
    "Gratuit"
@@ -20134,7 +20134,7 @@
  },
  {
   "nom": "Mémoire d'agent en 3 couches avec Obsidian et pgvector",
-  "theme": "Mémoire d'agent",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://x.com/powlisher/status/2123695743986729202",
   "tarif": [
    "Gratuit"
@@ -20161,7 +20161,7 @@
  },
  {
   "nom": "Construct (Tobia Donadon)",
-  "theme": "Créer une interface ou une appli par IA",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://www.tobiadonadon.com/projects/construct",
   "tarif": [
    "Freemium"
@@ -20188,7 +20188,7 @@
  },
  {
   "nom": "cuteafd",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/tpurtell/cuteafd",
   "tarif": [
    "Gratuit",
@@ -20216,7 +20216,7 @@
  },
  {
   "nom": "Backdoor AI",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://backdoorai.app/match",
   "tarif": [
    "Gratuit"
@@ -20241,7 +20241,7 @@
  },
  {
   "nom": "Bun",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://bun.sh",
   "tarif": [
    "Gratuit",
@@ -20270,7 +20270,7 @@
  },
  {
   "nom": "Three.js",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://threejs.org",
   "tarif": [
    "Gratuit",
@@ -20299,7 +20299,7 @@
  },
  {
   "nom": "OCRia-nano-1 (LlamaIndex)",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
   "tarif": [
    "Gratuit"
@@ -20356,7 +20356,7 @@
  },
  {
   "nom": "Portfolio d'Arthur Garnier",
-  "theme": "Inspiration et références",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://arthuuur.com",
   "tarif": [
    "Gratuit"
@@ -20383,7 +20383,7 @@
  },
  {
   "nom": "« Superintelligence is Arriving » (Alexandr Wang)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "https://x.com/alexandr_wang/status/2124636606959345776",
   "tarif": [
    "Gratuit"
@@ -20410,7 +20410,7 @@
  },
  {
   "nom": "Patch",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://patch.gg",
   "tarif": [
    "Gratuit",
@@ -20438,7 +20438,7 @@
  },
  {
   "nom": "Effect UI",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://ui.effect.website",
   "tarif": [
    "Gratuit",
@@ -20500,7 +20500,7 @@
  },
  {
   "nom": "Atomic Engine",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/AtomicBot-ai/atomic-engine",
   "tarif": [
    "Gratuit",
@@ -20529,7 +20529,7 @@
  },
  {
   "nom": "GPUI (Zed)",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://github.com/zed-industries/gpui",
   "tarif": [
    "Gratuit",
@@ -20557,7 +20557,7 @@
  },
  {
   "nom": "Delta (Zed)",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://delta.dev",
   "tarif": [
    "Freemium"
@@ -20585,7 +20585,7 @@
  },
  {
   "nom": "Halo competition (White Circle)",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://whitecircle.com/halo/competition",
   "tarif": [
    "Gratuit"
@@ -20622,7 +20622,7 @@
  },
  {
   "nom": "Zed",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://zed.dev",
   "tarif": [
    "Open source",
@@ -20658,7 +20658,7 @@
  },
  {
   "nom": "Clonk",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://clonk.ai",
   "tarif": [
    "Freemium"
@@ -20686,7 +20686,7 @@
  },
  {
   "nom": "HackLLM : jailbreaks",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://hackllm.biz/jailbreaks",
   "tarif": [
    "Gratuit"
@@ -20719,7 +20719,7 @@
  },
  {
   "nom": "find-skills (Vercel)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
   "tarif": [
    "Gratuit",
@@ -20753,7 +20753,7 @@
  },
  {
   "nom": "GLM-5.4",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://z.ai/blog/glm-5.4",
   "tarif": [
    "Payant"
@@ -20780,7 +20780,7 @@
  },
  {
   "nom": "Pippin",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://pippin.chat",
   "tarif": [
    "Gratuit"
@@ -20808,7 +20808,7 @@
  },
  {
   "nom": "enhance-qa",
-  "theme": "Skills et plugins choisis",
+  "theme": "Méthode, qualité et contexte",
   "url": "https://github.com/rohanvijaykumar/enhance-qa",
   "tarif": [
    "Gratuit",
@@ -20837,7 +20837,7 @@
  },
  {
   "nom": "Local Code (Draw Things)",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://releases.drawthings.ai/p/inkling-2-mini-on-an-iphone-announcing",
   "tarif": [
    "Gratuit"
@@ -20866,7 +20866,7 @@
  },
  {
   "nom": "The Agency (agency-agents)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/msitarzewski/agency-agents",
   "tarif": [
    "Gratuit",
@@ -20900,7 +20900,7 @@
  },
  {
   "nom": "MyClaw",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://myclaw.ai",
   "tarif": [
    "Payant"
@@ -20928,7 +20928,7 @@
  },
  {
   "nom": "Google Workspace MCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
   "tarif": [
    "Gratuit"
@@ -20962,7 +20962,7 @@
  },
  {
   "nom": "« Code execution with MCP » (Anthropic)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
   "tarif": [
    "Gratuit"
@@ -20996,7 +20996,7 @@
  },
  {
   "nom": "Code Mode (Cloudflare)",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://blog.cloudflare.com/code-mode/",
   "tarif": [
    "Gratuit",
@@ -21030,7 +21030,7 @@
  },
  {
   "nom": "Uber : la « software factory » d'agents",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://www.uber.com/blog/efficient-software-factory/",
   "tarif": [
    "Gratuit"
@@ -21064,7 +21064,7 @@
  },
  {
   "nom": "Unsloth : piloter Blender, Unreal et Unity",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://unsloth.ai/docs/basics/mcp/mcp-engines",
   "tarif": [
    "Gratuit",
@@ -21094,7 +21094,7 @@
  },
  {
   "nom": "GGUF piégés sur Hugging Face (Malspark)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "tarif": [
    "Gratuit"
@@ -21123,7 +21123,7 @@
  },
  {
   "nom": "LMArena",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://lmarena.ai",
   "tarif": [
    "Gratuit"
@@ -21150,7 +21150,7 @@
  },
  {
   "nom": "SWE-bench Verified",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://www.swebench.com",
   "tarif": [
    "Gratuit"
@@ -21177,7 +21177,7 @@
  },
  {
   "nom": "Terminal-Bench",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://www.tbench.ai",
   "tarif": [
    "Gratuit"
@@ -21204,7 +21204,7 @@
  },
  {
   "nom": "Humanity's Last Exam",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://lastexam.ai",
   "tarif": [
    "Gratuit"
@@ -21230,7 +21230,7 @@
  },
  {
   "nom": "ARC-AGI",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://arcprize.org/leaderboard",
   "tarif": [
    "Gratuit"
@@ -21257,7 +21257,7 @@
  },
  {
   "nom": "GPQA Diamond",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://github.com/idavidrein/gpqa",
   "tarif": [
    "Gratuit"
@@ -21283,7 +21283,7 @@
  },
  {
   "nom": "MMLU-Pro",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
   "tarif": [
    "Gratuit",
@@ -21310,7 +21310,7 @@
  },
  {
   "nom": "LiveCodeBench",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://livecodebench.github.io",
   "tarif": [
    "Gratuit"
@@ -21336,7 +21336,7 @@
  },
  {
   "nom": "Aider Polyglot",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://aider.chat/docs/leaderboards/",
   "tarif": [
    "Gratuit"
@@ -21362,7 +21362,7 @@
  },
  {
   "nom": "OSWorld",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://os-world.github.io",
   "tarif": [
    "Gratuit"
@@ -21389,7 +21389,7 @@
  },
  {
   "nom": "τ²-bench (Sierra)",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://github.com/sierra-research/tau2-bench",
   "tarif": [
    "Gratuit",
@@ -21417,7 +21417,7 @@
  },
  {
   "nom": "METR : horizon temporel des tâches",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://metr.org/time-horizons/",
   "tarif": [
    "Gratuit"
@@ -21444,7 +21444,7 @@
  },
  {
   "nom": "FrontierMath (Epoch AI)",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://epoch.ai/frontiermath",
   "tarif": [
    "Gratuit"
@@ -21470,7 +21470,7 @@
  },
  {
   "nom": "Epoch AI Benchmarking Hub",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://epoch.ai/benchmarks",
   "tarif": [
    "Gratuit"
@@ -21496,7 +21496,7 @@
  },
  {
   "nom": "MathArena",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://matharena.ai",
   "tarif": [
    "Gratuit"
@@ -21522,7 +21522,7 @@
  },
  {
   "nom": "Scale SEAL Leaderboards",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://scale.com/leaderboard",
   "tarif": [
    "Gratuit"
@@ -21548,7 +21548,7 @@
  },
  {
   "nom": "BrowseComp (OpenAI)",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://openai.com/index/browsecomp/",
   "tarif": [
    "Gratuit"
@@ -21581,7 +21581,7 @@
  },
  {
   "nom": "GDPval (OpenAI)",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://openai.com/index/gdpval/",
   "tarif": [
    "Gratuit"
@@ -21608,7 +21608,7 @@
  },
  {
   "nom": "Mainplane",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://mainplane.ai",
   "tarif": [
    "Gratuit",
@@ -21643,7 +21643,7 @@
  },
  {
   "nom": "Virlo",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://virlo.ai/claude/",
   "tarif": [
    "Freemium"
@@ -21671,7 +21671,7 @@
  },
  {
   "nom": "nvdriver (QuixiAI)",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://github.com/QuixiAI/nvdriver",
   "tarif": [
    "Gratuit",
@@ -21700,7 +21700,7 @@
  },
  {
   "nom": "Carte des ADE (« hot crazy matrix »)",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://x.com/mattgapp/status/2126899169080361141",
   "tarif": [
    "Gratuit"
@@ -21728,7 +21728,7 @@
  },
  {
   "nom": "Carte des API d'IA non censurées (Paul Klay)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://x.com/PaulKlayVC/status/2126649928545874221",
   "tarif": [
    "Gratuit"
@@ -21757,7 +21757,7 @@
  },
  {
   "nom": "Gas Town",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/gastownhall/gastown",
   "tarif": [
    "Gratuit",
@@ -21785,7 +21785,7 @@
  },
  {
   "nom": "Cloudroom",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://cloudroom.dev",
   "tarif": [
    "Freemium",
@@ -21813,7 +21813,7 @@
  },
  {
   "nom": "Agentastic",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://agentastic.dev",
   "tarif": [
    "Gratuit"
@@ -21840,7 +21840,7 @@
  },
  {
   "nom": "Maestro",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/RunMaestro/Maestro",
   "tarif": [
    "Gratuit",
@@ -21868,7 +21868,7 @@
  },
  {
   "nom": "Nimbalyst",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://nimbalyst.com",
   "tarif": [
    "Gratuit",
@@ -21902,7 +21902,7 @@
  },
  {
   "nom": "Boxes",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://boxes.dev",
   "tarif": [
    "Freemium"
@@ -21929,7 +21929,7 @@
  },
  {
   "nom": "Traycer",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://traycer.ai",
   "tarif": [
    "Freemium",
@@ -21963,7 +21963,7 @@
  },
  {
   "nom": "Tembo",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://tembo.io",
   "tarif": [
    "Payant"
@@ -21990,7 +21990,7 @@
  },
  {
   "nom": "Reason Machines",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://reasonmachines.com",
   "tarif": [
    "Payant"
@@ -22017,7 +22017,7 @@
  },
  {
   "nom": "OpenChamber",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://openchamber.dev",
   "tarif": [
    "Gratuit",
@@ -22051,7 +22051,7 @@
  },
  {
   "nom": "Devin",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://devin.ai",
   "tarif": [
    "Freemium"
@@ -22078,7 +22078,7 @@
  },
  {
   "nom": "Orca",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://orca.dev",
   "tarif": [
    "Gratuit",
@@ -22112,7 +22112,7 @@
  },
  {
   "nom": "Paradev (ex-Superset)",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/ParadevAI/Paradev",
   "tarif": [
    "Gratuit",
@@ -22139,7 +22139,7 @@
  },
  {
   "nom": "Hoplite",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://hoplite.sh",
   "tarif": [
    "Payant"
@@ -22166,7 +22166,7 @@
  },
  {
   "nom": "Happy",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/slopus/happy",
   "tarif": [
    "Gratuit",
@@ -22194,7 +22194,7 @@
  },
  {
   "nom": "Capy",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://capy.ai",
   "tarif": [
    "Freemium"
@@ -22221,7 +22221,7 @@
  },
  {
   "nom": "Paseo",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://paseo.sh",
   "tarif": [
    "Gratuit",
@@ -22255,7 +22255,7 @@
  },
  {
   "nom": "Replicas",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://replicas.dev",
   "tarif": [
    "Crédits"
@@ -22282,7 +22282,7 @@
  },
  {
   "nom": "Factory (Droids)",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://factory.ai",
   "tarif": [
    "Freemium"
@@ -22309,7 +22309,7 @@
  },
  {
   "nom": "Amp",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://ampcode.com",
   "tarif": [
    "Freemium"
@@ -22336,7 +22336,7 @@
  },
  {
   "nom": "Multica",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://github.com/multica-ai/multica",
   "tarif": [
    "Freemium",
@@ -22364,7 +22364,7 @@
  },
  {
   "nom": "Zeron",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://zeron.sh",
   "tarif": [
    "Gratuit",
@@ -22391,7 +22391,7 @@
  },
  {
   "nom": "bb",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/get-bb/bb",
   "tarif": [
    "Gratuit",
@@ -22425,7 +22425,7 @@
  },
  {
   "nom": "Emdash",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/generalaction/emdash",
   "tarif": [
    "Gratuit",
@@ -22452,7 +22452,7 @@
  },
  {
   "nom": "MonoCode",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/hardbeat920/monocode",
   "tarif": [
    "Gratuit",
@@ -22479,7 +22479,7 @@
  },
  {
   "nom": "cmux",
-  "theme": "Terminal et shell",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/manaflow-ai/cmux",
   "tarif": [
    "Gratuit",
@@ -22507,7 +22507,7 @@
  },
  {
   "nom": "super.engineering",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://super.engineering",
   "tarif": [
    "Payant"
@@ -22534,7 +22534,7 @@
  },
  {
   "nom": "Agent of Empires",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/agent-of-empires/agent-of-empires",
   "tarif": [
    "Gratuit",
@@ -22562,7 +22562,7 @@
  },
  {
   "nom": "Synara",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://www.trysynara.com",
   "tarif": [
    "Gratuit",
@@ -22596,7 +22596,7 @@
  },
  {
   "nom": "Claude Squad",
-  "theme": "Terminal et shell",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://github.com/smtg-ai/claude-squad",
   "tarif": [
    "Gratuit",
@@ -22624,7 +22624,7 @@
  },
  {
   "nom": "Vorflux",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://vorflux.com",
   "tarif": [
    "Payant"
@@ -22651,7 +22651,7 @@
  },
  {
   "nom": "NanoGPT",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://nano-gpt.com",
   "tarif": [
    "Crédits"
@@ -22678,7 +22678,7 @@
  },
  {
   "nom": "UncensoredLLM.ai",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://uncensoredllm.ai",
   "tarif": [
    "Crédits"
@@ -22704,7 +22704,7 @@
  },
  {
   "nom": "Venice AI",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://venice.ai",
   "tarif": [
    "Freemium"
@@ -22732,7 +22732,7 @@
  },
  {
   "nom": "RouterHub",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://routerhub.si",
   "tarif": [
    "Crédits"
@@ -22759,7 +22759,7 @@
  },
  {
   "nom": "RedPill",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://redpill.ai",
   "tarif": [
    "Crédits"
@@ -22786,7 +22786,7 @@
  },
  {
   "nom": "Heabsy",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://heabsy.com",
   "tarif": [
    "Payant"
@@ -22813,7 +22813,7 @@
  },
  {
   "nom": "Dagon Inference",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://dagon.so",
   "tarif": [
    "Crédits"
@@ -22840,7 +22840,7 @@
  },
  {
   "nom": "Phala Private Inference",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://phala.com",
   "tarif": [
    "Crédits"
@@ -22867,7 +22867,7 @@
  },
  {
   "nom": "unrestricted.sh",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://unrestricted.sh",
   "tarif": [
    "Payant"
@@ -22894,7 +22894,7 @@
  },
  {
   "nom": "NEAR AI Cloud",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://near.ai/cloud",
   "tarif": [
    "Crédits"
@@ -22922,7 +22922,7 @@
  },
  {
   "nom": "Abliteration.ai",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://abliteration.ai",
   "tarif": [
    "Payant"
@@ -22949,7 +22949,7 @@
  },
  {
   "nom": "Fo (Wajo)",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://wajo.ai",
   "tarif": [
    "Freemium"
@@ -22978,7 +22978,7 @@
  },
  {
   "nom": "Instinct",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://instinct.com",
   "tarif": [
    "Gratuit"
@@ -23006,7 +23006,7 @@
  },
  {
   "nom": "Orchid",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://orchid.ai",
   "tarif": [
    "Freemium"
@@ -23034,7 +23034,7 @@
  },
  {
   "nom": "Truffle¹",
-  "theme": "Agents personnels permanents",
+  "theme": "Agents personnels et messagerie",
   "url": "https://truffle.net",
   "tarif": [
    "Payant"
@@ -23351,7 +23351,7 @@
  },
  {
   "nom": "Free VPS (freevps.surge.sh)",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://freevps.surge.sh",
   "tarif": [
    "Gratuit"
@@ -23407,7 +23407,7 @@
  },
  {
   "nom": "Bel-0 (Belfort Labs)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://bel.belfortlabs.com",
   "tarif": [
    "Gratuit"
@@ -23440,7 +23440,7 @@
  },
  {
   "nom": "MeMo : Memory as a Model",
-  "theme": "RAG, recherche et bases vectorielles",
+  "theme": "Études, recherche et alertes",
   "url": "https://arxiv.org/abs/2605.15156",
   "tarif": [
    "Gratuit",
@@ -23474,7 +23474,7 @@
  },
  {
   "nom": "Preflight",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://preflight.sh",
   "tarif": [
    "Gratuit",
@@ -23503,7 +23503,7 @@
  },
  {
   "nom": "LangSmith Engine",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://www.langchain.com/langsmith/engine",
   "tarif": [
    "Payant"
@@ -23530,7 +23530,7 @@
  },
  {
   "nom": "Tacit (casque à parole silencieuse)",
-  "theme": "Outils dev et productivité",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://www.tacit.ai",
   "tarif": [
    "Payant"
@@ -23557,7 +23557,7 @@
  },
  {
   "nom": "OpenAEO (Jam)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Contenu, marketing et métiers",
   "url": "https://openaeo.spreadjam.com",
   "tarif": [
    "Gratuit"
@@ -23584,7 +23584,7 @@
  },
  {
   "nom": "Frandroid : 128 Go de RAM pour l'IA locale, ça sert vraiment ?",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3347869_128-go-de-ram-pour-lia-locale-ca-sert-vraiment-on-a-teste-20-modeles-sur-un-nvidia-rtx-spark",
   "tarif": [
    "Gratuit"
@@ -23611,7 +23611,7 @@
  },
  {
   "nom": "Zero App OS : un OS de 113 Ko en assembleur qui fait tourner un LLM",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -23638,7 +23638,7 @@
  },
  {
   "nom": "Des prompts « un peu délirants » pour agents de code",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -23665,7 +23665,7 @@
  },
  {
   "nom": "Modèles non censurés gratuits (hft.md)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://hft.md/uncensored-ai/",
   "tarif": [
    "Gratuit"
@@ -23692,7 +23692,7 @@
  },
  {
   "nom": "Uncensored NSFW AI (annuaire 18+)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://uncensored-nsfw-ai.pages.dev",
   "tarif": [
    "Gratuit"
@@ -23752,7 +23752,7 @@
  },
  {
   "nom": "Unlimited-SVG (Baidu)",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://huggingface.co/baidu/Unlimited-SVG",
   "tarif": [
    "Gratuit",
@@ -23780,7 +23780,7 @@
  },
  {
   "nom": "ScaleDown (modèles spécialisés)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://scaledown.ai",
   "tarif": [
    "Freemium"
@@ -23808,7 +23808,7 @@
  },
  {
   "nom": "CounterStrike-1K (jeu de données)",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://arnieramesh.com/counterstrike/",
   "tarif": [
    "Gratuit"
@@ -23835,7 +23835,7 @@
  },
  {
   "nom": "Entraîner un LoRA Inkling 2 Mini pour écrire des tweets humains",
-  "theme": "Articles, études et méthodes",
+  "theme": "Retours d'expérience et comparatifs",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -23862,7 +23862,7 @@
  },
  {
   "nom": "Un modèle de 1 T sur 8 Go de VRAM : le savoir stocké hors des poids",
-  "theme": "Articles, études et méthodes",
+  "theme": "Études, recherche et alertes",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -23888,7 +23888,7 @@
  },
  {
   "nom": "Kilo Code",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents de code (IDE et terminal)",
   "url": "https://kilo.ai",
   "tarif": [
    "Freemium",
@@ -23918,7 +23918,7 @@
  },
  {
   "nom": "OpenHands",
-  "theme": "Agents de code et harnais (CLI)",
+  "theme": "Agents cloud et équipes autonomes",
   "url": "https://openhands.dev",
   "tarif": [
    "Freemium",
@@ -24068,7 +24068,7 @@
  },
  {
   "nom": "Conductor",
-  "theme": "Orchestrateurs et cockpits d'agents",
+  "theme": "Cockpits locaux d'agents",
   "url": "https://conductor.build",
   "tarif": [
    "Freemium"
@@ -24097,7 +24097,7 @@
  },
  {
   "nom": "Langfuse",
-  "theme": "Coûts, cache et fiabilité",
+  "theme": "Coûts, cache et observation",
   "url": "https://langfuse.com",
   "tarif": [
    "Freemium",
@@ -24127,7 +24127,7 @@
  },
  {
   "nom": "Context7",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://context7.com",
   "tarif": [
    "Freemium",
@@ -24156,7 +24156,7 @@
  },
  {
   "nom": "GitHub MCP Server",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Connecteurs, MCP et intégrations",
   "url": "https://github.com/github/github-mcp-server",
   "tarif": [
    "Gratuit",
@@ -24185,7 +24185,7 @@
  },
  {
   "nom": "Playwright MCP",
-  "theme": "Outils d'agent, MCP et navigateur",
+  "theme": "Navigation web et pilotage d'écran",
   "url": "https://github.com/microsoft/playwright-mcp",
   "tarif": [
    "Gratuit",
@@ -24215,7 +24215,7 @@
  },
  {
   "nom": "Cloudflare Sandbox SDK",
-  "theme": "Sandboxes",
+  "theme": "Sandboxes et isolation",
   "url": "https://developers.cloudflare.com/sandbox/",
   "tarif": [
    "Payant"
@@ -24244,7 +24244,7 @@
  },
  {
   "nom": "Together AI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://www.together.ai",
   "tarif": [
    "Payant"
@@ -24272,7 +24272,7 @@
  },
  {
   "nom": "Amazon Bedrock",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://aws.amazon.com/bedrock/",
   "tarif": [
    "Payant"
@@ -24300,7 +24300,7 @@
  },
  {
   "nom": "Microsoft Foundry (Azure OpenAI)",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://azure.microsoft.com/en-us/products/ai-foundry",
   "tarif": [
    "Payant",
@@ -24329,7 +24329,7 @@
  },
  {
   "nom": "Google Vertex AI",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "API des grands labos et clouds",
   "url": "https://cloud.google.com/vertex-ai",
   "tarif": [
    "Payant",
@@ -24443,7 +24443,7 @@
  },
  {
   "nom": "Biome",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://biomejs.dev",
   "tarif": [
    "Gratuit",
@@ -24472,7 +24472,7 @@
  },
  {
   "nom": "Prettier",
-  "theme": "Outils dev et productivité",
+  "theme": "Qualité de code, tests et dev",
   "url": "https://prettier.io",
   "tarif": [
    "Gratuit",
@@ -24501,7 +24501,7 @@
  },
  {
   "nom": "pnpm",
-  "theme": "Outils dev et productivité",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://pnpm.io",
   "tarif": [
    "Gratuit",
@@ -24530,7 +24530,7 @@
  },
  {
   "nom": "TypeScript",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://www.typescriptlang.org",
   "tarif": [
    "Gratuit",
@@ -24559,7 +24559,7 @@
  },
  {
   "nom": "Python",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://www.python.org",
   "tarif": [
    "Gratuit",
@@ -24588,7 +24588,7 @@
  },
  {
   "nom": "Go",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://go.dev",
   "tarif": [
    "Gratuit",
@@ -24617,7 +24617,7 @@
  },
  {
   "nom": "Rust",
-  "theme": "Langages, runtimes et bibliothèques",
+  "theme": "Langages, runtimes et paquets",
   "url": "https://www.rust-lang.org",
   "tarif": [
    "Gratuit",
@@ -24789,7 +24789,7 @@
  },
  {
   "nom": "Terraform",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://developer.hashicorp.com/terraform",
   "tarif": [
    "Freemium"
@@ -24817,7 +24817,7 @@
  },
  {
   "nom": "Helm",
-  "theme": "DevOps et infra",
+  "theme": "Conteneurs et déploiement",
   "url": "https://helm.sh",
   "tarif": [
    "Gratuit",
@@ -24933,7 +24933,7 @@
  },
  {
   "nom": "Ghostty",
-  "theme": "Mac : applications",
+  "theme": "Terminal et shell",
   "url": "https://ghostty.org",
   "tarif": [
    "Gratuit",
@@ -24962,7 +24962,7 @@
  },
  {
   "nom": "iTerm2",
-  "theme": "Mac : applications",
+  "theme": "Terminal et shell",
   "url": "https://iterm2.com",
   "tarif": [
    "Gratuit",
@@ -24991,7 +24991,7 @@
  },
  {
   "nom": "Docker Desktop",
-  "theme": "Mac : applications",
+  "theme": "Conteneurs et déploiement",
   "url": "https://www.docker.com/products/docker-desktop/",
   "tarif": [
    "Freemium"
@@ -25019,7 +25019,7 @@
  },
  {
   "nom": "Hammerspoon",
-  "theme": "Mac : applications",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://hammerspoon.org",
   "tarif": [
    "Gratuit",
@@ -25048,7 +25048,7 @@
  },
  {
   "nom": "Docusaurus",
-  "theme": "Sites et générateurs de docs",
+  "theme": "Sites, docs et publication web",
   "url": "https://docusaurus.io",
   "tarif": [
    "Gratuit",
@@ -25077,7 +25077,7 @@
  },
  {
   "nom": "VitePress",
-  "theme": "Sites et générateurs de docs",
+  "theme": "Sites, docs et publication web",
   "url": "https://vitepress.dev",
   "tarif": [
    "Gratuit",
@@ -25106,7 +25106,7 @@
  },
  {
   "nom": "Hugo",
-  "theme": "Sites et générateurs de docs",
+  "theme": "Sites, docs et publication web",
   "url": "https://gohugo.io",
   "tarif": [
    "Gratuit",
@@ -25135,7 +25135,7 @@
  },
  {
   "nom": "Figma",
-  "theme": "Outils de design et maquettes",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://www.figma.com",
   "tarif": [
    "Freemium"
@@ -25163,7 +25163,7 @@
  },
  {
   "nom": "Canva",
-  "theme": "Outils de design et maquettes",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://www.canva.com",
   "tarif": [
    "Freemium"
@@ -25247,7 +25247,7 @@
  },
  {
   "nom": "v0 (Vercel)",
-  "theme": "Créer une interface ou une appli par IA",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://v0.app",
   "tarif": [
    "Freemium"
@@ -25275,7 +25275,7 @@
  },
  {
   "nom": "Lovable",
-  "theme": "Créer une interface ou une appli par IA",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://lovable.dev",
   "tarif": [
    "Freemium"
@@ -25303,7 +25303,7 @@
  },
  {
   "nom": "Bolt.new",
-  "theme": "Créer une interface ou une appli par IA",
+  "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://bolt.new",
   "tarif": [
    "Freemium"
@@ -25331,7 +25331,7 @@
  },
  {
   "nom": "shadcn/ui",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://ui.shadcn.com",
   "tarif": [
    "Gratuit",
@@ -25360,7 +25360,7 @@
  },
  {
   "nom": "Material UI (MUI)",
-  "theme": "Bibliothèques de composants",
+  "theme": "Bibliothèques de composants UI",
   "url": "https://mui.com",
   "tarif": [
    "Gratuit",
@@ -25389,7 +25389,7 @@
  },
  {
   "nom": "Lucide",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://lucide.dev",
   "tarif": [
    "Gratuit",
@@ -25418,7 +25418,7 @@
  },
  {
   "nom": "Font Awesome",
-  "theme": "Icônes, couleurs et ressources graphiques",
+  "theme": "Graphisme, icônes et inspiration",
   "url": "https://fontawesome.com",
   "tarif": [
    "Freemium",
@@ -25672,7 +25672,7 @@
  },
  {
   "nom": "RunPod",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://www.runpod.io",
   "tarif": [
    "Payant"
@@ -25700,7 +25700,7 @@
  },
  {
   "nom": "Vast.ai",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://vast.ai",
   "tarif": [
    "Payant"
@@ -25728,7 +25728,7 @@
  },
  {
   "nom": "Lambda Cloud",
-  "theme": "GPU et calcul",
+  "theme": "GPU et calcul cloud",
   "url": "https://lambda.ai",
   "tarif": [
    "Payant"
@@ -25756,7 +25756,7 @@
  },
  {
   "nom": "ngrok",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://ngrok.com",
   "tarif": [
    "Freemium"
@@ -25784,7 +25784,7 @@
  },
  {
   "nom": "Pinggy",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://pinggy.io",
   "tarif": [
    "Freemium"
@@ -25812,7 +25812,7 @@
  },
  {
   "nom": "NetBird",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://netbird.io",
   "tarif": [
    "Freemium",
@@ -25841,7 +25841,7 @@
  },
  {
   "nom": "Caddy",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://caddyserver.com",
   "tarif": [
    "Gratuit",
@@ -25870,7 +25870,7 @@
  },
  {
   "nom": "WireGuard",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://www.wireguard.com",
   "tarif": [
    "Gratuit",
@@ -25899,7 +25899,7 @@
  },
  {
   "nom": "Headscale",
-  "theme": "Réseau et exposition",
+  "theme": "Réseau, tunnels et sécurité",
   "url": "https://headscale.net",
   "tarif": [
    "Gratuit",
@@ -25928,7 +25928,7 @@
  },
  {
   "nom": "Building effective agents (Anthropic)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://www.anthropic.com/engineering/building-effective-agents",
   "tarif": [
    "Gratuit"
@@ -25956,7 +25956,7 @@
  },
  {
   "nom": "Effective context engineering for AI agents (Anthropic)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
   "tarif": [
    "Gratuit"
@@ -25984,7 +25984,7 @@
  },
  {
   "nom": "A practical guide to building agents (OpenAI)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
   "tarif": [
    "Gratuit"
@@ -26012,7 +26012,7 @@
  },
  {
   "nom": "Prompt engineering overview (Claude Docs)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
   "tarif": [
    "Gratuit"
@@ -26040,7 +26040,7 @@
  },
  {
   "nom": "Prompt engineering (OpenAI API docs)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
   "tarif": [
    "Gratuit"
@@ -26068,7 +26068,7 @@
  },
  {
   "nom": "Prompt Engineering Guide (DAIR.AI)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Méthodes pour agents et prompts",
   "url": "https://www.promptingguide.ai",
   "tarif": [
    "Gratuit"
@@ -26096,7 +26096,7 @@
  },
  {
   "nom": "Agents Course (Hugging Face)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://huggingface.co/learn/agents-course",
   "tarif": [
    "Gratuit"
@@ -26124,7 +26124,7 @@
  },
  {
   "nom": "AI Agents for Beginners (Microsoft)",
-  "theme": "Articles, études et méthodes",
+  "theme": "Cours, ateliers et guides pas-à-pas",
   "url": "https://github.com/microsoft/ai-agents-for-beginners",
   "tarif": [
    "Open source",
@@ -26153,7 +26153,7 @@
  },
  {
   "nom": "awesome-mcp-servers (punkpeye)",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://github.com/punkpeye/awesome-mcp-servers",
   "tarif": [
    "Open source"
@@ -26181,7 +26181,7 @@
  },
  {
   "nom": "awesome-claude-code",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://github.com/hesreallyhim/awesome-claude-code",
   "tarif": [
    "Open source"
@@ -26209,7 +26209,7 @@
  },
  {
   "nom": "Awesome LLM Apps (Shubhamsaboo)",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
   "tarif": [
    "Open source"
@@ -26237,7 +26237,7 @@
  },
  {
   "nom": "Data on AI Models (Epoch AI)",
-  "theme": "Annuaires et listes de services",
+  "theme": "Annuaires, listes et données ouvertes",
   "url": "https://epoch.ai/data/ai-models",
   "tarif": [
    "Gratuit"
@@ -26265,7 +26265,7 @@
  },
  {
   "nom": "AWS Activate",
-  "theme": "Opportunités et concours",
+  "theme": "Opportunités, emplois et concours",
   "url": "https://aws.amazon.com/startups/credits",
   "tarif": [
    "Crédits"
@@ -26351,7 +26351,7 @@
  },
  {
   "nom": "Sentence-Transformers",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/huggingface/sentence-transformers",
   "tarif": [
    "Gratuit",
@@ -26380,7 +26380,7 @@
  },
  {
   "nom": "PaddleOCR",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/PaddlePaddle/PaddleOCR",
   "tarif": [
    "Gratuit",
@@ -26409,7 +26409,7 @@
  },
  {
   "nom": "Tesseract OCR",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/tesseract-ocr/tesseract",
   "tarif": [
    "Gratuit",
@@ -26438,7 +26438,7 @@
  },
  {
   "nom": "ColPali",
-  "theme": "Embeddings, OCR et documents",
+  "theme": "Documents, OCR et voix",
   "url": "https://github.com/illuin-tech/colpali",
   "tarif": [
    "Gratuit",
@@ -26467,7 +26467,7 @@
  },
  {
   "nom": "vLLM",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/vllm-project/vllm",
   "tarif": [
    "Gratuit",
@@ -26496,7 +26496,7 @@
  },
  {
   "nom": "SGLang",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/sgl-project/sglang",
   "tarif": [
    "Gratuit",
@@ -26525,7 +26525,7 @@
  },
  {
   "nom": "MLX (Apple)",
-  "theme": "Moteurs d'inférence locale",
+  "theme": "Moteurs d'inférence et bancs locaux",
   "url": "https://github.com/ml-explore/mlx",
   "tarif": [
    "Gratuit",
@@ -26554,7 +26554,7 @@
  },
  {
   "nom": "lm-evaluation-harness (EleutherAI)",
-  "theme": "Mesure et benchmarks",
+  "theme": "Benchmarks et classements",
   "url": "https://github.com/EleutherAI/lm-evaluation-harness",
   "tarif": [
    "Gratuit",
@@ -26583,7 +26583,7 @@
  },
  {
   "nom": "LiveBench",
-  "theme": "Benchmarks de référence",
+  "theme": "Benchmarks et classements",
   "url": "https://livebench.ai",
   "tarif": [
    "Gratuit",
@@ -26612,7 +26612,7 @@
  },
  {
   "nom": "LLaMA-Factory",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://github.com/hiyouga/LlamaFactory",
   "tarif": [
    "Gratuit",
@@ -26641,7 +26641,7 @@
  },
  {
   "nom": "Axolotl",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://github.com/axolotl-ai-cloud/axolotl",
   "tarif": [
    "Gratuit",
@@ -26670,7 +26670,7 @@
  },
  {
   "nom": "TRL (Hugging Face)",
-  "theme": "Fine-tuning et ML",
+  "theme": "Entraînement et fine-tuning",
   "url": "https://github.com/huggingface/trl",
   "tarif": [
    "Gratuit",
@@ -26699,7 +26699,7 @@
  },
  {
   "nom": "Heretic",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://github.com/p-e-w/heretic",
   "tarif": [
    "Gratuit",
@@ -26728,7 +26728,7 @@
  },
  {
   "nom": "Dolphin 3.0 (Cognitive Computations)",
-  "theme": "IA non censurée (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
   "url": "https://huggingface.co/dphn",
   "tarif": [
    "Gratuit"
@@ -26756,7 +26756,7 @@
  },
  {
   "nom": "claude-plugins-official (Anthropic)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/anthropics/claude-plugins-official",
   "tarif": [
    "Gratuit",
@@ -26786,7 +26786,7 @@
  },
  {
   "nom": "vercel-labs/agent-skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/vercel-labs/agent-skills",
   "tarif": [
    "Gratuit"
@@ -26815,7 +26815,7 @@
  },
  {
   "nom": "huggingface/skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/huggingface/skills",
   "tarif": [
    "Gratuit",
@@ -26844,7 +26844,7 @@
  },
  {
   "nom": "expo/skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Dev web, mobile et UI",
   "url": "https://github.com/expo/skills",
   "tarif": [
    "Gratuit",
@@ -26874,7 +26874,7 @@
  },
  {
   "nom": "stripe/ai (skills Stripe)",
-  "theme": "Skills et plugins choisis",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/stripe/ai",
   "tarif": [
    "Gratuit",
@@ -26903,7 +26903,7 @@
  },
  {
   "nom": "microsoft/skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Cloud, data et infra",
   "url": "https://github.com/microsoft/skills",
   "tarif": [
    "Gratuit",
@@ -26932,7 +26932,7 @@
  },
  {
   "nom": "openai/plugins",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/openai/plugins",
   "tarif": [
    "Gratuit"
@@ -26961,7 +26961,7 @@
  },
  {
   "nom": "ComposioHQ/awesome-claude-skills",
-  "theme": "Skills et plugins choisis",
+  "theme": "Packs, listes et gestionnaires",
   "url": "https://github.com/ComposioHQ/awesome-claude-skills",
   "tarif": [
    "Gratuit"
@@ -26989,7 +26989,7 @@
  },
  {
   "nom": "Replicate",
-  "theme": "Fournisseurs d'API et modèles cloud",
+  "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://replicate.com",
   "tarif": [
    "Payant"

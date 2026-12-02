@@ -16,14 +16,14 @@ Fiche d'un outil pour un humain : https://oradixx.github.io/AI-library/#outil=<s
 
 ## Rayons
 
-- Agents : Agents personnels permanents, Orchestrateurs et cockpits d'agents, Agents de code et harnais (CLI), Frameworks et runtimes d'agents, Mémoire d'agent, Coûts, cache et fiabilité, Outils d'agent, MCP et navigateur, Sandboxes
-- Modèles : Modèles locaux (LLM), Modèles de décision et classement, Embeddings, OCR et documents, Moteurs d'inférence locale, Mesure et benchmarks, Benchmarks de référence, Fine-tuning et ML, IA non censurée (abliterated)
-- API et offres : Assistants IA et abonnements, Fournisseurs d'API et modèles cloud, Routeurs et proxys LLM, Offres étudiantes et packs
-- Héberger : Hébergement, VPS et PaaS, GPU et calcul, Réseau et exposition
-- Construire : Outils dev et productivité, Langages, runtimes et bibliothèques, Data, bases et backend, RAG, recherche et bases vectorielles, DevOps et infra, Terminal et shell, Mac : applications, Extensions VS Code, Sites et générateurs de docs
-- Design : Outils de design et maquettes, Créer une interface ou une appli par IA, Bibliothèques de composants, Icônes, couleurs et ressources graphiques, Inspiration et références, Image, vidéo et motion par IA
-- Skills : Skills et plugins choisis, Catalogue des 1 116 skills
-- Lire et apprendre : Articles, études et méthodes, Annuaires et listes de services, Opportunités et concours, Écartés
+- Agents : Agents personnels et messagerie, Cockpits locaux d'agents, Agents cloud et équipes autonomes, Agents de code (IDE et terminal), Frameworks et runtimes d'agents, Mémoire d'agent, Navigation web et pilotage d'écran, Connecteurs, MCP et intégrations, Coûts, cache et observation, Sandboxes et isolation
+- Modèles : Modèles locaux (LLM), Modèles de décision et classement, Documents, OCR et voix, Moteurs d'inférence et bancs locaux, Benchmarks et classements, Entraînement et fine-tuning, Modèles sans censure (abliterated)
+- API et offres : Assistants IA et abonnements, API des grands labos et clouds, Plateformes d'inférence et agrégateurs, Accès API gratuits et quotas, Routeurs et proxys LLM, Offres étudiantes, OSS et crédits
+- Héberger : Hébergement, VPS et PaaS, GPU et calcul cloud, Réseau, tunnels et sécurité, Conteneurs et déploiement
+- Construire : Langages, runtimes et paquets, Qualité de code, tests et dev, Data, bases et backend, RAG, recherche et bases vectorielles, Terminal et shell, Extensions VS Code, Utilitaires de poste et bureau, Sites, docs et publication web
+- Design : Maquettes et création d'interfaces par IA, Bibliothèques de composants UI, Graphisme, icônes et inspiration, Image, vidéo et motion par IA
+- Skills : Méthode, qualité et contexte, Dev web, mobile et UI, Cloud, data et infra, Sécurité et conformité, Contenu, marketing et métiers, Recherche, sciences et pédagogie, Packs, listes et gestionnaires
+- Lire et apprendre : Méthodes pour agents et prompts, Cours, ateliers et guides pas-à-pas, Retours d'expérience et comparatifs, Études, recherche et alertes, Annuaires, listes et données ouvertes, Opportunités, emplois et concours, Écartés
 
 ## Pour les agents
 

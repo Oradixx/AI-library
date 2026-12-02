@@ -13,6 +13,7 @@ const CHIPS = [
 const RANK = { "À tester": 0, "À lire": 1, "": 2, "Noté": 2, "Écarté": 9 };
 
 let alias = {}; // anciens slugs de fiches fusionnées → fiche gardée (data/alias.json)
+let aliasThemes = {}; // anciens noms de chapitres → nouveau chapitre, "" = sommaire du rayon (data/alias-themes.json)
 let items = [], rayons = [], medias = {}, bySlug = {}, rayonOf = {}, maxLot = 1;
 const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "", avec: "", partage: [] };
 // « Ma pile » : les fiches mises de côté, gardées dans ce navigateur seulement (rien n'est envoyé).
@@ -38,6 +39,9 @@ function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   state.rayon = p.get("rayon") || "";
   state.theme = p.get("theme") || "";
+  if (state.theme in aliasThemes) state.theme = aliasThemes[state.theme];
+  // Un vieux lien vers un chapitre déplacé dans un autre rayon suit le chapitre.
+  if (state.theme && state.theme !== "*" && rayonOf[state.theme] && state.rayon !== rayonOf[state.theme].nom) state.rayon = rayonOf[state.theme].nom;
   state.q = p.get("q") || "";
   state.tarifs = new Set((p.get("tarif") || "").split(",").filter(Boolean));
   state.outil = alias[p.get("outil")] || p.get("outil") || "";
@@ -683,9 +687,9 @@ const majDe = (r) => {
   const d = new Date(r.headers.get("Last-Modified") || "");
   if (!isNaN(d)) $("maj").textContent = `Mis à jour le ${d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" })}`;
 };
-Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({})), getJSON("data/alias.json").catch(() => ({}))])
-  .then(([data, rs, md, al]) => {
-    rayons = rs; medias = md; alias = al;
+Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({})), getJSON("data/alias.json").catch(() => ({})), getJSON("data/alias-themes.json").catch(() => ({}))])
+  .then(([data, rs, md, al, at]) => {
+    rayons = rs; medias = md; alias = al; aliasThemes = at;
     for (const r of rayons) for (const t of r.themes) rayonOf[t] = r;
     // Une fiche au thème inconnu est mise de côté (et signalée) plutôt que de faire tomber tout le catalogue.
     data = data.filter((it) => rayonOf[it.theme] || console.warn(`Fiche ignorée, thème inconnu : ${it.slug} (${it.theme})`));

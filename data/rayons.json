@@ -3,14 +3,16 @@
   "nom": "Agents",
   "couleur": "#2a6034",
   "themes": [
-   "Agents personnels permanents",
-   "Orchestrateurs et cockpits d'agents",
-   "Agents de code et harnais (CLI)",
+   "Agents personnels et messagerie",
+   "Cockpits locaux d'agents",
+   "Agents cloud et équipes autonomes",
+   "Agents de code (IDE et terminal)",
    "Frameworks et runtimes d'agents",
    "Mémoire d'agent",
-   "Coûts, cache et fiabilité",
-   "Outils d'agent, MCP et navigateur",
-   "Sandboxes"
+   "Navigation web et pilotage d'écran",
+   "Connecteurs, MCP et intégrations",
+   "Coûts, cache et observation",
+   "Sandboxes et isolation"
   ]
  },
  {
@@ -19,12 +21,11 @@
   "themes": [
    "Modèles locaux (LLM)",
    "Modèles de décision et classement",
-   "Embeddings, OCR et documents",
-   "Moteurs d'inférence locale",
-   "Mesure et benchmarks",
-   "Benchmarks de référence",
-   "Fine-tuning et ML",
-   "IA non censurée (abliterated)"
+   "Documents, OCR et voix",
+   "Moteurs d'inférence et bancs locaux",
+   "Benchmarks et classements",
+   "Entraînement et fine-tuning",
+   "Modèles sans censure (abliterated)"
   ]
  },
  {
@@ -32,9 +33,11 @@
   "couleur": "#9a3019",
   "themes": [
    "Assistants IA et abonnements",
-   "Fournisseurs d'API et modèles cloud",
+   "API des grands labos et clouds",
+   "Plateformes d'inférence et agrégateurs",
+   "Accès API gratuits et quotas",
    "Routeurs et proxys LLM",
-   "Offres étudiantes et packs"
+   "Offres étudiantes, OSS et crédits"
   ]
  },
  {
@@ -42,34 +45,32 @@
   "couleur": "#2d5d7b",
   "themes": [
    "Hébergement, VPS et PaaS",
-   "GPU et calcul",
-   "Réseau et exposition"
+   "GPU et calcul cloud",
+   "Réseau, tunnels et sécurité",
+   "Conteneurs et déploiement"
   ]
  },
  {
   "nom": "Construire",
   "couleur": "#5e5b1f",
   "themes": [
-   "Outils dev et productivité",
-   "Langages, runtimes et bibliothèques",
+   "Langages, runtimes et paquets",
+   "Qualité de code, tests et dev",
    "Data, bases et backend",
    "RAG, recherche et bases vectorielles",
-   "DevOps et infra",
    "Terminal et shell",
-   "Mac : applications",
    "Extensions VS Code",
-   "Sites et générateurs de docs"
+   "Utilitaires de poste et bureau",
+   "Sites, docs et publication web"
   ]
  },
  {
   "nom": "Design",
   "couleur": "#7c2348",
   "themes": [
-   "Outils de design et maquettes",
-   "Créer une interface ou une appli par IA",
-   "Bibliothèques de composants",
-   "Icônes, couleurs et ressources graphiques",
-   "Inspiration et références",
+   "Maquettes et création d'interfaces par IA",
+   "Bibliothèques de composants UI",
+   "Graphisme, icônes et inspiration",
    "Image, vidéo et motion par IA"
   ]
  },
@@ -77,17 +78,25 @@
   "nom": "Skills",
   "couleur": "#1f2f4d",
   "themes": [
-   "Skills et plugins choisis",
-   "Catalogue des 1 116 skills"
+   "Méthode, qualité et contexte",
+   "Dev web, mobile et UI",
+   "Cloud, data et infra",
+   "Sécurité et conformité",
+   "Contenu, marketing et métiers",
+   "Recherche, sciences et pédagogie",
+   "Packs, listes et gestionnaires"
   ]
  },
  {
   "nom": "Lire et apprendre",
   "couleur": "#6e3c1c",
   "themes": [
-   "Articles, études et méthodes",
-   "Annuaires et listes de services",
-   "Opportunités et concours",
+   "Méthodes pour agents et prompts",
+   "Cours, ateliers et guides pas-à-pas",
+   "Retours d'expérience et comparatifs",
+   "Études, recherche et alertes",
+   "Annuaires, listes et données ouvertes",
+   "Opportunités, emplois et concours",
    "Écartés"
   ]
  }

@@ -9,6 +9,7 @@ on:
       - "data/outils.json"
       - "data/rayons.json"
       - "data/alias.json"
+      - "data/alias-themes.json"
       - "skills/**"
       - "scripts/pages.py"
       - "scripts/verifier_donnees.py"
