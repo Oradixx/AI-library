@@ -1,5 +1,6 @@
 amicro-dev
 canva-design
+chroma-awards
 claude-ai
 claude-code-credit-offert-claim-credit
 claude-in-chrome
@@ -10,6 +11,8 @@ designeer-xyz
 driftbase-app
 le-chat-mistral
 lovable
+magnific
+meshy
 meta-ai
 midjourney
 perplexity
