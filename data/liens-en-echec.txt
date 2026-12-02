@@ -8,16 +8,15 @@ cursor-cloud-agents
 datacamp
 designeer-xyz
 driftbase-app
+freeinference-org-harvard
 le-chat-mistral
 lovable
 meta-ai
 midjourney
-openclaw-test-audit-skill
 perplexity
 perplexity-pro-edu
 ported2browser-com
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
-scaleway
 snowflake
 uber-software-factory
