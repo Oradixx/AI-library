@@ -390,6 +390,7 @@ function render() {
   else if (state.vue === "pile") viewPile();
   else if (filtersActive()) viewResults();
   else viewSelection();
+  $("list").classList.toggle("longue", $("list").getElementsByClassName("entry").length > 300);
 }
 
 // ---------- Fiche ----------
