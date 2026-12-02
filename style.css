@@ -186,7 +186,7 @@ p, li { text-wrap: pretty; }
   /* Seul le déplacement est animé, sur un calque à part : le navigateur ne repeint pas les textures à chaque image,
      et le livre suit le curseur sans traîner. L'ombre change d'un coup (l'animer forçait un repeint complet). */
   will-change: transform;
-  transition: transform 0.12s ease-out, background-color 0.12s ease-out;
+  transition: transform 0.12s ease-out;
 }
 /* Doubles filets dorés en tête et en queue. */
 .dos::before, .dos::after {
@@ -218,10 +218,14 @@ p, li { text-wrap: pretty; }
 .dos .n { color: var(--lin); font-size: 0.92rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
 .dos:hover, .dos:focus-visible { transform: translateY(-7px); box-shadow: 2px 6px 10px rgba(0, 0, 0, 0.55), 12px -2px 16px -3px rgba(0, 0, 0, 0.55); }
 .dos[aria-pressed="true"] { transform: translateY(-12px); box-shadow: 3px 12px 14px rgba(0, 0, 0, 0.65), 14px 0 18px -3px rgba(0, 0, 0, 0.55); }
-/* Rayon ouvert : les autres livres reculent. Seule la toile s'assombrit, l'or garde son contraste. */
-.meuble.ouvert .dos:not([aria-pressed="true"]) { background-color: color-mix(in srgb, var(--c) 58%, #000); }
-.meuble.ouvert .dos:not([aria-pressed="true"]):hover,
-.meuble.ouvert .dos:not([aria-pressed="true"]):focus-visible { background-color: var(--c); }
+/* Rayon ouvert : les autres livres reculent. Un voile noir passe sous l'or (qui garde son contraste) ; seule son opacité
+   s'anime, sur le calque du livre : survoler les autres livres ne force plus le navigateur à repeindre leur toile. */
+.dos .voile { position: absolute; inset: 0; border-radius: inherit; background: #000; opacity: 0; pointer-events: none; transition: opacity 0.12s ease-out; }
+.dos .titre, .dos .n { position: relative; z-index: 1; }
+.dos::before, .dos::after { z-index: 1; }
+.meuble.ouvert .dos:not([aria-pressed="true"]) .voile { opacity: 0.42; }
+.meuble.ouvert .dos:not([aria-pressed="true"]):hover .voile,
+.meuble.ouvert .dos:not([aria-pressed="true"]):focus-visible .voile { opacity: 0; }
 
 /* Livres couchés : raccourcis posés contre le montant. On les tire vers la gauche, comme d'une pile. */
 .pile { flex: none; display: flex; flex-direction: column; align-items: flex-end; }
@@ -391,7 +395,7 @@ main { width: var(--large); margin: 0 auto; min-height: 40vh; scroll-margin-top:
   font: 700 0.92rem/1 var(--sc);
   letter-spacing: 0.05em;
   white-space: nowrap;
-  transition: transform 0.18s var(--sortie), height 0.18s var(--sortie);
+  transition: transform 0.18s var(--sortie);
 }
 .rail-dos:hover, .rail-dos:focus-visible { transform: translateY(-3px); }
 .rail-dos[aria-pressed="true"] { height: 40px; box-shadow: inset 0 -3px 0 var(--or-dos); }

@@ -188,7 +188,7 @@ function renderShelf() {
   const spines = rayons.map((r, i) => {
     const n = counts[r.nom] || 0;
     return `<button class="dos${n >= gros ? " piece" : ""}" type="button" data-rayon="${esc(r.nom)}" data-n="${n}" aria-pressed="${state.rayon === r.nom}"
-      style="--c:${r.couleur};--h:${tall[i % tall.length]}" aria-label="${esc(r.nom)}, ${n} outils"><span class="titre">${esc(r.nom)}</span><span class="n">${n}</span></button>`;
+      style="--c:${r.couleur};--h:${tall[i % tall.length]}" aria-label="${esc(r.nom)}, ${n} outils"><span class="voile" aria-hidden="true"></span><span class="titre">${esc(r.nom)}</span><span class="n">${n}</span></button>`;
   }).join("");
   const nouv = items.filter((it) => it.lot === maxLot && it.statut !== "Écarté").length;
   const home = !state.rayon && !state.vue && !filtersActive();
@@ -675,10 +675,10 @@ $("q").addEventListener("input", () => {
 function applyQ() { clearTimeout(qTimer); if (state.q === $("q").value.trim()) return; state.q = $("q").value.trim(); replaceHash(); render(); }
 $("q").addEventListener("keydown", (e) => { if (e.key === "Enter") applyQ(); });
 for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", render);
-window.addEventListener("scroll", () => { $("haut").hidden = window.scrollY < 1200; }, { passive: true });
 new ResizeObserver(sizeSpines).observe($("shelf"));
 // Le rail apparaît quand l'étagère sort de l'écran, pour changer de rayon sans remonter.
-new IntersectionObserver(([e]) => { $("rail").hidden = e.isIntersecting || !$("rail").childElementCount; }).observe($("shelf"));
+// Le bouton « Revenir en haut » suit la même règle : il apparaît dès que l'étagère n'est plus visible.
+new IntersectionObserver(([e]) => { $("rail").hidden = e.isIntersecting || !$("rail").childElementCount; $("haut").hidden = e.isIntersecting; }).observe($("shelf"));
 
 // ---------- Chargement ----------
 const getJSON = (u, then) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? (then?.(r), r.json()) : Promise.reject(new Error(u))));
