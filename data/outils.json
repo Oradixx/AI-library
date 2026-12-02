@@ -463,7 +463,8 @@
    "Comparer l'agent de Google aux agents auto-hébergés"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "gemini"
  },
  {
   "nom": "Grok Bot",
@@ -1570,7 +1571,7 @@
  },
  {
   "nom": "hermes-opencode-acp",
-  "theme": "Routeurs et proxys LLM",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/jovylle/hermes-opencode-acp",
   "tarif": [
    "Gratuit",
@@ -1593,7 +1594,8 @@
    "Passer par le vrai client OpenCode plutôt qu'un appel direct"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "freeride-h",
@@ -1673,7 +1675,8 @@
    "Traiter de longs documents grâce au contexte étendu"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "famille": "opencode"
  },
  {
   "nom": "OpenCode Go",
@@ -1698,7 +1701,8 @@
    "Payer un abonnement plutôt que dépendre du quota gratuit"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "opencode"
  },
  {
   "nom": "OpenRouter",
@@ -1932,7 +1936,8 @@
    "Garder ses habitudes Ollama tout en passant au cloud"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "ollama"
  },
  {
   "nom": "Nous Portal",
@@ -2186,7 +2191,8 @@
    "Appeler les modèles Grok depuis une application"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "grok"
  },
  {
   "nom": "Inception Mercury",
@@ -4052,7 +4058,8 @@
    "Évaluer ce décideur sur un jeu de questions maison"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "jev-api"
  },
  {
   "nom": "vLLM-SR Lux 9B",
@@ -4695,7 +4702,8 @@
    "Comparer oMLX à d'autres moteurs avant de l'adopter"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "omlx"
  },
  {
   "nom": "llama-bench",
@@ -5063,7 +5071,7 @@
   "notes": "Cours e-means dans FAISS."
  },
  {
-  "nom": "Manim / ManimGX",
+  "nom": "Manim (Community)",
   "theme": "Image, vidéo et motion par IA",
   "url": "https://www.manim.community",
   "tarif": [
@@ -6514,7 +6522,7 @@
  },
  {
   "nom": "Phone Harness (plugin Hermes)",
-  "theme": "Navigation web et pilotage d'écran",
+  "theme": "Agents personnels et messagerie",
   "url": "https://github.com/phone-harness/phone-harness",
   "tarif": [
    "Gratuit",
@@ -6537,11 +6545,12 @@
    "Valider chaque action de l'agent sur le téléphone"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Hermes X Bookmarks",
-  "theme": "Connecteurs, MCP et intégrations",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6562,11 +6571,12 @@
    "Faire le ménage dans une longue liste de signets X"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Hermes Sheets",
-  "theme": "Connecteurs, MCP et intégrations",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6587,11 +6597,12 @@
    "Partir d'une liste dans un tableur pour lancer des recherches"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Hermes Whiteboard",
-  "theme": "Connecteurs, MCP et intégrations",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6612,11 +6623,12 @@
    "Voir où en est l'agent dans son plan"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Hermes Shortcuts",
-  "theme": "Connecteurs, MCP et intégrations",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6638,11 +6650,12 @@
    "Intégrer Hermes dans une automatisation de l'app Raccourcis"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Hermes Home Assistant / Content Engine / ImageGen / YouTube Dock",
-  "theme": "Connecteurs, MCP et intégrations",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -6664,7 +6677,8 @@
   ],
   "coeur": false,
   "lot": 1,
-  "notes": "Sans besoin identifié."
+  "notes": "Sans besoin identifié.",
+  "famille": "hermes-agent"
  },
  {
   "nom": "E2B",
@@ -6871,7 +6885,8 @@
    "Créer des sandboxes à la volée depuis un script Python"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "modal"
  },
  {
   "nom": "Blaxel Sandboxes",
@@ -8507,7 +8522,8 @@
    "Analyser le schéma et les index d'une collection"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "mongodb"
  },
  {
   "nom": "AlDente",
@@ -9372,7 +9388,8 @@
    "Exécuter les tests pytest depuis l'éditeur"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "python"
  },
  {
   "nom": "ms-python.vscode-pylance",
@@ -9398,7 +9415,8 @@
    "Aller à la définition d'une fonction ou d'une classe"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "python"
  },
  {
   "nom": "ms-python.debugpy",
@@ -9424,7 +9442,8 @@
    "Attacher le débogueur à un processus Python distant"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "python"
  },
  {
   "nom": "ms-python.vscode-python-envs",
@@ -9450,7 +9469,8 @@
    "Passer d'un environnement Python à un autre"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "python"
  },
  {
   "nom": "charliermarsh.ruff",
@@ -9476,7 +9496,8 @@
    "Trier les imports automatiquement"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "ruff"
  },
  {
   "nom": "ms-toolsai.jupyter (+ keymap, renderers, cell-tags, slideshow)",
@@ -9657,7 +9678,8 @@
    "Générer les fichiers Docker d'un projet existant"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "docker"
  },
  {
   "nom": "github.copilot-chat",
@@ -10073,7 +10095,8 @@
    "Préparer un examen par le dialogue"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "janestreet-agent-skills-socratic-tutor"
  },
  {
   "nom": "ECC (en bloc)",
@@ -10641,7 +10664,8 @@
    "Savoir que les appels à l'advisor comptent dans les limites"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-code"
  },
  {
   "nom": "Reddit r/LocalAIStack : réglages Qwen3.6",
@@ -10844,7 +10868,8 @@
    "Basculer de fournisseur en cas d'erreur ou de quota"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Pane (runpane.com)",
@@ -11268,7 +11293,7 @@
  },
  {
   "nom": "HermesWatcher : 9 plugins Hermes",
-  "theme": "Connecteurs, MCP et intégrations",
+  "theme": "Agents personnels et messagerie",
   "url": "",
   "tarif": [
    "Gratuit"
@@ -11291,7 +11316,8 @@
    "Générer des images ou du contenu depuis Hermes"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "hermes-agent"
  },
  {
   "nom": "Yeta",
@@ -11822,7 +11848,8 @@
   ],
   "coeur": false,
   "lot": 1,
-  "notes": "Base URL https://integrate.api.nvidia.com/v1."
+  "notes": "Base URL https://integrate.api.nvidia.com/v1.",
+  "famille": "nvidia-nim"
  },
  {
   "nom": "Experiential Labs",
@@ -11877,7 +11904,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HUV7-IxbsAEx4aP?format=jpg&name=medium",
-  "lot": 1
+  "lot": 1,
+  "famille": "thx-01"
  },
  {
   "nom": "Frontier Access",
@@ -12251,7 +12279,8 @@
   ],
   "coeur": false,
   "lot": 1,
-  "notes": "Facture Vercel 40 $ contre 0 $ chez Cloudflare."
+  "notes": "Facture Vercel 40 $ contre 0 $ chez Cloudflare.",
+  "famille": "cloudflare-workers-durable-objects"
  },
  {
   "nom": "Learn to Cloud",
@@ -12413,7 +12442,8 @@
    "Intégrer un modèle de décision dans une appli via CoreML"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "clef-flash-9b"
  },
  {
   "nom": "laya-mlx",
@@ -12441,7 +12471,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/amplify_video_thumb/2101473523734859776/img/j5AV90PrPcCnBilP.jpg",
-  "lot": 1
+  "lot": 1,
+  "famille": "laya"
  },
  {
   "nom": "Atomic Chat",
@@ -12521,7 +12552,8 @@
    "Apprendre les étapes d'un fine-tuning avec Unsloth"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "unsloth-studio-desktop"
  },
  {
   "nom": "Jev harness PDF (Diogo Almeida)",
@@ -12548,7 +12580,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/amplify_video_thumb/2119267316533780480/img/_APaUCyg0-TS1fXu.jpg",
-  "lot": 1
+  "lot": 1,
+  "famille": "jev-api"
  },
  {
   "nom": "TwIL-8B",
@@ -12950,7 +12983,8 @@
    "Gérer ses modèles depuis une interface web"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "omlx"
  },
  {
   "nom": "mlx-vlm",
@@ -14961,7 +14995,8 @@
    "Vérifier que la couverture reste stable après le nettoyage"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "openclaw"
  },
  {
   "nom": "Caveman (skill)",
@@ -15087,7 +15122,8 @@
    "Vérifier le coût de sa propre statusline Claude Code"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-code"
  },
  {
   "nom": "Prompt Lauren Tan : request.bind",
@@ -15138,7 +15174,8 @@
    "Ajouter un critique qui tente de casser le travail"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-code"
  },
  {
   "nom": "Opus plans → Sonnet builds → Fable tests",
@@ -15328,7 +15365,8 @@
    "Importer des ressources existantes dans Terraform"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "terraform"
  },
  {
   "nom": "firecrawl/firecrawl-claude-plugin",
@@ -15355,7 +15393,8 @@
    "Lancer des recherches web depuis l'agent"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "firecrawl"
  },
  {
   "nom": "awslabs/agent-plugins",
@@ -15435,7 +15474,8 @@
    "Configurer App Platform pour un projet web"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "digitalocean"
  },
  {
   "nom": "pulumi/agent-skills",
@@ -15515,7 +15555,8 @@
    "Écrire des requêtes conformes aux conventions Supabase"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "supabase"
  },
  {
   "nom": "planetscale/claude-plugin",
@@ -15593,7 +15634,8 @@
    "Automatiser le rendu de vidéos personnalisées"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "remotion"
  },
  {
   "nom": "WordPress/wordpress",
@@ -15700,7 +15742,8 @@
    "Suivre les bonnes pratiques de sécurité des paiements"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "stripe-ai-skills"
  },
  {
   "nom": "better-auth",
@@ -15910,7 +15953,8 @@
    "Automatiser des actions entre applications"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "composio"
  },
  {
   "nom": "trycourier",
@@ -17348,7 +17392,8 @@
    "Écrire des requêtes SQL rapides avec DuckDB"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "duckdb"
  },
  {
   "nom": "PSPDFKit-labs/nutrient-agent-skill",
@@ -17479,7 +17524,8 @@
    "Construire une recherche sémantique"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "qdrant"
  },
  {
   "nom": "greensock/gsap-skills",
@@ -17924,7 +17970,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HW8VZz7bgAAnGFL?format=jpg&name=medium",
-  "lot": 1
+  "lot": 1,
+  "famille": "claude-managed-agents"
  },
  {
   "nom": "Code Mode (doc officielle)",
@@ -19063,7 +19110,8 @@
    "Rester prudent sans information sur les données"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "firecrawl"
  },
  {
   "nom": "Parasite SEO",
@@ -19659,7 +19707,8 @@
    "Noter un brouillon avant publication"
   ],
   "slug": "typesafe-sdk-jev",
-  "lot": 2
+  "lot": 2,
+  "famille": "jev-api"
  },
  {
   "nom": "Cursor Cloud Agents",
@@ -19736,7 +19785,8 @@
    "Relancer une tâche toutes les 30 minutes avec /loop"
   ],
   "slug": "claude-code-hook-stop-et-loop",
-  "lot": 2
+  "lot": 2,
+  "famille": "claude-code"
  },
  {
   "nom": "Your Grok Bot Is Burning Money : Harness Fixes It",
@@ -20496,7 +20546,8 @@
     "label": "Dépôt GitHub (anomalyco/psychoscript)",
     "url": "https://github.com/anomalyco/psychoscript"
    }
-  ]
+  ],
+  "famille": "opencode"
  },
  {
   "nom": "Atomic Engine",
@@ -21090,7 +21141,8 @@
    "Automatiser des tâches répétitives dans un moteur de jeu"
   ],
   "slug": "unsloth-mcp-engines",
-  "lot": 8
+  "lot": 8,
+  "famille": "unsloth-studio-desktop"
  },
  {
   "nom": "GGUF piégés sur Hugging Face (Malspark)",
@@ -24211,7 +24263,8 @@
    "Lire le contenu d'une page dynamique"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "playwright"
  },
  {
   "nom": "Cloudflare Sandbox SDK",
@@ -25015,7 +25068,8 @@
    "Vérifier un docker-compose en local avant la CI"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "docker"
  },
  {
   "nom": "Hammerspoon",
@@ -26811,7 +26865,8 @@
    "Contrôler l'accessibilité et l'UX d'une interface avant mise en production"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "vercel"
  },
  {
   "nom": "huggingface/skills",
@@ -26840,7 +26895,8 @@
    "Créer une application Gradio déployable sur Hugging Face"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "famille": "hugging-face-transformers"
  },
  {
   "nom": "expo/skills",
