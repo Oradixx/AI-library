@@ -1249,7 +1249,7 @@
   "verifie": "2026-12-02",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/0c6b203e02a8868f6d5849bcbf65e0c277716b88a635f9ac93cf46099379760d/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/f6d8038add1e5d4c2636d7268b9c722fd5377791b9b59508b863adc51f9acaf7/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-02",
@@ -1465,8 +1465,7 @@
  "grafana": {
   "verifie": "2026-12-02",
   "status": 200,
-  "logo": "https://grafana.com/favicon.ico?67f0da79a12facce",
-  "image": "https://a-us.storyblok.com/f/1022730/1920x1080/f5f38546c4/image-homepage-metaimage.png/m/1200x630/filters:format(jpeg):quality(80)/"
+  "logo": "https://grafana.com/favicon.ico"
  },
  "streamlit": {
   "verifie": "2026-12-02",
@@ -1707,8 +1706,8 @@
  "capcut": {
   "verifie": "2026-12-02",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-12-02",
@@ -1973,19 +1972,27 @@
  },
  "career-ops": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/santifer.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/santifer/career-ops"
  },
  "ai-job-search": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/ai-job-search-dev.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/ai-job-search-dev/ai-job-search"
  },
  "aihot": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/KKKKhazix.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/KKKKhazix/AIHOT"
  },
  "limestone-regle-de-precedence-agents-md": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
  },
  "uiarc-dev": {
   "verifie": "2026-12-02",
@@ -2410,9 +2417,7 @@
  },
  "inference-optimisation-skill": {
   "verifie": "2026-12-02",
-  "status": 200,
-  "logo": "https://github.com/sybil-solutions.png?size=64",
-  "image": "https://opengraph.githubassets.com/1/sybil-solutions/inference-optimisation-skill"
+  "status": 200
  },
  "digup": {
   "verifie": "2026-12-02",
@@ -2734,11 +2739,15 @@
  },
  "scrapling": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/D4Vinci.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling"
  },
  "gods-eye-view": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/bilawalsidhu.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/bilawalsidhu/gods-eye-view"
  },
  "andrej-karpathy-skills": {
   "verifie": "2026-12-02",
@@ -2762,7 +2771,9 @@
  },
  "statusline-claude-code-couteuse-gist": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.githubassets.com/favicons/favicon.svg",
+  "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png"
  },
  "anthropics-skills": {
   "verifie": "2026-12-02",
@@ -2912,11 +2923,15 @@
  },
  "shareai-lab-learn-claude-code": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/shareAI-lab.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/shareAI-lab/learn-claude-code"
  },
  "tirth8205-code-review-graph": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/tirth8205.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/tirth8205/code-review-graph"
  },
  "kahlilr23-cypress-agent-skill": {
   "verifie": "2026-12-02",
@@ -2924,7 +2939,9 @@
  },
  "safishamsi-graphify": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/safishamsi.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/safishamsi/graphify"
  },
  "ghostsecurity": {
   "verifie": "2026-12-02",
@@ -2940,7 +2957,9 @@
  },
  "owasp-www-project-agentic-skills-top-10": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/OWASP.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/OWASP/www-project-agentic-skills-top-10"
  },
  "agamm-claude-code-owasp": {
   "verifie": "2026-12-02",
@@ -3012,11 +3031,15 @@
  },
  "browser-use-video-use": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/browser-use.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/browser-use/video-use"
  },
  "splitbrain-ndemo": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/splitbrain.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/splitbrain/ndemo"
  },
  "digitalsamba-claude-code-video-toolkit": {
   "verifie": "2026-12-02",
@@ -3024,7 +3047,9 @@
  },
  "mfranzon-render": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/mfranzon.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/mfranzon/render"
  },
  "shi3z-sparkjs-skill": {
   "verifie": "2026-12-02",
@@ -3072,11 +3097,15 @@
  },
  "kreuzberg-dev-kreuzberg": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/kreuzberg-dev.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/kreuzberg-dev/kreuzberg"
  },
  "farion1231-cc-switch": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/farion1231.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/farion1231/cc-switch"
  },
  "czlonkowski-n8n-skills": {
   "verifie": "2026-12-02",
@@ -3104,7 +3133,9 @@
  },
  "zarazhangrui-codebase-to-course": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://github.com/zarazhangrui.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/zarazhangrui/codebase-to-course"
  },
  "roundtable02-tutor-skills": {
   "verifie": "2026-12-02",
@@ -3136,7 +3167,9 @@
  },
  "article-i-found-1-116-claude-code-skills": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+  "image": "https://pbs.twimg.com/media/HGo8LJ6WAAAEJTa?format=webp&name=large"
  },
  "felix-rieseberg-etre-plus-ambitieux-avec-l-ia": {
   "verifie": "2026-12-02",
@@ -3312,7 +3345,9 @@
  },
  "claude-code-hook-stop-et-loop": {
   "verifie": "2026-12-02",
-  "status": 200
+  "status": 200,
+  "logo": "https://code.claude.com/docs/mintlify-assets/_mintlify/favicons/claude-code/pLsy-mRpNksna2sx/_generated/favicon/apple-touch-icon.png",
+  "image": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=Getting+started&title=Overview&description=Claude+Code+is+an+agentic+coding+tool+that+reads+your+codebase%2C+edits+files%2C+runs+commands%2C+and+integrates+with+your+development+tools.+Available+in+your+termin&theme=e2d30309a4005a9870b526a1&signature=9fc1f5490837ef57d6afa7ac8a2d34d3eab43a058bd46143c97c569c1e79c305"
  },
  "your-grok-bot-is-burning-money-harness-fixes-it": {
   "verifie": "2026-12-02",
