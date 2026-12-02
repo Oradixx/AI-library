@@ -1064,10 +1064,10 @@
   "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/features/copilot",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "",
-  "description": "Offre gratuite de GitHub Copilot qui ajoute de la complétion de code par IA dans VS Code. Elle propose des suggestions pendant la frappe et permet de générer du code répétitif sans quitter l'éditeur.",
+  "description": "Assistant de code de GitHub qui propose des complétions pendant la frappe, un chat et un mode agent dans VS Code et les autres IDE. L'offre gratuite est plafonnée chaque mois ; les formules Pro et Pro+ sont payantes.",
   "offre": "Copilot Student : activations en pause depuis le 20 avr. 2026.",
   "licence": "",
   "tags": [
@@ -1076,7 +1076,7 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "github-copilot-free",
-  "accroche": "Complétion de code par IA dans VS Code, avec une offre gratuite",
+  "accroche": "Assistant de code par IA de GitHub dans VS Code et les IDE, avec une offre gratuite limitée",
   "usage": [
    "Compléter des lignes de code pendant la frappe",
    "Générer du code répétitif dans VS Code"

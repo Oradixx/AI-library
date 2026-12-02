@@ -106,7 +106,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Crush — Agent de code en terminal de Charm, adapté aux modèles locaux pour le confidentiel. Gratuit, Open source. https://github.com/charmbracelet/crush (crush)
 - Cursor — Éditeur de code avec IA intégrée pour écrire et modifier du code. Freemium. https://cursor.com (cursor)
 - Gemini CLI — Agent Gemini en terminal, encore utilisable avec une clé API. Gratuit, Open source. https://github.com/google-gemini/gemini-cli (gemini-cli)
-- GitHub Copilot — Complétion de code par IA dans VS Code, avec une offre gratuite. Gratuit. https://github.com/features/copilot (github-copilot-free)
+- GitHub Copilot — Assistant de code par IA de GitHub dans VS Code et les IDE, avec une offre gratuite limitée. Freemium. https://github.com/features/copilot (github-copilot-free)
 - GitHub Copilot CLI — Agent GitHub Copilot utilisable directement dans le terminal. Freemium. Déclinaison de GitHub Copilot. https://github.com/github/copilot-cli (github-copilot-cli)
 - Goose — Agent open source de Block, compatible ACP, pour coder et automatiser des tâches. Gratuit, Open source. https://github.com/block/goose (goose)
 - Grok CLI — Agent de code de xAI pour travailler sur un projet depuis le terminal. Payant. https://github.com/superagent-ai/grok-cli (grok-cli)
