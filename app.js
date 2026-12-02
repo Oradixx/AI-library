@@ -2,13 +2,124 @@
 // Données : data/outils.json, data/rayons.json, data/medias.json (images, logos, état des liens).
 const $ = (id) => document.getElementById(id);
 const REPO = "https://github.com/Oradixx/AI-library";
+// ---------- Langue ----------
+// ?lang=fr|en gagne, puis le choix gardé (localStorage « lang »), puis la langue du navigateur. Jamais dans le hash : un lien partagé n'impose rien.
+// Le français reste l'identifiant partout (rayons, thèmes, tarifs, URL, classes CSS) : on ne traduit qu'à l'affichage (UI, lab, tr).
+const LANG_PARAM = new URLSearchParams(location.search).get("lang");
+const LANG = (() => {
+  if (LANG_PARAM === "fr" || LANG_PARAM === "en") return LANG_PARAM;
+  try { const v = localStorage.getItem("lang"); if (v === "fr" || v === "en") return v; } catch { /* stockage bloqué */ }
+  return /^fr/i.test(navigator.language || "fr") ? "fr" : "en";
+})();
+document.documentElement.lang = LANG;
+const joinList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} ${t("et")} ${l.at(-1)}` : l[0] || "");
+const UI = {
+  fr: {
+    outil: ["outil", "outils"], resultat: ["résultat", "résultats"], fiche: ["fiche", "fiches"], nouveaute: ["nouveauté", "nouveautés"],
+    declinaison: ["déclinaison", "déclinaisons"], chapitre: ["chapitre", "chapitres"],
+    et: "et", tarifs: {}, chips: { Gratuit: "Gratuit", Étudiant: "Étudiant", "Open source": "Open source", Crédits: "Crédits offerts", Freemium: "Freemium", Payant: "Payant" },
+    ecarte: "Écarté", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
+    proposerAria: "Proposer un outil (ouvre GitHub dans un nouvel onglet)", raccourcis: "Raccourcis", selection: "Sélection",
+    dosAria: (nom, n) => `${nom}, ${n} outils`, declinaisonsN: (n) => `+ ${n} ${n > 1 ? "déclinaisons" : "déclinaison"}`,
+    laSelection: "La sélection", introSel: "Trois coups de cœur par rayon. Ouvrez un livre de l'étagère pour parcourir tout le rayon.",
+    voirTous: (n) => `Voir les ${n} outils`, dansBib: (n) => `${n} ${n > 1 ? "outils" : "outil"} dans la bibliothèque.`,
+    aucun: (ou, quoi) => `Aucun outil ne correspond${ou}${quoi}.`, ouRayon: " dans ce rayon", ouNouv: " parmi les nouveautés",
+    quoiQ: (q) => ` à la recherche « ${q} »`, quoiF: (n, l) => ` avec ${n > 1 ? "les filtres" : "le filtre"} ${l}`,
+    partout: (q, n) => `Chercher « ${q} » dans toute la bibliothèque (${n})`, effacer: "Retirer les filtres", chapitres: "Chapitres",
+    resultats: "Résultats", sommaire: "Sommaire", tout: "Tout", ouvrir: "Ouvrir le chapitre", ouvrirN: (n) => `Ouvrir le chapitre (${n})`,
+    retourSel: "Revenir à la sélection", dansRayon: (n, r) => `${n} dans ${r}`, enChap: (n, r, k) => `${n} dans ${r}, en ${k}`,
+    meilleurs: "Meilleurs résultats", pileP: "Pile partagée", pileTxtP: "Une sélection envoyée par quelqu'un. Votre propre pile n'est pas modifiée.",
+    pileTxt: "Les fiches mises de côté avec « Mettre de côté ». Elles restent dans ce navigateur.", pileTout: "Tout ajouter à ma pile",
+    pileLien: "Copier le lien de partage", pileMd: "Copier en Markdown", mdCopie: "Markdown copié", lienCopie: "Lien copié",
+    pileVide: "Votre pile est vide. Ouvrez une fiche et choisissez « Mettre de côté » pour la retrouver ici.", nouvTxt: "Les derniers outils et lectures ajoutés au catalogue.",
+    mettre: "Mettre de côté", retirer: "Retirer de ma pile", maj: (d) => `Mis à jour le ${d}`, publie: (d) => ` · publié sur X le ${d}`,
+    verifie: (d) => `Lien vérifié le ${d}. `, ouvrirGh: "Ouvrir le dépôt GitHub", ouvrirHf: "Ouvrir sur Hugging Face", lireArt: "Lire l'article", postX: "Voir le post X",
+    ouvrirHote: (h) => `Ouvrir ${h}`, web: "Chercher sur le web", lien404: (s) => `Ce lien répondait ${s} lors de la dernière vérification : l'outil a peut-être changé d'adresse.`,
+    corrTitre: (nom) => `Correction : ${nom}`, onglet: " (nouvel onglet)", prec: "Précédent", suiv: "Suivant", precAria: "Outil précédent", suivAria: "Outil suivant",
+    fermer: "Fermer", fermerFiche: "Fermer la fiche", partieDe: "Fait partie de", copierFiche: "Copier le lien de la fiche", sert: "À quoi ça sert",
+    usage: "Cas d'usage", offre: "Offre et points d'attention", decl: "Offres, extensions et déclinaisons", famille: "Dans la même famille",
+    comparer: "Comparer", comparerAvec: "Comparer avec", choisir: "Choisir un outil…", gratuits: "Alternatives gratuites", memeRayon: "Dans le même rayon",
+    foot: "Cas d'usage rédigés avec une IA, à vérifier.", signaler: "Signaler une erreur", signalerSr: " (ouvre GitHub dans un nouvel onglet)",
+    retourFiche: "Retour à la fiche", changer: "Changer", ouComp: (a, b) => `${a} ou ${b}`, enBref: "En bref", tarif: "Tarif", licence: "Licence", motsCles: "Mots-clés", acces: "Accès",
+    footComp: "Les mots-clés en commun sont soulignés. Cas d'usage rédigés avec une IA, à vérifier.",
+    erreur: "Le catalogue n'a pas pu se charger. Vérifiez votre connexion, puis rechargez la page.", recharger: "Recharger",
+  },
+  en: {
+    outil: ["tool", "tools"], resultat: ["result", "results"], fiche: ["entry", "entries"], nouveaute: ["new tool", "new tools"],
+    declinaison: ["variant", "variants"], chapitre: ["chapter", "chapters"],
+    et: "and", tarifs: { Gratuit: "Free", Payant: "Paid", Crédits: "Credits", Étudiant: "Student", Essai: "Trial" },
+    chips: { Gratuit: "Free", Étudiant: "Student", "Open source": "Open source", Crédits: "Free credits", Freemium: "Freemium", Payant: "Paid" },
+    ecarte: "Set aside", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
+    proposerAria: "Suggest a tool (opens GitHub in a new tab)", raccourcis: "Shortcuts", selection: "Featured",
+    dosAria: (nom, n) => `${nom}, ${plural(n, "outil")}`, declinaisonsN: (n) => `+ ${plural(n, "declinaison")}`,
+    laSelection: "The selection", introSel: "Three top picks per shelf. Open a book on the shelf to browse the whole shelf.",
+    voirTous: (n) => `See all ${plural(n, "outil")}`, dansBib: (n) => `${plural(n, "outil")} in the library.`,
+    aucun: (ou, quoi) => `No tool matches${ou}${quoi}.`, ouRayon: " in this shelf", ouNouv: " among the new tools",
+    quoiQ: (q) => ` for “${q}”`, quoiF: (n, l) => ` with the ${l} ${n > 1 ? "filters" : "filter"}`,
+    partout: (q, n) => `Search “${q}” across the whole library (${n})`, effacer: "Clear filters", chapitres: "Chapters",
+    resultats: "Results", sommaire: "Contents", tout: "All", ouvrir: "Open chapter", ouvrirN: (n) => `Open chapter (${n})`,
+    retourSel: "Back to the selection", dansRayon: (n, r) => `${n} in ${r}`, enChap: (n, r, k) => `${n} in ${r}, in ${k}`,
+    meilleurs: "Best matches", pileP: "Shared stack", pileTxtP: "A selection sent by someone. Your own stack is not changed.",
+    pileTxt: "The entries you saved with “Save for later”. They stay in this browser.", pileTout: "Add all to my stack",
+    pileLien: "Copy share link", pileMd: "Copy as Markdown", mdCopie: "Markdown copied", lienCopie: "Link copied",
+    pileVide: "Your stack is empty. Open an entry and choose “Save for later” to find it here.", nouvTxt: "The latest tools and readings added to the catalogue.",
+    mettre: "Save for later", retirer: "Remove from my stack", maj: (d) => `Updated ${d}`, publie: (d) => ` · published on X on ${d}`,
+    verifie: (d) => `Link checked on ${d}. `, ouvrirGh: "Open the GitHub repository", ouvrirHf: "Open on Hugging Face", lireArt: "Read the article", postX: "View the X post",
+    ouvrirHote: (h) => `Open ${h}`, web: "Search the web", lien404: (s) => `This link returned ${s} at the last check: the tool may have moved.`,
+    corrTitre: (nom) => `Correction: ${nom}`, onglet: " (new tab)", prec: "Previous", suiv: "Next", precAria: "Previous tool", suivAria: "Next tool",
+    fermer: "Close", fermerFiche: "Close the entry", partieDe: "Part of", copierFiche: "Copy the entry link", sert: "What it's for",
+    usage: "Use cases", offre: "Offer and things to watch", decl: "Plans, extensions and variants", famille: "In the same family",
+    comparer: "Compare", comparerAvec: "Compare with", choisir: "Pick a tool…", gratuits: "Free alternatives", memeRayon: "On the same shelf",
+    foot: "Use cases written with an AI, to be checked.", signaler: "Report an error", signalerSr: " (opens GitHub in a new tab)",
+    retourFiche: "Back to the entry", changer: "Change", ouComp: (a, b) => `${a} vs ${b}`, enBref: "At a glance", tarif: "Price", licence: "License", motsCles: "Keywords", acces: "Access",
+    footComp: "Shared keywords are underlined. Use cases written with an AI, to be checked.",
+    erreur: "The catalogue could not be loaded. Check your connection, then reload the page.", recharger: "Reload",
+    // Textes statiques d'index.html (data-i18n, data-i18n-attr), remplacés au chargement.
+    titre: "AI library — tools, APIs, agents and skills",
+    desc: "Sortable library of tech, design and AI-agent tools, APIs and hosting, with free and student offers.",
+    ogDesc: "Tools, APIs, hosting, agents, skills and readings, shelved in 8 sections, with free and student offers.",
+    ogAlt: "The AI library bookshelf: eight shelves of AI tools arranged like books",
+    llms: "Version for AI agents", evite: "Skip to search", rail: "Quick access to shelves", agents: "Browse with an agent", code: "Source code", langue: "Language",
+    shelf: "Shelves and shortcuts", outils: "Search and filters", chercher: "Search", ph: "Search for a tool, a use, a tag", prix: "Price", plus: "More filters",
+    provenance: "Source", toutes: "All", srcDocs: "Notes and documents", srcX: "Spotted on X", srcVeille: "Trend watch", srcRecherche: "Search for the essentials",
+    tri: "Sort", triPert: "Recommended first", triNom: "By name", ecartes: "Show set-aside tools", haut: "Back to top",
+    pied: "Quotas and free offers change often: check the official site before counting on them. The use cases were written with an AI from the notes and still need checking.",
+  },
+};
+// Plusieurs formes selon le nombre : en français 0 et 1 au singulier, en anglais seulement 1.
+const tt = (k, ...a) => t(k, ...a); // « t » désigne un thème dans certains rappels : tt reste la traduction
+const t = (k, ...a) => { const v = UI[LANG][k] ?? UI.fr[k]; return typeof v === "function" ? v(...a) : v; };
+const plural = (n, k) => { const [un, plus] = t(k); return `${n} ${(LANG === "fr" ? n > 1 : n !== 1) ? plus : un}`; };
+// Traductions des données (data/en.json, chargé en anglais seulement) : toute valeur absente retombe sur le français.
+let T = { rayons: {}, themes: {}, tags: {}, outils: {} };
+const lab = {
+  rayon: (s) => T.rayons[s] || s,
+  theme: (s) => T.themes[s] || s,
+  tag: (s) => T.tags[s] || s,
+  tarif: (s) => UI[LANG].tarifs[s] || s,
+};
+const tr = (it, f) => { const v = (T.outils[it.slug] || {})[f]; return v && (!Array.isArray(v) || v.length) ? v : it[f]; };
+const trLiens = (it) => (it.liens || []).map((l, i) => ({ ...l, label: (T.outils[it.slug]?.liens || [])[i] || l.label }));
+// Page statique en anglais : titres, méta, libellés (data-i18n = texte, data-i18n-attr = « attribut:clé, … »).
+function applyStatic() {
+  document.title = t("titre");
+  const meta = (sel, v) => document.querySelector(sel)?.setAttribute("content", v);
+  meta('meta[name="description"]', t("desc"));
+  meta('meta[property="og:description"]', t("ogDesc"));
+  meta('meta[property="og:image:alt"]', t("ogAlt"));
+  meta('meta[property="og:locale"]', "en_US");
+  document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-attr]").forEach((el) => el.dataset.i18nAttr.split(",").forEach((p) => { const [a, k] = p.split(":"); el.setAttribute(a.trim(), t(k.trim())); }));
+}
+if (LANG === "en") applyStatic();
+document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === LANG));
 const CHIPS = [
-  { id: "Gratuit", label: "Gratuit", match: ["Gratuit"] },
-  { id: "Étudiant", label: "Étudiant", match: ["Étudiant"] },
-  { id: "Open source", label: "Open source", match: ["Open source"] },
-  { id: "Crédits", label: "Crédits offerts", match: ["Crédits", "Essai"] },
-  { id: "Freemium", label: "Freemium", match: ["Freemium"] },
-  { id: "Payant", label: "Payant", match: ["Payant"] },
+  { id: "Gratuit", match: ["Gratuit"] },
+  { id: "Étudiant", match: ["Étudiant"] },
+  { id: "Open source", match: ["Open source"] },
+  { id: "Crédits", match: ["Crédits", "Essai"] },
+  { id: "Freemium", match: ["Freemium"] },
+  { id: "Payant", match: ["Payant"] },
 ];
 const RANK = { "À tester": 0, "À lire": 1, "": 2, "Noté": 2, "Écarté": 9 };
 
@@ -30,6 +141,7 @@ let fichePoussee = false;
 const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[-_./]+/g, " ");
 const esc = (s) => (s || "").toString().replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (/^https?:\/\//.test(u || "") ? u : "");
+const chipLabel = (c) => t("chips")[c.id];
 const colorOf = (it) => (rayonOf[it.theme] || {}).couleur || "#44506a";
 const rayonName = (it) => (rayonOf[it.theme] || {}).nom;
 const isSkill = (it) => rayonName(it) === "Skills" && !it.article && !it.nom.startsWith("Article");
@@ -78,11 +190,18 @@ const hit = (hay, w) => (w.length > 2 ? hay.includes(w) : new RegExp(`(^|[^a-z0-
 function score(it, nomSeul = false) {
   const q = norm(state.q).trim(), words = queryWords();
   if (!q) return 0;
-  let s = it._nom === q ? 1000 : it._nom.startsWith(q) ? 500 : 0;
+  // _nom : le nom dans chaque langue chargée ; le meilleur des deux compte.
+  const parNom = (n) => {
+    let s = n === q ? 1000 : n.startsWith(q) ? 500 : 0;
+    for (const w of words) {
+      if (new RegExp(`(^| )${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(n)) s += 120;
+      else if (n.includes(w)) s += 60;
+    }
+    return s;
+  };
+  let s = Math.max(...it._nom.map(parNom));
+  if (nomSeul) return s;
   for (const w of words) {
-    if (new RegExp(`(^| )${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(it._nom)) s += 120;
-    else if (it._nom.includes(w)) s += 60;
-    if (nomSeul) continue;
     if (it._tags.includes(w)) s += 30;
     if (hit(it._acc, w)) s += 15;
   }
@@ -101,9 +220,9 @@ function filtered(ignoreRayon = false, ignoreTarifs = false) {
     return words.every((w) => hit(it._hay, w));
   });
 }
-const COLL = new Intl.Collator("fr");
+const COLL = new Intl.Collator(LANG);
 function sorted(list) {
-  const byName = (a, b) => COLL.compare(a.nom, b.nom);
+  const byName = (a, b) => COLL.compare(tr(a, "nom"), tr(b, "nom"));
   if ($("tri").value === "nom") return list.sort(byName);
   if (state.q) {
     const sc = new Map(list.map((it) => [it, score(it)]));
@@ -111,7 +230,6 @@ function sorted(list) {
   }
   return list.sort((a, b) => (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
 }
-const plural = (n, one, many) => `${n} ${n > 1 ? many : one}`;
 const filtersActive = () => state.q || state.tarifs.size || $("source").value;
 
 // ---------- Familles ----------
@@ -135,7 +253,7 @@ function grouper(list, memeTheme = false) {
 // ---------- Rendu des petits éléments ----------
 function logo(it, size = "") {
   const m = medias[it.slug] || {};
-  const letter = esc((it.nom.match(/[A-Za-z0-9À-ÿ]/) || ["?"])[0].toUpperCase());
+  const letter = esc((tr(it, "nom").match(/[A-Za-z0-9À-ÿ]/) || ["?"])[0].toUpperCase());
   const mono = `<span class="mono" style="background:${colorOf(it)}" aria-hidden="true">${letter}</span>`;
   if (!m.logo || isSkill(it)) return mono;
   return `<img class="logo" src="${esc(m.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>`;
@@ -143,8 +261,8 @@ function logo(it, size = "") {
 // Le statut personnel reste en coulisse : seul « Écarté » se montre, quand on affiche les écartés.
 function pills(it, max = 3, skip = []) {
   const tarifs = (rayonName(it) === "Lire et apprendre" ? (it.tarif || []).filter((t) => t !== "Gratuit") : it.tarif || []).filter((t) => !skip.includes(t));
-  const out = tarifs.slice(0, max).map((t) => `<span class="pill t-${esc(t.replace(/\s/g, "-"))}">${esc(t)}</span>`);
-  if (it.statut === "Écarté") out.push(`<span class="pill s-Écarté">Écarté</span>`);
+  const out = tarifs.slice(0, max).map((t) => `<span class="pill t-${esc(t.replace(/\s/g, "-"))}">${esc(lab.tarif(t))}</span>`);
+  if (it.statut === "Écarté") out.push(`<span class="pill s-Écarté">${tt("ecarte")}</span>`);
   return out.join("");
 }
 // Images : jamais pour les skills (sauf coups de cœur) ; bannière d'abord pour les articles et lectures.
@@ -153,16 +271,16 @@ function coverUrl(it) {
   const site = (medias[it.slug] || {}).image || "";
   return it.article || rayonName(it) === "Lire et apprendre" ? it.image_post || site : site || it.image_post || "";
 }
-const accroche = (it) => it.accroche || it.description || "";
+const accroche = (it) => tr(it, "accroche") || tr(it, "description") || "";
 // « À quoi ça sert » ne s'affiche que s'il apprend quelque chose de plus que l'accroche.
-const utileDesc = (it) => { const d = it.description || ""; return d.length >= 80 && !norm(it.accroche).includes(norm(d).replace(/[.\s]+$/, "")); };
+const utileDesc = (it) => { const d = tr(it, "description") || ""; return d.length >= 80 && !norm(tr(it, "accroche")).includes(norm(d).replace(/[.\s]+$/, "")); };
 // Date d'un article ou d'une lecture publiés sur X : l'identifiant du post (Snowflake) contient l'instant de publication.
 function xDate(it) {
   if (!it.article && rayonName(it) !== "Lire et apprendre") return null;
   const m = [it.post, it.url].map((u) => /\/\/(?:www\.)?(?:x|twitter)\.com\/[^/]+\/status\/(\d{15,})/.exec(u || "")).find(Boolean);
   return m ? new Date(Number((BigInt(m[1]) >> 22n) + 1288834974657n)) : null;
 }
-const fmtDate = (d, mois = "long") => d.toLocaleDateString("fr-FR", { day: "numeric", month: mois, year: "numeric" });
+const fmtDate = (d, mois = "long") => d.toLocaleDateString(LANG === "fr" ? "fr-FR" : "en-US", { day: "numeric", month: mois, year: "numeric" });
 
 // Sur les rangées, « Gratuit » reste implicite (plus de 80 % du catalogue) : seuls les vrais coûts et offres sont marqués.
 function row(it, skip, plain = false) {
@@ -172,7 +290,7 @@ function row(it, skip, plain = false) {
   const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
   return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
     ${visual}
-    <span><span class="nom">${esc(it.nom)}</span>${it.coeur ? ' <span class="coeur-mark">Coup de cœur</span>' : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => k.nom).join(", "))}">+ ${plural(declinaisons(it).length, "déclinaison", "déclinaisons")}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
+    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it, 3, [...(Array.isArray(skip) ? skip : []), "Gratuit"])}</span>
   </a></li>`;
 }
@@ -186,22 +304,22 @@ function renderShelf() {
   // Les trois plus gros volumes portent une pièce de titre en cuir.
   const gros = rayons.map((r) => counts[r.nom] || 0).sort((a, b) => b - a)[2];
   const spines = rayons.map((r, i) => {
-    const n = counts[r.nom] || 0;
+    const n = counts[r.nom] || 0, nom = lab.rayon(r.nom);
     return `<button class="dos${n >= gros ? " piece" : ""}" type="button" data-rayon="${esc(r.nom)}" data-n="${n}" aria-pressed="${state.rayon === r.nom}"
-      style="--c:${r.couleur};--h:${tall[i % tall.length]}" aria-label="${esc(r.nom)}, ${n} outils"><span class="voile" aria-hidden="true"></span><span class="titre">${esc(r.nom)}</span><span class="n">${n}</span></button>`;
+      style="--c:${r.couleur};--h:${tall[i % tall.length]}" aria-label="${esc(t("dosAria", nom, n))}"><span class="voile" aria-hidden="true"></span><span class="titre">${esc(nom)}</span><span class="n">${n}</span></button>`;
   }).join("");
   const nouv = items.filter((it) => it.lot === maxLot && it.statut !== "Écarté").length;
   const home = !state.rayon && !state.vue && !filtersActive();
   $("shelf").innerHTML = `<div class="etage"><div class="rang">${spines}</div>
-    <div class="pile" role="group" aria-label="Raccourcis">
-      <button class="couche c1" type="button" data-home aria-pressed="${home}">Coups de cœur<span class="signet" aria-hidden="true"></span></button>
-      <button class="couche c2" type="button" data-vue="nouveautes" aria-pressed="${state.vue === "nouveautes"}">Nouveautés <span class="n">${nouv}</span><span class="signet" aria-hidden="true"></span></button>
-      <button class="couche c4" type="button" data-vue="pile" aria-pressed="${state.vue === "pile"}">Ma pile <span class="n" data-pile-n>${pile.length}</span><span class="signet" aria-hidden="true"></span></button>
-      <a class="couche c3" href="${REPO}/issues/new?template=outil.yml" target="_blank" rel="noopener" aria-label="Proposer un outil (ouvre GitHub dans un nouvel onglet)">Proposer un outil</a>
+    <div class="pile" role="group" aria-label="${t("raccourcis")}">
+      <button class="couche c1" type="button" data-home aria-pressed="${home}">${t("coeurs")}<span class="signet" aria-hidden="true"></span></button>
+      <button class="couche c2" type="button" data-vue="nouveautes" aria-pressed="${state.vue === "nouveautes"}">${t("nouveautes")} <span class="n">${nouv}</span><span class="signet" aria-hidden="true"></span></button>
+      <button class="couche c4" type="button" data-vue="pile" aria-pressed="${state.vue === "pile"}">${t("pile")} <span class="n" data-pile-n>${pile.length}</span><span class="signet" aria-hidden="true"></span></button>
+      <a class="couche c3" href="${REPO}/issues/new?template=outil.yml" target="_blank" rel="noopener" aria-label="${t("proposerAria")}">${t("proposer")}</a>
       <span class="couche c5" aria-hidden="true"></span>
     </div></div>`;
-  $("rail").innerHTML = `<div class="rail-rang"><button class="rail-dos rail-accueil" type="button" data-home>Sélection</button>${rayons.map((r) =>
-    `<button class="rail-dos" type="button" data-rayon="${esc(r.nom)}" style="--c:${r.couleur}">${esc(r.nom)}</button>`).join("")}</div>`;
+  $("rail").innerHTML = `<div class="rail-rang"><button class="rail-dos rail-accueil" type="button" data-home>${t("selection")}</button>${rayons.map((r) =>
+    `<button class="rail-dos" type="button" data-rayon="${esc(r.nom)}" style="--c:${r.couleur}">${esc(lab.rayon(r.nom))}</button>`).join("")}</div>`;
   updateShelf();
   sizeSpines();
 }
@@ -235,7 +353,7 @@ function renderChips() {
   const scope = filtered(true, true).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!chap() || it.theme === chap()) && (state.vue !== "nouveautes" || it.lot === maxLot));
   $("chips").innerHTML = CHIPS.map((c) => {
     const n = grouper(scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t))), !!state.rayon).length;
-    return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(c.label)}, ${plural(n, "outil", "outils")}">${esc(c.label)} <span class="n" aria-hidden="true">${n}</span></button>`;
+    return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(chipLabel(c))}, ${plural(n, "outil")}">${esc(chipLabel(c))} <span class="n" aria-hidden="true">${n}</span></button>`;
   }).join("");
 }
 
@@ -245,14 +363,14 @@ function viewSelection() {
     const top = sorted(all.filter((it) => it.coeur)).slice(0, 3);
     const fill = sorted(all.filter((it) => !it.coeur && it.statut === "À tester")).slice(0, 3 - top.length);
     return `<section>
-      <div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(r.nom)}</h2>
-        <p>${esc(r.themes.filter((t) => t !== "Écartés").join(", "))}</p>
-        <button class="link-btn" type="button" data-rayon="${esc(r.nom)}">Voir les ${all.length} outils</button></div>
+      <div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2>
+        <p>${esc(r.themes.filter((th) => th !== "Écartés").map(lab.theme).join(", "))}</p>
+        <button class="link-btn" type="button" data-rayon="${esc(r.nom)}">${t("voirTous", all.length)}</button></div>
       <ul class="entries vedettes">${[...top, ...fill].map((it) => row(it, [], true)).join("")}</ul>
     </section>`;
   }).join("");
-  $("list").innerHTML = `<div class="intro"><h2>La sélection</h2><p>Trois coups de cœur par rayon. Ouvrez un livre de l'étagère pour parcourir tout le rayon.</p></div>` + blocks;
-  $("count").textContent = `${plural(items.filter((it) => it.statut !== "Écarté").length, "outil", "outils")} dans la bibliothèque.`;
+  $("list").innerHTML = `<div class="intro"><h2>${t("laSelection")}</h2><p>${t("introSel")}</p></div>` + blocks;
+  $("count").textContent = t("dansBib", items.filter((it) => it.statut !== "Écarté").length);
   lastList = rayons.flatMap((r) => sorted(items.filter((it) => rayonOf[it.theme].nom === r.nom && it.coeur)));
 }
 
@@ -261,13 +379,12 @@ function groupBlock(title, list, skip = []) {
 }
 
 // État vide : dire ce qui filtre et offrir de tout retirer.
-const joinFr = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} et ${l.at(-1)}` : l[0] || "");
 function emptyState(where) {
-  const filters = [...CHIPS.filter((c) => state.tarifs.has(c.id)).map((c) => c.label), $("source").value && $("source").selectedOptions[0].text].filter(Boolean);
-  const what = (state.q ? ` à la recherche « ${state.q} »` : "") + (filters.length ? ` avec ${filters.length > 1 ? "les filtres" : "le filtre"} ${joinFr(filters)}` : "");
+  const filters = [...CHIPS.filter((c) => state.tarifs.has(c.id)).map(chipLabel), $("source").value && $("source").selectedOptions[0].text].filter(Boolean);
+  const what = (state.q ? t("quoiQ", state.q) : "") + (filters.length ? t("quoiF", filters.length, joinList(filters)) : "");
   const ailleurs = where && state.q ? grouper(filtered(true)).length : 0;
-  return `<div class="empty"><p>Aucun outil ne correspond${where}${esc(what)}.</p>
-    ${ailleurs ? `<button class="link-btn" type="button" data-partout>Chercher « ${esc(state.q)} » dans toute la bibliothèque (${ailleurs})</button> ` : ""}<button class="link-btn" type="button" data-clear>Retirer les filtres</button></div>`;
+  return `<div class="empty"><p>${esc(t("aucun", where, what))}</p>
+    ${ailleurs ? `<button class="link-btn" type="button" data-partout>${esc(t("partout", state.q, ailleurs))}</button> ` : ""}<button class="link-btn" type="button" data-clear>${t("effacer")}</button></div>`;
 }
 
 // Un rayon s'ouvre sur son sommaire : un chapitre par thème, avec ses meilleurs titres, plutôt qu'une liste de 150 lignes.
@@ -283,26 +400,26 @@ function viewRayon() {
   const multi = themes.length > 1;
   const sommaire = multi && !state.theme && !filtersActive();
   const tab = (val, label, n) => `<button class="tab" type="button" data-theme="${esc(val)}" aria-pressed="${state.theme === val}">${esc(label)}${n == null ? "" : ` <small>${n}</small>`}</button>`;
-  const tabs = !multi ? "" : [tab("", filtersActive() ? "Résultats" : "Sommaire", filtersActive() ? base.length : null),
-    ...themes.map((t) => tab(t, t, tcount(t))), filtersActive() ? "" : tab("*", "Tout", base.length)].join("");
+  const tabs = !multi ? "" : [tab("", filtersActive() ? t("resultats") : t("sommaire"), filtersActive() ? base.length : null),
+    ...themes.map((th) => tab(th, lab.theme(th), tcount(th))), filtersActive() ? "" : tab("*", t("tout"), base.length)].join("");
   let body, order;
-  if (!list.length) body = emptyState(" dans ce rayon");
+  if (!list.length) body = emptyState(t("ouRayon"));
   else if (sommaire) {
     const chapitres = themes.map((t) => [t, sorted(base.filter((it) => it.theme === t))]);
     body = `<div class="chapitres">${chapitres.map(([t, g], i) => `<section class="chapitre">
-      <h3><button type="button" data-theme="${esc(t)}"><span class="num">${i + 1}</span>${esc(t)}</button></h3>
+      <h3><button type="button" data-theme="${esc(t)}"><span class="num">${i + 1}</span>${esc(lab.theme(t))}</button></h3>
       <ul class="entries">${g.slice(0, 3).map((it) => row(it, [], true)).join("")}</ul>
-      <button class="link-btn" type="button" data-theme="${esc(t)}">${g.length > 3 ? `Ouvrir le chapitre (${g.length})` : "Ouvrir le chapitre"}</button>
+      <button class="link-btn" type="button" data-theme="${esc(t)}">${g.length > 3 ? tt("ouvrirN", g.length) : tt("ouvrir")}</button>
     </section>`).join("")}</div>`;
     order = chapitres.flatMap(([, g]) => g.slice(0, 3));
   }
   else if (state.tarifs.size > 1) body = chipGroups(list).map(([label, g, skip]) => groupBlock(label, g, skip)).join("");
   else if (chap() || !multi || $("tri").value === "nom") body = `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`;
-  else body = r.themes.map((t) => list.filter((it) => it.theme === t)).filter((g) => g.length).map((g) => groupBlock(g[0].theme, g)).join("");
-  $("list").innerHTML = `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(r.nom)}</h2>
-    <button class="link-btn" type="button" data-home>Revenir à la sélection</button></div>
-    <div class="tabs" role="group" aria-label="Chapitres">${tabs}</div>${body}`;
-  $("count").textContent = sommaire ? `${plural(base.length, "outil", "outils")} dans ${r.nom}, en ${themes.length} chapitres` : `${plural(list.length, "outil", "outils")} dans ${r.nom}`;
+  else body = r.themes.map((t) => list.filter((it) => it.theme === t)).filter((g) => g.length).map((g) => groupBlock(lab.theme(g[0].theme), g)).join("");
+  $("list").innerHTML = `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2>
+    <button class="link-btn" type="button" data-home>${t("retourSel")}</button></div>
+    <div class="tabs" role="group" aria-label="${t("chapitres")}">${tabs}</div>${body}`;
+  $("count").textContent = sommaire ? t("enChap", plural(base.length, "outil"), lab.rayon(r.nom), plural(themes.length, "chapitre")) : t("dansRayon", plural(list.length, "outil"), lab.rayon(r.nom));
   lastList = order || (chap() || $("tri").value === "nom" ? list : r.themes.flatMap((t) => list.filter((it) => it.theme === t)));
 }
 
@@ -315,7 +432,7 @@ function chipGroups(list) {
   return chips.map((c) => {
     const g = list.filter((it) => !seen.has(it.slug) && match(it, c));
     g.forEach((it) => seen.add(it.slug));
-    return [c.label, g, c.match];
+    return [chipLabel(c), g, c.match];
   }).filter(([, g]) => g.length);
 }
 
@@ -323,16 +440,16 @@ function viewResults() {
   const list = grouper(sorted(filtered(true)));
   if (!list.length) {
     $("list").innerHTML = emptyState("");
-    $("count").textContent = "0 résultat";
+    $("count").textContent = plural(0, "resultat");
     lastList = [];
     return;
   }
   if (state.tarifs.size > 1) {
     const groups = chipGroups(list);
     const parRayon = (g) => rayons.map((r) => g.filter((it) => rayonName(it) === r.nom)).filter((x) => x.length);
-    $("list").innerHTML = groups.map(([label, g, skip]) => `<div class="rayon-head"><h2>${esc(label)}</h2><p>${plural(g.length, "outil", "outils")}</p></div>` +
-      parRayon(g).map((x) => groupBlock(rayonName(x[0]), x, skip)).join("")).join("");
-    $("count").textContent = `${plural(list.length, "résultat", "résultats")} : ` + groups.map(([label, g]) => `${g.length} ${label.toLowerCase()}`).join(", ");
+    $("list").innerHTML = groups.map(([label, g, skip]) => `<div class="rayon-head"><h2>${esc(label)}</h2><p>${plural(g.length, "outil")}</p></div>` +
+      parRayon(g).map((x) => groupBlock(lab.rayon(rayonName(x[0])), x, skip)).join("")).join("");
+    $("count").textContent = `${plural(list.length, "resultat")}${LANG === "fr" ? " : " : ": "}` + groups.map(([label, g]) => `${g.length} ${label.toLowerCase()}`).join(", ");
     lastList = groups.flatMap(([, g]) => parRayon(g).flat());
     return;
   }
@@ -340,9 +457,9 @@ function viewResults() {
   const best = state.q && $("tri").value !== "nom" && list.length > 6 ? list.filter((it) => score(it) >= 120).slice(0, 6) : [];
   const rest = list.filter((it) => !best.includes(it));
   const groups = rayons.map((r) => rest.filter((it) => rayonName(it) === r.nom)).filter((g) => g.length);
-  $("list").innerHTML = (best.length ? `<div class="rayon-head"><h2>Meilleurs résultats</h2></div><ul class="entries">${best.map((it) => row(it)).join("")}</ul>` : "") +
-    groups.map((g) => { const r = rayonOf[g[0].theme]; return `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(r.nom)}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>`; }).join("");
-  $("count").textContent = plural(list.length, "résultat", "résultats");
+  $("list").innerHTML = (best.length ? `<div class="rayon-head"><h2>${t("meilleurs")}</h2></div><ul class="entries">${best.map((it) => row(it)).join("")}</ul>` : "") +
+    groups.map((g) => { const r = rayonOf[g[0].theme]; return `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>`; }).join("");
+  $("count").textContent = plural(list.length, "resultat");
   lastList = [...best, ...groups.flat()];
 }
 
@@ -351,35 +468,35 @@ function viewPile() {
   const list = (partage ? state.partage : pile).map((s) => bySlug[alias[s] || s]).filter(Boolean);
   const lien = location.origin + location.pathname + "#pile=" + list.map((it) => it.slug).join(",");
   const actions = !list.length ? "" : partage
-    ? `<button class="link-btn" type="button" data-pile-tout>Tout ajouter à ma pile</button>`
-    : `<button class="link-btn" type="button" data-copy="${esc(lien)}">Copier le lien de partage</button> <button class="link-btn" type="button" data-pile-md>Copier en Markdown</button>`;
-  $("list").innerHTML = `<div class="rayon-head"><h2>${partage ? "Pile partagée" : "Ma pile"}</h2>
-    <p>${partage ? "Une sélection envoyée par quelqu'un. Votre propre pile n'est pas modifiée." : "Les fiches mises de côté avec « Mettre de côté ». Elles restent dans ce navigateur."}</p>
-    ${actions} <button class="link-btn" type="button" data-home>Revenir à la sélection</button></div>` +
-    (list.length ? `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>` : `<div class="empty"><p>Votre pile est vide. Ouvrez une fiche et choisissez « Mettre de côté » pour la retrouver ici.</p></div>`);
-  $("count").textContent = plural(list.length, "fiche", "fiches");
+    ? `<button class="link-btn" type="button" data-pile-tout>${t("pileTout")}</button>`
+    : `<button class="link-btn" type="button" data-copy="${esc(lien)}">${t("pileLien")}</button> <button class="link-btn" type="button" data-pile-md>${t("pileMd")}</button>`;
+  $("list").innerHTML = `<div class="rayon-head"><h2>${partage ? t("pileP") : t("pile")}</h2>
+    <p>${partage ? t("pileTxtP") : t("pileTxt")}</p>
+    ${actions} <button class="link-btn" type="button" data-home>${t("retourSel")}</button></div>` +
+    (list.length ? `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>` : `<div class="empty"><p>${t("pileVide")}</p></div>`);
+  $("count").textContent = plural(list.length, "fiche");
   lastList = list;
 }
 const pileMarkdown = () => pile.map((s) => bySlug[s]).filter(Boolean)
-  .map((it) => `- [${it.nom}](${safeUrl(it.url) || safeUrl(it.post) || location.origin + location.pathname + "#outil=" + it.slug}) — ${accroche(it)}`).join("\n");
-const pileBtn = (it) => `<button class="btn" type="button" data-pile="${esc(it.slug)}" aria-pressed="${inPile(it.slug)}">${inPile(it.slug) ? "Retirer de ma pile" : "Mettre de côté"}</button>`;
+  .map((it) => `- [${tr(it, "nom")}](${safeUrl(it.url) || safeUrl(it.post) || location.origin + location.pathname + "#outil=" + it.slug}) — ${accroche(it)}`).join("\n");
+const pileBtn = (it) => `<button class="btn" type="button" data-pile="${esc(it.slug)}" aria-pressed="${inPile(it.slug)}">${inPile(it.slug) ? t("retirer") : t("mettre")}</button>`;
 
 function viewNouveautes() {
   const list = grouper(sorted(filtered(true).filter((it) => it.lot === maxLot)));
-  $("list").innerHTML = !list.length ? `<div class="rayon-head"><h2>Nouveautés</h2></div>${emptyState(" parmi les nouveautés")}` : `<div class="rayon-head"><h2>Nouveautés</h2><p>Les derniers outils et lectures ajoutés au catalogue.</p>
-    <button class="link-btn" type="button" data-home>Revenir à la sélection</button></div>` +
+  $("list").innerHTML = !list.length ? `<div class="rayon-head"><h2>${t("nouveautes")}</h2></div>${emptyState(t("ouNouv"))}` : `<div class="rayon-head"><h2>${t("nouveautes")}</h2><p>${t("nouvTxt")}</p>
+    <button class="link-btn" type="button" data-home>${t("retourSel")}</button></div>` +
     rayons.map((r) => {
       const g = list.filter((it) => rayonOf[it.theme].nom === r.nom);
-      return g.length ? groupBlock(r.nom, g) : "";
+      return g.length ? groupBlock(lab.rayon(r.nom), g) : "";
     }).join("");
-  $("count").textContent = plural(list.length, "nouveauté", "nouveautés");
+  $("count").textContent = plural(list.length, "nouveaute");
   lastList = rayons.flatMap((r) => list.filter((it) => rayonOf[it.theme].nom === r.nom));
 }
 
 // Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
 const TITRE = document.title;
 function setTitle() {
-  document.title = state.rayon ? `${chap() || state.rayon} — AI library` : state.vue === "nouveautes" ? "Nouveautés — AI library" : state.vue === "pile" ? "Ma pile — AI library" : state.q ? `« ${state.q} » — AI library` : TITRE;
+  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : state.vue === "nouveautes" ? `${t("nouveautes")} — AI library` : state.vue === "pile" ? `${t("pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
 }
 function render() {
   setTitle();
@@ -399,25 +516,25 @@ function accessList(it) {
   const out = [];
   if (url) {
     const host = new URL(url).hostname.replace(/^www\./, "");
-    const label = host === "github.com" ? "Ouvrir le dépôt GitHub" : host === "huggingface.co" ? "Ouvrir sur Hugging Face" : host === "x.com" ? (it.article ? "Lire l'article" : "Voir le post X") : `Ouvrir ${host}`;
+    const label = host === "github.com" ? t("ouvrirGh") : host === "huggingface.co" ? t("ouvrirHf") : host === "x.com" ? (it.article ? t("lireArt") : t("postX")) : t("ouvrirHote", host);
     out.push({ href: url, label });
   }
-  if (safeUrl(it.post) && it.post !== it.url) out.push({ href: it.post, label: it.article ? "Lire l'article" : "Voir le post X" });
-  for (const l of it.liens || []) if (safeUrl(l.url)) out.push({ href: l.url, label: l.label });
-  out.push({ href: `https://duckduckgo.com/?q=${encodeURIComponent(it.nom)}`, label: "Chercher sur le web" });
+  if (safeUrl(it.post) && it.post !== it.url) out.push({ href: it.post, label: it.article ? t("lireArt") : t("postX") });
+  for (const l of trLiens(it)) if (safeUrl(l.url)) out.push({ href: l.url, label: l.label });
+  out.push({ href: `https://duckduckgo.com/?q=${encodeURIComponent(it.nom)}`, label: t("web") });
   return out;
 }
 const svg = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ICO = { prec: svg("m15 5-7 7 7 7"), suiv: svg("m9 5 7 7-7 7"), fermer: svg("M6 6l12 12M18 6 6 18") };
-const linkBtn = (l, primary) => `<a class="btn${primary ? " primary" : ""}" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}<span class="sr"> (nouvel onglet)</span></a>`;
+const linkBtn = (l, primary) => `<a class="btn${primary ? " primary" : ""}" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}<span class="sr">${t("onglet")}</span></a>`;
 function accessLinks(it, links) {
   const m = medias[it.slug] || {};
   const broken = safeUrl(it.url) && (m.status === 404 || m.status === 410);
-  return links.map((l, i) => linkBtn(l, i === 0)).join("") + (broken ? `<p class="warn">Ce lien répondait ${m.status} lors de la dernière vérification : l'outil a peut-être changé d'adresse.</p>` : "");
+  return links.map((l, i) => linkBtn(l, i === 0)).join("") + (broken ? `<p class="warn">${t("lien404", m.status)}</p>` : "");
 }
 
 // Formulaire GitHub pré-rempli avec la fiche : le moyen le plus court de faire remonter une offre périmée.
-const signaler = (it) => `${REPO}/issues/new?template=correction.yml&title=${encodeURIComponent(`Correction : ${it.nom}`)}&fiche=${encodeURIComponent(it.slug)}`;
+const signaler = (it) => `${REPO}/issues/new?template=correction.yml&title=${encodeURIComponent(t("corrTitre", it.nom))}&fiche=${encodeURIComponent(it.slug)}`;
 function openFiche(slug, push = true) {
   const it = bySlug[slug];
   if (!it) return closeFiche(false);
@@ -437,30 +554,30 @@ function openFiche(slug, push = true) {
   const links = accessList(it);
   f.innerHTML = `
     <header class="bande">
-      <div class="bar"><span class="nav">${idx > 0 ? '<button type="button" data-step="-1" aria-label="Outil précédent">Précédent</button>' : ""}${idx >= 0 && idx < lastList.length - 1 ? '<button type="button" data-step="1" aria-label="Outil suivant">Suivant</button>' : ""}<button type="button" data-close>Fermer</button></span></div>
-      <h2 id="fiche-titre" tabindex="-1">${logo(it)}${esc(it.nom)}</h2>
-      <p class="ou">${esc(rayonOf[it.theme].nom)} › ${esc(it.theme)}${xDate(it) ? ` · publié sur X le ${esc(fmtDate(xDate(it)))}` : ""}</p>
+      <div class="bar"><span class="nav">${idx > 0 ? `<button type="button" data-step="-1" aria-label="${t("precAria")}">${t("prec")}</button>` : ""}${idx >= 0 && idx < lastList.length - 1 ? `<button type="button" data-step="1" aria-label="${t("suivAria")}">${t("suiv")}</button>` : ""}<button type="button" data-close>${t("fermer")}</button></span></div>
+      <h2 id="fiche-titre" tabindex="-1">${logo(it)}${esc(tr(it, "nom"))}</h2>
+      <p class="ou">${esc(lab.rayon(rayonOf[it.theme].nom))} › ${esc(lab.theme(it.theme))}${xDate(it) ? esc(t("publie", fmtDate(xDate(it)))) : ""}</p>
     </header>
     <div class="body">
-      ${it.accroche ? `<p class="acc">${esc(it.accroche)}</p>` : ""}
-      ${parent ? `<p class="famille">Fait partie de <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(parent.nom)}</a></p>` : ""}
-      <div class="tags">${pills(it, 4)}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? '<span class="pill s-coeur">Coup de cœur</span>' : ""}</div>
-      <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">Copier le lien de la fiche</button>${pileBtn(it)}</div>
-      ${utileDesc(it) ? `<h3>À quoi ça sert</h3><p>${esc(it.description)}</p>` : ""}
-      ${(it.usage || []).length ? `<h3>Cas d'usage</h3><ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
-      ${it.offre ? `<h3>Offre et points d'attention</h3><p class="offre">${esc(it.offre)}</p>` : ""}
-      ${kids.length ? `<h3>Offres, extensions et déclinaisons</h3><ul class="entries vedettes">${kids.map((k) => row(k, [], true)).join("")}</ul>` : ""}
-      ${soeurs.length ? `<h3>Dans la même famille</h3><div class="alts">${soeurs.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
+      ${it.accroche ? `<p class="acc">${esc(tr(it, "accroche"))}</p>` : ""}
+      ${parent ? `<p class="famille">${t("partieDe")} <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(tr(parent, "nom"))}</a></p>` : ""}
+      <div class="tags">${pills(it, 4)}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
+      <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">${t("copierFiche")}</button>${pileBtn(it)}</div>
+      ${utileDesc(it) ? `<h3>${t("sert")}</h3><p>${esc(tr(it, "description"))}</p>` : ""}
+      ${(tr(it, "usage") || []).length ? `<h3>${t("usage")}</h3><ul>${tr(it, "usage").map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
+      ${it.offre ? `<h3>${t("offre")}</h3><p class="offre">${esc(tr(it, "offre"))}</p>` : ""}
+      ${kids.length ? `<h3>${t("decl")}</h3><ul class="entries vedettes">${kids.map((k) => row(k, [], true)).join("")}</ul>` : ""}
+      ${soeurs.length ? `<h3>${t("famille")}</h3><div class="alts">${soeurs.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(tr(a, "nom"))}</a>`).join("")}</div>` : ""}
       ${img ? `<img class="apercu" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
       ${comparePicker(it)}
-      ${gratuits.length ? `<h3>Alternatives gratuites</h3><ul class="entries vedettes">${gratuits.map((a) => row(a, ["Gratuit"], true)).join("")}</ul>` : ""}
-      ${alts.length ? `<h3>Dans le même rayon</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(a.nom)}</a>`).join("")}</div>` : ""}
-      <p class="foot">${m.verifie ? `Lien vérifié le ${esc(fmtDate(new Date(m.verifie)))}. ` : ""}Cas d'usage rédigés avec une IA, à vérifier.
-        <a href="${esc(signaler(it))}" target="_blank" rel="noopener">Signaler une erreur<span class="sr"> (ouvre GitHub dans un nouvel onglet)</span></a></p>
+      ${gratuits.length ? `<h3>${t("gratuits")}</h3><ul class="entries vedettes">${gratuits.map((a) => row(a, ["Gratuit"], true)).join("")}</ul>` : ""}
+      ${alts.length ? `<h3>${t("memeRayon")}</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(tr(a, "nom"))}</a>`).join("")}</div>` : ""}
+      <p class="foot">${m.verifie ? esc(t("verifie", fmtDate(new Date(m.verifie)))) : ""}${t("foot")}
+        <a href="${esc(signaler(it))}" target="_blank" rel="noopener">${t("signaler")}<span class="sr">${t("signalerSr")}</span></a></p>
     </div>
-    <div class="pouce">${idx > 0 ? `<button class="btn ico" type="button" data-step="-1" aria-label="Outil précédent">${ICO.prec}</button>` : ""}${linkBtn(links[0], true)}${idx >= 0 && idx < lastList.length - 1 ? `<button class="btn ico" type="button" data-step="1" aria-label="Outil suivant">${ICO.suiv}</button>` : ""}<button class="btn ico" type="button" data-close aria-label="Fermer la fiche">${ICO.fermer}</button></div>`;
+    <div class="pouce">${idx > 0 ? `<button class="btn ico" type="button" data-step="-1" aria-label="${t("precAria")}">${ICO.prec}</button>` : ""}${linkBtn(links[0], true)}${idx >= 0 && idx < lastList.length - 1 ? `<button class="btn ico" type="button" data-step="1" aria-label="${t("suivAria")}">${ICO.suiv}</button>` : ""}<button class="btn ico" type="button" data-close aria-label="${t("fermerFiche")}">${ICO.fermer}</button></div>`;
   showPanel(f, push, slug, "");
-  document.title = `${it.nom} — AI library`;
+  document.title = `${tr(it, "nom")} — AI library`;
   f.classList.remove("cmp");
   pouce?.disconnect();
   pouce = new IntersectionObserver(([e]) => f.classList.toggle("defile", !e.isIntersecting && e.boundingClientRect.top < 0), { root: f });
@@ -489,11 +606,11 @@ function peersOf(it) {
   return sorted(same.length ? same : items.filter((x) => rayonName(x) === rayonName(it) && ok(x)));
 }
 function compareOptions(it, current = "") {
-  return peersOf(it).map((x) => `<option value="${esc(x.slug)}"${x.slug === current ? " selected" : ""}>${esc(x.nom)}</option>`).join("");
+  return peersOf(it).map((x) => `<option value="${esc(x.slug)}"${x.slug === current ? " selected" : ""}>${esc(tr(x, "nom"))}</option>`).join("");
 }
 function comparePicker(it) {
   if (!peersOf(it).length) return "";
-  return `<h3>Comparer</h3><label class="cmp-pick">Comparer avec <select data-compare="${esc(it.slug)}"><option value="">Choisir un outil…</option>${compareOptions(it)}</select></label>`;
+  return `<h3>${t("comparer")}</h3><label class="cmp-pick">${t("comparerAvec")} <select data-compare="${esc(it.slug)}"><option value="">${t("choisir")}</option>${compareOptions(it)}</select></label>`;
 }
 function openCompare(a, b, push = true) {
   const A = bySlug[a], B = bySlug[b];
@@ -501,35 +618,36 @@ function openCompare(a, b, push = true) {
   const f = $("fiche");
   f.style.setProperty("--bind", colorOf(A));
   const tagsA = new Set(A.tags || []), tagsB = new Set(B.tags || []);
-  const tags = (it, other) => (it.tags || []).map((t) => `<span class="pill${other.has(t) ? " commun" : ""}">${esc(t)}</span>`).join("") || "—";
-  const list = (it) => ((it.usage || []).length ? `<ul>${it.usage.map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : "—");
+  const tags = (it, other) => (it.tags || []).map((g) => `<span class="pill${other.has(g) ? " commun" : ""}">${esc(lab.tag(g))}</span>`).join("") || "—";
+  const list = (it) => ((tr(it, "usage") || []).length ? `<ul>${tr(it, "usage").map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : "—");
   const links = (it) => accessList(it).slice(0, -1).map((l, i) => linkBtn(l, i === 0)).join("") || "—";
   const ligne = (label, fa, fb) => `<div class="cmp-row"><h3>${label}</h3><div>${fa}</div><div>${fb}</div></div>`;
   const txt = (v) => (v ? `<p>${esc(v)}</p>` : "<p>—</p>");
+  const nomA = tr(A, "nom"), nomB = tr(B, "nom");
   f.innerHTML = `
     <header class="bande">
-      <div class="bar"><span class="nav"><button type="button" data-outil="${esc(a)}">Retour à la fiche</button><button type="button" data-close>Fermer</button></span></div>
-      <h2 id="fiche-titre" tabindex="-1">Comparer</h2>
-      <p class="ou">${esc(rayonOf[A.theme].nom)} › ${esc(A.theme)}${A.theme !== B.theme ? ` et ${esc(B.theme)}` : ""}</p>
+      <div class="bar"><span class="nav"><button type="button" data-outil="${esc(a)}">${t("retourFiche")}</button><button type="button" data-close>${t("fermer")}</button></span></div>
+      <h2 id="fiche-titre" tabindex="-1">${t("comparer")}</h2>
+      <p class="ou">${esc(lab.rayon(rayonOf[A.theme].nom))} › ${esc(lab.theme(A.theme))}${A.theme !== B.theme ? ` ${t("et")} ${esc(lab.theme(B.theme))}` : ""}</p>
     </header>
     <div class="body">
       <div class="cmp-row cmp-head"><span></span>
-        <div><a href="${hashFor({ outil: a, avec: "" })}" data-outil="${esc(a)}">${logo(A)}${esc(A.nom)}</a></div>
-        <div><a href="${hashFor({ outil: b, avec: "" })}" data-outil="${esc(b)}">${logo(B)}${esc(B.nom)}</a>
-          <label class="cmp-pick">Changer <select data-compare="${esc(a)}">${compareOptions(A, b)}</select></label></div>
+        <div><a href="${hashFor({ outil: a, avec: "" })}" data-outil="${esc(a)}">${logo(A)}${esc(nomA)}</a></div>
+        <div><a href="${hashFor({ outil: b, avec: "" })}" data-outil="${esc(b)}">${logo(B)}${esc(nomB)}</a>
+          <label class="cmp-pick">${t("changer")} <select data-compare="${esc(a)}">${compareOptions(A, b)}</select></label></div>
       </div>
-      ${ligne("En bref", txt(A.accroche), txt(B.accroche))}
-      ${ligne("Tarif", `<div class="tags">${pills(A, 6)}</div>`, `<div class="tags">${pills(B, 6)}</div>`)}
-      ${ligne("Licence", txt(A.licence), txt(B.licence))}
-      ${ligne("À quoi ça sert", txt(A.description), txt(B.description))}
-      ${ligne("Cas d'usage", list(A), list(B))}
-      ${ligne("Offre et points d'attention", txt(A.offre), txt(B.offre))}
-      ${ligne("Mots-clés", `<div class="tags">${tags(A, tagsB)}</div>`, `<div class="tags">${tags(B, tagsA)}</div>`)}
-      ${ligne("Accès", `<div class="acces">${links(A)}</div>`, `<div class="acces">${links(B)}</div>`)}
-      <p class="foot">Les mots-clés en commun sont soulignés. Cas d'usage rédigés avec une IA, à vérifier.</p>
+      ${ligne(t("enBref"), txt(tr(A, "accroche")), txt(tr(B, "accroche")))}
+      ${ligne(t("tarif"), `<div class="tags">${pills(A, 6)}</div>`, `<div class="tags">${pills(B, 6)}</div>`)}
+      ${ligne(t("licence"), txt(A.licence), txt(B.licence))}
+      ${ligne(t("sert"), txt(tr(A, "description")), txt(tr(B, "description")))}
+      ${ligne(t("usage"), list(A), list(B))}
+      ${ligne(t("offre"), txt(tr(A, "offre")), txt(tr(B, "offre")))}
+      ${ligne(t("motsCles"), `<div class="tags">${tags(A, tagsB)}</div>`, `<div class="tags">${tags(B, tagsA)}</div>`)}
+      ${ligne(t("acces"), `<div class="acces">${links(A)}</div>`, `<div class="acces">${links(B)}</div>`)}
+      <p class="foot">${t("footComp")}</p>
     </div>`;
   showPanel(f, push, a, b);
-  document.title = `${A.nom} ou ${B.nom} — AI library`;
+  document.title = `${t("ouComp", nomA, nomB)} — AI library`;
   f.classList.add("cmp");
   pouce?.disconnect();
   $("fiche-titre").focus({ preventScroll: true });
@@ -570,6 +688,18 @@ function focusList() {
 
 // ---------- Événements ----------
 document.addEventListener("click", (e) => {
+  const lb = e.target.closest("[data-lang]");
+  if (lb) {
+    // Garde le choix, retire ?lang= de l'adresse et recharge : le hash (vue, fiche, recherche) reste.
+    let saved = true;
+    try { localStorage.setItem("lang", lb.dataset.lang); } catch { saved = false; }
+    if (lb.dataset.lang === LANG && !LANG_PARAM) return;
+    const u = new URL(location.href);
+    u.searchParams.delete("lang");
+    if (!saved) u.searchParams.set("lang", lb.dataset.lang); // stockage bloqué : le choix reste dans l'adresse
+    history.replaceState(null, "", u);
+    return location.reload();
+  }
   if (e.target.closest("[data-evite]")) { e.preventDefault(); return $("q").focus(); }
   const o = e.target.closest("[data-outil]");
   if (o && !e.metaKey && !e.ctrlKey) {
@@ -631,7 +761,7 @@ document.addEventListener("click", (e) => {
     pile = inPile(slug) ? pile.filter((s) => s !== slug) : [...pile, slug];
     savePile();
     pb.setAttribute("aria-pressed", inPile(slug));
-    pb.textContent = inPile(slug) ? "Retirer de ma pile" : "Mettre de côté";
+    pb.textContent = inPile(slug) ? t("retirer") : t("mettre");
     updateShelf();
     if (state.vue === "pile" && !state.partage.length) viewPile();
     return;
@@ -642,9 +772,9 @@ document.addEventListener("click", (e) => {
     return focusList();
   }
   const md = e.target.closest("[data-pile-md]");
-  if (md) return navigator.clipboard?.writeText(pileMarkdown()).then(() => { md.textContent = "Markdown copié"; });
+  if (md) return navigator.clipboard?.writeText(pileMarkdown()).then(() => { md.textContent = t("mdCopie"); });
   const cp = e.target.closest("[data-copy]");
-  if (cp) navigator.clipboard?.writeText(cp.dataset.copy).then(() => { cp.textContent = "Lien copié"; });
+  if (cp) navigator.clipboard?.writeText(cp.dataset.copy).then(() => { cp.textContent = t("lienCopie"); });
   if (e.target.id === "haut") window.scrollTo({ top: 0 });
 });
 document.addEventListener("keydown", (e) => {
@@ -686,15 +816,22 @@ const getJSON = (u, then) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ?
 // Date de mise à jour : celle du dernier déploiement, donnée par l'en-tête Last-Modified du catalogue.
 const majDe = (r) => {
   const d = new Date(r.headers.get("Last-Modified") || "");
-  if (!isNaN(d)) $("maj").textContent = `Mis à jour le ${d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" })}`;
+  if (!isNaN(d)) $("maj").textContent = t("maj", fmtDate(d, "short"));
 };
-Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({})), getJSON("data/alias.json").catch(() => ({})), getJSON("data/alias-themes.json").catch(() => ({}))])
-  .then(([data, rs, md, al, at]) => {
+Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({})), getJSON("data/alias.json").catch(() => ({})), getJSON("data/alias-themes.json").catch(() => ({})), LANG === "en" ? getJSON("data/en.json").catch(() => ({})) : {}])
+  .then(([data, rs, md, al, at, en]) => {
     rayons = rs; medias = md; alias = al; aliasThemes = at;
+    T = { rayons: {}, themes: {}, tags: {}, outils: {}, ...en };
     for (const r of rayons) for (const t of r.themes) rayonOf[t] = r;
     // Une fiche au thème inconnu est mise de côté (et signalée) plutôt que de faire tomber tout le catalogue.
     data = data.filter((it) => rayonOf[it.theme] || console.warn(`Fiche ignorée, thème inconnu : ${it.slug} (${it.theme})`));
-    items = data.map((it) => ({ ...it, coeur: !!it.coeur, _nom: norm(it.nom).trim(), _tags: norm((it.tags || []).join(" ")), _acc: norm(it.accroche), _hay: norm([it.nom, it.accroche, it.description, it.offre, it.theme, it.licence, ...(it.usage || []), ...(it.tags || [])].join(" ")) }));
+    // Recherche : le français toujours, plus l'anglais quand il est chargé (les deux langues trouvent la fiche).
+    const enOf = (it) => T.outils[it.slug] || {};
+    items = data.map((it) => {
+      const e = enOf(it), tags = [...(it.tags || []), ...(LANG === "en" ? (it.tags || []).map(lab.tag) : [])];
+      return { ...it, coeur: !!it.coeur, _nom: [...new Set([norm(it.nom).trim(), norm(e.nom || "").trim()].filter(Boolean))], _tags: norm(tags.join(" ")), _acc: norm([it.accroche, e.accroche].join(" ")),
+        _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags].join(" ")) };
+    });
     for (const it of items) bySlug[it.slug] = it;
     for (const it of items) if (it.famille && bySlug[it.famille]) (enfants[it.famille] ||= []).push(it);
     maxLot = Math.max(1, ...items.map((it) => it.lot || 1));
@@ -704,6 +841,6 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     else if (state.rayon || state.vue || filtersActive()) $("list").scrollIntoView();
   })
   .catch(() => {
-    $("list").innerHTML = `<div class="empty"><p>Le catalogue n'a pas pu se charger. Vérifiez votre connexion, puis rechargez la page.</p>
-      <button class="link-btn" type="button" onclick="location.reload()">Recharger</button></div>`;
+    $("list").innerHTML = `<div class="empty"><p>${t("erreur")}</p>
+      <button class="link-btn" type="button" onclick="location.reload()">${t("recharger")}</button></div>`;
   });

@@ -10,6 +10,8 @@ on:
       - "data/rayons.json"
       - "data/alias.json"
       - "data/alias-themes.json"
+      - "data/en.json"
+      - "scripts/traduction.py"
       - "skills/**"
       - "scripts/pages.py"
       - "scripts/verifier_donnees.py"

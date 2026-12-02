@@ -23,9 +23,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Alegreya+Sans+SC:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612031100">
+  <link rel="stylesheet" href="style.css?v=202612031200">
   <style>
     .page { width: min(720px, 100% - 32px); margin: 0 auto; padding: 40px 0 64px; }
+    .page .haut-page { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
     .page .retour { color: var(--lin-3); font-size: 0.95rem; }
     .page h1 { margin: 18px 0 8px; font: 400 clamp(2rem, 6vw, 2.8rem)/1.1 "Alfa Slab One", serif; color: var(--or-clair); }
     .page h2 { margin: 40px 0 10px; font: 700 1.25rem/1.3 var(--sc); color: var(--or-dos); letter-spacing: 0.03em; }
@@ -47,46 +48,109 @@
 </head>
 <body>
   <main class="page">
-    <a class="retour" href="./">← Retour à la bibliothèque</a>
-    <h1>Pour les agents IA</h1>
-    <p>La bibliothèque se lit aussi par un agent : demandez-lui « trouve-moi un outil gratuit pour faire tourner un modèle en local » et il cherche dans les fiches à votre place, avec les liens et les limites de chaque offre.</p>
+    <div class="haut-page">
+      <a class="retour" href="./" data-i18n="retour">← Retour à la bibliothèque</a>
+      <span class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:langue"><button type="button" lang="fr" data-lang="fr" aria-label="Français" aria-pressed="true">FR</button><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button></span>
+    </div>
+    <h1 data-i18n="h1">Pour les agents IA</h1>
+    <p data-i18n="p1">La bibliothèque se lit aussi par un agent : demandez-lui « trouve-moi un outil gratuit pour faire tourner un modèle en local » et il cherche dans les fiches à votre place, avec les liens et les limites de chaque offre.</p>
 
-    <h2>La skill chercher-library</h2>
-    <p>Une skill est un petit fichier d'instructions qu'un agent charge quand la demande s'y prête. Celle-ci lui apprend où sont les données et comment chercher dedans.</p>
-    <p><strong>En une commande</strong>, pour Claude Code, Codex, Cursor, OpenCode, Gemini CLI et la plupart des agents (il faut Node.js) :</p>
-    <div class="commande"><pre><code id="cmd">npx skills add Oradixx/AI-library --skill chercher-library -g</code></pre><button type="button" data-copie="cmd">Copier</button></div>
-    <p>L'outil détecte les agents installés et y ajoute la skill pour tous vos projets. Sans <code>-g</code>, elle n'est installée que dans le projet courant.</p>
-    <p><strong>Ou à la main</strong> :</p>
-    <a class="telecharger" href="skills/chercher-library.zip" download>Télécharger la skill (.zip)</a>
-    <p>Ou lire le fichier : <a href="skills/chercher-library/SKILL.md">SKILL.md</a>.</p>
+    <h2 data-i18n="h2a">La skill chercher-library</h2>
+    <p data-i18n="p2">Une skill est un petit fichier d'instructions qu'un agent charge quand la demande s'y prête. Celle-ci lui apprend où sont les données et comment chercher dedans.</p>
+    <p data-i18n="p3"><strong>En une commande</strong>, pour Claude Code, Codex, Cursor, OpenCode, Gemini CLI et la plupart des agents (il faut Node.js) :</p>
+    <div class="commande"><pre><code id="cmd">npx skills add Oradixx/AI-library --skill chercher-library -g</code></pre><button type="button" data-copie="cmd" data-i18n="copier">Copier</button></div>
+    <p data-i18n="p4">L'outil détecte les agents installés et y ajoute la skill pour tous vos projets. Sans <code>-g</code>, elle n'est installée que dans le projet courant.</p>
+    <p data-i18n="p5"><strong>Ou à la main</strong> :</p>
+    <a class="telecharger" href="skills/chercher-library.zip" download data-i18n="dl">Télécharger la skill (.zip)</a>
+    <p data-i18n="p6">Ou lire le fichier : <a href="skills/chercher-library/SKILL.md">SKILL.md</a>.</p>
     <ul>
-      <li><strong>Claude Code</strong> : décompressez le zip dans <code>~/.claude/skills/</code> (vous obtenez <code>~/.claude/skills/chercher-library/SKILL.md</code>), puis relancez Claude Code.</li>
-      <li><strong>claude.ai et l'appli Claude</strong> : Paramètres, Capacités, Skills, puis importez le fichier .zip tel quel.</li>
-      <li><strong>Autres agents</strong> (OpenCode, Codex, Gemini…) : placez le dossier <code>chercher-library</code> là où l'outil range ses skills, ou collez le contenu de SKILL.md dans ses instructions.</li>
+      <li data-i18n="l1"><strong>Claude Code</strong> : décompressez le zip dans <code>~/.claude/skills/</code> (vous obtenez <code>~/.claude/skills/chercher-library/SKILL.md</code>), puis relancez Claude Code.</li>
+      <li data-i18n="l2"><strong>claude.ai et l'appli Claude</strong> : Paramètres, Capacités, Skills, puis importez le fichier .zip tel quel.</li>
+      <li data-i18n="l3"><strong>Autres agents</strong> (OpenCode, Codex, Gemini…) : placez le dossier <code>chercher-library</code> là où l'outil range ses skills, ou collez le contenu de SKILL.md dans ses instructions.</li>
     </ul>
 
-    <h2>Sans installer quoi que ce soit</h2>
-    <p>Donnez simplement cette adresse à n'importe quel agent qui sait lire le web :</p>
+    <h2 data-i18n="h2b">Sans installer quoi que ce soit</h2>
+    <p data-i18n="p7">Donnez simplement cette adresse à n'importe quel agent qui sait lire le web :</p>
     <pre><code>https://oradixx.github.io/AI-library/llms.txt</code></pre>
-    <p>Il y trouve la description de la bibliothèque et les liens vers les données :</p>
+    <p data-i18n="p8">Il y trouve la description de la bibliothèque et les liens vers les données :</p>
     <ul>
-      <li><a href="llms-full.txt">llms-full.txt</a> : index compact, une ligne par outil, rangé par rayon et par thème.</li>
-      <li><a href="data/outils.json">data/outils.json</a> : fiches complètes (description, cas d'usage, offre, licence, tags).</li>
+      <li data-i18n="l4"><a href="llms-full.txt">llms-full.txt</a> : index compact, une ligne par outil, rangé par rayon et par thème.</li>
+      <li data-i18n="l5"><a href="data/outils.json">data/outils.json</a> : fiches complètes (description, cas d'usage, offre, licence, tags).</li>
     </ul>
 
-    <h2>À savoir</h2>
-    <p>Les cas d'usage ont été rédigés avec une IA à partir de notes, et les offres gratuites changent souvent : vérifiez sur le site officiel avant de compter sur un quota.</p>
+    <h2 data-i18n="h2c">À savoir</h2>
+    <p data-i18n="p9">Les cas d'usage ont été rédigés avec une IA à partir de notes, et les offres gratuites changent souvent : vérifiez sur le site officiel avant de compter sur un quota.</p>
   </main>
   <script>
+    // Langue : ?lang= gagne, puis localStorage « lang », puis la langue du navigateur (même règle que l'accueil).
+    const PARAM = new URLSearchParams(location.search).get("lang");
+    const LANG = (() => {
+      if (PARAM === "fr" || PARAM === "en") return PARAM;
+      try { const v = localStorage.getItem("lang"); if (v === "fr" || v === "en") return v; } catch { /* stockage bloqué */ }
+      return /^fr/i.test(navigator.language || "fr") ? "fr" : "en";
+    })();
+    document.documentElement.lang = LANG;
+    // Le français est dans la page ; l'anglais la remplace au chargement (clés = data-i18n).
+    const EN = {
+      titre: "For AI agents — AI library",
+      desc: "Have an AI agent search AI library: the chercher-library skill to download, llms.txt and the open data.",
+      ogDesc: "The chercher-library skill, llms.txt and the open data of AI library.",
+      ogAlt: "The AI library bookshelf: eight shelves of AI tools arranged like books",
+      langue: "Language", retour: "← Back to the library", h1: "For AI agents",
+      p1: "The library can also be read by an agent: ask it “find me a free tool to run a model locally” and it searches the entries for you, with the links and the limits of each offer.",
+      h2a: "The chercher-library skill",
+      p2: "A skill is a small instruction file that an agent loads when the request calls for it. This one teaches it where the data is and how to search it.",
+      p3: "<strong>In one command</strong>, for Claude Code, Codex, Cursor, OpenCode, Gemini CLI and most agents (Node.js required):",
+      copier: "Copy", copie: "Copied", selectionner: "Select the text",
+      p4: "The tool detects the installed agents and adds the skill to them for all your projects. Without <code>-g</code>, it is installed only in the current project.",
+      p5: "<strong>Or by hand</strong>:", dl: "Download the skill (.zip)",
+      p6: "Or read the file: <a href=\"skills/chercher-library/SKILL.md\">SKILL.md</a>.",
+      l1: "<strong>Claude Code</strong>: unzip into <code>~/.claude/skills/</code> (you get <code>~/.claude/skills/chercher-library/SKILL.md</code>), then restart Claude Code.",
+      l2: "<strong>claude.ai and the Claude app</strong>: Settings, Capabilities, Skills, then import the .zip file as it is.",
+      l3: "<strong>Other agents</strong> (OpenCode, Codex, Gemini…): put the <code>chercher-library</code> folder where the tool keeps its skills, or paste the content of SKILL.md into its instructions.",
+      h2b: "Without installing anything",
+      p7: "Simply give this address to any agent that can read the web:",
+      p8: "There it finds the description of the library and the links to the data:",
+      l4: "<a href=\"llms-full.txt\">llms-full.txt</a>: compact index, one line per tool, sorted by shelf and theme.",
+      l5: "<a href=\"data/outils.json\">data/outils.json</a>: full entries (description, use cases, offer, license, tags).",
+      h2c: "Good to know",
+      p9: "The use cases were written with an AI from notes, and free offers change often: check the official site before counting on a quota.",
+    };
+    if (LANG === "en") {
+      document.title = EN.titre;
+      const meta = (sel, v) => document.querySelector(sel).setAttribute("content", v);
+      meta('meta[name="description"]', EN.desc);
+      meta('meta[property="og:title"]', EN.titre);
+      meta('meta[property="og:description"]', EN.ogDesc);
+      meta('meta[property="og:image:alt"]', EN.ogAlt);
+      meta('meta[property="og:locale"]', "en_US");
+      document.querySelectorAll("[data-i18n]").forEach((el) => { el.innerHTML = EN[el.dataset.i18n]; });
+      document.querySelectorAll("[data-i18n-attr]").forEach((el) => el.dataset.i18nAttr.split(",").forEach((p) => { const [a, k] = p.split(":"); el.setAttribute(a, EN[k]); }));
+    }
+    document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === LANG));
+    // Bouton de langue : garde le choix, retire ?lang= de l'adresse et recharge (le hash reste).
+    for (const b of document.querySelectorAll("[data-lang]")) {
+      b.addEventListener("click", () => {
+        let saved = true;
+        try { localStorage.setItem("lang", b.dataset.lang); } catch { saved = false; }
+        if (b.dataset.lang === LANG && !PARAM) return;
+        const u = new URL(location.href);
+        u.searchParams.delete("lang");
+        if (!saved) u.searchParams.set("lang", b.dataset.lang);
+        history.replaceState(null, "", u);
+        location.reload();
+      });
+    }
+    const dire = (k, fr) => (LANG === "en" ? EN[k] : fr);
     for (const b of document.querySelectorAll("[data-copie]")) {
       b.addEventListener("click", async () => {
         try {
           await navigator.clipboard.writeText(document.getElementById(b.dataset.copie).textContent);
-          b.textContent = "Copié";
+          b.textContent = dire("copie", "Copié");
         } catch {
-          b.textContent = "Sélectionnez le texte";
+          b.textContent = dire("selectionner", "Sélectionnez le texte");
         }
-        setTimeout(() => (b.textContent = "Copier"), 2000);
+        setTimeout(() => (b.textContent = dire("copier", "Copier")), 2000);
       });
     }
   </script>

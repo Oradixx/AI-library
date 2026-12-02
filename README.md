@@ -28,6 +28,7 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
   Règle des tarifs : `Gratuit` seulement si tout est gratuit, sans plafond ni offre payante ; gratuit avec quota ou formule payante = `Freemium` ; coupon ou crédits ponctuels = `Crédits` ; période d'essai = `Essai` ; licence libre = `Open source` en plus.
 - `data/alias.json` : anciens slugs de fiches fusionnées → fiche gardée (liens de partage et `#outil=` continuent de marcher).
 - `data/alias-themes.json` : anciens noms de chapitres → nouveau chapitre ("" = sommaire du rayon), pour que les vieux liens `#theme=` restent valides.
+- `data/en.json` : version anglaise (bouton FR | EN de l'en-tête, `?lang=en`, sinon langue du navigateur). Le français reste l'identifiant partout (thèmes, tarifs, hash) ; ce fichier ne contient que des libellés d'affichage : noms des rayons, chapitres et tags, et par fiche `nom` (s'il diffère), `accroche`, `description`, `offre`, `usage`, libellés des `liens`, plus `_src`, l'empreinte du français traduit. Chargé seulement en anglais ; tout manque retombe sur le français.
 - `scripts/verifier_donnees.py` : contrôle du catalogue (thèmes, slugs, tarifs, adresses, alias), lancé en tête du workflow ; une erreur bloque la publication.
 - `data/medias.json` : état des liens, images de partage et logos, produits par `scripts/enrich.py`.
 - `data/liens-en-echec.txt` : liens qui ne répondaient pas lors de la dernière vérification.
@@ -43,6 +44,7 @@ Les cas d'usage et les accroches ont été rédigés avec une IA à partir des n
 
 - `python3 scripts/enrich.py` : vérifie les liens, récupère images et logos (bibliothèque standard Python uniquement).
 - `python3 scripts/pages.py` : régénère les pages de partage `outil/<slug>/`, `llms.txt`, `llms-full.txt` et le zip de la skill.
+- `python3 scripts/traduction.py etat|exporter DOSSIER|fusionner DOSSIER` : liste les fiches non traduites ou périmées (leur français a changé), les exporte par lots, puis valide et fusionne les lots traduits (mêmes champs, mêmes chiffres, rien de vidé).
 - La GitHub Action `verifier.yml` lance les deux le 1er de chaque mois et à chaque modification des données.
 
 ## Développement local

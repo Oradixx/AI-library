@@ -23,44 +23,46 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Alegreya+Sans+SC:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="alternate" type="text/plain" href="llms.txt" title="Version pour les agents IA">
-  <link rel="stylesheet" href="style.css?v=202612031100">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Version pour les agents IA" data-i18n-attr="title:llms">
+  <link rel="stylesheet" href="style.css?v=202612031200">
 </head>
 <body>
-  <a class="evite" href="#q" data-evite>Aller à la recherche</a>
-  <nav id="rail" class="rail" aria-label="Accès rapide aux rayons" hidden></nav>
+  <a class="evite" href="#q" data-evite data-i18n="evite">Aller à la recherche</a>
+  <nav id="rail" class="rail" data-i18n-attr="aria-label:rail" aria-label="Accès rapide aux rayons" hidden></nav>
   <header class="salle">
     <div class="tete">
       <h1><a href="./" id="home" aria-label="AI library"><span id="logo" aria-hidden="true">AI library</span></a></h1>
-      <p class="meta"><span id="maj"></span><span class="liens"><a href="agents.html">Naviguer avec un agent</a><a href="https://github.com/Oradixx/AI-library">Code source</a></span></p>
+      <p class="meta"><span id="maj"></span><span class="liens">
+        <span class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:langue"><button type="button" lang="fr" data-lang="fr" aria-label="Français" aria-pressed="true">FR</button><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button></span>
+        <a href="agents.html" data-i18n="agents">Naviguer avec un agent</a><a href="https://github.com/Oradixx/AI-library" data-i18n="code">Code source</a></span></p>
     </div>
-    <nav id="shelf" class="meuble" aria-label="Rayons et raccourcis"></nav>
+    <nav id="shelf" class="meuble" data-i18n-attr="aria-label:shelf" aria-label="Rayons et raccourcis"></nav>
   </header>
 
-  <section class="outils" aria-label="Recherche et filtres">
+  <section class="outils" data-i18n-attr="aria-label:outils" aria-label="Recherche et filtres">
     <div class="ligne">
       <label class="recherche">
-        <span class="sr">Rechercher</span>
+        <span class="sr" data-i18n="chercher">Rechercher</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
-        <input id="q" type="search" placeholder="Rechercher un outil, un usage, un tag" autocomplete="off">
+        <input id="q" type="search" data-i18n-attr="placeholder:ph" placeholder="Rechercher un outil, un usage, un tag" autocomplete="off">
         <kbd class="raccourci" aria-hidden="true">/</kbd>
       </label>
-      <div id="chips" class="chips" role="group" aria-label="Tarif"></div>
+      <div id="chips" class="chips" role="group" data-i18n-attr="aria-label:prix" aria-label="Tarif"></div>
       <details class="plus">
-        <summary>Plus de filtres</summary>
+        <summary data-i18n="plus">Plus de filtres</summary>
         <div class="plus-corps">
-          <label>Provenance <select id="source">
-            <option value="">Toutes</option>
-            <option value="Documents">Notes et documents</option>
-            <option value="Signets X">Repérés sur X</option>
-            <option value="Veille">Veille des tendances</option>
-            <option value="Recherche">Recherche des incontournables</option>
+          <label><span data-i18n="provenance">Provenance</span> <select id="source">
+            <option value="" data-i18n="toutes">Toutes</option>
+            <option value="Documents" data-i18n="srcDocs">Notes et documents</option>
+            <option value="Signets X" data-i18n="srcX">Repérés sur X</option>
+            <option value="Veille" data-i18n="srcVeille">Veille des tendances</option>
+            <option value="Recherche" data-i18n="srcRecherche">Recherche des incontournables</option>
           </select></label>
-          <label>Tri <select id="tri">
-            <option value="pertinence">Recommandés d'abord</option>
-            <option value="nom">Par nom</option>
+          <label><span data-i18n="tri">Tri</span> <select id="tri">
+            <option value="pertinence" data-i18n="triPert">Recommandés d'abord</option>
+            <option value="nom" data-i18n="triNom">Par nom</option>
           </select></label>
-          <label class="chk"><input id="ecartes" type="checkbox"> Afficher les outils écartés</label>
+          <label class="chk"><input id="ecartes" type="checkbox"> <span data-i18n="ecartes">Afficher les outils écartés</span></label>
         </div>
       </details>
     </div>
@@ -72,12 +74,12 @@
   <div id="veil" class="veil" hidden></div>
   <aside id="fiche" class="fiche" role="dialog" aria-modal="true" aria-labelledby="fiche-titre" hidden></aside>
 
-  <button id="haut" class="haut" type="button" hidden>Revenir en haut</button>
+  <button id="haut" class="haut" type="button" data-i18n="haut" hidden>Revenir en haut</button>
 
   <footer>
-    <p>Les quotas et offres gratuites changent souvent : vérifiez sur le site officiel avant de compter dessus. Les cas d'usage ont été rédigés avec une IA à partir des notes et restent à vérifier.</p>
+    <p data-i18n="pied">Les quotas et offres gratuites changent souvent : vérifiez sur le site officiel avant de compter dessus. Les cas d'usage ont été rédigés avec une IA à partir des notes et restent à vérifier.</p>
   </footer>
-  <script src="app.js?v=202612031100"></script>
-  <script src="logo.js?v=202612031100"></script>
+  <script src="app.js?v=202612031200"></script>
+  <script src="logo.js?v=202612031200"></script>
 </body>
 </html>

@@ -64,6 +64,12 @@ p, li { text-wrap: pretty; }
 .meta { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; color: var(--lin-3); font-size: 0.95rem; }
 .meta a { color: var(--lin); }
 .meta .liens { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+/* Choix de langue : « FR | EN », la langue en cours est dorée. */
+.lang { display: inline-flex; align-items: center; font-size: 0.85rem; letter-spacing: 0.06em; }
+.lang button { padding: 1px 6px; border: 0; background: none; color: var(--lin-3); font: inherit; cursor: pointer; }
+.lang button + button { border-left: 1px solid var(--trait); }
+.lang button:hover { color: var(--lin); }
+.lang button[aria-pressed="true"] { color: var(--or-clair); font-weight: 700; cursor: default; }
 
 /* Titre : le nom en laiton posé sur le dessus du meuble. */
 .salle .tete { position: relative; align-items: flex-end; padding-bottom: 16px; }

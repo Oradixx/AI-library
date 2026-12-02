@@ -4,6 +4,7 @@ Usage : python3 scripts/verifier_donnees.py   (code de sortie 1 s'il y a une err
 Erreurs bloquantes : thème inconnu, slug manquant ou en double, nom vide, tarif inconnu, url non http(s), lot non entier,
 famille (produit parent) inconnue, écartée ou elle-même déclinaison.
 Avertissements : licence écrite sous une variante, fiche sans lien.
+data/en.json : clé (rayon, thème, slug) inconnue = erreur ; fiches non traduites ou périmées = simple décompte.
 """
 import json
 import re
@@ -84,6 +85,22 @@ def main():
     for vieux, neuf in (json.loads(at.read_text(encoding="utf-8")) if at.exists() else {}).items():
         if neuf and neuf not in themes:
             erreurs.append(f"alias de thème {vieux} → {neuf} : thème cible inconnu")
+    # Traduction anglaise : une clé inconnue est une erreur ; une fiche non traduite ou périmée retombe sur le français.
+    en_f = ROOT / "data/en.json"
+    if en_f.exists():
+        en = json.loads(en_f.read_text(encoding="utf-8"))
+        noms = {r["nom"] for r in rayons}
+        for cle, connus in (("rayons", noms), ("themes", themes), ("outils", slugs)):
+            for k in en.get(cle, {}):
+                if k not in connus:
+                    erreurs.append(f"en.json {cle} : « {k} » inconnu")
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from traduction import empreinte
+        par_slug = {it.get("slug"): it for it in outils}
+        absentes = sum(s not in en.get("outils", {}) for s in slugs)
+        perimees = sum(s in en.get("outils", {}) and en["outils"][s].get("_src") != empreinte(par_slug[s]) for s in slugs)
+        print(f"Traduction anglaise : {len(slugs) - absentes - perimees} fiches à jour, {absentes} absentes, {perimees} périmées"
+              " (python3 scripts/traduction.py).")
     for a in avert:
         print("avertissement :", a)
     for e in erreurs:
