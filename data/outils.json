@@ -27096,5 +27096,859 @@
   ],
   "coeur": false,
   "lot": 13
+ },
+ {
+  "nom": "Chroma Awards",
+  "theme": "Opportunités, emplois et concours",
+  "url": "https://submit.chromaawards.com/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "",
+  "description": "Concours de création par IA en trois catégories : film et série, clip musical, jeu. Chaque outil partenaire dote ses propres prix pour les œuvres qui l'utilisent et le citent. La page « Promotions » rassemble les essais gratuits, crédits et réductions des partenaires (plus de 1 M$ annoncés). Inscription gratuite.",
+  "offre": "Pack de promotions : https://submit.chromaawards.com/pack. Beaucoup d'offres sont épuisées ou expirées au 3 déc. 2026 ; le détail actif est noté sur la fiche de chaque outil. Prix partenaires de 500 $ à 22 000 $ par outil.",
+  "licence": "",
+  "tags": [
+   "concours",
+   "vidéo",
+   "musique",
+   "jeu"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "chroma-awards",
+  "accroche": "Concours international de films, clips et jeux créés avec l'IA, avec un pack d'offres partenaires",
+  "usage": [
+   "Présenter un court métrage, un clip ou un jeu fait avec l'IA",
+   "Récupérer crédits et réductions sur des outils de création",
+   "Viser les prix dotés par chaque outil partenaire"
+  ],
+  "coeur": false,
+  "lot": 14
+ },
+ {
+  "nom": "ElevenLabs",
+  "theme": "Documents, OCR et voix",
+  "url": "https://elevenlabs.io/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme audio par IA : synthèse vocale réaliste, clonage de voix, doublage multilingue, effets sonores et musique. ElevenCreative regroupe les outils de création de contenu, ElevenAgents les agents vocaux pour le service client ; tout est aussi accessible par API. Offre gratuite limitée, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "voix",
+   "audio",
+   "tts"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "elevenlabs",
+  "accroche": "Synthèse et clonage de voix, doublage, effets sonores et musique par IA",
+  "usage": [
+   "Faire la voix off d'une vidéo",
+   "Doubler une vidéo dans une autre langue",
+   "Générer effets sonores et musique"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/elevenlabs"
+   }
+  ]
+ },
+ {
+  "nom": "Cantina",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://cantina.com/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme sociale où l'on crée des personnages IA dotés d'une personnalité, d'une voix et d'une identité, puis des vidéos à partager à partir d'eux, avec interaction en temps réel.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "personnages"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "cantina",
+  "accroche": "Réseau social de personnages IA, avec voix et vidéos à partager",
+  "usage": [
+   "Créer un personnage IA avec sa voix",
+   "Transformer un personnage en vidéo partageable"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/cantina"
+   }
+  ]
+ },
+ {
+  "nom": "Runware",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://runware.ai/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "",
+  "description": "Infrastructure d'inférence qui donne accès à de nombreux modèles génératifs (image, vidéo, audio) par une API unique, sur un réseau de serveurs maison annoncé à moitié prix. Paiement à l'usage.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "api",
+   "image",
+   "vidéo",
+   "inférence"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "runware",
+  "accroche": "Une seule API pour les modèles d'image, de vidéo et d'audio, à bas coût",
+  "usage": [
+   "Appeler plusieurs modèles d'image ou de vidéo par une seule API",
+   "Réduire le coût de génération d'une appli"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/runware"
+   }
+  ]
+ },
+ {
+  "nom": "OpenArt",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://openart.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme qui réunit les principaux modèles d'IA pour générer et retoucher images et vidéos, à destination des créateurs, artistes et marketeurs. Offre gratuite limitée, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "image",
+   "vidéo"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "openart",
+  "accroche": "Studio de création d'images et de vidéos avec les principaux modèles d'IA",
+  "usage": [
+   "Générer et retoucher des images avec plusieurs modèles",
+   "Produire des vidéos courtes"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/openart"
+   }
+  ]
+ },
+ {
+  "nom": "Meshy",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://www.meshy.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Générateur de modèles 3D par IA : un prompt ou une image donne en quelques minutes un modèle détaillé, prêt pour les moteurs de jeu temps réel, l'impression 3D ou la visualisation produit. Plus de 12 millions d'utilisateurs annoncés. Offre gratuite limitée, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "3d",
+   "jeu"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "meshy",
+  "accroche": "Génère un modèle 3D à partir d'un texte ou d'une image",
+  "usage": [
+   "Créer un objet 3D pour un jeu à partir d'une image",
+   "Préparer un modèle pour l'impression 3D"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/meshy"
+   }
+  ]
+ },
+ {
+  "nom": "Floyo",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://www.floyo.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme de production pour les workflows d'IA open source : on exécute des chaînes de génération d'images et de vidéos sans installer ni gérer de GPU, avec une couche de gouvernance pour les équipes et les studios.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 50 % sur tous les abonnements (jusqu'à 12 000 $ de valeur).",
+  "licence": "",
+  "tags": [
+   "comfyui",
+   "workflow",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "floyo",
+  "accroche": "Lance des workflows d'IA open source (type ComfyUI) dans le navigateur",
+  "usage": [
+   "Lancer un workflow ComfyUI sans GPU local",
+   "Partager des workflows dans une équipe"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/floyo"
+   }
+  ]
+ },
+ {
+  "nom": "Dreamina",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://dreamina.capcut.com/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme de ByteDance (CapCut) de design et de vidéo générative, propulsée par les modèles Seedance, qui transforme textes et images en visuels cinématographiques. Crédits gratuits limités, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "image",
+   "bytedance"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "dreamina",
+  "accroche": "Plateforme de création d'images et de vidéos de ByteDance, sur les modèles Seedance",
+  "usage": [
+   "Générer une vidéo à partir d'un texte avec Seedance",
+   "Créer un visuel à partir d'une image"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/dreamina-ai"
+   }
+  ]
+ },
+ {
+  "nom": "Alibaba Cloud",
+  "theme": "API des grands labos et clouds",
+  "url": "https://www.alibabacloud.com/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Cloud mondial d'Alibaba, avec calcul, stockage et services d'IA pour les développeurs, dont l'accès par API aux modèles Qwen et Wan. Essais gratuits sur certains services, paiement à l'usage.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "api",
+   "qwen"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "alibaba-cloud",
+  "accroche": "Cloud d'Alibaba : calcul, stockage et services d'IA, dont les modèles Qwen",
+  "usage": [
+   "Appeler les modèles Qwen ou Wan par API",
+   "Héberger une application en Asie"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/alibaba-cloud"
+   }
+  ]
+ },
+ {
+  "nom": "Magnific",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://magnific.ai/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "",
+  "description": "Upscaler par IA qui augmente la résolution des images et des vidéos en y ajoutant des détails fins, réglable entre fidélité et invention. Formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "image",
+   "upscale"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "magnific",
+  "accroche": "Agrandit et enrichit images et vidéos en haute résolution par IA",
+  "usage": [
+   "Agrandir une image générée pour l'impression",
+   "Ajouter du détail à une vidéo basse résolution"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/magnific"
+   }
+  ]
+ },
+ {
+  "nom": "Hyper3D (Rodin)",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://hyper3d.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme de création 3D de Deemos : Rodin génère des modèles 3D haute fidélité, WorldGen des scènes entières, avec des outils d'édition, d'animation et d'optimisation pour le jeu, le cinéma ou l'impression 3D. Offre gratuite limitée, formules payantes.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 1 mois de formule Creator offert (30 $).",
+  "licence": "",
+  "tags": [
+   "3d",
+   "jeu"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "hyper3d",
+  "accroche": "Création 3D par IA : objets avec Rodin, scènes avec WorldGen",
+  "usage": [
+   "Générer un modèle 3D haute fidélité avec Rodin",
+   "Créer une scène 3D complète"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/hyper3d"
+   }
+  ]
+ },
+ {
+  "nom": "fal",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://fal.ai/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "",
+  "description": "Plateforme de médias génératifs pour développeurs : les meilleurs modèles d'image, de vidéo et d'audio derrière une API unique, un moteur d'inférence rapide pour les modèles de diffusion, des GPU serverless et des clusters dédiés. Plus de 2,5 millions de développeurs annoncés. Paiement à l'usage.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "api",
+   "image",
+   "vidéo",
+   "gpu"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "fal",
+  "accroche": "API unifiée pour les modèles d'image, de vidéo et d'audio, avec GPU à la demande",
+  "usage": [
+   "Intégrer la génération d'images ou de vidéos dans une appli",
+   "Lancer un modèle sur GPU serverless"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/fal"
+   }
+  ]
+ },
+ {
+  "nom": "Creatify",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://creatify.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme vidéo pour produire, tester et décliner des publicités sans tournage, à destination des équipes marketing. Offre gratuite limitée, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "publicité",
+   "marketing"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "creatify",
+  "accroche": "Crée et teste des vidéos publicitaires par IA à grande échelle",
+  "usage": [
+   "Produire plusieurs variantes d'une publicité vidéo",
+   "Tester des créations publicitaires"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/creatify"
+   }
+  ]
+ },
+ {
+  "nom": "MiniMax (Hailuo)",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://www.minimax.io/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Entreprise chinoise d'IA qui développe ses propres modèles multimodaux (texte, voix Speech, musique Music, vidéo Hailuo) et des produits comme MiniMax Design et MiniMax Code. Offre gratuite limitée, formules payantes et API.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "voix",
+   "musique",
+   "llm"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "minimax-hailuo",
+  "accroche": "Labo chinois de modèles multimodaux : vidéo Hailuo, voix, musique et texte",
+  "usage": [
+   "Générer une vidéo avec Hailuo",
+   "Créer voix et musique pour un projet"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/minimax"
+   }
+  ]
+ },
+ {
+  "nom": "PixVerse",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://pixverse.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme de génération vidéo sur ses propres modèles, qui crée des vidéos de qualité cinéma à partir d'un prompt, d'une photo ou d'un clip. Plus de 150 millions d'utilisateurs annoncés. Crédits gratuits limités, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "pixverse",
+  "accroche": "Génération de vidéos à partir d'un texte, d'une photo ou d'un clip",
+  "usage": [
+   "Transformer une photo en vidéo",
+   "Générer un clip à partir d'un prompt"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/pixverse"
+   }
+  ]
+ },
+ {
+  "nom": "LTX (Lightricks)",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://ltx.io/",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "",
+  "description": "Modèles de génération vidéo ouverts de Lightricks, téléchargeables sur Hugging Face pour tourner en local, et studio en ligne payant pour produire films et mondes interactifs.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "open source",
+   "local"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ltx",
+  "accroche": "Modèles vidéo ouverts de Lightricks, utilisables en local ou dans LTX Studio",
+  "usage": [
+   "Générer de la vidéo en local avec un modèle ouvert",
+   "Produire un court métrage dans LTX Studio"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/ltx"
+   }
+  ]
+ },
+ {
+  "nom": "TapNow",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://www.tapnow.ai/",
+  "tarif": [
+   "Freemium",
+   "Crédits"
+  ],
+  "statut": "",
+  "description": "Outil de création d'images et de vidéos par IA pensé pour être simple à prendre en main, avec TapTV pour publier ses œuvres. Offre gratuite limitée, formules payantes.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 100 $ de crédits après inscription à l'arène TapTV et validation d'une œuvre précédente.",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "image"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "tapnow",
+  "accroche": "Plateforme de création visuelle par IA, avec la vitrine TapTV",
+  "usage": [
+   "Créer images et vidéos par IA",
+   "Publier ses créations sur TapTV"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/tapnow"
+   }
+  ]
+ },
+ {
+  "nom": "Wonder Studios",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://wonderstudios.com/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "",
+  "description": "Studio de cinéma « IA natif » qui produit des contenus originaux et anime une communauté de réalisateurs IA, de créatifs et de technologues autour de la Wonder Platform. Abonnement payant.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 2 mois de Wonder Platform offerts (8 $) avec le code ELEVEN11.",
+  "licence": "",
+  "tags": [
+   "film",
+   "vidéo",
+   "communauté"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "wonder-studios",
+  "accroche": "Studio de cinéma IA et plateforme communautaire pour réalisateurs IA",
+  "usage": [
+   "Rejoindre une communauté de réalisateurs IA",
+   "Suivre des productions de films IA"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/wonder-studios"
+   }
+  ]
+ },
+ {
+  "nom": "Astorie",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://astorie.ai/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "",
+  "description": "Canevas à agents où les équipes créatives produisent des vidéos cinématographiques en gardant la main sur le style, les plans et le jeu des personnages, du brief au montage final. Annoncé à partir de 0,041 $ la seconde. Abonnements payants.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 60 % sur toutes les formules (jusqu'à 1 440 $) via astorie.ai/promo/chroma-awards ; candidature possible à 10 000 $ de crédits pour les réalisateurs.",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "film",
+   "agent"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "astorie",
+  "accroche": "Canevas agentique pour réaliser des vidéos cinématographiques, du brief au montage",
+  "usage": [
+   "Réaliser un court métrage en contrôlant chaque plan",
+   "Passer d'un brief à un montage final"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/astorie"
+   }
+  ]
+ },
+ {
+  "nom": "Oxen",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://oxen.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Plateforme utilisée par des studios et agences pour produire des contenus de qualité cinéma, avec versionnage et traçabilité des données, modèles récents, fine-tuning et sécurité d'entreprise. Compte gratuit, crédits de calcul payants.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "fine-tuning",
+   "données"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "oxen-ai",
+  "accroche": "Plateforme de création avec versionnage des données, modèles et fine-tuning",
+  "usage": [
+   "Fine-tuner un modèle sur ses propres images",
+   "Versionner les données d'un projet de génération"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/oxen"
+   }
+  ]
+ },
+ {
+  "nom": "Reactor",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://reactor.inc/",
+  "tarif": [
+   "Payant",
+   "Crédits"
+  ],
+  "statut": "",
+  "description": "Plateforme pour les développeurs et créateurs de vidéo IA en temps réel, des modèles de monde interactifs aux avatars en direct. Paiement à l'usage.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 150 $ de crédits (code promo dans « Billing »).",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "temps réel",
+   "world model"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "reactor",
+  "accroche": "Infrastructure pour la vidéo générative en temps réel : modèles de monde et avatars",
+  "usage": [
+   "Construire une expérience vidéo interactive en temps réel",
+   "Animer un avatar en direct"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/reactor"
+   }
+  ]
+ },
+ {
+  "nom": "Luma AI (Dream Machine)",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://lumalabs.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Laboratoire d'IA de Palo Alto qui combine raisonnement et génération pour la vidéo, l'image et la 3D : Ray pour la vidéo contrôlable, UNI pour la génération et la retouche d'images, aussi disponibles par API. Offre gratuite limitée, formules payantes.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 50 % sur 1 mois de Luma Plus.",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "image",
+   "3d",
+   "api"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "luma-ai",
+  "accroche": "Génération de vidéos, d'images et de 3D par IA, avec les modèles Ray et UNI",
+  "usage": [
+   "Générer une vidéo contrôlable avec Ray",
+   "Retoucher une image par instruction"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/luma"
+   }
+  ]
+ },
+ {
+  "nom": "VEED",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://www.veed.io/",
+  "tarif": [
+   "Freemium",
+   "Crédits"
+  ],
+  "statut": "",
+  "description": "Éditeur vidéo en ligne et API qui fournissent vidéos d'avatars parlants, synchronisation labiale, suppression d'arrière-plan et nettoyage audio. Offre gratuite limitée, formules payantes.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 50 $ de crédits API (formulaire, code envoyé sous 24 h), valable jusqu'à la date limite du concours.",
+  "licence": "",
+  "tags": [
+   "vidéo",
+   "api",
+   "sous-titres"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "veed",
+  "accroche": "Montage vidéo en ligne et API vidéo : avatars parlants, lip sync, détourage",
+  "usage": [
+   "Monter et sous-titrer une vidéo dans le navigateur",
+   "Ajouter le lip sync à une appli par API"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/veed"
+   }
+  ]
+ },
+ {
+  "nom": "Rosebud AI",
+  "theme": "Maquettes et création d'interfaces par IA",
+  "url": "https://rosebud.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Créateur de jeux par IA : on décrit le jeu imaginé, on le construit dans le navigateur et on le partage. Offre gratuite limitée, formules payantes.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "jeu",
+   "no-code"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "rosebud-ai",
+  "accroche": "Crée un jeu jouable dans le navigateur en le décrivant",
+  "usage": [
+   "Prototyper un jeu à partir d'une description",
+   "Partager un jeu jouable en ligne"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/rosebud"
+   }
+  ]
+ },
+ {
+  "nom": "SpriteCook",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://spritecook.ai/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "",
+  "description": "Génère des graphismes prêts pour le jeu (sprites, animations, tilesets, éléments d'interface), dans le navigateur ou depuis un agent de code, puis les exporte vers le moteur de jeu. Offre gratuite limitée, formules payantes.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 30 % sur le premier mois de la formule Adventurer (9 $).",
+  "licence": "",
+  "tags": [
+   "jeu",
+   "pixel art",
+   "sprites"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "spritecook",
+  "accroche": "Génère sprites, animations, tilesets et interface pour un jeu",
+  "usage": [
+   "Créer des sprites animés pour un jeu 2D",
+   "Générer des tilesets depuis un agent de code"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/spritecook"
+   }
+  ]
+ },
+ {
+  "nom": "Nimble Fox",
+  "theme": "Maquettes et création d'interfaces par IA",
+  "url": "https://app.nimblefox.ai/",
+  "tarif": [
+   "Freemium",
+   "Crédits"
+  ],
+  "statut": "",
+  "description": "Plateforme de jeux en ligne où l'on construit, joue et partage des jeux Unity en les décrivant par prompts. Crédits pour démarrer, formules payantes.",
+  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : crédits offerts pour son premier jeu, sans carte bancaire (un code par personne).",
+  "licence": "",
+  "tags": [
+   "jeu",
+   "unity"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "nimble-fox",
+  "accroche": "Construit et partage des jeux Unity en ligne par prompts",
+  "usage": [
+   "Créer un jeu Unity sans coder",
+   "Partager un jeu jouable en ligne"
+  ],
+  "coeur": false,
+  "lot": 14,
+  "liens": [
+   {
+    "label": "Pack Chroma Awards",
+    "url": "https://submit.chromaawards.com/pack/nimble-fox"
+   }
+  ]
  }
 ]
