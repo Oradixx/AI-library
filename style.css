@@ -603,6 +603,10 @@ main:focus { outline: none; }
 .fiche .t-Freemium { color: #6a3b85; }
 .fiche .t-Payant { color: #8e2a2a; }
 .fiche .s-coeur { color: #7a5a12; }
+/* Déclinaisons listées dans la fiche : le nom garde l'encre de la page claire (sinon texte clair sur fond clair). */
+.fiche .entries .nom { color: var(--encre); }
+.fiche .entries .entry a { color: inherit; }
+.fiche .annuaire-mark, .fiche .famille-mark { color: var(--encre-2); }
 .fiche h3 { margin: 28px 0 6px; color: var(--bind); font: 700 1.1rem/1.2 var(--sc); letter-spacing: 0.05em; }
 .fiche p, .fiche li { max-width: 65ch; line-height: 1.55; }
 .fiche p { margin: 0; }

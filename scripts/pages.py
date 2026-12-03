@@ -5,7 +5,7 @@ puis redirige un visiteur humain vers la fiche dans la bibliothèque (#outil=<sl
 Usage : python3 scripts/pages.py
 
 Génère aussi la version pour les agents : llms.txt, llms-full.txt (une ligne par outil)
-et skills/chercher-library.zip (la skill à télécharger depuis agents.html).
+et skills/search-ai-library.zip (la skill à télécharger depuis agents.html).
 """
 import html
 import json
@@ -117,7 +117,9 @@ Fiche d'un outil pour un humain : {base}#outil=<slug>.
 
 - [Index compact]({base}llms-full.txt) : une ligne par outil, rangé par rayon et par thème (environ 40 000 tokens).
 - [Fiches complètes]({base}data/outils.json) : JSON, un objet par outil (slug, nom, theme, url, liens, tarif, description,
-  accroche, usage, offre, licence, tags, famille = slug du produit parent d'une offre ou extension). Gros fichier : le filtrer plutôt que le lire en entier.
+  accroche, usage, offre, licence, tags, famille = slug du produit parent d'une offre ou extension, annuaire = true pour une liste
+  ou un annuaire qui renvoie vers d'autres outils, offre_fin = date AAAA-MM-JJ après laquelle l'offre ne vaut plus). Gros fichier : le filtrer plutôt que le lire en entier.
+- [Version anglaise]({base}data/en.json) : textes anglais de chaque fiche (outils.<slug>) et libellés des rayons, thèmes et tags.
 - [Rayons et thèmes]({base}data/rayons.json)
 
 ## Rayons
@@ -126,8 +128,8 @@ Fiche d'un outil pour un humain : {base}#outil=<slug>.
 
 ## Pour les agents
 
-- Skill chercher-library : méthode de recherche dans la bibliothèque. Installation :
-  `npx skills add Oradixx/AI-library --skill chercher-library -g`, ou [le zip]({base}skills/chercher-library.zip)
+- Skill search-ai-library : méthode de recherche dans la bibliothèque. Installation :
+  `npx skills add Oradixx/AI-library --skill search-ai-library -g`, ou [le zip]({base}skills/search-ai-library.zip)
   pour claude.ai. Mode d'emploi : {base}agents.html
 """
 
@@ -159,11 +161,11 @@ def llms():
 
 def skill_zip():
     # Date fixe : le zip ne change que si la skill change, sans commit inutile de l'Action.
-    src = ROOT / "skills/chercher-library"
-    with zipfile.ZipFile(ROOT / "skills/chercher-library.zip", "w", zipfile.ZIP_DEFLATED) as z:
+    src = ROOT / "skills/search-ai-library"
+    with zipfile.ZipFile(ROOT / "skills/search-ai-library.zip", "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(src.rglob("*")):
             if f.is_file():
-                info = zipfile.ZipInfo(f"chercher-library/{f.relative_to(src)}", (2026, 1, 1, 0, 0, 0))
+                info = zipfile.ZipInfo(f"search-ai-library/{f.relative_to(src)}", (2026, 1, 1, 0, 0, 0))
                 info.compress_type = zipfile.ZIP_DEFLATED
                 z.writestr(info, f.read_bytes())
 
@@ -220,7 +222,7 @@ def main():
     print(f"{len(DATA)} pages de partage générées dans outil/")
     llms()
     skill_zip()
-    print("llms.txt, llms-full.txt et skills/chercher-library.zip générés")
+    print("llms.txt, llms-full.txt et skills/search-ai-library.zip générés")
 
 
 if __name__ == "__main__":

@@ -4736,7 +4736,8 @@
    "Tester l'effet d'une option de lancement sur la vitesse"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "llama-cpp-llama-server"
  },
  {
   "nom": "BFCL",
@@ -6815,7 +6816,8 @@
    "Limiter ce qu'un agent peut modifier sur sa machine"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "docker"
  },
  {
   "nom": "Coder",
@@ -10974,7 +10976,7 @@
   "offre": "",
   "licence": "",
   "tags": [
-   "outil"
+   "outils"
   ],
   "source": "Signets X",
   "post": "https://x.com/Maaztwts/status/2119586498723111130",
@@ -11000,7 +11002,7 @@
   "offre": "",
   "licence": "",
   "tags": [
-   "agents",
+   "agent",
    "équipe"
   ],
   "source": "Signets X",
@@ -11130,7 +11132,7 @@
   "licence": "",
   "tags": [
    "mac",
-   "agents"
+   "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/krishhgg/status/2108787008093266360",
@@ -11314,7 +11316,7 @@
   "licence": "",
   "tags": [
    "hermes",
-   "plugins"
+   "plugin"
   ],
   "source": "Signets X",
   "post": "https://x.com/HermesWatcher/status/2121800406322078018",
@@ -15682,7 +15684,7 @@
   "lot": 1
  },
  {
-  "nom": "figma",
+  "nom": "Skills Figma",
   "theme": "Dev web, mobile et UI",
   "url": "https://github.com/figma",
   "tarif": [
@@ -15705,10 +15707,11 @@
    "Maintenir un design system cohérent"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "figma-design"
  },
  {
-  "nom": "google-gemini",
+  "nom": "Skills Gemini API (Google)",
   "theme": "Cloud, data et infra",
   "url": "https://github.com/google-gemini",
   "tarif": [
@@ -15732,10 +15735,11 @@
    "Construire une expérience temps réel avec la Live API"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "google-ai-studio-gemini-api"
  },
  {
-  "nom": "stripe",
+  "nom": "Skills Stripe",
   "theme": "Cloud, data et infra",
   "url": "https://github.com/stripe",
   "tarif": [
@@ -15763,7 +15767,7 @@
   "famille": "stripe-ai-skills"
  },
  {
-  "nom": "better-auth",
+  "nom": "Skills Better Auth",
   "theme": "Dev web, mobile et UI",
   "url": "https://github.com/better-auth",
   "tarif": [
@@ -15790,7 +15794,7 @@
   "lot": 1
  },
  {
-  "nom": "fal-ai-community",
+  "nom": "Skills fal",
   "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/fal-ai-community",
   "tarif": [
@@ -15814,10 +15818,11 @@
    "Créer du contenu audio ou 3D"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "fal"
  },
  {
-  "nom": "sanity-io",
+  "nom": "Skills Sanity",
   "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/sanity-io",
   "tarif": [
@@ -15843,7 +15848,7 @@
   "lot": 1
  },
  {
-  "nom": "tinybirdco",
+  "nom": "Skills Tinybird",
   "theme": "Cloud, data et infra",
   "url": "https://github.com/tinybirdco",
   "tarif": [
@@ -15869,7 +15874,7 @@
   "lot": 1
  },
  {
-  "nom": "callstackincubator",
+  "nom": "Skills React Native (Callstack)",
   "theme": "Dev web, mobile et UI",
   "url": "https://github.com/callstackincubator",
   "tarif": [
@@ -15895,7 +15900,7 @@
   "lot": 1
  },
  {
-  "nom": "typefully",
+  "nom": "Skills Typefully",
   "theme": "Contenu, marketing et métiers",
   "url": "https://github.com/typefully",
   "tarif": [
@@ -15921,7 +15926,7 @@
   "lot": 1
  },
  {
-  "nom": "replicate",
+  "nom": "Skills Replicate",
   "theme": "Cloud, data et infra",
   "url": "https://github.com/replicate",
   "tarif": [
@@ -15944,10 +15949,11 @@
    "Intégrer une génération d'images dans une application"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "replicate-plateforme"
  },
  {
-  "nom": "ComposioHQ",
+  "nom": "Skills Composio",
   "theme": "Cloud, data et infra",
   "url": "https://github.com/ComposioHQ",
   "tarif": [
@@ -15974,7 +15980,7 @@
   "famille": "composio"
  },
  {
-  "nom": "trycourier",
+  "nom": "Skills Courier",
   "theme": "Cloud, data et infra",
   "url": "https://github.com/trycourier",
   "tarif": [
@@ -16395,7 +16401,7 @@
   "lot": 1
  },
  {
-  "nom": "ghostsecurity",
+  "nom": "Skills Ghost Security",
   "theme": "Sécurité et conformité",
   "url": "https://github.com/ghostsecurity",
   "tarif": [
@@ -19796,7 +19802,7 @@
   "offre": "",
   "licence": "",
   "tags": [
-   "claude-code"
+   "claude code"
   ],
   "source": "Signets X",
   "post": "https://x.com/L1vsun/status/2116519560631205914",
@@ -20556,7 +20562,7 @@
   "tags": [
    "runtime",
    "javascript",
-   "codemode"
+   "code mode"
   ],
   "source": "Signets X",
   "post": "https://x.com/opencode/status/2125702030832349374",
@@ -20776,7 +20782,7 @@
   "licence": "",
   "tags": [
    "jailbreak",
-   "prompts",
+   "prompt",
    "non censuré"
   ],
   "source": "Signets X",
@@ -20956,7 +20962,7 @@
   "offre": "Script d'installation pour Claude Code (copie dans ~/.claude/agents/) et conversion pour Cursor, Copilot, Gemini CLI et d'autres. On peut n'installer qu'une division.",
   "licence": "MIT",
   "tags": [
-   "agents",
+   "agent",
    "sous-agents",
    "claude code"
   ],
@@ -20989,7 +20995,7 @@
   "offre": "Service hébergé payant. Très mis en avant ce mois-ci pour des « équipes finance » d'agents (MyClaw 3.0 selon des vidéos, version non confirmée sur le site).",
   "licence": "",
   "tags": [
-   "agents",
+   "agent",
    "cloud",
    "openclaw",
    "équipe"
@@ -21119,7 +21125,7 @@
   "offre": "Complément chez Arize sur la façon dont Uber ouvre l'évaluation aux PM et designers.",
   "licence": "",
   "tags": [
-   "skills",
+   "skill",
    "evals",
    "entreprise"
   ],
@@ -21701,7 +21707,7 @@
   "tags": [
    "harnais",
    "auto-hébergé",
-   "agents",
+   "agent",
    "mobile"
   ],
   "source": "Signets X",
@@ -22056,7 +22062,7 @@
   "licence": "",
   "tags": [
    "cloud",
-   "agents",
+   "agent",
    "pull requests"
   ],
   "source": "Signets X",
@@ -22232,7 +22238,7 @@
   "licence": "",
   "tags": [
    "cloud",
-   "agents",
+   "agent",
    "pull requests"
   ],
   "source": "Signets X",
@@ -22430,7 +22436,7 @@
   "licence": "Code source disponible",
   "tags": [
    "kanban",
-   "agents",
+   "agent",
    "équipe"
   ],
   "source": "Signets X",
@@ -22486,7 +22492,7 @@
   "tags": [
    "cockpit",
    "local",
-   "plugins"
+   "plugin"
   ],
   "source": "Signets X",
   "post": "https://x.com/mattgapp/status/2126899169080361141",
@@ -22629,7 +22635,7 @@
   "tags": [
    "tmux",
    "terminal",
-   "agents"
+   "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/mattgapp/status/2126899169080361141",
@@ -22718,7 +22724,7 @@
   "tags": [
    "cloud",
    "slack",
-   "agents"
+   "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/mattgapp/status/2126899169080361141",
@@ -22961,7 +22967,7 @@
   "tags": [
    "api",
    "non censuré",
-   "agents"
+   "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/PaulKlayVC/status/2126649928545874221",
@@ -23598,7 +23604,7 @@
   "tags": [
    "observabilité",
    "évaluation",
-   "agents"
+   "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/LangChain/status/2085783426775265484",
@@ -23679,7 +23685,7 @@
   "tags": [
    "ia locale",
    "matériel",
-   "test"
+   "tests"
   ],
   "source": "Signets X",
   "post": "https://x.com/UlrichRozier/status/2127706289232863570",
@@ -23985,9 +23991,9 @@
   "licence": "MIT",
   "tags": [
    "agent-de-code",
-   "vs-code",
+   "vscode",
    "cli",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24017,7 +24023,7 @@
    "agent-de-code",
    "web",
    "api",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24047,7 +24053,7 @@
    "framework",
    "python",
    "multi-agents",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24077,7 +24083,7 @@
    "framework",
    "google",
    "multi-agents",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24107,7 +24113,7 @@
    "framework",
    "python",
    "typage",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24166,7 +24172,7 @@
    "orchestration",
    "worktree",
    "macos",
-   "agents-de-code"
+   "agents de code"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24196,7 +24202,7 @@
    "observabilite",
    "tracing",
    "couts",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24225,7 +24231,7 @@
   "tags": [
    "mcp",
    "documentation",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24254,7 +24260,7 @@
   "tags": [
    "mcp",
    "github",
-   "open-source"
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24283,8 +24289,8 @@
   "tags": [
    "mcp",
    "navigateur",
-   "test",
-   "open-source"
+   "tests",
+   "open source"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24341,7 +24347,7 @@
   "licence": "",
   "tags": [
    "api",
-   "open-source",
+   "open source",
    "inférence"
   ],
   "source": "Recherche des incontournables",
@@ -24512,7 +24518,7 @@
   "tags": [
    "abonnement",
    "anthropic",
-   "claude-code"
+   "claude code"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -24831,7 +24837,7 @@
   "tags": [
    "rag",
    "llm",
-   "agents"
+   "agent"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -25087,7 +25093,7 @@
   "offre": "Gratuit pour usage personnel, éducatif, open source non commercial et petites entreprises (moins de 250 salariés et moins de 10 M$ de chiffre d'affaires) ; abonnements Pro, Team ou Business au-delà.",
   "licence": "",
   "tags": [
-   "conteneurs",
+   "conteneur",
    "docker",
    "macos"
   ],
@@ -25261,7 +25267,7 @@
   "licence": "",
   "tags": [
    "design",
-   "visuels",
+   "visuel",
    "présentations"
   ],
   "source": "Recherche des incontournables",
@@ -25288,7 +25294,7 @@
   "offre": "Abonnement requis ; entrée autour de 10 $/mois selon des sources secondaires (un autre comparatif cite 30 $/mois pour Standard : tarif non vérifié sur la page officielle, bloquée par anti-robot)",
   "licence": "",
   "tags": [
-   "images",
+   "image",
    "génération",
    "illustration"
   ],
@@ -25316,7 +25322,7 @@
   "offre": "Offre gratuite (25 crédits/mois selon une source secondaire) ; formules payantes à partir de 9,99 $/mois pour 2 000 crédits (source secondaire ; la page des tarifs, rendue en JavaScript, n'a pas pu être lue)",
   "licence": "",
   "tags": [
-   "images",
+   "image",
    "vidéo",
    "adobe"
   ],
@@ -26025,7 +26031,7 @@
   "offre": "",
   "licence": "",
   "tags": [
-   "agents",
+   "agent",
    "architecture",
    "anthropic"
   ],
@@ -26054,7 +26060,7 @@
   "licence": "",
   "tags": [
    "contexte",
-   "agents",
+   "agent",
    "anthropic"
   ],
   "source": "Recherche des incontournables",
@@ -26081,7 +26087,7 @@
   "offre": "Les exemples visent l'écosystème OpenAI ; les idées sont transposables à d'autres fournisseurs.",
   "licence": "",
   "tags": [
-   "agents",
+   "agent",
    "openai",
    "guide"
   ],
@@ -26194,8 +26200,8 @@
   "licence": "",
   "tags": [
    "cours",
-   "agents",
-   "hugging-face"
+   "agent",
+   "hugging face"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -26223,7 +26229,7 @@
   "licence": "",
   "tags": [
    "cours",
-   "agents",
+   "agent",
    "python"
   ],
   "source": "Recherche des incontournables",
@@ -26279,9 +26285,9 @@
   "offre": "Liste non officielle (ce n'est pas un projet d'Anthropic) : relire le code avant toute installation.",
   "licence": "",
   "tags": [
-   "claude-code",
+   "claude code",
    "liste",
-   "skills"
+   "skill"
   ],
   "source": "Recherche des incontournables",
   "post": "",
@@ -26308,7 +26314,7 @@
   "offre": "Chaque application a ses propres dépendances et clés d'API : lire le README du dossier avant de lancer.",
   "licence": "",
   "tags": [
-   "agents",
+   "agent",
    "rag",
    "exemples"
   ],
@@ -26857,8 +26863,8 @@
   "offre": "Déjà ajouté par défaut dans Claude Code ; installation avec /plugin install <nom>@claude-plugins-official. Vérifier la confiance accordée à chaque plugin avant installation (le dépôt le rappelle : Anthropic ne contrôle pas le contenu des plugins tiers).",
   "licence": "Apache-2.0",
   "tags": [
-   "plugins",
-   "claude-code",
+   "plugin",
+   "claude code",
    "marketplace"
   ],
   "source": "Recherche des incontournables",
@@ -26886,7 +26892,7 @@
   "offre": "Installation via le CLI skills (npx skills add vercel-labs/agent-skills) ou via la marketplace de l'agent. Le dépôt n'affiche pas de licence dans l'API GitHub : vérifier les conditions avant réutilisation commerciale.",
   "licence": "",
   "tags": [
-   "skills",
+   "skill",
    "react",
    "nextjs",
    "vercel"
@@ -26917,8 +26923,8 @@
   "offre": "Enregistrer le dépôt comme marketplace (/plugin marketplace add huggingface/skills) puis installer hf-cli ; autres skills via hf skills add <nom>. Il existe de nombreux forks tiers : utiliser le dépôt officiel.",
   "licence": "Apache-2.0",
   "tags": [
-   "skills",
-   "hugging-face",
+   "skill",
+   "hugging face",
    "ml"
   ],
   "source": "Recherche des incontournables",
@@ -26947,7 +26953,7 @@
   "offre": "Pour Claude Code ou Codex, installer le plugin depuis la marketplace officielle ; pour Cursor ou OpenCode, utiliser le CLI skills (npx skills add expo/skills --skill '*'). Les copies tierces sur skills.sh ne sont pas officielles.",
   "licence": "MIT",
   "tags": [
-   "skills",
+   "skill",
    "expo",
    "react-native",
    "mobile"
@@ -26977,7 +26983,7 @@
   "offre": "Le CLI Stripe détecte les agents installés et lance les commandes adaptées ; installation manuelle via npx skills add stripe/ai (les skills installées ainsi ne se mettent pas à jour seules). Les paquets @stripe/agent-toolkit et @stripe/mcp sont dépréciés : préférer le serveur MCP hébergé de Stripe.",
   "licence": "MIT",
   "tags": [
-   "skills",
+   "skill",
    "stripe",
    "paiement"
   ],
@@ -27006,7 +27012,7 @@
   "offre": "Installation via npx skills add microsoft/skills (assistant de sélection). Le README le présente comme « work in progress » : tester les skills avant usage en production.",
   "licence": "MIT",
   "tags": [
-   "skills",
+   "skill",
    "azure",
    "microsoft"
   ],
@@ -27034,7 +27040,7 @@
   "offre": "Le dépôt ne donne pas de licence dans l'API GitHub. Il remplace l'ancien dépôt openai/skills, déclaré déprécié dans son README. Vérifier chaque plugin avant installation.",
   "licence": "",
   "tags": [
-   "plugins",
+   "plugin",
    "codex",
    "openai"
   ],
@@ -27064,7 +27070,7 @@
   "licence": "",
   "tags": [
    "liste",
-   "skills",
+   "skill",
    "claude"
   ],
   "source": "Recherche des incontournables",
@@ -27978,7 +27984,8 @@
    "Faire tourner des agents dans des conteneurs avec des accès disque plus rapides"
   ],
   "coeur": false,
-  "lot": 15
+  "lot": 15,
+  "famille": "docker"
  },
  {
   "nom": "Mole",
@@ -28167,7 +28174,7 @@
   "licence": "MIT",
   "tags": [
    "claude code",
-   "skills",
+   "skill",
    "mcp"
   ],
   "source": "Signets X",
@@ -28249,7 +28256,7 @@
   "offre": "0,29 $ par million de tokens en entrée et 0,99 $ en sortie. Sans conservation des données (ZDR) sur les routes hébergées éligibles.",
   "licence": "",
   "tags": [
-   "sans censure",
+   "non censuré",
    "cybersécurité",
    "api"
   ],
@@ -28595,7 +28602,7 @@
   "tags": [
    "chat",
    "multi-modèles",
-   "bots"
+   "bot"
   ],
   "source": "Ajout éditorial",
   "post": "",

@@ -1,0 +1,207 @@
+"""Ajoute ou met à jour des fiches en une seule commande, en français et en anglais, sans rien oublier.
+
+Usage :
+  python3 scripts/ajouter.py FICHIER.json [--essai] [--lot N]
+
+FICHIER.json : une liste de fiches. Chaque fiche contient les champs français de data/outils.json et un bloc "en" :
+  {"nom": "…", "theme": "…", "url": "https://…", "tarif": ["Gratuit"], "accroche": "…", "description": "…",
+   "usage": ["…"], "offre": "…", "tags": ["…"], "source": "Signets X", "post": "https://x.com/…",
+   "licence": "MIT", "liens": [{"label": "Dépôt GitHub", "url": "…"}], "statut": "Noté",
+   "famille": "slug-parent" | null, "annuaire": true | false, "offre_fin": "AAAA-MM-JJ",
+   "en": {"nom"?: "…", "accroche": "…", "description": "…", "offre": "…", "usage": ["…"], "liens"?: ["label"]},
+   "tags_en": {"tag nouveau": "new tag"}}
+  Mise à jour d'une fiche existante : {"maj": "slug", …champs à changer…, "en": {…}} ; "en" est obligatoire dès qu'un
+  champ traduit (nom, accroche, description, offre, usage, liens) change.
+
+Contrôles (rien n'est écrit s'il reste une erreur) :
+- thème connu (avec suggestion), tarifs connus, 1 à 6 tags, accroche, description et cas d'usage présents ;
+- version anglaise complète et cohérente (mêmes listes, mêmes chiffres : scripts/traduction.py) ;
+- tags ramenés à leur forme habituelle (« agents » → « agent ») ; un tag jamais vu demande sa traduction dans "tags_en" ;
+- doublons : même adresse ou même nom qu'une fiche existante = erreur ("doublon_ok": true pour passer outre) ;
+- fiche parente : si une fiche du même site ou du même nom existe, "famille" doit être donné (slug ou null) ;
+- annuaire : si le texte parle de liste, d'annuaire ou de sélection, "annuaire" doit être donné (true ou false) ;
+- offre datée (« jusqu'au … ») sans "offre_fin" : avertissement.
+Ensuite : écrit data/outils.json et data/en.json, régénère les pages (scripts/pages.py) et lance scripts/verifier_donnees.py.
+Le numéro de lot est le suivant du plus grand (« Nouveautés ») ; --lot N pour compléter un lot existant.
+"""
+import difflib, json, re, subprocess, sys, unicodedata
+from pathlib import Path
+from urllib.parse import urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import traduction as T  # noqa: E402
+
+RACINE = T.RACINE
+TARIFS = {"Gratuit", "Open source", "Freemium", "Payant", "Crédits", "Étudiant", "Essai"}
+STATUTS = {"Noté", "À tester", "À lire", "Écarté", ""}
+SITES_PARTAGES = {"github.com", "x.com", "twitter.com", "huggingface.co", "youtube.com", "medium.com", "arxiv.org",
+                  "marketplace.visualstudio.com", "docs.google.com", "substack.com", "vercel.app", "npmjs.com", "pypi.org"}
+MOTS_ANNUAIRE = re.compile(r"\b(annuaire|liste|listes|sélection|répertoire|recense|catalogue|panorama|awesome|curated)\b", re.I)
+
+
+def simple(s):
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower())
+
+
+def slugifier(nom):
+    s = unicodedata.normalize("NFD", nom).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s)).strip("-")[:60]
+
+
+def adresse(u):
+    p = urlparse(u or "")
+    return p.netloc.lower().removeprefix("www."), p.path.rstrip("/").lower()
+
+
+def forme_tag(t):
+    return re.sub(r"[-_ ]", "", t.lower()).rstrip("s")
+
+
+def main():
+    args = sys.argv[1:]
+    if not args or args[0].startswith("-"):
+        sys.exit(__doc__)
+    essai = "--essai" in args
+    entree = json.loads(Path(args[0]).read_text())
+    data = json.loads(T.OUTILS.read_text())
+    en = T.charger_en()
+    rayons = json.loads((RACINE / "data/rayons.json").read_text())
+    themes = [t for r in rayons for t in r["themes"]]
+    par_slug = {e["slug"]: e for e in data}
+    lot = int(args[args.index("--lot") + 1]) if "--lot" in args else max(e.get("lot", 1) for e in data) + 1
+    # Tags habituels : la forme la plus employée de chaque tag (« agent » plutôt que « agents »).
+    compte = {}
+    for e in data:
+        for t in e.get("tags", []):
+            compte[t] = compte.get(t, 0) + 1
+    habituel = {}
+    for t, n in sorted(compte.items(), key=lambda x: -x[1]):
+        habituel.setdefault(forme_tag(t), t)
+
+    erreurs, avert, nouvelles, majs = [], [], [], []
+    for i, f in enumerate(entree):
+        f = dict(f)
+        maj = f.pop("maj", None)
+        if maj and maj not in par_slug:
+            erreurs.append(f"fiche {i + 1} : « maj » vise un slug inconnu ({maj})")
+            continue
+        base = dict(par_slug[maj]) if maj else {}
+        trad, tags_en, doublon_ok = f.pop("en", None), f.pop("tags_en", {}), f.pop("doublon_ok", False)
+        it = {**base, **f}
+        it.setdefault("slug", slugifier(it.get("nom", "")))
+        qui = it["slug"] or f"fiche {i + 1}"
+        err = lambda m: erreurs.append(f"{qui} : {m}")
+
+        # Champs obligatoires et valeurs connues
+        for k in ("nom", "accroche", "description"):
+            if not (it.get(k) or "").strip():
+                err(f"{k} manquant")
+        if not it.get("usage"):
+            err("usage manquant (1 à 3 cas concrets)")
+        if it.get("theme") not in themes:
+            proches = difflib.get_close_matches(it.get("theme") or "", themes, 3, 0.4)
+            err(f"thème inconnu « {it.get('theme')} »" + (f" ; voulais-tu : {' | '.join(proches)} ?" if proches else ""))
+        for t in it.get("tarif", []):
+            if t not in TARIFS:
+                err(f"tarif inconnu « {t} » (connus : {', '.join(sorted(TARIFS))})")
+        if it.get("statut", "Noté") not in STATUTS:
+            err(f"statut inconnu « {it['statut']} »")
+        if it.get("url") and not it["url"].startswith(("http://", "https://")):
+            err("url doit commencer par http(s)://")
+        if not it.get("url") and not it.get("post"):
+            avert.append(f"{qui} : ni url ni post")
+        if it.get("offre_fin") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", it["offre_fin"]):
+            err("offre_fin doit être une date AAAA-MM-JJ")
+        if it.get("offre") and not it.get("offre_fin") and re.search(r"jusqu'au|until|avant le \d", it["offre"], re.I):
+            avert.append(f"{qui} : l'offre semble datée ; ajoute \"offre_fin\" pour qu'elle disparaisse seule à la fin")
+
+        # Tags : forme habituelle, traduction des tags nouveaux
+        tags = []
+        for t in it.get("tags", []):
+            t = habituel.get(forme_tag(t), t.strip().lower())
+            if t not in tags:
+                tags.append(t)
+            if t not in compte and t not in en["tags"] and t not in tags_en:
+                err(f"tag nouveau « {t} » : donne sa traduction dans \"tags_en\" (même texte si identique en anglais)")
+        if not 1 <= len(tags) <= 6:
+            err("il faut de 1 à 6 tags")
+        it["tags"] = tags
+
+        if not maj:
+            if it["slug"] in par_slug or any(n[0]["slug"] == it["slug"] for n in nouvelles):
+                err("slug déjà pris : donne un \"slug\" différent ou utilise \"maj\" pour mettre à jour")
+            # Doublons et fiche parente
+            a = adresse(it.get("url"))
+            memes = [e for e in data if (it.get("url") and adresse(e.get("url")) == a) or simple(e["nom"]) == simple(it["nom"])]
+            if memes and not doublon_ok:
+                err(f"existe peut-être déjà : {', '.join(e['slug'] for e in memes)} (\"maj\" pour la compléter, \"doublon_ok\": true si c'est autre chose)")
+            if "famille" not in f:
+                site = a[0] if a[0] not in SITES_PARTAGES else None
+                cands = [e for e in data if not e.get("famille") and e.get("statut") != "Écarté" and (
+                    (site and adresse(e.get("url"))[0] == site) or
+                    (len(simple(e["nom"])) >= 4 and simple(it["nom"]).startswith(simple(e["nom"]))))]
+                if cands:
+                    err(f"fiche parente possible : {', '.join(e['slug'] for e in cands[:5])} → \"famille\": \"<slug>\" si c'est une offre, "
+                        "une extension ou une déclinaison de ce produit, sinon \"famille\": null")
+        if it.get("famille"):
+            p = par_slug.get(it["famille"])
+            if not p:
+                err(f"famille « {it['famille']} » inconnue")
+            elif p.get("famille") or p.get("statut") == "Écarté":
+                err(f"famille « {it['famille']} » est elle-même une déclinaison ou est écartée : vise le produit principal")
+        elif "famille" in it:
+            it.pop("famille")
+        if "annuaire" not in it and MOTS_ANNUAIRE.search(it.get("accroche", "") + " " + it.get("description", "")[:200]):
+            err("le texte parle de liste ou d'annuaire : précise \"annuaire\": true (fiche qui renvoie vers d'autres outils) ou false")
+        if it.get("annuaire") is False:
+            it.pop("annuaire")
+
+        # Version anglaise
+        src = T.source(it)
+        change = not maj or T.source(base) != src
+        if change:
+            if not trad:
+                err("bloc \"en\" manquant : la version anglaise est obligatoire")
+            else:
+                trad = T.nettoyer(trad)
+                for m in T.valider(qui, src, trad):
+                    erreurs.append(m)
+        it.setdefault("statut", "Noté")
+        it.setdefault("coeur", False)
+        if not maj:
+            it.setdefault("lot", lot)
+            for k in ("offre", "licence", "source", "post"):
+                it.setdefault(k, "")
+        (majs if maj else nouvelles).append((it, trad if change else None, tags_en))
+
+    for m in avert:
+        print("avertissement :", m)
+    if erreurs:
+        print(f"\n{len(erreurs)} erreur(s), rien n'a été écrit :")
+        for m in erreurs:
+            print(" ", m)
+        sys.exit(1)
+    if essai:
+        print(f"Essai réussi : {len(nouvelles)} fiche(s) nouvelle(s) (lot {lot}), {len(majs)} mise(s) à jour. Rien n'a été écrit.")
+        return
+
+    for it, trad, tags_en in majs + nouvelles:
+        if it["slug"] in par_slug:
+            par_slug[it["slug"]].clear()
+            par_slug[it["slug"]].update(it)
+        else:
+            data.append(it)
+        if trad:
+            if trad.get("nom") in ("", it["nom"]):
+                trad.pop("nom", None)
+            en["outils"][it["slug"]] = {"_src": T.empreinte(it), **trad}
+        en["tags"].update(tags_en)
+    T.OUTILS.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    T.ecrire_en(en)
+    print(f"{len(nouvelles)} fiche(s) ajoutée(s) (lot {lot}), {len(majs)} mise(s) à jour, en français et en anglais.")
+    subprocess.run([sys.executable, str(RACINE / "scripts/pages.py")], check=True)
+    sys.exit(subprocess.run([sys.executable, str(RACINE / "scripts/verifier_donnees.py")]).returncode)
+
+
+if __name__ == "__main__":
+    main()

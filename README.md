@@ -9,11 +9,36 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 - Fiche par outil : description, cas d'usage, offre, liens d'accès, outils du même sous-thème. Lien direct : `#outil=<slug>`, ou la page de partage `outil/<slug>/` (aperçu avec image sur X, Slack…).
 - Comparaison de deux outils : depuis une fiche, « Comparer avec » propose les outils du même thème (ou du même rayon) et les aligne ligne par ligne. Lien direct : `#outil=<slug>&avec=<slug>`.
 - Rayons en chapitres : un rayon s'ouvre sur son sommaire (un chapitre par thème, ses trois meilleurs titres, « Ouvrir le chapitre »). L'onglet « Tout » (`#rayon=…&theme=*`) garde la liste complète ; une recherche ou un filtre affiche directement les résultats.
-- Les modèles et services non censurés ou abliterated sont regroupés dans un thème à part, « IA non censurée (abliterated) », avec le tag `non censuré` (et `18+` pour les contenus adultes).
+- Les modèles et services non censurés ou abliterated sont regroupés dans le thème « Modèles sans censure (abliterated) », avec le tag `non censuré` (et `18+` pour les contenus adultes).
 - Ma pile : « Mettre de côté » dans une fiche range l'outil dans une pile gardée dans le navigateur (localStorage, rien n'est envoyé). La pile se partage par lien (`#pile=a,b,c`, ouvert en lecture avec « Tout ajouter à ma pile ») et se copie en Markdown.
 - Recherche : les noms qui correspondent passent en tête (« Meilleurs résultats ») ; tirets et points valent des espaces ; un mot de 1 ou 2 lettres ne compte qu'en début de mot.
 - Fiche d'un outil payant ou freemium : « Alternatives gratuites » du même thème. « Signaler une erreur » ouvre un formulaire GitHub pré-rempli.
 - Les outils écartés sont masqués par défaut (« Plus de filtres »).
+- Annuaires : une fiche qui renvoie vers d'autres outils (liste, annuaire, panorama) porte l'étiquette « Annuaire », reste dans le thème de son sujet, passe après les outils et n'est jamais proposée en alternative à un outil.
+
+## Ajouter des fiches
+
+Une seule commande, qui écrit le français et l'anglais ensemble et refuse d'écrire tant qu'il manque quelque chose :
+
+```sh
+python3 scripts/ajouter.py lot.json --essai   # contrôle seulement
+python3 scripts/ajouter.py lot.json           # écrit data/outils.json et data/en.json, régénère les pages, vérifie
+```
+
+`lot.json` est une liste de fiches : les champs français, un bloc `"en"` (accroche, description, offre, usage, libellés
+des liens, et `nom` seulement s'il change en anglais) et `"tags_en"` pour un tag jamais vu. `{"maj": "<slug>", …}` met à
+jour une fiche existante. Le format complet est en tête de `scripts/ajouter.py`. Avant d'écrire, le script vérifie :
+
+1. **Les deux langues** : le bloc anglais est obligatoire, avec les mêmes listes et les mêmes chiffres que le français.
+2. **Le bon endroit** : thème existant (il propose le plus proche en cas de faute), tarifs connus, statut connu.
+3. **Les tags** : 1 à 6, ramenés à leur forme habituelle (`agents` → `agent`) ; un tag nouveau demande sa traduction.
+4. **Les doublons** : même adresse ou même nom qu'une fiche existante → il propose de compléter l'existante (`maj`).
+5. **La fiche parente** : si un produit du même site ou du même nom existe, il faut trancher : `"famille": "<slug>"`
+   pour une offre, une extension ou une déclinaison de ce produit, sinon `"famille": null`.
+6. **Annuaire ou outil** : si le texte parle de liste ou d'annuaire, il faut trancher : `"annuaire": true` ou `false`.
+7. **Les offres datées** : une offre « jusqu'au … » sans `offre_fin` est signalée.
+
+Le numéro de lot (« Nouveautés ») est pris tout seul : le suivant du plus grand, ou `--lot N` pour compléter un lot.
 
 ## Collecte
 
@@ -38,11 +63,12 @@ Les cas d'usage et les accroches ont été rédigés avec une IA à partir des n
 ## Pour les agents IA
 
 - `llms.txt` et `llms-full.txt` (une ligne par outil) : la bibliothèque lisible par un modèle.
-- `skills/chercher-library/` : skill qui apprend à un agent à chercher dans la bibliothèque, à installer avec `npx skills add Oradixx/AI-library --skill chercher-library -g` ou en `.zip` depuis `agents.html` (lien « Naviguer avec un agent » en haut de l'accueil).
+- `skills/search-ai-library/` : skill qui apprend à un agent à chercher dans la bibliothèque, à installer avec `npx skills add Oradixx/AI-library --skill search-ai-library -g` ou en `.zip` depuis `agents.html` (lien « Naviguer avec un agent » en haut de l'accueil).
 
 ## Scripts
 
 - `python3 scripts/enrich.py` : vérifie les liens, récupère images et logos (bibliothèque standard Python uniquement).
+- `python3 scripts/ajouter.py lot.json [--essai] [--lot N]` : ajoute ou met à jour des fiches en français et en anglais, avec tous les contrôles ci-dessus.
 - `python3 scripts/pages.py` : régénère les pages de partage `outil/<slug>/`, `llms.txt`, `llms-full.txt` et le zip de la skill.
 - `python3 scripts/traduction.py etat|exporter DOSSIER|fusionner DOSSIER` : liste les fiches non traduites ou périmées (leur français a changé), les exporte par lots, puis valide et fusionne les lots traduits (mêmes champs, mêmes chiffres, rien de vidé).
 - La GitHub Action `verifier.yml` lance les deux le 1er de chaque mois et à chaque modification des données.

@@ -69,8 +69,7 @@
   "abonnement": "subscription",
   "accessibilité": "accessibility",
   "agent-de-code": "code-agent",
-  "agents de code": "code-agents",
-  "agents-de-code": "code-agents",
+  "agents de code": "code agents",
   "agrégateur": "aggregator",
   "annuaire": "directory",
   "assembleur": "assembler",
@@ -94,7 +93,6 @@
   "conformité": "compliance",
   "connaissances": "knowledge",
   "conteneur": "container",
-  "conteneurs": "containers",
   "contexte": "context",
   "cours": "course",
   "couts": "costs",
@@ -166,7 +164,6 @@
   "open data": "open-data",
   "opportunité": "opportunity",
   "orchestrateur": "orchestrator",
-  "outil": "tool",
   "outils": "tools",
   "paiement": "payment",
   "paquets": "packages",
@@ -213,7 +210,6 @@
   "vibe coding": "vibe-coding",
   "vidéo": "video",
   "visuel": "visual",
-  "visuels": "visuals",
   "voix": "voice",
   "vérification": "verification",
   "world model": "world-model",
@@ -240,7 +236,6 @@
   "seo ia": "AI SEO",
   "visibilité": "visibility",
   "agent personnel": "personal agent",
-  "sans censure": "uncensored",
   "multi-modèles": "multi-model",
   "pas cher": "cheap",
   "bureau": "desktop"
@@ -1407,7 +1402,7 @@
    ]
   },
   "better-auth": {
-   "_src": "bbdbf1a3b5",
+   "_src": "b5e345f293",
    "accroche": "Skills for adding authentication, 2FA, and organizations",
    "description": "Skills for adding authentication, two-factor authentication (2FA), and organization management. Add secure login to an application, enable two-factor authentication, and manage accounts by organization. Free and open source.",
    "offre": "",
@@ -1415,7 +1410,8 @@
     "Add secure login to an application",
     "Enable two-factor authentication",
     "Manage accounts by organization"
-   ]
+   ],
+   "nom": "Better Auth skills"
   },
   "better-vault": {
    "_src": "6e01af0e59",
@@ -1674,14 +1670,15 @@
    ]
   },
   "callstackincubator": {
-   "_src": "e19269daeb",
+   "_src": "0978787c67",
    "accroche": "Skills for developing React Native mobile applications",
    "description": "Skills for developing React Native mobile applications. Build a cross-platform mobile app following React Native best practices. Free and open source.",
    "offre": "",
    "usage": [
     "Build a cross-platform mobile app",
     "Follow React Native best practices"
-   ]
+   ],
+   "nom": "React Native skills (Callstack)"
   },
   "cantina": {
    "_src": "ee8a130e32",
@@ -2494,14 +2491,15 @@
    ]
   },
   "composiohq": {
-   "_src": "08a92a6c44",
+   "_src": "a3d37f5e09",
    "accroche": "Skills for connecting an agent to many external applications",
    "description": "Skills for connecting an agent to over a thousand external applications. Connect an agent to third-party tools and automate actions between applications. Free and open source.",
    "offre": "",
    "usage": [
     "Connect an agent to third-party tools",
     "Automate actions between applications"
-   ]
+   ],
+   "nom": "Composio skills"
   },
   "composiohq-awesome-claude-skills": {
    "_src": "0381af5b18",
@@ -3575,7 +3573,7 @@
    ]
   },
   "fal-ai-community": {
-   "_src": "661df4f44d",
+   "_src": "d68855fe5a",
    "accroche": "Skills for generating image, video, audio, and 3D",
    "description": "Skills for generating images, videos, audio, and 3D, and improving media resolution. Create audio or 3D content and generate images or videos from an agent. Free and open source.",
    "offre": "",
@@ -3583,7 +3581,8 @@
     "Generate images or videos",
     "Improve media resolution",
     "Create audio or 3D content"
-   ]
+   ],
+   "nom": "fal skills"
   },
   "fanout-sh": {
    "_src": "55d518c982",
@@ -3660,14 +3659,15 @@
    ]
   },
   "figma": {
-   "_src": "99af8af4a9",
+   "_src": "af72384a55",
    "accroche": "Skills for connecting Figma to code and design systems",
    "description": "Skills for connecting Figma to code and design systems. Connect Figma components to code, especially with Code Connect, and maintain a consistent design system. Free and open source.",
    "offre": "",
    "usage": [
     "Connect Figma components to code",
     "Maintain a consistent design system"
-   ]
+   ],
+   "nom": "Figma skills"
   },
   "figma-design": {
    "_src": "e78f785272",
@@ -4176,7 +4176,7 @@
    ]
   },
   "ghostsecurity": {
-   "_src": "9d81a7d1dc",
+   "_src": "de7e5ce4ff",
    "accroche": "Skills for analyzing code and dependency security",
    "description": "Skills for analyzing code and dependency security with SAST, SCA, DAST, and secret detection. Analyze code for vulnerabilities, detect exposed secrets, and scan vulnerable dependencies. Free and open source.",
    "offre": "",
@@ -4184,7 +4184,8 @@
     "Analyze code for vulnerabilities",
     "Detect exposed secrets",
     "Scan vulnerable dependencies"
-   ]
+   ],
+   "nom": "Ghost Security skills"
   },
   "ghostty": {
    "_src": "a6f80e462f",
@@ -4496,7 +4497,7 @@
    ]
   },
   "google-gemini": {
-   "_src": "1999c282c1",
+   "_src": "5f744cca80",
    "accroche": "Skills for developing with Gemini and Vertex AI APIs",
    "description": "Skills for developing with Gemini and Vertex AI APIs, including Live API. Integrate Gemini API into an application, use Vertex AI to deploy models, and build real-time experiences. Free and open source.",
    "offre": "",
@@ -4504,7 +4505,8 @@
     "Integrate Gemini API into an application",
     "Use Vertex AI to deploy models",
     "Build real-time experiences with Live API"
-   ]
+   ],
+   "nom": "Gemini API skills (Google)"
   },
   "google-gemini-cli-vscode-ide-companion": {
    "_src": "be25061c11",
@@ -9552,14 +9554,15 @@
    ]
   },
   "replicate": {
-   "_src": "8461007e19",
+   "_src": "8f23743de3",
    "accroche": "Skills for running AI models on Replicate",
    "description": "Skills for running AI models hosted on Replicate. Launch a hosted AI model and integrate image generation into an application. Free and open source.",
    "offre": "",
    "usage": [
     "Launch a hosted AI model",
     "Integrate image generation into an application"
-   ]
+   ],
+   "nom": "Replicate skills"
   },
   "replicate-plateforme": {
    "_src": "2da4d88492",
@@ -9790,14 +9793,15 @@
    ]
   },
   "sanity-io": {
-   "_src": "18feae0c2d",
+   "_src": "e33e19cca7",
    "accroche": "Skills for modeling content and optimizing SEO with Sanity",
    "description": "Skills for modeling content and optimizing search engine optimization (SEO) with Sanity. Structure site content and optimize page ranking. Free and open source.",
    "offre": "",
    "usage": [
     "Structure site content",
     "Optimize page ranking"
-   ]
+   ],
+   "nom": "Sanity skills"
   },
   "scale-seal-leaderboards": {
    "_src": "f27d15d7ec",
@@ -10207,7 +10211,7 @@
    ]
   },
   "stripe": {
-   "_src": "c6a04f17bf",
+   "_src": "292e5d87bd",
    "accroche": "Skills for properly integrating Stripe payments",
    "description": "Skills for properly integrating Stripe payments. Set up a payment, manage subscriptions and invoices, and follow payment security best practices. Free and open source.",
    "offre": "",
@@ -10215,7 +10219,8 @@
     "Set up a Stripe payment",
     "Manage subscriptions and invoices",
     "Follow payment security best practices"
-   ]
+   ],
+   "nom": "Stripe skills"
   },
   "stripe-ai-skills": {
    "_src": "eea1eeb063",
@@ -10620,14 +10625,15 @@
    ]
   },
   "tinybirdco": {
-   "_src": "3d26b3dbb4",
+   "_src": "12a18d586d",
    "accroche": "Skills for using Tinybird CLI and SDK",
    "description": "Skills for using Tinybird CLI and SDK. Build real-time data pipelines and expose analytical data via an API. Free and open source.",
    "offre": "",
    "usage": [
     "Build real-time data pipelines",
     "Expose analytical data via an API"
-   ]
+   ],
+   "nom": "Tinybird skills"
   },
   "tinyfish": {
    "_src": "2c6d66a08b",
@@ -10798,14 +10804,15 @@
    ]
   },
   "trycourier": {
-   "_src": "b00665b830",
+   "_src": "13d6057959",
    "accroche": "Skills for sending notifications across multiple channels",
    "description": "Skills for sending notifications across multiple channels. Send notifications by email or SMS and centralize messages to multiple channels. Free and open source.",
    "offre": "",
    "usage": [
     "Send notifications by email or SMS",
     "Centralize messages to multiple channels"
-   ]
+   ],
+   "nom": "Courier skills"
   },
   "tsc-rs": {
    "_src": "9c3fb8048c",
@@ -10838,14 +10845,15 @@
    ]
   },
   "typefully": {
-   "_src": "6be809eaa1",
+   "_src": "d7c51e2b4b",
    "accroche": "Skills for creating and publishing social media content",
    "description": "Skills for creating and publishing content on social networks. Write posts for X or LinkedIn and schedule content on Threads and Bluesky. Free and open source.",
    "offre": "",
    "usage": [
     "Write posts for X or LinkedIn",
     "Schedule content on Threads and Bluesky"
-   ]
+   ],
+   "nom": "Typefully skills"
   },
   "typesafe-sdk-jev": {
    "_src": "3c7cf0e6e9",

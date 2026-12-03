@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pour les agents IA — AI library</title>
-  <meta name="description" content="Faire chercher un agent IA dans AI library : la skill chercher-library à télécharger, llms.txt et les données ouvertes.">
+  <meta name="description" content="Faire chercher un agent IA dans AI library : la skill search-ai-library à télécharger, llms.txt et les données ouvertes.">
   <meta name="theme-color" content="#2b1d16">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AI library">
@@ -19,11 +19,11 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="canonical" href="https://oradixx.github.io/AI-library/agents.html">
   <meta property="og:title" content="Pour les agents IA — AI library">
-  <meta property="og:description" content="La skill chercher-library, llms.txt et les données ouvertes d'AI library.">
+  <meta property="og:description" content="La skill search-ai-library, llms.txt et les données ouvertes d'AI library.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Alegreya+Sans+SC:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612041000">
+  <link rel="stylesheet" href="style.css?v=202612041200">
   <style>
     .page { width: min(720px, 100% - 32px); margin: 0 auto; padding: 40px 0 64px; }
     .page .haut-page { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
@@ -55,18 +55,19 @@
     <h1 data-i18n="h1">Pour les agents IA</h1>
     <p data-i18n="p1">La bibliothèque se lit aussi par un agent : demandez-lui « trouve-moi un outil gratuit pour faire tourner un modèle en local » et il cherche dans les fiches à votre place, avec les liens et les limites de chaque offre.</p>
 
-    <h2 data-i18n="h2a">La skill chercher-library</h2>
+    <h2 data-i18n="h2a">La skill search-ai-library</h2>
     <p data-i18n="p2">Une skill est un petit fichier d'instructions qu'un agent charge quand la demande s'y prête. Celle-ci lui apprend où sont les données et comment chercher dedans.</p>
     <p data-i18n="p3"><strong>En une commande</strong>, pour Claude Code, Codex, Cursor, OpenCode, Gemini CLI et la plupart des agents (il faut Node.js) :</p>
-    <div class="commande"><pre><code id="cmd">npx skills add Oradixx/AI-library --skill chercher-library -g</code></pre><button type="button" data-copie="cmd" data-i18n="copier">Copier</button></div>
+    <div class="commande"><pre><code id="cmd">npx skills add Oradixx/AI-library --skill search-ai-library -g</code></pre><button type="button" data-copie="cmd" data-i18n="copier">Copier</button></div>
     <p data-i18n="p4">L'outil détecte les agents installés et y ajoute la skill pour tous vos projets. Sans <code>-g</code>, elle n'est installée que dans le projet courant.</p>
     <p data-i18n="p5"><strong>Ou à la main</strong> :</p>
-    <a class="telecharger" href="skills/chercher-library.zip" download data-i18n="dl">Télécharger la skill (.zip)</a>
-    <p data-i18n="p6">Ou lire le fichier : <a href="skills/chercher-library/SKILL.md">SKILL.md</a>.</p>
+    <a class="telecharger" href="skills/search-ai-library.zip" download data-i18n="dl">Télécharger la skill (.zip)</a>
+    <p data-i18n="p6">Ou lire le fichier : <a href="skills/search-ai-library/SKILL.md">SKILL.md</a>.</p>
+    <p class="note" data-i18n="renomme">Elle s'appelait <code>chercher-library</code> jusqu'au 4 décembre 2026 : supprimez l'ancien dossier, puis installez celle-ci.</p>
     <ul>
-      <li data-i18n="l1"><strong>Claude Code</strong> : décompressez le zip dans <code>~/.claude/skills/</code> (vous obtenez <code>~/.claude/skills/chercher-library/SKILL.md</code>), puis relancez Claude Code.</li>
+      <li data-i18n="l1"><strong>Claude Code</strong> : décompressez le zip dans <code>~/.claude/skills/</code> (vous obtenez <code>~/.claude/skills/search-ai-library/SKILL.md</code>), puis relancez Claude Code.</li>
       <li data-i18n="l2"><strong>claude.ai et l'appli Claude</strong> : Paramètres, Capacités, Skills, puis importez le fichier .zip tel quel.</li>
-      <li data-i18n="l3"><strong>Autres agents</strong> (OpenCode, Codex, Gemini…) : placez le dossier <code>chercher-library</code> là où l'outil range ses skills, ou collez le contenu de SKILL.md dans ses instructions.</li>
+      <li data-i18n="l3"><strong>Autres agents</strong> (OpenCode, Codex, Gemini…) : placez le dossier <code>search-ai-library</code> là où l'outil range ses skills, ou collez le contenu de SKILL.md dans ses instructions.</li>
     </ul>
 
     <h2 data-i18n="h2b">Sans installer quoi que ce soit</h2>
@@ -93,21 +94,22 @@
     // Le français est dans la page ; l'anglais la remplace au chargement (clés = data-i18n).
     const EN = {
       titre: "For AI agents — AI library",
-      desc: "Have an AI agent search AI library: the chercher-library skill to download, llms.txt and the open data.",
-      ogDesc: "The chercher-library skill, llms.txt and the open data of AI library.",
+      desc: "Have an AI agent search AI library: the search-ai-library skill to download, llms.txt and the open data.",
+      ogDesc: "The search-ai-library skill, llms.txt and the open data of AI library.",
       ogAlt: "The AI library bookshelf: eight shelves of AI tools arranged like books",
       langue: "Language", retour: "← Back to the library", h1: "For AI agents",
       p1: "The library can also be read by an agent: ask it “find me a free tool to run a model locally” and it searches the entries for you, with the links and the limits of each offer.",
-      h2a: "The chercher-library skill",
+      h2a: "The search-ai-library skill",
       p2: "A skill is a small instruction file that an agent loads when the request calls for it. This one teaches it where the data is and how to search it.",
       p3: "<strong>In one command</strong>, for Claude Code, Codex, Cursor, OpenCode, Gemini CLI and most agents (Node.js required):",
       copier: "Copy", copie: "Copied", selectionner: "Select the text",
       p4: "The tool detects the installed agents and adds the skill to them for all your projects. Without <code>-g</code>, it is installed only in the current project.",
       p5: "<strong>Or by hand</strong>:", dl: "Download the skill (.zip)",
-      p6: "Or read the file: <a href=\"skills/chercher-library/SKILL.md\">SKILL.md</a>.",
-      l1: "<strong>Claude Code</strong>: unzip into <code>~/.claude/skills/</code> (you get <code>~/.claude/skills/chercher-library/SKILL.md</code>), then restart Claude Code.",
+      p6: "Or read the file: <a href=\"skills/search-ai-library/SKILL.md\">SKILL.md</a>.",
+      renomme: "It was called <code>chercher-library</code> until December 4, 2026: delete the old folder, then install this one.",
+      l1: "<strong>Claude Code</strong>: unzip into <code>~/.claude/skills/</code> (you get <code>~/.claude/skills/search-ai-library/SKILL.md</code>), then restart Claude Code.",
       l2: "<strong>claude.ai and the Claude app</strong>: Settings, Capabilities, Skills, then import the .zip file as it is.",
-      l3: "<strong>Other agents</strong> (OpenCode, Codex, Gemini…): put the <code>chercher-library</code> folder where the tool keeps its skills, or paste the content of SKILL.md into its instructions.",
+      l3: "<strong>Other agents</strong> (OpenCode, Codex, Gemini…): put the <code>search-ai-library</code> folder where the tool keeps its skills, or paste the content of SKILL.md into its instructions.",
       h2b: "Without installing anything",
       p7: "Simply give this address to any agent that can read the web:",
       p8: "There it finds the description of the library and the links to the data:",

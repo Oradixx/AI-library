@@ -104,8 +104,27 @@ def main():
         sys.path.insert(0, str(ROOT / "scripts"))
         from traduction import empreinte
         par_slug = {it.get("slug"): it for it in outils}
-        absentes = sum(s not in en.get("outils", {}) for s in slugs)
-        perimees = sum(s in en.get("outils", {}) and en["outils"][s].get("_src") != empreinte(par_slug[s]) for s in slugs)
+        manque = sorted(s for s in slugs if s not in en.get("outils", {}))
+        vieilles = sorted(s for s in slugs if s in en.get("outils", {}) and en["outils"][s].get("_src") != empreinte(par_slug[s]))
+        absentes, perimees = len(manque), len(vieilles)
+        for s in manque:
+            avert.append(f"{s} : pas de version anglaise (scripts/ajouter.py ou scripts/traduction.py)")
+        for s in vieilles:
+            avert.append(f"{s} : version anglaise périmée, le français a changé depuis")
+        # Tags : un tag en dehors de l'ASCII (donc français) doit avoir son libellé anglais ; pas de variantes d'un même tag.
+        tags = {}
+        for it in outils:
+            for t in it.get("tags", []):
+                tags[t] = tags.get(t, 0) + 1
+        for t in sorted(tags):
+            if re.search(r"[^\x00-\x7f]", t) and t not in en.get("tags", {}):
+                avert.append(f"tag « {t} » : pas de libellé anglais dans data/en.json")
+        formes = {}
+        for t in tags:
+            formes.setdefault(re.sub(r"[-_ ]", "", t.lower()).rstrip("s"), []).append(t)
+        for v in formes.values():
+            if len(v) > 1:
+                avert.append(f"tags en double : {' / '.join(sorted(v))} → garder une seule forme")
         print(f"Traduction anglaise : {len(slugs) - absentes - perimees} fiches à jour, {absentes} absentes, {perimees} périmées"
               " (python3 scripts/traduction.py).")
     for a in avert:
