@@ -1,7 +1,7 @@
 """Ajoute ou met à jour des fiches en une seule commande, en français et en anglais, sans rien oublier.
 
 Usage :
-  python3 scripts/ajouter.py FICHIER.json [--essai] [--lot N]
+  python3 scripts/ajouter.py FICHIER.json --nouveau-lot | --lot N [--essai]
 
 FICHIER.json : une liste de fiches. Chaque fiche contient les champs français de data/outils.json et un bloc "en" :
   {"nom": "…", "theme": "…", "url": "https://…", "tarif": ["Gratuit"], "accroche": "…", "description": "…",
@@ -22,7 +22,9 @@ Contrôles (rien n'est écrit s'il reste une erreur) :
 - annuaire : si le texte parle de liste, d'annuaire ou de sélection, "annuaire" doit être donné (true ou false) ;
 - offre datée (« jusqu'au … ») sans "offre_fin" : avertissement.
 Ensuite : écrit data/outils.json et data/en.json, régénère les pages (scripts/pages.py) et lance scripts/verifier_donnees.py.
-Le numéro de lot est le suivant du plus grand (« Nouveautés ») ; --lot N pour compléter un lot existant.
+Lot (« Nouveautés » montre le plus grand) : --nouveau-lot pour un nouvel import (signets du jour…), --lot N pour compléter
+un lot existant (un site ajouté à la demande va dans le lot en cours). Il faut choisir : sans l'un ni l'autre, rien ne part.
+Une mise à jour seule ("maj") n'a pas besoin de lot.
 """
 import difflib, json, re, subprocess, sys, unicodedata
 from pathlib import Path
@@ -54,7 +56,9 @@ def adresse(u):
 
 
 def forme_tag(t):
-    return re.sub(r"[-_ ]", "", t.lower()).rstrip("s")
+    """Forme de comparaison : sans tirets ni espaces, sans le « s » final d'un mot de plus de 3 lettres (css, ios restent)."""
+    f = re.sub(r"[-_ ]", "", t.lower())
+    return f[:-1] if len(f) > 3 and f.endswith("s") else f
 
 
 def main():
@@ -68,7 +72,10 @@ def main():
     rayons = json.loads((RACINE / "data/rayons.json").read_text())
     themes = [t for r in rayons for t in r["themes"]]
     par_slug = {e["slug"]: e for e in data}
-    lot = int(args[args.index("--lot") + 1]) if "--lot" in args else max(e.get("lot", 1) for e in data) + 1
+    dernier = max(e.get("lot", 1) for e in data)
+    lot = int(args[args.index("--lot") + 1]) if "--lot" in args else dernier + 1 if "--nouveau-lot" in args else None
+    if lot is None and any("maj" not in f for f in entree):
+        sys.exit(f"Choisis le lot : --nouveau-lot (lot {dernier + 1}) pour un nouvel import, ou --lot {dernier} pour compléter le lot en cours.")
     # Tags habituels : la forme la plus employée de chaque tag (« agent » plutôt que « agents »).
     compte = {}
     for e in data:
@@ -117,8 +124,10 @@ def main():
 
         # Tags : forme habituelle, traduction des tags nouveaux
         tags = []
-        for t in it.get("tags", []):
-            t = habituel.get(forme_tag(t), t.strip().lower())
+        for t0 in it.get("tags", []):
+            t = habituel.get(forme_tag(t0), t0.strip().lower())
+            if t != t0:
+                print(f"{qui} : tag « {t0} » → « {t} »")
             if t not in tags:
                 tags.append(t)
             if t not in compte and t not in en["tags"] and t not in tags_en:
@@ -198,7 +207,7 @@ def main():
         en["tags"].update(tags_en)
     T.OUTILS.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     T.ecrire_en(en)
-    print(f"{len(nouvelles)} fiche(s) ajoutée(s) (lot {lot}), {len(majs)} mise(s) à jour, en français et en anglais.")
+    print(f"{len(nouvelles)} fiche(s) ajoutée(s)" + (f" (lot {lot})" if nouvelles else "") + f", {len(majs)} mise(s) à jour, en français et en anglais.")
     subprocess.run([sys.executable, str(RACINE / "scripts/pages.py")], check=True)
     sys.exit(subprocess.run([sys.executable, str(RACINE / "scripts/verifier_donnees.py")]).returncode)
 

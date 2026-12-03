@@ -10826,7 +10826,7 @@
    "Trouver une API gratuite pour un prototype",
    "Comparer les limites des offres gratuites"
   ],
-  "coeur": true,
+  "coeur": false,
   "lot": 1,
   "annuaire": true
  },
@@ -19827,7 +19827,11 @@
   "description": "Quatre couches : Grok écrit, Jev décide, le harness applique les règles, l'essaim passe à l'échelle. 10 prompts : chef qui route sans exécuter, contrat par bot, /workspace, trois portes (source, preuve, action), HANDOFF.md, ACTION_LOG.md.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "harness",
+   "coûts",
+   "essaim"
+  ],
   "source": "Signets X",
   "post": "https://x.com/irongiantXBT/status/2122662343306059780",
   "coeur": false,
@@ -19853,7 +19857,11 @@
   "description": "Couper les vérifications inutiles, ne pas relire tout l'historique, arrêter les boucles de réessai : filtrer avant de lire, réutiliser avant de générer.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "coûts",
+   "essaim",
+   "agent"
+  ],
   "source": "Signets X",
   "post": "https://x.com/irongiantXBT/status/2122709093102285099",
   "coeur": false,
@@ -19878,7 +19886,11 @@
   "description": "Échelle en 7 niveaux, du chat à l'apprentissage : harness (mains, mémoire, murs), boucle (vérification qui peut échouer, retour qui converge), graphe (forme du travail, portes).",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "harness",
+   "agent",
+   "méthode"
+  ],
   "source": "Signets X",
   "post": "https://x.com/m4lkxx/status/2114338456750997922",
   "coeur": false,
@@ -19904,7 +19916,11 @@
   "description": "Feuille de route en 5 niveaux de l'ingénierie IA, avec le hook Stop de Claude Code, la commande /loop et le « loop engineering » d'Addy Osmani.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "harness",
+   "prompt",
+   "méthode"
+  ],
   "source": "Signets X",
   "post": "https://x.com/L1vsun/status/2116519560631205914",
   "coeur": false,
@@ -19930,7 +19946,11 @@
   "description": "Un harness en 6 parties : contrat (done_when), carte AGENTS.md, outils étroits, mémoire PROGRESS.md, murs, traces. Puis la boucle et le graphe.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "harness",
+   "agent",
+   "méthode"
+  ],
   "source": "Signets X",
   "post": "https://x.com/0xWhitemon/status/2119430401701621865",
   "coeur": false,
@@ -19956,7 +19976,11 @@
   "description": "Vidéo d'Andrej Karpathy de 70 minutes sur la bonne façon de travailler avec les LLM : prompts, contexte, outils, workflows et pratiques des meilleurs utilisateurs. On y revoit les bases du prompt et du contexte et l'on comprend comment structurer un workflow. Gratuite.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "vidéo",
+   "llm",
+   "méthode"
+  ],
   "source": "Signets X",
   "post": "https://x.com/sh1zuki_web2/status/2123048947828613617",
   "coeur": false,
@@ -19980,7 +20004,11 @@
   "description": "Cours vidéo gratuit de deux heures sur les agents, qui traite des prompts, du harness, des boucles et des graphes. Il permet de se former aux agents en une soirée et de relier prompts, harness, boucles et graphes entre eux. Gratuit.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "vidéo",
+   "cours",
+   "agent"
+  ],
   "source": "Signets X",
   "post": "https://x.com/0xkichiro/status/2122723009752387971",
   "coeur": false,
@@ -20003,7 +20031,11 @@
   "description": "Vidéo dans laquelle une ingénieure d'Anthropic construit en direct un harness complet de Claude Code, à partir d'un terminal vide. On y voit un harness construit pas à pas et l'on y comprend les boucles auto-améliorantes. Gratuite.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "vidéo",
+   "harness",
+   "claude code"
+  ],
   "source": "Signets X",
   "post": "https://x.com/ReyAInami/status/2122727131159343557",
   "coeur": false,
@@ -20027,7 +20059,11 @@
   "description": "Essai d'Addy Osmani qui définit le loop engineering, c'est-à-dire l'ingénierie de boucles pour agents : on se remplace soi-même comme celui qui prompte l'agent. Il montre comment concevoir des boucles qui promptent les agents et découper automatisations, worktrees, skills et sous-agents. Lecture gratuite.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "harness",
+   "agent",
+   "article"
+  ],
   "source": "Signets X",
   "post": "https://x.com/L1vsun/status/2116519560631205914",
   "coeur": false,
@@ -20050,7 +20086,11 @@
   "description": "Papier : un agent réécrit le harness d'un autre agent ; Terminal-Bench 2 passe de 69,7 % à 77,0 % d'après l'article de Livsun.",
   "offre": "",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "harness",
+   "recherche",
+   "agent"
+  ],
   "source": "Signets X",
   "post": "https://x.com/L1vsun/status/2116519560631205914",
   "coeur": false,
@@ -20073,7 +20113,11 @@
   "description": "Guide pour monter une chaîne YouTube consacrée à GTA VI avec un agent et le MCP Algrow. Il permet de trouver des idées de vidéos avec un agent et de voir un exemple d'usage d'un MCP de données. Lecture gratuite.",
   "offre": "Contenu sponsorisé. Acheter un compte âgé enfreint les conditions de YouTube.",
   "licence": "",
-  "tags": [],
+  "tags": [
+   "youtube",
+   "mcp",
+   "agent"
+  ],
   "source": "Signets X",
   "post": "https://x.com/treyscalez/status/2122782441996009843",
   "coeur": false,
@@ -26044,7 +26088,7 @@
    "Revoir l'architecture d'un agent qui se complique sans raison",
    "Former une équipe aux patrons de conception d'agents"
   ],
-  "coeur": false,
+  "coeur": true,
   "lot": 13
  },
  {

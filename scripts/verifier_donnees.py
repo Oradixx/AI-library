@@ -4,7 +4,8 @@ Usage : python3 scripts/verifier_donnees.py   (code de sortie 1 s'il y a une err
 Erreurs bloquantes : thème inconnu, slug manquant ou en double, nom vide, tarif inconnu, url non http(s), lot non entier,
 famille (produit parent) inconnue, écartée ou elle-même déclinaison, annuaire qui n'est pas un booléen.
 Avertissements : licence écrite sous une variante, fiche sans lien, offre datée expirée (offre_fin passée).
-data/en.json : clé (rayon, thème, slug) inconnue = erreur ; fiches non traduites ou périmées = simple décompte.
+data/en.json : clé (rayon, thème, slug) inconnue ou fiche sans version anglaise = erreur ; version anglaise périmée,
+tag français sans libellé anglais, tags en double ou fiche sans tag = avertissement.
 """
 import json
 import re
@@ -108,7 +109,7 @@ def main():
         vieilles = sorted(s for s in slugs if s in en.get("outils", {}) and en["outils"][s].get("_src") != empreinte(par_slug[s]))
         absentes, perimees = len(manque), len(vieilles)
         for s in manque:
-            avert.append(f"{s} : pas de version anglaise (scripts/ajouter.py ou scripts/traduction.py)")
+            erreurs.append(f"{s} : pas de version anglaise (ajouter avec scripts/ajouter.py, ou scripts/traduction.py)")
         for s in vieilles:
             avert.append(f"{s} : version anglaise périmée, le français a changé depuis")
         # Tags : un tag en dehors de l'ASCII (donc français) doit avoir son libellé anglais ; pas de variantes d'un même tag.
@@ -116,12 +117,16 @@ def main():
         for it in outils:
             for t in it.get("tags", []):
                 tags[t] = tags.get(t, 0) + 1
+        for it in outils:
+            if not it.get("tags") and it.get("statut") != "Écarté":
+                avert.append(f"{it.get('slug')} : aucun tag")
         for t in sorted(tags):
             if re.search(r"[^\x00-\x7f]", t) and t not in en.get("tags", {}):
                 avert.append(f"tag « {t} » : pas de libellé anglais dans data/en.json")
         formes = {}
         for t in tags:
-            formes.setdefault(re.sub(r"[-_ ]", "", t.lower()).rstrip("s"), []).append(t)
+            f = re.sub(r"[-_ ]", "", t.lower())
+            formes.setdefault(f[:-1] if len(f) > 3 and f.endswith("s") else f, []).append(t)
         for v in formes.values():
             if len(v) > 1:
                 avert.append(f"tags en double : {' / '.join(sorted(v))} → garder une seule forme")

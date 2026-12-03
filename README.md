@@ -21,8 +21,8 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 Une seule commande, qui écrit le français et l'anglais ensemble et refuse d'écrire tant qu'il manque quelque chose :
 
 ```sh
-python3 scripts/ajouter.py lot.json --essai   # contrôle seulement
-python3 scripts/ajouter.py lot.json           # écrit data/outils.json et data/en.json, régénère les pages, vérifie
+python3 scripts/ajouter.py lot.json --nouveau-lot --essai   # contrôle seulement
+python3 scripts/ajouter.py lot.json --nouveau-lot           # écrit data/outils.json et data/en.json, régénère les pages, vérifie
 ```
 
 `lot.json` est une liste de fiches : les champs français, un bloc `"en"` (accroche, description, offre, usage, libellés
@@ -38,7 +38,7 @@ jour une fiche existante. Le format complet est en tête de `scripts/ajouter.py`
 6. **Annuaire ou outil** : si le texte parle de liste ou d'annuaire, il faut trancher : `"annuaire": true` ou `false`.
 7. **Les offres datées** : une offre « jusqu'au … » sans `offre_fin` est signalée.
 
-Le numéro de lot (« Nouveautés ») est pris tout seul : le suivant du plus grand, ou `--lot N` pour compléter un lot.
+Le lot (« Nouveautés » montre le plus grand) se choisit à chaque fois : `--nouveau-lot` pour un nouvel import (les signets du jour), `--lot N` pour compléter le lot en cours (un site ajouté à la demande). Une mise à jour seule (`maj`) n'en demande pas. Le contrôle (`verifier_donnees.py`) refuse aussi une fiche sans version anglaise, même ajoutée à la main.
 
 ## Collecte
 
@@ -68,7 +68,7 @@ Les cas d'usage et les accroches ont été rédigés avec une IA à partir des n
 ## Scripts
 
 - `python3 scripts/enrich.py` : vérifie les liens, récupère images et logos (bibliothèque standard Python uniquement).
-- `python3 scripts/ajouter.py lot.json [--essai] [--lot N]` : ajoute ou met à jour des fiches en français et en anglais, avec tous les contrôles ci-dessus.
+- `python3 scripts/ajouter.py lot.json --nouveau-lot | --lot N [--essai]` : ajoute ou met à jour des fiches en français et en anglais, avec tous les contrôles ci-dessus.
 - `python3 scripts/pages.py` : régénère les pages de partage `outil/<slug>/`, `llms.txt`, `llms-full.txt` et le zip de la skill.
 - `python3 scripts/traduction.py etat|exporter DOSSIER|fusionner DOSSIER` : liste les fiches non traduites ou périmées (leur français a changé), les exporte par lots, puis valide et fusionne les lots traduits (mêmes champs, mêmes chiffres, rien de vidé).
 - La GitHub Action `verifier.yml` lance les deux le 1er de chaque mois et à chaque modification des données.
