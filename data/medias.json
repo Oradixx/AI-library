@@ -489,7 +489,7 @@
  "render": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=e0b475a3e60d",
+  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=4b49d81ec96c",
   "image": "https://cdn.sanity.io/images/hvk0tap5/production/5a3d09340caee8e7a85e7daa6eef416b4197581e-1200x630.png?fit=max&auto=format"
  },
  "heroku": {
@@ -507,7 +507,7 @@
  "instabox": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://instabox.sh/assets/22bbd9bfe3bd7e99/favicon.svg"
+  "logo": "https://instabox.sh/assets/06582835eec20b50/favicon.svg"
  },
  "hetzner-cloud": {
   "verifie": "2026-12-03",
@@ -1249,7 +1249,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/bc9abb5a47bd0c1ea042d711118c9c1793e907338e5955142321a5a2ce8d3c72/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/ce1a063cbf5760854ee475e4853161cd657f0fa674613d7ef42dd205153a5034/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-03",
@@ -1707,8 +1707,8 @@
  "capcut": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-12-03",
@@ -1765,7 +1765,7 @@
  "safe-exam-browser": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://safeexambrowser.org/apple-touch-icon.png?v=gAEABXnBxw"
+  "logo": "data:,"
  },
  "google-chrome": {
   "verifie": "2026-12-03",
@@ -3182,7 +3182,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/51583106ccd88b1fd64995945b196e1a92618ced/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/6d46709dd2ef13aa803ed59a70728d945c9b223b/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -3566,7 +3566,8 @@
  "pippin": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://pippin.chat/icon-180.png"
+  "logo": "https://pippin.chat/icon-180.png",
+  "image": "https://pippin.chat/og.png"
  },
  "enhance-qa": {
   "verifie": "2026-12-03",
@@ -3946,7 +3947,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://nano-gpt.com/favicon/apple-touch-icon.png",
-  "image": "https://nano-gpt.com/og/home.png?v=1d22a02d"
+  "image": "https://nano-gpt.com/og/home.png?v=9b363003"
  },
  "uncensoredllm-ai": {
   "verifie": "2026-12-03",
@@ -4434,7 +4435,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/a0ce0837b91575bb370c1c1c35eed39ecf4b122f/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/c129c18aa3a9a931db426aee765552dd2b0dc9cd/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-03",
@@ -4520,9 +4521,7 @@
  },
  "scaleway": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
-  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
+  "status": 403
  },
  "runpod": {
   "verifie": "2026-12-03",
@@ -5140,5 +5139,53 @@
  "free-llm-com": {
   "verifie": "2026-12-03",
   "status": 403
+ },
+ "openusage": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://www.openusage.ai/icon.svg?icon.0hr2ff18i9tbx.svg",
+  "image": "https://www.openusage.ai/opengraph-image.png?opengraph-image.03c2tiean_.-4.png"
+ },
+ "codexbar": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://codexbar.app/icon.png?v=2",
+  "image": "https://codexbar.app/social.png?v=b34db92095031795"
+ },
+ "ccusage": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://ccusage.com/favicon.svg",
+  "image": "https://ccusage.com/logo.png"
+ },
+ "tokscale": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://tokscale.ai/apple-icon.png",
+  "image": "https://tokscale.ai/og-image.png?v=3"
+ },
+ "claudebar": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://claudebar.tddworks.com/app-icon.png",
+  "image": "https://claudebar.tddworks.com/screenshots/og-card.png"
+ },
+ "claude-usage-tracker": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://claudetracker.com/favicon.png",
+  "image": "https://claudetracker.com/assets/social-card.png?v=2026-11-24"
+ },
+ "claude-code-usage-monitor": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://github.com/Maciek-roboblog.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/Maciek-roboblog/Claude-Code-Usage-Monitor"
+ },
+ "ccstatusline": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://github.com/sirmalloc.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/sirmalloc/ccstatusline"
  }
 }
