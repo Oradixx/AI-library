@@ -22,6 +22,9 @@ If the AI-library repository is open locally, read `data/outils.json` and `data/
 - `annuaire: true`: a directory, list or overview that points to other tools, not a tool itself. Say so, and prefer
   the tools it lists when the user wants something to use.
 - `offre_fin: "YYYY-MM-DD"`: the `offre` text is a time-limited deal. If the date has passed, ignore that offer.
+- `integrations: ["skill", "mcp", "plugin"]`: the tool also ships an agent skill, an MCP server or an agent plugin
+  (Claude Code, Codex, Hermes…). Mention it when the user works with an agent; install links are in `liens`.
+  In `llms-full.txt` these lines end with `[Agent : …]`.
 - `famille: "<slug>"`: the entry is a plan, offer, extension or variant of the parent product with that slug.
 - `tarif`: Gratuit (free), Open source, Étudiant (student), Crédits (free credits), Essai (trial), Freemium, Payant (paid).
 
@@ -42,7 +45,7 @@ If the AI-library repository is open locally, read `data/outils.json` and `data/
            continue
        text = " ".join(str(o.get(k, "")) for k in ("nom", "theme", "description", "accroche", "usage", "offre", "tags"))
        if pat.search(n(text)):
-           kind = "DIRECTORY " if o.get("annuaire") else ""
+           kind = ("DIRECTORY " if o.get("annuaire") else "") + (f'[{"/".join(o["integrations"])}] ' if o.get("integrations") else "")
            expired = " (offer expired)" if o.get("offre_fin", "9999") < today else ""
            print(f'{kind}{o["slug"]} | {o["nom"]} | {o["theme"]} | {", ".join(o.get("tarif", []))}{expired} | {o.get("accroche", "")}')
    EOF

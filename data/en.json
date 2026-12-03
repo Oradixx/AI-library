@@ -9811,6 +9811,22 @@
     "Build an interface faster with an agent"
    ]
   },
+  "runcrate": {
+   "_src": "69c2604fcf",
+   "accroche": "Per-second GPUs and 116 models through an OpenAI-compatible API, driven by your agent, with free open models",
+   "description": "Platform that combines an OpenAI-compatible inference API (116 open and proprietary models: text, image, video, voice) and per-second GPU rental (25 models, from the RTX A5000 to the B300), with one balance for both. It is built for agents: a 60-tool MCP server (launch a GPU, run a job on it, stop it), a skill, a Claude Code plugin, a Gemini CLI extension and a command line tool. Five open models are free with a GitHub account, and the API also accepts the Anthropic format for Claude Code.",
+   "usage": [
+    "Run Claude Code or OpenCode for free on DeepSeek V4.1 Flash or GLM 5.3",
+    "Let an agent launch a GPU for a LoRA fine-tune, then stop it",
+    "Serve your own model with vLLM on a GPU rented by the second"
+   ],
+   "offre": "Free: DeepSeek V4.1 Flash, GLM 5.3, GLM 5.3 Flash, gpt-oss 120B and Qwen3.8 Flash with a GitHub account at least 30 days old (no card), weekly quota reset on Monday. Beyond that: half the list price. GPUs from $0.22 an hour (H100 from $1.39), billed per second, boot time not billed. RunPass coding subscription: $49 or $149 a month.",
+   "liens": [
+    "Free models",
+    "MCP server",
+    "GitHub repository (MCP, skill, plugin)"
+   ]
+  },
   "runpod": {
    "_src": "ac9b249195",
    "accroche": "GPU rental by the second for training or serving models",

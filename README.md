@@ -14,6 +14,8 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 - Recherche : les noms qui correspondent passent en tête (« Meilleurs résultats ») ; tirets et points valent des espaces ; un mot de 1 ou 2 lettres ne compte qu'en début de mot.
 - Fiche d'un outil payant ou freemium : « Alternatives gratuites » du même thème. « Signaler une erreur » ouvre un formulaire GitHub pré-rempli.
 - Les outils écartés sont masqués par défaut (« Plus de filtres »).
+- Intégrations pour agents : un outil qui fournit aussi une skill, un serveur MCP ou un plugin (Claude Code, Codex, Hermes…)
+  l'affiche dans sa ligne (« MCP · Skill ») et dans sa fiche ; la recherche « mcp », « skill » ou « plugin » le retrouve.
 - Annuaires : une fiche qui renvoie vers d'autres outils (liste, annuaire, panorama) porte l'étiquette « Annuaire », reste dans le thème de son sujet, passe après les outils et n'est jamais proposée en alternative à un outil.
 
 ## Ajouter des fiches
@@ -36,7 +38,10 @@ jour une fiche existante. Le format complet est en tête de `scripts/ajouter.py`
 5. **La fiche parente** : si un produit du même site ou du même nom existe, il faut trancher : `"famille": "<slug>"`
    pour une offre, une extension ou une déclinaison de ce produit, sinon `"famille": null`.
 6. **Annuaire ou outil** : si le texte parle de liste ou d'annuaire, il faut trancher : `"annuaire": true` ou `false`.
-7. **Les offres datées** : une offre « jusqu'au … » sans `offre_fin` est signalée.
+7. **Les intégrations pour agents** : si le texte parle de MCP, de skill ou de plugin, il faut dire ce que l'outil fournit
+   pour se brancher à un agent : `"integrations": ["skill", "mcp", "plugin"]` (une partie suffit), ou `[]`. Inutile pour une
+   fiche qui est elle-même une skill ou un serveur MCP (rayon Skills, thème des connecteurs MCP).
+8. **Les offres datées** : une offre « jusqu'au … » sans `offre_fin` est signalée.
 
 Le lot (« Nouveautés » montre le plus grand) se choisit à chaque fois : `--nouveau-lot` pour un nouvel import (les signets du jour), `--lot N` pour compléter le lot en cours (un site ajouté à la demande). Une mise à jour seule (`maj`) n'en demande pas. Le contrôle (`verifier_donnees.py`) refuse aussi une fiche sans version anglaise, même ajoutée à la main.
 
@@ -49,7 +54,7 @@ Le lot (« Nouveautés » montre le plus grand) se choisit à chaque fois : `--n
 
 ## Données
 
-- `data/outils.json` : un objet par outil (`slug`, `nom`, `theme`, `url`, `tarif`, `statut`, `description`, `accroche`, `usage`, `offre`, `licence`, `tags`, `source`, `post`, `coeur`, `image_post`, `liens` : liens complémentaires `[{"label", "url"}]` affichés en boutons dans la fiche, `notes` : réglages et remarques de travail, jamais affichés, `offre_fin` : date `AAAA-MM-JJ` de fin d'une offre temporaire (promotion, crédits de concours) ; passé cette date, `offre` n'est plus affichée et le contrôle signale qu'il faut la retirer, `annuaire` : `true` quand la fiche est une liste, un annuaire ou un panorama qui renvoie vers d'autres outils, fournisseurs ou modèles plutôt qu'un outil en soi ; elle garde le thème de son sujet, porte l'étiquette « Annuaire », passe après les outils dans les listes et n'est jamais proposée en alternative à un outil, `famille` : slug du produit dont la fiche est une offre, une extension ou une déclinaison ; elle est alors rangée sous ce produit dans les listes et réapparaît quand la recherche la vise).
+- `data/outils.json` : un objet par outil (`slug`, `nom`, `theme`, `url`, `tarif`, `statut`, `description`, `accroche`, `usage`, `offre`, `licence`, `tags`, `source`, `post`, `coeur`, `image_post`, `liens` : liens complémentaires `[{"label", "url"}]` affichés en boutons dans la fiche, `notes` : réglages et remarques de travail, jamais affichés, `offre_fin` : date `AAAA-MM-JJ` de fin d'une offre temporaire (promotion, crédits de concours) ; passé cette date, `offre` n'est plus affichée et le contrôle signale qu'il faut la retirer, `annuaire` : `true` quand la fiche est une liste, un annuaire ou un panorama qui renvoie vers d'autres outils, fournisseurs ou modèles plutôt qu'un outil en soi ; elle garde le thème de son sujet, porte l'étiquette « Annuaire », passe après les outils dans les listes et n'est jamais proposée en alternative à un outil, `integrations` : liste parmi `skill`, `mcp`, `plugin` : ce que l'outil fournit pour se brancher à un agent IA en plus de son produit principal (les liens d'installation vont dans `liens`), `famille` : slug du produit dont la fiche est une offre, une extension ou une déclinaison ; elle est alors rangée sous ce produit dans les listes et réapparaît quand la recherche la vise).
   Règle des tarifs : `Gratuit` seulement si tout est gratuit, sans plafond ni offre payante ; gratuit avec quota ou formule payante = `Freemium` ; coupon ou crédits ponctuels = `Crédits` ; période d'essai = `Essai` ; licence libre = `Open source` en plus.
 - `data/alias.json` : anciens slugs de fiches fusionnées → fiche gardée (liens de partage et `#outil=` continuent de marcher).
 - `data/alias-themes.json` : anciens noms de chapitres → nouveau chapitre ("" = sommaire du rayon), pour que les vieux liens `#theme=` restent valides.

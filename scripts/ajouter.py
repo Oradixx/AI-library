@@ -8,6 +8,7 @@ FICHIER.json : une liste de fiches. Chaque fiche contient les champs français d
    "usage": ["…"], "offre": "…", "tags": ["…"], "source": "Signets X", "post": "https://x.com/…",
    "licence": "MIT", "liens": [{"label": "Dépôt GitHub", "url": "…"}], "statut": "Noté",
    "famille": "slug-parent" | null, "annuaire": true | false, "offre_fin": "AAAA-MM-JJ",
+   "integrations": ["skill", "mcp", "plugin"] | [],
    "en": {"nom"?: "…", "accroche": "…", "description": "…", "offre": "…", "usage": ["…"], "liens"?: ["label"]},
    "tags_en": {"tag nouveau": "new tag"}}
   Mise à jour d'une fiche existante : {"maj": "slug", …champs à changer…, "en": {…}} ; "en" est obligatoire dès qu'un
@@ -20,6 +21,9 @@ Contrôles (rien n'est écrit s'il reste une erreur) :
 - doublons : même adresse ou même nom qu'une fiche existante = erreur ("doublon_ok": true pour passer outre) ;
 - fiche parente : si une fiche du même site ou du même nom existe, "famille" doit être donné (slug ou null) ;
 - annuaire : si le texte parle de liste, d'annuaire ou de sélection, "annuaire" doit être donné (true ou false) ;
+- intégrations pour agents : si le texte parle de MCP, de skill ou de plugin, "integrations" doit être donné : ce que
+  l'outil fournit pour se brancher à un agent (skill, mcp, plugin), ou [] s'il n'en fournit pas. Inutile pour une fiche
+  qui est elle-même une skill ou un serveur MCP (rayon Skills, thème des connecteurs MCP) ;
 - offre datée (« jusqu'au … ») sans "offre_fin" : avertissement.
 Ensuite : écrit data/outils.json et data/en.json, régénère les pages (scripts/pages.py) et lance scripts/verifier_donnees.py.
 Lot (« Nouveautés » montre le plus grand) : --nouveau-lot pour un nouvel import (signets du jour…), --lot N pour compléter
@@ -38,6 +42,8 @@ TARIFS = {"Gratuit", "Open source", "Freemium", "Payant", "Crédits", "Étudiant
 STATUTS = {"Noté", "À tester", "À lire", "Écarté", ""}
 SITES_PARTAGES = {"github.com", "x.com", "twitter.com", "huggingface.co", "youtube.com", "medium.com", "arxiv.org",
                   "marketplace.visualstudio.com", "docs.google.com", "substack.com", "vercel.app", "npmjs.com", "pypi.org"}
+INTEGS = {"skill", "mcp", "plugin"}
+MOTS_INTEG = re.compile(r"\b(mcp|skills?|plugins?)\b", re.I)
 MOTS_ANNUAIRE = re.compile(r"\b(annuaire|liste|listes|sélection|répertoire|recense|catalogue|panorama|awesome|curated)\b", re.I)
 
 
@@ -71,6 +77,7 @@ def main():
     en = T.charger_en()
     rayons = json.loads((RACINE / "data/rayons.json").read_text())
     themes = [t for r in rayons for t in r["themes"]]
+    themes_agent = {t for r in rayons if r["nom"] == "Skills" for t in r["themes"]} | {"Connecteurs, MCP et intégrations"}
     par_slug = {e["slug"]: e for e in data}
     dernier = max(e.get("lot", 1) for e in data)
     lot = int(args[args.index("--lot") + 1]) if "--lot" in args else dernier + 1 if "--nouveau-lot" in args else None
@@ -161,10 +168,23 @@ def main():
                 err(f"famille « {it['famille']} » est elle-même une déclinaison ou est écartée : vise le produit principal")
         elif "famille" in it:
             it.pop("famille")
-        if "annuaire" not in it and MOTS_ANNUAIRE.search(it.get("accroche", "") + " " + it.get("description", "")[:200]):
+        # Ces deux questions se posent pour une fiche nouvelle ou dont le texte change, pas pour une mise à jour d'un autre champ.
+        texte_change = not maj or any(base.get(k) != it.get(k) for k in ("accroche", "description"))
+        if texte_change and "annuaire" not in it and MOTS_ANNUAIRE.search(it.get("accroche", "") + " " + it.get("description", "")[:200]):
             err("le texte parle de liste ou d'annuaire : précise \"annuaire\": true (fiche qui renvoie vers d'autres outils) ou false")
         if it.get("annuaire") is False:
             it.pop("annuaire")
+        nature = it.get("theme") in themes_agent  # la fiche est elle-même une skill ou un serveur MCP
+        if "integrations" in it:
+            ig = it["integrations"]
+            if not isinstance(ig, list) or set(ig) - INTEGS:
+                err(f"integrations doit être une liste parmi {', '.join(sorted(INTEGS))} (ou [])")
+            elif not ig or nature:
+                it.pop("integrations")
+            else:
+                it["integrations"] = [k for k in ("skill", "mcp", "plugin") if k in ig]
+        elif texte_change and not nature and MOTS_INTEG.search(it.get("accroche", "") + " " + it.get("description", "")):
+            err("le texte parle de MCP, de skill ou de plugin : précise \"integrations\" (ex. [\"mcp\", \"skill\"]) ou [] si l'outil n'en fournit pas")
 
         # Version anglaise
         src = T.source(it)

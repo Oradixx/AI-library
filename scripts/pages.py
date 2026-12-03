@@ -63,6 +63,8 @@ for _e in DATA:
         ENFANTS.setdefault(_e["famille"], []).append(_e)
 
 
+INTEG = {"skill": "Skill", "mcp": "Serveur MCP", "plugin": "Plugin"}  # intégrations pour agents (champ integrations)
+
 def corps(e):
     """Contenu lisible de la fiche : famille, description, cas d'usage, offre, déclinaisons, liens."""
     h = html.escape
@@ -118,7 +120,8 @@ Fiche d'un outil pour un humain : {base}#outil=<slug>.
 - [Index compact]({base}llms-full.txt) : une ligne par outil, rangé par rayon et par thème (environ 40 000 tokens).
 - [Fiches complètes]({base}data/outils.json) : JSON, un objet par outil (slug, nom, theme, url, liens, tarif, description,
   accroche, usage, offre, licence, tags, famille = slug du produit parent d'une offre ou extension, annuaire = true pour une liste
-  ou un annuaire qui renvoie vers d'autres outils, offre_fin = date AAAA-MM-JJ après laquelle l'offre ne vaut plus). Gros fichier : le filtrer plutôt que le lire en entier.
+  ou un annuaire qui renvoie vers d'autres outils, integrations = liste parmi skill, mcp, plugin : ce que l'outil fournit pour
+  se brancher à un agent IA, en plus de son produit principal, offre_fin = date AAAA-MM-JJ après laquelle l'offre ne vaut plus). Gros fichier : le filtrer plutôt que le lire en entier.
 - [Version anglaise]({base}data/en.json) : textes anglais de chaque fiche (outils.<slug>) et libellés des rayons, thèmes et tags.
 - [Rayons et thèmes]({base}data/rayons.json)
 
@@ -140,7 +143,8 @@ def llms():
     (ROOT / "llms.txt").write_text(LLMS.format(n=len(actifs), base=BASE, rayons=rayons))
     lignes = [f"# AI library : index complet ({len(actifs)} outils)", "",
               "Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)",
-              "[Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.", ""]
+              "[Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.",
+              "[Agent : …] : l'outil fournit aussi une skill, un serveur MCP ou un plugin pour les agents IA.", ""]
     for r in RAYONS:
         lignes.append(f"## {r['nom']}")
         for t in r["themes"]:
@@ -154,7 +158,8 @@ def llms():
                 lien = f" {e['url']}" if e.get("url") else ""
                 fam = f" Déclinaison de {PAR_SLUG[e['famille']]['nom']}." if e.get("famille") in PAR_SLUG else ""
                 ann = "[Annuaire] " if e.get("annuaire") else ""
-                lignes.append(f"- {ann}{e['nom']} — {accroche}. {tarif}.{fam}{lien} ({e['slug']})")
+                ag = f" [Agent : {', '.join(INTEG[k] for k in e['integrations'])}]" if e.get("integrations") else ""
+                lignes.append(f"- {ann}{e['nom']} — {accroche}. {tarif}.{fam}{ag}{lien} ({e['slug']})")
         lignes.append("")
     (ROOT / "llms-full.txt").write_text("\n".join(lignes))
 
@@ -190,7 +195,7 @@ def main():
         url = f"{BASE}outil/{e['slug']}/"
         rayon = rayon_de.get(e.get("theme"), "")
         lecture = bool(e.get("article")) or rayon == "Lire et apprendre"
-        pills = ["Annuaire"] * bool(e.get("annuaire")) + list(e.get("tarif") or []) + ([e["licence"]] if e.get("licence") else [])
+        pills = ["Annuaire"] * bool(e.get("annuaire")) + list(e.get("tarif") or []) + [INTEG[k] for k in e.get("integrations", [])] + ([e["licence"]] if e.get("licence") else [])
         page = PAGE.format(
             titre=h(e["nom"]),
             desc=h(e.get("accroche") or e.get("description") or "Fiche de la bibliothèque AI library"),

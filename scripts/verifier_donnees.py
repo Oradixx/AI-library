@@ -2,7 +2,8 @@
 
 Usage : python3 scripts/verifier_donnees.py   (code de sortie 1 s'il y a une erreur)
 Erreurs bloquantes : thème inconnu, slug manquant ou en double, nom vide, tarif inconnu, url non http(s), lot non entier,
-famille (produit parent) inconnue, écartée ou elle-même déclinaison, annuaire qui n'est pas un booléen.
+famille (produit parent) inconnue, écartée ou elle-même déclinaison, annuaire qui n'est pas un booléen,
+integrations qui n'est pas une liste de valeurs parmi skill, mcp, plugin.
 Avertissements : licence écrite sous une variante, fiche sans lien, offre datée expirée (offre_fin passée).
 data/en.json : clé (rayon, thème, slug) inconnue ou fiche sans version anglaise = erreur ; version anglaise périmée,
 tag français sans libellé anglais, tags en double ou fiche sans tag = avertissement.
@@ -48,6 +49,9 @@ def verifier(outils, rayons):
                 erreurs.append(f"{qui} : lien supplémentaire incomplet")
         if "annuaire" in it and not isinstance(it["annuaire"], bool):
             erreurs.append(f"{qui} : annuaire doit valoir true ou false")
+        ig = it.get("integrations")
+        if ig is not None and (not isinstance(ig, list) or not ig or len(set(ig)) != len(ig) or set(ig) - {"skill", "mcp", "plugin"}):
+            erreurs.append(f"{qui} : integrations doit être une liste non vide de valeurs distinctes parmi skill, mcp, plugin")
         fin = it.get("offre_fin")
         if fin and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(fin)):
             erreurs.append(f"{qui} : offre_fin « {fin} » n'est pas une date AAAA-MM-JJ")

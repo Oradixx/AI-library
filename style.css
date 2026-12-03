@@ -530,6 +530,8 @@ main:focus { outline: none; }
 .s-Écarté { color: var(--lin-3); border-style: dashed; }
 .s-coeur { color: var(--or); }
 .s-annuaire { color: var(--lin-2); border-radius: 3px; }
+.integ-mark { white-space: nowrap; margin-left: 6px; padding: 0 6px; border: 1px dashed currentColor; border-radius: 3px; color: var(--lin-2); font: 500 0.75rem var(--sc); letter-spacing: 0.04em; vertical-align: 1px; }
+.s-integ { border-style: dashed; }
 
 .empty { margin: 48px 0; color: var(--lin-2); font-size: 1.1rem; }
 .empty p { margin: 0 0 16px; max-width: 60ch; }
@@ -606,7 +608,7 @@ main:focus { outline: none; }
 /* Déclinaisons listées dans la fiche : le nom garde l'encre de la page claire (sinon texte clair sur fond clair). */
 .fiche .entries .nom { color: var(--encre); }
 .fiche .entries .entry a { color: inherit; }
-.fiche .annuaire-mark, .fiche .famille-mark { color: var(--encre-2); }
+.fiche .annuaire-mark, .fiche .famille-mark, .fiche .integ-mark { color: var(--encre-2); }
 .fiche h3 { margin: 28px 0 6px; color: var(--bind); font: 700 1.1rem/1.2 var(--sc); letter-spacing: 0.05em; }
 .fiche p, .fiche li { max-width: 65ch; line-height: 1.55; }
 .fiche p { margin: 0; }

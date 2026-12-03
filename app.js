@@ -13,12 +13,15 @@ const LANG = (() => {
 })();
 document.documentElement.lang = LANG;
 const joinList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} ${t("et")} ${l.at(-1)}` : l[0] || "");
+// Intégrations pour agents (skill, serveur MCP, plugin) qu'un outil fournit en plus de son produit principal.
+const integ = (it) => (it.integrations || []).filter((k) => ["skill", "mcp", "plugin"].includes(k));
+const integMark = (it) => (integ(it).length ? ` <span class="integ-mark" title="${t("integTitre")}">${integ(it).map((k) => t("integCourt")[k]).join(" · ")}</span>` : "");
 const UI = {
   fr: {
     outil: ["outil", "outils"], resultat: ["résultat", "résultats"], fiche: ["fiche", "fiches"], nouveaute: ["nouveauté", "nouveautés"],
     declinaison: ["déclinaison", "déclinaisons"], chapitre: ["chapitre", "chapitres"],
     et: "et", tarifs: {}, chips: { Gratuit: "Gratuit", Étudiant: "Étudiant", "Open source": "Open source", Crédits: "Crédits offerts", Freemium: "Freemium", Payant: "Payant" },
-    ecarte: "Écarté", annuaireMark: "Annuaire", annuaireTitre: "Liste ou annuaire qui renvoie vers d'autres outils", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
+    ecarte: "Écarté", annuaireMark: "Annuaire", annuaireTitre: "Liste ou annuaire qui renvoie vers d'autres outils", integ: { skill: "Skill", mcp: "Serveur MCP", plugin: "Plugin" }, integCourt: { skill: "Skill", mcp: "MCP", plugin: "Plugin" }, integTitre: "Se branche à votre agent IA (Claude Code, Codex, Cursor…)", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
     proposerAria: "Proposer un outil (ouvre GitHub dans un nouvel onglet)", raccourcis: "Raccourcis", selection: "Sélection",
     dosAria: (nom, n) => `${nom}, ${n} outils`, declinaisonsN: (n) => `+ ${n} ${n > 1 ? "déclinaisons" : "déclinaison"}`,
     laSelection: "La sélection", introSel: "Trois coups de cœur par rayon. Ouvrez un livre de l'étagère pour parcourir tout le rayon.",
@@ -49,7 +52,7 @@ const UI = {
     declinaison: ["variant", "variants"], chapitre: ["chapter", "chapters"],
     et: "and", tarifs: { Gratuit: "Free", Payant: "Paid", Crédits: "Credits", Étudiant: "Student", Essai: "Trial" },
     chips: { Gratuit: "Free", Étudiant: "Student", "Open source": "Open source", Crédits: "Free credits", Freemium: "Freemium", Payant: "Paid" },
-    ecarte: "Set aside", annuaireMark: "Directory", annuaireTitre: "List or directory that points to other tools", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
+    ecarte: "Set aside", annuaireMark: "Directory", annuaireTitre: "List or directory that points to other tools", integ: { skill: "Skill", mcp: "MCP server", plugin: "Plugin" }, integCourt: { skill: "Skill", mcp: "MCP", plugin: "Plugin" }, integTitre: "Plugs into your AI agent (Claude Code, Codex, Cursor…)", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
     proposerAria: "Suggest a tool (opens GitHub in a new tab)", raccourcis: "Shortcuts", selection: "Featured",
     dosAria: (nom, n) => `${nom}, ${plural(n, "outil")}`, declinaisonsN: (n) => `+ ${plural(n, "declinaison")}`,
     laSelection: "The selection", introSel: "Three top picks per shelf. Open a book on the shelf to browse the whole shelf.",
@@ -290,7 +293,7 @@ function row(it, skip, plain = false) {
   const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
   return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
     ${visual}
-    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
+    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integMark(it)}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it, 3, [...(Array.isArray(skip) ? skip : []), "Gratuit"])}</span>
   </a></li>`;
 }
@@ -562,7 +565,7 @@ function openFiche(slug, push = true) {
     <div class="body">
       ${it.accroche ? `<p class="acc">${esc(tr(it, "accroche"))}</p>` : ""}
       ${parent ? `<p class="famille">${t("partieDe")} <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(tr(parent, "nom"))}</a></p>` : ""}
-      <div class="tags">${pills(it, 4)}${it.annuaire ? `<span class="pill s-annuaire" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
+      <div class="tags">${pills(it, 4)}${it.annuaire ? `<span class="pill s-annuaire" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integ(it).map((k) => `<span class="pill s-integ" title="${t("integTitre")}">${t("integ")[k]}</span>`).join("")}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
       <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">${t("copierFiche")}</button>${pileBtn(it)}</div>
       ${utileDesc(it) ? `<h3>${t("sert")}</h3><p>${esc(tr(it, "description"))}</p>` : ""}
       ${(tr(it, "usage") || []).length ? `<h3>${t("usage")}</h3><ul>${tr(it, "usage").map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
@@ -834,7 +837,7 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     items = data.map((it) => {
       const e = enOf(it), tags = [...(it.tags || []), ...(LANG === "en" ? (it.tags || []).map(lab.tag) : [])];
       return { ...it, coeur: !!it.coeur, _nom: [...new Set([norm(it.nom).trim(), norm(e.nom || "").trim()].filter(Boolean))], _tags: norm(tags.join(" ")), _acc: norm([it.accroche, e.accroche].join(" ")),
-        _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, it.offre && e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags].join(" ")) };
+        _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, it.offre && e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags, ...(it.integrations || []).flatMap((k) => [k, UI.fr.integ[k], UI.en.integ[k]])].join(" ")) };
     });
     for (const it of items) bySlug[it.slug] = it;
     for (const it of items) if (it.famille && bySlug[it.famille]) (enfants[it.famille] ||= []).push(it);

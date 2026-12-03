@@ -1601,7 +1601,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "freeride-h",
@@ -1628,7 +1631,10 @@
    "Basculer d'un modèle gratuit à un autre automatiquement"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Requesty",
@@ -2574,7 +2580,10 @@
    "Déployer un site web depuis un dépôt Git"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Heroku",
@@ -2600,7 +2609,10 @@
    "Utiliser le crédit du GitHub Student Pack pour héberger"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Hugging Face Spaces",
@@ -2653,7 +2665,11 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HWdeIYJbsAAsyG1?format=jpg&name=medium",
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "Hetzner Cloud",
@@ -2703,7 +2719,10 @@
    "Administrer un serveur Debian complet"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Fly.io",
@@ -3303,7 +3322,10 @@
    "Obtenir l'offre via le GitHub Student Pack"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "DataCamp",
@@ -3382,7 +3404,10 @@
    "Tester une alternative légère à Snowflake"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Snowflake",
@@ -4013,7 +4038,10 @@
    "Faire tourner un décideur sur une machine modeste"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Winnow-12B",
@@ -4361,7 +4389,10 @@
    "Extraire les formules d'un article scientifique en Markdown"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "MarkItDown (Microsoft)",
@@ -4630,7 +4661,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "notes": "Faux sur NVFP4/MXFP4 : recouper le résultat ailleurs pour ces formats."
+  "notes": "Faux sur NVFP4/MXFP4 : recouper le résultat ailleurs pour ces formats.",
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "LocalMaxxing",
@@ -5129,7 +5163,10 @@
    "Ajouter une mémoire persistante à un chatbot existant"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "Zep",
@@ -5155,7 +5192,10 @@
    "Donner à un assistant le contexte des sessions passées"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "Graphiti",
@@ -5209,7 +5249,11 @@
    "Interroger des documents en suivant les liens entre sujets"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Honcho",
@@ -5236,7 +5280,12 @@
    "Personnaliser un assistant utilisé par plusieurs personnes"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Supermemory",
@@ -5311,7 +5360,11 @@
    "Retrouver un souvenir d'agent par son emplacement dans le palais"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "memU",
@@ -5336,7 +5389,10 @@
    "Conserver le contexte d'un assistant entre deux sessions"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "OpenViking",
@@ -5361,7 +5417,11 @@
    "Sauvegarder l'avancement d'un agent sur une tâche longue"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Hindsight",
@@ -5386,7 +5446,11 @@
    "Réutiliser ce qui a marché lors d'une tâche précédente"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "AgentMemory",
@@ -5411,7 +5475,12 @@
    "Rappeler à un agent ses échanges précédents"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "AgentCore Memory (AWS)",
@@ -5587,7 +5656,10 @@
    "Ancrer les réponses d'un LLM sur des pages web récentes"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Tavily",
@@ -5613,7 +5685,10 @@
    "Alimenter un assistant de veille avec des sources citées"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Exa",
@@ -5639,7 +5714,10 @@
    "Fournir des sources web à un agent de recherche"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Firecrawl",
@@ -5665,7 +5743,12 @@
    "Extraire le texte d'une page web en Markdown"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Chroma",
@@ -5771,7 +5854,10 @@
    "Stocker objets et vecteurs ensemble pour une application RAG"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "pgvector",
@@ -5931,7 +6017,11 @@
    "Interroger des documents complexes comme des PDF avec tableaux"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Azure AI Search",
@@ -6137,7 +6227,11 @@
    "Ouvrir et parcourir une page web depuis le terminal"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "Browserbase",
@@ -6163,7 +6257,10 @@
    "Exécuter des sessions de navigation en parallèle"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Chrome DevTools MCP",
@@ -6190,7 +6287,12 @@
    "Inspecter le DOM d'une page avec un assistant de code"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Midscene.js",
@@ -6554,7 +6656,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Hermes X Bookmarks",
@@ -6580,7 +6685,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Hermes Sheets",
@@ -6606,7 +6714,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Hermes Whiteboard",
@@ -6632,7 +6743,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Hermes Shortcuts",
@@ -6659,7 +6773,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Hermes Home Assistant / Content Engine / ImageGen / YouTube Dock",
@@ -6686,7 +6803,10 @@
   "coeur": false,
   "lot": 1,
   "notes": "Sans besoin identifié.",
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "E2B",
@@ -6712,7 +6832,10 @@
    "Lancer une sandbox par tâche et la jeter ensuite"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Daytona",
@@ -7672,7 +7795,10 @@
    "Faire une interface de démonstration pour un modèle"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "FastAPI",
@@ -8476,7 +8602,10 @@
    "Exécuter des requêtes SQL et exporter les résultats"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "DBeaver Community",
@@ -8505,7 +8634,10 @@
    "Exporter des tables en CSV ou en Excel"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "MongoDB Compass",
@@ -8764,7 +8896,10 @@
    "Ajouter transitions, musique et textes animés"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Amphetamine",
@@ -10309,7 +10444,10 @@
    "Récupérer des composants pour un prototype"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "affectui.com",
@@ -10334,7 +10472,10 @@
    "Trouver un composant prêt pour son interface"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Remotion",
@@ -10360,7 +10501,11 @@
    "Rendre la vidéo en MP4 en ligne de commande"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "plugin"
+  ]
  },
  {
   "nom": "HyperFrames",
@@ -10385,7 +10530,11 @@
    "Modifier une démo en changeant le code, sans remontage"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "plugin"
+  ]
  },
  {
   "nom": "Motion Lab",
@@ -10854,7 +11003,10 @@
   ],
   "coeur": false,
   "lot": 1,
-  "annuaire": true
+  "annuaire": true,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Hermes Agent docs : fallback providers",
@@ -11039,7 +11191,10 @@
    "Choisir où tourne la machine de l'agent"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Strawberry 1.0",
@@ -11383,7 +11538,11 @@
    "Faire des essais ponctuels, limités à environ une requête par minute"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "Infron",
@@ -12942,7 +13101,10 @@
    "Réutiliser une RTX 3090 pour un gros modèle"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "AirLLM",
@@ -13024,7 +13186,11 @@
    "Poser des questions sur une image sans passer par le cloud"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "plugin"
+  ]
  },
  {
   "nom": "Google Foresight",
@@ -13212,7 +13378,10 @@
    "Ajouter la transcription vocale à une appli par API"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "VoiceStudio",
@@ -13239,7 +13408,11 @@
    "Créer une voix de synthèse à partir de sa propre voix"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "REA (Reverse Engineer Anything)",
@@ -13316,7 +13489,10 @@
    "Chercher plus vite qu'avec le Finder"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Plexo",
@@ -13726,7 +13902,11 @@
    "Améliorer les réponses d'un agent en enrichissant son contexte"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "ported2browser.com",
@@ -13930,7 +14110,10 @@
    "Gagner du temps sur la structure d'un site"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "ui.watermelon.sh",
@@ -13955,7 +14138,10 @@
    "Assembler une interface sans tout coder soi-même"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "underrated.space",
@@ -14107,7 +14293,10 @@
    "Construire une interface plus vite avec un agent"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "rareui.com",
@@ -14308,7 +14497,10 @@
    "Combiner un agent de design avec l'outil Paper"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Paper",
@@ -14333,7 +14525,10 @@
    "Faire modifier un design existant par un agent"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "homerun.app",
@@ -14408,7 +14603,10 @@
    "Améliorer le design d'une page de présentation existante"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "ManimGX",
@@ -14433,7 +14631,10 @@
    "Créer des vidéos explicatives plus vite qu'avec ManimCE"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "promo-video-generator",
@@ -14879,7 +15080,11 @@
   ],
   "coeur": false,
   "lot": 1,
-  "notes": "Vrai scraper web."
+  "notes": "Vrai scraper web.",
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "gods-eye-view",
@@ -14905,7 +15110,10 @@
    "Découvrir ce qu'on peut construire en 3D dans un navigateur"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "andrej-karpathy-skills",
@@ -15090,7 +15298,10 @@
    "Tenir des sessions plus longues sans saturer le contexte"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Skillsync",
@@ -16242,7 +16453,11 @@
    "Repérer les zones à risque avant une revue"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "testdino/playwright-skill",
@@ -16372,7 +16587,11 @@
    "Comprendre les liens entre modules"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "addyosmani (accessibility)",
@@ -17052,7 +17271,10 @@
    "Assembler des séquences à partir de consignes"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "splitbrain/ndemo",
@@ -17078,7 +17300,10 @@
    "Ajouter une narration à une démo"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "digitalsamba/claude-code-video-toolkit",
@@ -17130,7 +17355,10 @@
    "Afficher une scène Three.js générée"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "shi3z/sparkjs-skill",
@@ -17470,7 +17698,12 @@
    "Traiter des documents à grande échelle"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "farion1231/cc-switch",
@@ -19189,7 +19422,10 @@
    "Vérifier les conditions d'usage avant de brancher un abonnement"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "HorizonX",
@@ -19214,7 +19450,10 @@
    "Donner un rendu soigné à une maquette"
   ],
   "slug": "horizonx",
-  "lot": 2
+  "lot": 2,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "transitions.dev",
@@ -19265,7 +19504,11 @@
    "Récupérer des blocs de tableau de bord"
   ],
   "slug": "boardui",
-  "lot": 2
+  "lot": 2,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "Obsidian UI",
@@ -19395,7 +19638,10 @@
    "Réduire les tokens d'un agent de code"
   ],
   "slug": "rtk",
-  "lot": 2
+  "lot": 2,
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "GPTCache",
@@ -19525,7 +19771,11 @@
    "Vérifier qu'une optimisation ne dégrade pas la qualité"
   ],
   "slug": "arize-phoenix",
-  "lot": 2
+  "lot": 2,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "Chonkie",
@@ -19551,7 +19801,11 @@
    "Récupérer seulement les passages utiles"
   ],
   "slug": "chonkie",
-  "lot": 2
+  "lot": 2,
+  "integrations": [
+   "skill",
+   "plugin"
+  ]
  },
  {
   "nom": "FlagEmbedding (BGE)",
@@ -20311,7 +20565,11 @@
    "Récupérer des skills gratuites pour le front"
   ],
   "slug": "construct-tobia-donadon",
-  "lot": 3
+  "lot": 3,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "cuteafd",
@@ -20479,7 +20737,11 @@
    "Brancher la galerie à son agent par MCP pour faire des vidéos produit"
   ],
   "slug": "motionvideo",
-  "lot": 4
+  "lot": 4,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "Portfolio d'Arthur Garnier",
@@ -20589,7 +20851,10 @@
    "Faire migrer une appli React par un agent"
   ],
   "slug": "effect-ui",
-  "lot": 5
+  "lot": 5,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Psychoscript (OpenCode)",
@@ -22294,7 +22559,10 @@
    "Confier des tickets Linear à des agents isolés"
   ],
   "slug": "hoplite",
-  "lot": 10
+  "lot": 10,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Happy",
@@ -23632,7 +23900,10 @@
    "Donner la skill à son agent pour qu'il vérifie seul"
   ],
   "coeur": false,
-  "lot": 11
+  "lot": 11,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "LangSmith Engine",
@@ -24169,7 +24440,10 @@
    "Écrire des tests d'agent avec des entrées contrôlées"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "Microsoft Agent Framework",
@@ -24258,7 +24532,10 @@
    "Comparer deux versions de prompt avec des évaluations"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Context7",
@@ -24347,7 +24624,10 @@
   ],
   "coeur": false,
   "lot": 13,
-  "famille": "playwright"
+  "famille": "playwright",
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Cloudflare Sandbox SDK",
@@ -24864,7 +25144,10 @@
    "Ajouter une connexion par e-mail ou OAuth à un prototype"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "LangChain",
@@ -24921,7 +25204,10 @@
    "Filtrer les résultats par client ou par date grâce aux métadonnées"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "plugin"
+  ]
  },
  {
   "nom": "Terraform",
@@ -24949,7 +25235,10 @@
    "Gérer plusieurs environnements avec des modules réutilisables"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Helm",
@@ -25296,7 +25585,10 @@
    "Préparer des prototypes cliquables et transmettre les specs aux développeurs"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Canva",
@@ -25664,7 +25956,12 @@
    "Ajouter des fonctions serverless à une application web"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Netlify",
@@ -25692,7 +25989,10 @@
    "Ajouter une fonction serverless à un site statique"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Deno Deploy",
@@ -25777,7 +26077,10 @@
    "Auto-héberger une base PostgreSQL avec sauvegardes"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Scaleway",
@@ -26516,7 +26819,10 @@
    "Charger un modèle de recherche visuelle de documents comme ColPali"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "PaddleOCR",
@@ -26835,7 +27141,10 @@
    "Écrire un script d'entraînement Python reproductible"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "Heretic",
@@ -27240,7 +27549,10 @@
    "Générer effets sonores et musique"
   ],
   "coeur": false,
-  "lot": 14
+  "lot": 14,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Cantina",
@@ -27294,7 +27606,11 @@
    "Réduire le coût de génération d'une appli"
   ],
   "coeur": false,
-  "lot": 14
+  "lot": 14,
+  "integrations": [
+   "skill",
+   "mcp"
+  ]
  },
  {
   "nom": "OpenArt",
@@ -27380,7 +27696,10 @@
     "url": "https://submit.chromaawards.com/pack/floyo"
    }
   ],
-  "offre_fin": "2027-01-07"
+  "offre_fin": "2027-01-07",
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Dreamina",
@@ -27493,7 +27812,10 @@
     "url": "https://submit.chromaawards.com/pack/hyper3d"
    }
   ],
-  "offre_fin": "2026-12-31"
+  "offre_fin": "2026-12-31",
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "fal",
@@ -27521,7 +27843,10 @@
    "Lancer un modèle sur GPU serverless"
   ],
   "coeur": false,
-  "lot": 14
+  "lot": 14,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Creatify",
@@ -27548,7 +27873,10 @@
    "Tester des créations publicitaires"
   ],
   "coeur": false,
-  "lot": 14
+  "lot": 14,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "MiniMax (Hailuo)",
@@ -27913,7 +28241,11 @@
    "Générer des tilesets depuis un agent de code"
   ],
   "coeur": false,
-  "lot": 14
+  "lot": 14,
+  "integrations": [
+   "mcp",
+   "plugin"
+  ]
  },
  {
   "nom": "Nimble Fox",
@@ -28090,7 +28422,10 @@
    "Donner des références d'interface à un agent par MCP"
   ],
   "coeur": false,
-  "lot": 15
+  "lot": 15,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "og.computer",
@@ -28339,7 +28674,10 @@
    "Montrer à un agent l'animation à reproduire"
   ],
   "coeur": false,
-  "lot": 15
+  "lot": 15,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Photopea",
@@ -28567,7 +28905,10 @@
    "Tester DeepSeek V4.1 Flash gratuitement, dans la limite horaire"
   ],
   "coeur": false,
-  "lot": 16
+  "lot": 16,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "LLMTR",
@@ -28968,7 +29309,10 @@
     "url": "https://github.com/nejib1/Free-LLM"
    }
   ],
-  "annuaire": true
+  "annuaire": true,
+  "integrations": [
+   "skill"
+  ]
  },
  {
   "nom": "OpenUsage",
@@ -29242,6 +29586,56 @@
   "source": "Ajout éditorial",
   "post": "",
   "slug": "ccstatusline",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Runcrate",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://www.runcrate.ai",
+  "tarif": [
+   "Gratuit",
+   "Payant"
+  ],
+  "accroche": "GPU à la seconde et 116 modèles par une API compatible OpenAI, pilotables par votre agent, avec des modèles ouverts gratuits",
+  "description": "Plateforme qui réunit une API d'inférence compatible OpenAI (116 modèles ouverts et propriétaires : texte, image, vidéo, voix) et la location de GPU à la seconde (25 modèles, de la RTX A5000 au B300), avec un seul solde pour les deux. Elle est pensée pour les agents : un serveur MCP de 60 outils (lancer un GPU, y exécuter un travail, l'arrêter), une skill, un plugin Claude Code, une extension Gemini CLI et une ligne de commande. Cinq modèles ouverts sont gratuits avec un compte GitHub, et l'API accepte aussi le format Anthropic pour Claude Code.",
+  "usage": [
+   "Faire tourner Claude Code ou OpenCode gratuitement sur DeepSeek V4.1 Flash ou GLM 5.3",
+   "Laisser un agent lancer un GPU pour un fine-tuning LoRA, puis l'arrêter",
+   "Servir son propre modèle avec vLLM sur un GPU loué à la seconde"
+  ],
+  "offre": "Gratuit : DeepSeek V4.1 Flash, GLM 5.3, GLM 5.3 Flash, gpt-oss 120B et Qwen3.8 Flash avec un compte GitHub d'au moins 30 jours (sans carte), quota hebdomadaire remis à zéro le lundi. Au-delà : moitié du prix catalogue. GPU dès 0,22 $ de l'heure (H100 dès 1,39 $), facturés à la seconde, démarrage non facturé. Abonnement de code RunPass : 49 $ ou 149 $ par mois.",
+  "licence": "",
+  "tags": [
+   "gpu",
+   "api",
+   "gratuit",
+   "mcp",
+   "inférence"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Modèles gratuits",
+    "url": "https://www.runcrate.ai/inference/free"
+   },
+   {
+    "label": "Serveur MCP",
+    "url": "https://www.runcrate.ai/mcp"
+   },
+   {
+    "label": "Dépôt GitHub (MCP, skill, plugin)",
+    "url": "https://github.com/runcrateai/runcrate-mcp"
+   }
+  ],
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ],
+  "slug": "runcrate",
   "statut": "Noté",
   "coeur": false,
   "lot": 16

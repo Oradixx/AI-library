@@ -1,6 +1,6 @@
 # AI library
 
-> Bibliothèque française d'environ 1053 outils IA : agents, modèles, API et offres gratuites ou étudiantes, hébergement,
+> Bibliothèque française d'environ 1054 outils IA : agents, modèles, API et offres gratuites ou étudiantes, hébergement,
 > outils pour construire, design, skills et lectures. Chaque outil a une fiche : description, cas d'usage, offre réelle
 > (quotas, conditions), licence et tarifs (Gratuit, Open source, Étudiant, Crédits, Essai, Freemium, Payant).
 
@@ -12,7 +12,8 @@ Fiche d'un outil pour un humain : https://oradixx.github.io/AI-library/#outil=<s
 - [Index compact](https://oradixx.github.io/AI-library/llms-full.txt) : une ligne par outil, rangé par rayon et par thème (environ 40 000 tokens).
 - [Fiches complètes](https://oradixx.github.io/AI-library/data/outils.json) : JSON, un objet par outil (slug, nom, theme, url, liens, tarif, description,
   accroche, usage, offre, licence, tags, famille = slug du produit parent d'une offre ou extension, annuaire = true pour une liste
-  ou un annuaire qui renvoie vers d'autres outils, offre_fin = date AAAA-MM-JJ après laquelle l'offre ne vaut plus). Gros fichier : le filtrer plutôt que le lire en entier.
+  ou un annuaire qui renvoie vers d'autres outils, integrations = liste parmi skill, mcp, plugin : ce que l'outil fournit pour
+  se brancher à un agent IA, en plus de son produit principal, offre_fin = date AAAA-MM-JJ après laquelle l'offre ne vaut plus). Gros fichier : le filtrer plutôt que le lire en entier.
 - [Version anglaise](https://oradixx.github.io/AI-library/data/en.json) : textes anglais de chaque fiche (outils.<slug>) et libellés des rayons, thèmes et tags.
 - [Rayons et thèmes](https://oradixx.github.io/AI-library/data/rayons.json)
 
