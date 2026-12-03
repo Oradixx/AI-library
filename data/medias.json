@@ -211,8 +211,8 @@
  "cursor": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
-  "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+  "logo": "https://grok.com/grok-marketing-site/favicon.ico",
+  "image": "https://grok.com/product/build/opengraph-image.png?opengraph-image.170c0zi69wr97.png?dpl=098f79c12a92a91486beb53e5d98574a3d09a85d"
  },
  "mistral-vibe": {
   "verifie": "2026-12-03",
@@ -361,8 +361,8 @@
  "nous-portal": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://web-assets.nousresearch.com/portal/fb4df19220017b5d5d3651f298191ad602eadc38/logo-favicon.png",
-  "image": "https://web-assets.nousresearch.com/portal/fb4df19220017b5d5d3651f298191ad602eadc38/hermes-og-image-blue.png"
+  "logo": "https://web-assets.nousresearch.com/portal/ba155e9a998f91a68bdbd2ea67ceffdb02632d54/logo-favicon.png",
+  "image": "https://web-assets.nousresearch.com/portal/ba155e9a998f91a68bdbd2ea67ceffdb02632d54/hermes-og-image-blue.png"
  },
  "github-models": {
   "verifie": "2026-12-03",
@@ -397,7 +397,7 @@
  "qwen4-max": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+  "logo": "https://qwen.ai/favicon.ico",
   "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png"
  },
  "kimi-k3": {
@@ -489,7 +489,7 @@
  "render": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=9d63b597336e",
+  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=e0b475a3e60d",
   "image": "https://cdn.sanity.io/images/hvk0tap5/production/5a3d09340caee8e7a85e7daa6eef416b4197581e-1200x630.png?fit=max&auto=format"
  },
  "heroku": {
@@ -1218,7 +1218,7 @@
  "apify-mcp": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://apify.com/apple-icon.png?apple-icon.1qabm0kj8blk6.png?dpl=dae253b9b4",
+  "logo": "https://apify.com/apple-icon.png?apple-icon.1qabm0kj8blk6.png?dpl=d6609a1a9c",
   "image": "https://apify.com/og-image?title=Thousands+of+tools%0Afor+your+AI"
  },
  "docker-mcp-gateway": {
@@ -1249,7 +1249,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/3acdb97481c6d9a01f7344b9754f475f5f161f7cfa0a3b767dccff422c8bd128/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/6bd5ec03649ea28f16799f0efd511bc2055bb0d17bb54d1ff8a66d701ea2a5fc/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-03",
@@ -1885,7 +1885,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://marketplace.visualstudio.com/favicon.ico",
-  "image": "https://REditorSupport.gallerycdn.vsassets.io/extensions/reditorsupport/r/3.5.20261201/1796097248201/Microsoft.VisualStudio.Services.Icons.Default"
+  "image": "https://REditorSupport.gallerycdn.vsassets.io/extensions/reditorsupport/r/3.5.20261203/1796269966700/Microsoft.VisualStudio.Services.Icons.Default"
  },
  "eamodio-gitlens": {
   "verifie": "2026-12-03",
@@ -2042,9 +2042,8 @@
  },
  "ban-anthropic-des-jetons-d-abonnement-tiers": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://cybersecuritynews.com/wp-content/uploads/2025/12/cropped-CSN-Favico-180x180.webp",
-  "image": "http://cybersecuritynews.com/wp-content/uploads/2026/04/Claude-Ends-OpenClaw-Subscriptions.webp"
+  "status": 202,
+  "logo": "data:;"
  },
  "bans-google-antigravity-via-outils-tiers": {
   "verifie": "2026-12-03",
@@ -2132,8 +2131,8 @@
  "hermes-agent-plugin-hackathon": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://web-assets.nousresearch.com/marketing/dea34f40b741d85dd10ddc0da88f3b7b2c26669d/assets/hermes-agent/icon.png",
-  "image": "https://web-assets.nousresearch.com/marketing/dea34f40b741d85dd10ddc0da88f3b7b2c26669d/assets/hermes-agent/og-image.png"
+  "logo": "https://web-assets.nousresearch.com/marketing/211aee5ab7e9c42da709ff1ee0ef4de292f5a3c4/assets/hermes-agent/icon.png",
+  "image": "https://web-assets.nousresearch.com/marketing/211aee5ab7e9c42da709ff1ee0ef4de292f5a3c4/assets/hermes-agent/og-image.png"
  },
  "yeta": {
   "verifie": "2026-12-03",
@@ -3182,7 +3181,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/d2ae09c1d9a7081063d8ecede202d673a106f111/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/37ededf70981870b6e46e1c3943e3cc67a165c63/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -3529,7 +3528,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://delta.dev/favicon.svg",
-  "image": "https://delta.dev/index.png?v=1796239691844"
+  "image": "https://delta.dev/index.png?v=1796264372248"
  },
  "halo-competition-white-circle": {
   "verifie": "2026-12-03",
@@ -4435,7 +4434,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/335f158b71837f717677d91a176a8ece2782eade/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/e1cf6159e776ffd836e4210de86ac45238256c38/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-03",
@@ -4937,5 +4936,118 @@
   "status": 200,
   "logo": "https://nimblefox.ai/apple-touch-icon.png",
   "image": "https://nimblefox.ai/og.png"
+ },
+ "subq-savant": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://subq.ai/favicon.ico",
+  "image": "https://subq.ai/images/introducing-subq.png"
+ },
+ "manicule": {
+  "verifie": "2026-12-03",
+  "status": 200
+ },
+ "docker-vmm": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://docs.docker.com/favicon.ico",
+  "image": "https://docs.docker.com/images/thumbnail.png"
+ },
+ "mole": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://mole.fit/img/favicon-mole-192-ba32c29d.png",
+  "image": "https://mole.fit/img/og-cover.jpg?v=259e64b2"
+ },
+ "mobbin": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://mobbin.com/mobbin-marketing-pages/images/apple-touch-icon.png",
+  "image": "https://mobbin.com/mobbin-marketing-pages/images/og/mobbin.png"
+ },
+ "og-computer": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://og.computer/apple-touch-icon.png?v=3",
+  "image": "https://og.computer/og-image.png?v=5"
+ },
+ "inference-engineering-guide": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://inferenceengineering.tech/favicon.ico?favicon.0b3bf435.ico",
+  "image": "https://inferenceengineering.tech/opengraph-image?3601dcbc39953382"
+ },
+ "ai-inference-engineering-from-scratch": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://github.com/ItWasYou-SAM.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/ItWasYou-SAM/AI-INFERENCE-ENGINEERING-FROM-SCRATCH"
+ },
+ "beam-cloud": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://www.beam.cloud/apple-touch-icon.png",
+  "image": "https://www.beam.cloud/meta-hero.png?v=4"
+ },
+ "claude-code-templates": {
+  "verifie": "2026-12-03",
+  "status": 200
+ },
+ "qualia-quadrillion": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://quadrillion.ai/apple-icon.png?51d74c5988627b86",
+  "image": "https://quadrillion.ai/opengraph-image?v=2026-11-20"
+ },
+ "claude-corps": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "image": "https://assets.claude.com/3dcf21adef092d9cbdbb623d5e2abea612764042.jpg"
+ },
+ "ling-3-1-flash-uncensored": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://www.lyber.ai/apple-icon.png?apple-icon.28u_pt2c2_ler.png",
+  "image": "https://www.lyber.ai/share/models/ling-3-1-flash/card.png?v=20261203-3"
+ },
+ "60fps-design": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://framerusercontent.com/images/ZBEqvgXlQd5lOqAjCoYCLvxr0E.png",
+  "image": "https://framerusercontent.com/images/ICYS2f0rsJ9iOphXyUh94ULRS8Y.gif"
+ },
+ "photopea": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://www.photopea.com/promo/icon512.png"
+ },
+ "leakix": {
+  "verifie": "2026-12-03",
+  "status": 200
+ },
+ "tongue-desert-ant": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://desertant.com/apple-touch-icon.png",
+  "image": "https://desertant.com/og/tongue.jpg?v=8"
+ },
+ "magnitude": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://magnitude.dev/apple-touch-icon.png",
+  "image": "https://magnitude.dev/og-image.png"
+ },
+ "hy-hybridai": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://gethy.ai/apple-touch-icon.png",
+  "image": "https://gethy.ai/og.png"
+ },
+ "emilien-powlisher": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+  "image": "https://pbs.twimg.com/media/HVYsn-0XkAAN-Mp?format=webp&name=large"
  }
 }
