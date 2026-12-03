@@ -1,4 +1,4 @@
-# AI library : index complet (1054 outils)
+# AI library : index complet (1055 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -476,7 +476,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Chutes — Modèles ouverts pas chers par API, dont beaucoup sur GPU confidentiels. Payant. https://chutes.ai (chutes)
 - DeepInfra — API à l'usage pour modèles ouverts, compatible OpenAI. Payant. https://deepinfra.com (deepinfra)
 - fal — API unifiée pour les modèles d'image, de vidéo et d'audio, avec GPU à la demande. Payant. [Agent : Serveur MCP] https://fal.ai/ (fal)
-- Fireworks AI — Plateforme d'inférence qui offre pour un temps le fine-tuning de Muse Glimmer 30B. Freemium. https://fireworks.ai/pricing (fireworks-ai)
+- Fireworks AI — Plateforme d'inférence et de fine-tuning de modèles ouverts. Freemium. https://fireworks.ai/pricing (fireworks-ai)
 - Frontier Access — Revendeur tiers d'accès payants aux modèles d'IA frontière. Payant. https://whop.com/frontierhq/frontier-access (frontier-access)
 - Groq — Service d'inférence rapide pour des modèles ouverts comme Llama. Freemium. https://console.groq.com (groq)
 - NanoGPT — Plus de 1 000 modèles derrière une seule API, payable en Lightning sans compte. Crédits. https://nano-gpt.com (nanogpt)
@@ -507,7 +507,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - IteraCompute — API compatible OpenAI pour utiliser Qwen 3.8 27B avec appels d'outils. Freemium. (iteracompute)
 - OpenCode Go — Abonnement OpenCode pour continuer à travailler au-delà du quota gratuit. Payant. Déclinaison de OpenCode. https://opencode.ai (opencode-go)
 - OpenCode Zen — Service d'OpenCode qui donne accès à des modèles gratuits comme DeepSeek et GLM. Freemium. Déclinaison de OpenCode. https://opencode.ai/zen (opencode-zen)
-- Qiniu Cloud (conatus-free) — Offre gratuite temporaire de Qiniu Cloud, avec un quota quotidien de tokens. Gratuit. https://qiniu.com (qiniu-cloud-conatus-free)
+- Qiniu Cloud (conatus-free) — Offre gratuite temporaire de Qiniu Cloud, terminée le 30 novembre 2026. Gratuit. https://qiniu.com (qiniu-cloud-conatus-free)
 - River AI — Fournisseur d'API qui offre des crédits pour utiliser DeepSeek V4.1 Flash. Crédits. https://river.ai (river-ai)
 - Token Harbor — Fournisseur d'API qui offre une allocation gratuite sans carte bancaire. Gratuit. https://tokenharbor.ai (token-harbor)
 - WorkBuddy — Accès gratuit à DeepSeek V4.1 Flash avec des limites souples. Freemium. https://workbuddy.ai (workbuddy)
@@ -577,6 +577,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Scaleway — Serveurs virtuels d'un hébergeur français, facturés à l'heure. Payant. https://www.scaleway.com (scaleway)
 - Umbrel — Système pour transformer une machine en serveur maison avec des applis à installer. Gratuit, Open source. https://umbrel.com (umbrel)
 - Vercel — Déploiement de sites et d'applications front-end depuis un dépôt Git. Freemium. [Agent : Skill, Serveur MCP, Plugin] https://vercel.com (vercel)
+- Vultr — Cloud de VPS, serveurs dédiés et GPU, avec 250 $ de crédit offert aux nouveaux comptes. Crédits, Payant. https://www.vultr.com (vultr)
 - Zeabur — PaaS pour déployer applications et bases de données sur ses propres serveurs. Freemium. https://zeabur.com (zeabur)
 
 ### GPU et calcul cloud

@@ -11897,8 +11897,8 @@
    "Gratuit"
   ],
   "statut": "Noté",
-  "description": "Offre gratuite temporaire de Qiniu Cloud, avec un quota quotidien de 100 millions de tokens, un contexte de 1M et les appels d'outils. Elle permet de lancer des agents, avec une vérification d'identité à l'inscription. Offre valable jusqu'au 30 novembre.",
-  "offre": "Jusqu'au 30 nov. ; vérification d'identité.",
+  "description": "Offre gratuite temporaire de Qiniu Cloud, avec un quota quotidien de 100 millions de tokens, un contexte de 1M et les appels d'outils, pour lancer des agents, avec une vérification d'identité à l'inscription. Elle a pris fin le 30 novembre 2026 : à garder en tête si Qiniu relance une offre du même genre.",
+  "offre": "Terminée le 30 nov. 2026.",
   "licence": "",
   "tags": [
    "api",
@@ -11907,11 +11907,9 @@
   "source": "Signets X",
   "post": "https://x.com/zefirium/status/2116225209594159300",
   "slug": "qiniu-cloud-conatus-free",
-  "accroche": "Offre gratuite temporaire de Qiniu Cloud, avec un quota quotidien de tokens",
+  "accroche": "Offre gratuite temporaire de Qiniu Cloud, terminée le 30 novembre 2026",
   "usage": [
-   "Utiliser jusqu'à 100 M tokens par jour jusqu'au 30 novembre",
-   "Lancer des agents avec appels d'outils et 1M de contexte",
-   "Prévoir une vérification d'identité à l'inscription"
+   "Surveiller une éventuelle relance de l'offre gratuite de Qiniu Cloud"
   ],
   "coeur": false,
   "lot": 1
@@ -11924,8 +11922,8 @@
    "Freemium"
   ],
   "statut": "Noté",
-  "description": "Plateforme d'inférence qui propose, pour un temps, le fine-tuning du modèle Muse Glimmer 30B à 0 $ jusqu'au 30 novembre. L'inférence du modèle affiné est ensuite payante, ce qui permet de prévoir son coût.",
-  "offre": "Inférence ensuite payante.",
+  "description": "Plateforme d'inférence et de fine-tuning de modèles ouverts. Elle a proposé le fine-tuning du modèle Muse Glimmer 30B à 0 $ jusqu'au 30 novembre 2026 ; cette offre est terminée. L'inférence d'un modèle affiné est payante.",
+  "offre": "Fine-tuning gratuit de Muse Glimmer 30B terminé le 30 nov. 2026. Inférence payante.",
   "licence": "",
   "tags": [
    "api",
@@ -11934,9 +11932,9 @@
   "source": "Signets X",
   "post": "https://x.com/zefirium/status/2116225209594159300",
   "slug": "fireworks-ai",
-  "accroche": "Plateforme d'inférence qui offre pour un temps le fine-tuning de Muse Glimmer 30B",
+  "accroche": "Plateforme d'inférence et de fine-tuning de modèles ouverts",
   "usage": [
-   "Affiner gratuitement Muse Glimmer 30B jusqu'au 30 novembre",
+   "Affiner un modèle ouvert puis le servir sur la même plateforme",
    "Prévoir le coût de l'inférence du modèle affiné"
   ],
   "coeur": false,
@@ -21059,7 +21057,7 @@
   ],
   "statut": "Noté",
   "description": "Appli Mac qui pilote des essaims d'agents (Claude Code, Codex, Cursor, Copilot, Antigravity, Grok, OpenCode, Kimi, Pi) depuis une seule conversation, sur vos abonnements existants et sur toutes vos machines, locales ou cloud. Un « Commander » par projet répartit le travail entre les agents et boucle sur un objectif (/goal) jusqu'à l'atteindre, y compris la nuit. Simulateur iOS intégré, mise en ligne web et TestFlight en un clic, appli iPhone pour suivre, travail à plusieurs.",
-  "offre": "Free sans crédits (vos propres abonnements), Pro à 12 $/mois, Team à 29 $/mois, 3 jours de Pro offerts. Licence à vie à 99 $ pendant le Black Friday (jusqu'au 1er décembre 2026). Mac Apple silicon uniquement, code fermé. Les comparaisons avec T3 Code (« 80 % plus léger ») viennent de l'éditeur.",
+  "offre": "Free sans crédits (vos propres abonnements), Pro à 12 $/mois, Team à 29 $/mois, 3 jours de Pro offerts. Mac Apple silicon uniquement, code fermé. Les comparaisons avec T3 Code (« 80 % plus léger ») viennent de l'éditeur.",
   "licence": "",
   "tags": [
    "cockpit",
@@ -29636,6 +29634,46 @@
    "plugin"
   ],
   "slug": "runcrate",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Vultr",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.vultr.com",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Cloud de VPS, serveurs dédiés et GPU, avec 250 $ de crédit offert aux nouveaux comptes",
+  "description": "Fournisseur cloud présent dans une trentaine de régions : machines virtuelles dès quelques dollars par mois, serveurs dédiés, GPU NVIDIA et AMD (jusqu'au B200) en machine virtuelle, en serveur dédié ou en grappe, Kubernetes, stockage objet et bases de données gérées. Les nouveaux comptes reçoivent un crédit d'essai qui permet de tester un serveur ou quelques heures de GPU sans payer.",
+  "usage": [
+   "Tester quelques heures de GPU pour un fine-tuning ou de l'inférence avec le crédit offert",
+   "Monter un VPS pour héberger un agent ou un petit service",
+   "Comparer les performances d'un cloud avant d'y déployer un projet"
+  ],
+  "offre": "Nouveaux comptes : 250 $ de crédit gratuit (page vultr.com/promo/try250 ou code 250VULTRFLY ; la page des codes liste aussi 200 $ et 300 $), utilisable pendant 30 jours sur une partie des produits, non cumulable, un seul code par compte, moyen de paiement demandé. Autre option : Vultr double le premier dépôt jusqu'à 100 $ (code VULTRMATCH), crédit valable 12 mois. Offres « pour une durée limitée », sans date de fin annoncée.",
+  "licence": "",
+  "tags": [
+   "vps",
+   "gpu",
+   "cloud",
+   "crédits"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Offre 250 $",
+    "url": "https://www.vultr.com/promo/try250/"
+   },
+   {
+    "label": "Codes promo officiels",
+    "url": "https://www.vultr.com/coupons/"
+   }
+  ],
+  "slug": "vultr",
   "statut": "Noté",
   "coeur": false,
   "lot": 16

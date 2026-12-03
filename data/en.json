@@ -2231,10 +2231,10 @@
    ]
   },
   "clonk": {
-   "_src": "f296402f98",
+   "_src": "e40c571bbe",
    "accroche": "Mac cockpit where a \"Commander\" makes swarms of agents work toward a goal",
    "description": "Mac app that pilots agent swarms (Claude Code, Codex, Cursor, Copilot, Antigravity, Grok, OpenCode, Kimi, Pi) from a single conversation, on your existing subscriptions and across all your machines, local or cloud. One \"Commander\" per project distributes work among agents and loops on a goal (/goal) until it is achieved, including overnight. Built-in iOS simulator, one-click web and TestFlight publishing, iPhone app for tracking, multiplayer work.",
-   "offre": "Free without credits (your own subscriptions), Pro at $12/month, Team at $29/month, 3 days of Pro free. Lifetime license at $99 during Black Friday (until Dec 1, 2026). Mac Apple Silicon only, closed source. Comparisons with T3 Code (\"80% lighter\") come from the publisher.",
+   "offre": "Free without credits (your own subscriptions), Pro at $12/month, Team at $29/month, 3 days of Pro free. Mac Apple Silicon only, closed source. Comparisons with T3 Code (\"80% lighter\") come from the publisher.",
    "usage": [
     "Launch a web or iPhone app and let agents build it overnight",
     "Distribute a project between Claude Code, Codex and Cursor from a single conversation"
@@ -3827,12 +3827,12 @@
    ]
   },
   "fireworks-ai": {
-   "_src": "31f9eaf12f",
-   "accroche": "Inference platform offering free fine-tuning of Muse Glimmer 30B for a limited time",
-   "description": "Inference platform that offers, for a limited time, free fine-tuning of the Muse Glimmer 30B model at $0 until November 30. Inference of the fine-tuned model is then paid, allowing cost estimation.",
-   "offre": "Inference then paid.",
+   "_src": "c425970d3f",
+   "accroche": "Inference and fine-tuning platform for open models",
+   "description": "Inference and fine-tuning platform for open models. It offered fine-tuning of the Muse Glimmer 30B model at $0 until November 30, 2026; that offer has ended. Inference of a fine-tuned model is paid.",
+   "offre": "Free fine-tuning of Muse Glimmer 30B ended on Nov 30, 2026. Inference is paid.",
    "usage": [
-    "Fine-tune Muse Glimmer 30B for free until November 30",
+    "Fine-tune an open model then serve it on the same platform",
     "Plan for the cost of fine-tuned model inference"
    ]
   },
@@ -9284,14 +9284,12 @@
    ]
   },
   "qiniu-cloud-conatus-free": {
-   "_src": "9bcd84b8c8",
-   "accroche": "Temporary free offering from Qiniu Cloud with a daily token quota",
-   "description": "Temporary free offering from Qiniu Cloud, with a daily quota of 100 million tokens, a 1M context, and tool calls. It allows launching agents, with identity verification required at signup. Offer valid until November 30.",
-   "offre": "Until Nov 30; identity verification required.",
+   "_src": "38c94a6b89",
+   "accroche": "Temporary free offer from Qiniu Cloud, ended on November 30, 2026",
+   "description": "Temporary free offer from Qiniu Cloud, with a daily quota of 100 million tokens, a 1M context and tool calls, for launching agents, with identity verification at signup. It ended on November 30, 2026: worth keeping in mind if Qiniu relaunches a similar offer.",
+   "offre": "Ended on Nov 30, 2026.",
    "usage": [
-    "Use up to 100M tokens per day until November 30",
-    "Launch agents with tool calls and 1M context",
-    "Expect identity verification at signup"
+    "Watch for a possible relaunch of Qiniu Cloud's free offer"
    ]
   },
   "qoder": {
@@ -11405,6 +11403,21 @@
     "Write and debug code in many languages",
     "Work remotely on a server or container",
     "Manage Git without leaving the editor"
+   ]
+  },
+  "vultr": {
+   "_src": "f6c57f45e1",
+   "accroche": "Cloud for VPS, dedicated servers and GPUs, with $250 in free credit for new accounts",
+   "description": "Cloud provider in about thirty regions: virtual machines from a few dollars a month, dedicated servers, NVIDIA and AMD GPUs (up to the B200) as virtual machines, bare metal or clusters, Kubernetes, object storage and managed databases. New accounts get trial credit to test a server or a few hours of GPU without paying.",
+   "usage": [
+    "Try a few hours of GPU for fine-tuning or inference with the free credit",
+    "Set up a VPS to host an agent or a small service",
+    "Benchmark a cloud before deploying a project on it"
+   ],
+   "offre": "New accounts: $250 in free credit (vultr.com/promo/try250 page or code 250VULTRFLY; the codes page also lists $200 and $300), usable for 30 days on some products, not combinable, one code per account, payment method required. Another option: Vultr doubles the first deposit up to $100 (code VULTRMATCH), credit valid for 12 months. Offers \"for a limited time\", with no announced end date.",
+   "liens": [
+    "$250 offer",
+    "Official promo codes"
    ]
   },
   "warp": {
