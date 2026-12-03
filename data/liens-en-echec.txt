@@ -9,6 +9,7 @@ cursor-cloud-agents
 datacamp
 designeer-xyz
 driftbase-app
+free-llm-com
 le-chat-mistral
 lovable
 magnific
