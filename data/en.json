@@ -232,7 +232,15 @@
   "sous-titres": "subtitles",
   "film": "film",
   "communauté": "community",
-  "no-code": "no-code"
+  "no-code": "no-code",
+  "contexte long": "long context",
+  "fuites": "leaks",
+  "langue": "language",
+  "nettoyage": "cleanup",
+  "seo ia": "AI SEO",
+  "visibilité": "visibility",
+  "agent personnel": "personal agent",
+  "sans censure": "uncensored"
  },
  "outils": {
   "26-routeurs-llm-injectent-des-outils-malveillants": {
@@ -266,6 +274,16 @@
    "usage": [
     "Find where an agent wastes tokens",
     "Choose a cache, compression or routing tool"
+   ]
+  },
+  "60fps-design": {
+   "_src": "6b738e8077",
+   "accroche": "iOS app animations broken down frame by frame",
+   "description": "UI animations from the best iOS apps, recorded and broken down frame by frame, sorted by gesture (drag, pinch, swipe…) and pattern (carousel, chat, empty state…).",
+   "offre": "Free to explore; PRO at $15 per month or $150 per year (code snippets, motion bentos). MCP is a separate subscription.",
+   "usage": [
+    "Get inspired by a micro-interaction before coding it",
+    "Show an agent the animation to reproduce"
    ]
   },
   "7-prompts-gemini-pour-ameliorer-un-cv": {
@@ -534,6 +552,18 @@
    "usage": [
     "Analyze site SEO",
     "Optimize content for search"
+   ]
+  },
+  "ai-inference-engineering-from-scratch": {
+   "_src": "b2f654161d",
+   "accroche": "Open-source course on inference, from CUDA to production",
+   "description": "Open-source course on inference engineering, from CUDA basics to serving models in production.",
+   "offre": "Free, with a reading site.",
+   "usage": [
+    "Learn inference step by step, from GPU kernel to server"
+   ],
+   "liens": [
+    "Course site"
    ]
   },
   "ai-job-search": {
@@ -1248,6 +1278,16 @@
     "Introduction (Flavio Copes)"
    ]
   },
+  "beam-cloud": {
+   "_src": "182e3350ab",
+   "accroche": "Sandboxes, VMs and GPUs for agents, started in half a second",
+   "description": "Compute for agents: sandboxes, persistent virtual machines and GPUs that start in half a second and are billed only while running. A VM can be cloned into hundreds of copies in seconds.",
+   "offre": "Pay as you go: sandboxes and VMs from $0.06 per hour (1 vCPU, 1 GB), H100s from $2.97 per hour.",
+   "usage": [
+    "Give each agent its own disposable machine",
+    "Clone a prepared environment into dozens of copies"
+   ]
+  },
   "beatapi": {
    "_src": "797c9fd7d0",
    "accroche": "Free beta API for calling DeepSeek, GLM, Gemini and JEV",
@@ -1892,6 +1932,19 @@
     "Discover why end-to-end tests become affordable"
    ]
   },
+  "claude-code-templates": {
+   "_src": "85b2d6068a",
+   "accroche": "Over 2,100 agents, skills, hooks and MCPs for Claude Code, installable in one command",
+   "description": "Open-source catalog and CLI of over 2,100 components for Claude Code: agents, commands, skills, hooks, MCP servers and settings, installable in one command.",
+   "offre": "Free.",
+   "usage": [
+    "Find an existing skill or hook before writing one",
+    "Install a Claude Code component in one command"
+   ],
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "claude-code-un-modele-par-role": {
    "_src": "5c2ac7d045",
    "nom": "Claude Code: one model per role",
@@ -1903,6 +1956,16 @@
     "Assign search to Haiku to reduce costs",
     "Add a critic that tries to break the work"
    ]
+  },
+  "claude-corps": {
+   "_src": "8a3503f442",
+   "accroche": "A year paid $85,000 to build AI tools at a nonprofit",
+   "description": "Program by Anthropic and CodePath: a full-time year for early-career people, placed in nonprofits to build AI tools there. No degree required.",
+   "offre": "$85,000 salary, health coverage, a CodePath employee position for 12 months. Host organizations are US nonprofits.",
+   "usage": [
+    "Apply for a first AI job without a degree"
+   ],
+   "nom": "Claude Corps (Anthropic and CodePath)"
   },
   "claude-cowork-postule-a-50-offres-en-30-min": {
    "_src": "5a088d99e1",
@@ -2621,15 +2684,19 @@
    ]
   },
   "cursor": {
-   "_src": "816486e700",
-   "accroche": "Code editor with built-in AI for writing and editing code",
-   "description": "Code editor with built-in AI that lets you modify multiple files from a single request, complete code while typing, and ask questions about your project's codebase. Freemium model.",
+   "_src": "f2fb7a3aad",
+   "accroche": "AI-powered code editor (formerly Cursor) for writing and editing code",
+   "description": "Code editor with built-in AI that can edit several files from a single request, complete code as you type and answer questions about your project's code. Since December 2026, Cursor is called Grok Build (xAI): the app becomes Grok Build Desktop, with a companion terminal app; cloud agents, the IDE and model choice stay. Freemium plan.",
    "offre": "The automatic student discount closed on June 25, 2026.",
    "usage": [
     "Modify multiple files from a single request",
     "Complete code while typing",
     "Ask questions about your project's codebase"
-   ]
+   ],
+   "liens": [
+    "Announcement: Cursor becomes Grok Build"
+   ],
+   "nom": "Grok Build (formerly Cursor)"
   },
   "cursor-cloud-agents": {
    "_src": "0e2ba92b17",
@@ -2993,6 +3060,16 @@
     "Limit what an agent can modify on your machine"
    ]
   },
+  "docker-vmm": {
+   "_src": "d3b4623e6c",
+   "accroche": "Docker Desktop's VM engine, faster than WSL 2",
+   "description": "Docker Desktop's virtual machine engine that replaces WSL 2 (or the Apple engine) to run the Linux VM behind containers. Docker reports code searches 19.5 times faster and Git worktree checkouts 6.8 times faster than with WSL 2.",
+   "offre": "Included in Docker Desktop, on Windows, macOS and Linux; enable it in the settings (Virtual Machine Manager).",
+   "usage": [
+    "Speed up development containers on Windows",
+    "Run agents in containers with faster disk access"
+   ]
+  },
   "docling-ibm": {
    "_src": "ae45ea74fb",
    "accroche": "Converts PDFs to Markdown while preserving tables and formulas",
@@ -3240,6 +3317,20 @@
     "Have multiple agents work without Git conflicts",
     "Review and merge the best result"
    ]
+  },
+  "emilien-powlisher": {
+   "_src": "595b3d3d08",
+   "accroche": "Field report: hosting your AI agent on a VPS and reaching it from China",
+   "description": "Two threads in French: moving a personal AI agent from a Mac mini at home to a VPS in Switzerland after a power outage, then the \"router of death\" set up on that Zurich server (Cloudflare tunnel, changing ports and protocols) to reach 25 out of 25 services from Shanghai, behind the Great Firewall.",
+   "offre": "",
+   "usage": [
+    "Plan moving your personal agent to a server",
+    "Keep access to your AI tools while traveling"
+   ],
+   "liens": [
+    "Router thread (Shanghai)"
+   ],
+   "nom": "Émilien: an AI agent on a Swiss VPS (powlisher's threads)"
   },
   "enhance-qa": {
    "_src": "32fe51b466",
@@ -4637,10 +4728,10 @@
    ]
   },
   "halo-competition-white-circle": {
-   "_src": "05682e1f71",
+   "_src": "3990e127e3",
    "accroche": "Online post-training competition, $200,000 in prizes, register before Nov 30",
-   "description": "Online post-training competition for open models from Dec 1 to 10, 2026, on the open source Halo framework (SFT to multi-turn RL). 19 tracks (gpt-oss, Gemma, Mistral, Inkling, Nemotron…), teams of 1 to 4.",
-   "offre": "Registration before Nov 30, 2026. $200,000 in prizes ($30k, $15k and $10k for the podium) and $1.5M in compute and API credits (OpenAI, Google DeepMind, Mistral, Hugging Face, Modal, OpenRouter…). Open to AI researchers, engineers and PhD students.",
+   "description": "Online post-training competition for open models from December 1 to 10, 2026, on the open-source Halo framework (from SFT to multi-turn RL). 19 tracks (gpt-oss, Gemma, Mistral, Inkling, Nemotron…), teams of 1 to 4, run with 14 AI companies.",
+   "offre": "Registration closed on November 30, 2026. Compute raised to $5M, prizes raised to $400,000 in cash and credits, several thousand participants accepted.",
    "usage": [
     "Learn post-training with free compute",
     "Win API credits as a team"
@@ -5191,6 +5282,20 @@
     "Proofread an article or email written by Claude"
    ]
   },
+  "hy-hybridai": {
+   "_src": "3142b0bfe0",
+   "accroche": "Mail and calendar agent that asks before acting, also on WhatsApp",
+   "description": "Hy is HybridAI's personal agent: it checks your mail and calendar (Gmail, Google Calendar or Microsoft 365) every half hour, flags what needs your attention and takes action, always asking before sending or changing anything. Also reachable on WhatsApp. HybridClaw is the same company's business agent, with business skills, approval tiers and EU hosting.",
+   "offre": "",
+   "usage": [
+    "Get a daily list of emails that need a reply",
+    "Have an agent answer from WhatsApp"
+   ],
+   "liens": [
+    "HybridAI (HybridClaw)"
+   ],
+   "nom": "Hy and HybridClaw (HybridAI)"
+  },
   "hyper3d": {
    "_src": "1db775f7fe",
    "accroche": "AI 3D creation: objects with Rodin, scenes with WorldGen",
@@ -5285,6 +5390,17 @@
     "Test a diffusion model for text generation",
     "Connect Mercury as a model in OpenBot"
    ]
+  },
+  "inference-engineering-guide": {
+   "_src": "7e612d2595",
+   "accroche": "Learn LLM inference with diagrams, calculators and quizzes",
+   "description": "Interactive guide to AI model inference, based on Philip Kiely's book (Baseten, 2026): GPU hardware, vLLM, SGLang, TensorRT-LLM, quantization, KV cache and autoscaling, with animated diagrams, calculators and quizzes.",
+   "offre": "Free, online.",
+   "usage": [
+    "Understand what makes a model fast or slow to serve",
+    "Estimate the memory needed for a model and its KV cache"
+   ],
+   "nom": "Inference Engineering (interactive guide)"
   },
   "inference-optimisation-skill": {
    "_src": "8e410ee8e0",
@@ -5965,6 +6081,15 @@
     "Avoid oversizing a sorting task"
    ]
   },
+  "leakix": {
+   "_src": "b142a488bc",
+   "accroche": "Search exposed services and leaks on the Internet",
+   "description": "Search engine for exposed services and leaks on the Internet (open databases, configuration files, vulnerabilities), like Shodan, with reports and alerts.",
+   "offre": "Free with results delayed by 15 days and 3,000 API requests; Bounty Hunter at €25 per month, Enterprise at €350 per month.",
+   "usage": [
+    "Check that none of your servers exposes a database or a .env file"
+   ]
+  },
   "learn-ratishfolio-com": {
    "_src": "c0e3388fee",
    "accroche": "Learning resources gathered on a single site",
@@ -6069,6 +6194,15 @@
     "Indicate which instruction file takes precedence in case of conflict",
     "Add the phrase in AGENTS.md or CLAUDE.md",
     "Test the rule on a project with old instructions"
+   ]
+  },
+  "ling-3-1-flash-uncensored": {
+   "_src": "c7b7c0aed1",
+   "accroche": "Uncensored model with 1 million tokens, built for cybersecurity",
+   "description": "Uncensored version of Ling 3.1 Flash offered by Lyber, with a one-million-token context. Announced at 86.73% on CyberGym, ahead of Mythos 5 (83.8%).",
+   "offre": "$0.29 per million input tokens and $0.99 per million output tokens. Zero data retention (ZDR) on eligible hosted routes.",
+   "usage": [
+    "Test a model without refusals on authorized offensive security tasks"
    ]
   },
   "lintapple": {
@@ -6410,6 +6544,19 @@
     "Add detail to a low-resolution video"
    ]
   },
+  "magnitude": {
+   "_src": "2e06b755ba",
+   "accroche": "Run large open models by splitting them across GPU, RAM and SSD",
+   "description": "Open-source inference engine that splits a model across GPU, RAM and SSD to run large open models on ordinary Macs and PCs (Apple Silicon, NVIDIA, AMD, Intel or CPU only).",
+   "offre": "Free. Inkling 2 Mini announced at 54 tok/s on an RTX 3060 (12 GB), 80 tok/s on a Mac mini M5 Pro (48 GB) and 396 tok/s on an RTX 5090; DeepSeek V4.1 Flash on a single gaming GPU.",
+   "usage": [
+    "Run Inkling 2 Mini on a 12 GB graphics card",
+    "Try a model too big for your VRAM"
+   ],
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "mainplane": {
    "_src": "577d7147a4",
    "accroche": "Self-hosted agent harness that connects your computers and is controlled from your phone",
@@ -6421,6 +6568,16 @@
    ],
    "liens": [
     "GitHub repo"
+   ]
+  },
+  "manicule": {
+   "_src": "e512325e87",
+   "accroche": "See whether AI assistants recommend your product, and why",
+   "description": "AI assistant visibility tool: measures how often ChatGPT, Gemini, Google AI Overviews and Claude recommend your product over your competitors, explains why and suggests what to fix (docs, pages, agent-readable content).",
+   "offre": "Until February 1, 2027: free, no credit card (credits provided by YC). After that, from $79 per month.",
+   "usage": [
+    "Track what ChatGPT, Gemini or Claude say about your project",
+    "Make your documentation easier for agents to recommend"
    ]
   },
   "manim-manimgx": {
@@ -6961,6 +7118,16 @@
     "Verify that a quantization does not degrade a model too much"
    ]
   },
+  "mobbin": {
+   "_src": "8be6b75380",
+   "accroche": "600,000 real app screens for inspiration, also available over MCP",
+   "description": "Design reference library: over 600,000 screens from real mobile apps and websites, searchable by screen, flow or animation. Offers an MCP server so agents can search it for examples.",
+   "offre": "Free with limited access; Pro at €10 per month (billed yearly), with MCP and all apps.",
+   "usage": [
+    "Find how other apps design a screen or a flow",
+    "Give an agent interface references over MCP"
+   ]
+  },
   "modal": {
    "_src": "6f765ae107",
    "accroche": "Serverless GPU compute and sandboxes launched from Python code",
@@ -7002,6 +7169,19 @@
    "usage": [
     "Identify open model variants without refusal",
     "Compare their behavior with original models"
+   ]
+  },
+  "mole": {
+   "_src": "daa7d023b2",
+   "accroche": "Clean up your Mac or PC, from the command line or an app",
+   "description": "Open-source disk cleaner for Mac and PC: clears caches, logs and app leftovers, uninstalls cleanly and shows what takes up space. A fast CLI plus native Mac and Windows apps.",
+   "offre": "Free. Install with Homebrew or from the repository.",
+   "usage": [
+    "Free up space taken by dev and model caches",
+    "Uninstall an app along with all its files"
+   ],
+   "liens": [
+    "GitHub repository"
    ]
   },
   "mongodb": {
@@ -7525,6 +7705,15 @@
    "usage": [
     "Index a large stock of PDFs for RAG without GPU",
     "Give an agent a quick first pass on submitted documents"
+   ]
+  },
+  "og-computer": {
+   "_src": "9d71ad85f9",
+   "accroche": "Gallery of link preview images for inspiration",
+   "description": "Gallery of Open Graph images and videos (the previews shown when a link is shared), sorted by brand, category and page type.",
+   "offre": "Free.",
+   "usage": [
+    "Find ideas for your site's share image"
    ]
   },
   "ogentic-router": {
@@ -8345,6 +8534,16 @@
     "Validate each agent action on the phone"
    ]
   },
+  "photopea": {
+   "_src": "df4350aaba",
+   "accroche": "Photoshop in the browser, no install",
+   "description": "Online image editor close to Photoshop (layers, PSD, effects, text) that runs entirely in the browser: files are not uploaded to a server.",
+   "offre": "Free with ads; Premium version without ads.",
+   "usage": [
+    "Open and edit a PSD file without Photoshop",
+    "Quickly touch up an image without installing anything"
+   ]
+  },
   "phuryn-pm-skills": {
    "_src": "2b26d5c6c4",
    "accroche": "Skills for product management work",
@@ -8866,6 +9065,15 @@
     "Code with an agent integrated into the editor",
     "Use Flash models for free to code",
     "Delegate a coding task to the IDE's agent"
+   ]
+  },
+  "qualia-quadrillion": {
+   "_src": "1b70bf5ad9",
+   "accroche": "Agent that runs research experiments on its own, in parallel",
+   "description": "Quadrillion Labs' autonomous AI researcher: it generates hundreds of ideas, runs experiments in parallel (for example model training on GPUs), interprets the results and iterates over long periods, on your machine or in the cloud.",
+   "offre": "",
+   "usage": [
+    "Run a series of training experiments without driving each one"
    ]
   },
   "quarto": {
@@ -9859,6 +10067,16 @@
     "Consult Stripe documentation from the agent without leaving the project"
    ]
   },
+  "subq-savant": {
+   "_src": "fe8b397905",
+   "accroche": "Model with a 4-million-token context, to read a whole repository at once",
+   "description": "Subquadratic's reasoning model, built on a \"subquadratic\" architecture rather than a classic transformer, with a 4-million-token context window. Designed to reason over large code repositories, long agent histories or hundreds of documents.",
+   "offre": "Announced at $0.10 per million input tokens and $0.50 per million output tokens, with no long-context surcharge, about 20 times cheaper than Sonnet according to the vendor. There is also SubQ Snap, a long-context decision model.",
+   "usage": [
+    "Analyze a whole code repository in a single request",
+    "Query hundreds of documents without RAG chunking"
+   ]
+  },
   "supabase": {
    "_src": "8586171b87",
    "accroche": "Hosted PostgreSQL with authentication, storage, API and real-time",
@@ -10301,6 +10519,15 @@
    "usage": [
     "Try models via API without providing a credit card",
     "Prototype an AI app with the free allocation"
+   ]
+  },
+  "tongue-desert-ant": {
+   "_src": "b0e17090a9",
+   "accroche": "Detect the language of a three-word text, on device",
+   "description": "2 MB language detection model that runs on device and recognizes 84 languages (31 scripts) from three words. On three-word FLORES-200 samples, it scores 0.933 versus 0.887 for a 293 MB detector.",
+   "offre": "",
+   "usage": [
+    "Route a message to the right language without a cloud call"
    ]
   },
   "toolhive": {

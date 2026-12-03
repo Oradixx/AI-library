@@ -1139,14 +1139,14 @@
   "lot": 1
  },
  {
-  "nom": "Cursor",
+  "nom": "Grok Build (ex-Cursor)",
   "theme": "Agents de code (IDE et terminal)",
-  "url": "https://cursor.com",
+  "url": "https://grok.com/product/build",
   "tarif": [
    "Freemium"
   ],
   "statut": "Noté",
-  "description": "Éditeur de code avec IA intégrée, qui permet de modifier plusieurs fichiers à partir d'une seule demande, de compléter du code pendant la frappe et de poser des questions sur le code de son projet. Formule freemium.",
+  "description": "Éditeur de code avec IA intégrée, qui permet de modifier plusieurs fichiers à partir d'une seule demande, de compléter du code pendant la frappe et de poser des questions sur le code de son projet. Depuis décembre 2026, Cursor s'appelle Grok Build (xAI) : l'appli devient Grok Build Desktop, avec une appli de terminal ; agents cloud, IDE et choix du modèle restent. Formule freemium.",
   "offre": "La remise étudiante automatique a fermé le 25 juin 2026.",
   "licence": "",
   "tags": [
@@ -1155,14 +1155,20 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "cursor",
-  "accroche": "Éditeur de code avec IA intégrée pour écrire et modifier du code",
+  "accroche": "Éditeur de code avec IA intégrée (ex-Cursor) pour écrire et modifier du code",
   "usage": [
    "Modifier plusieurs fichiers à partir d'une seule demande",
    "Compléter du code pendant la frappe",
    "Poser des questions sur le code de son projet"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Annonce : Cursor devient Grok Build",
+    "url": "https://x.com/grok/status/2127826555468661187"
+   }
+  ]
  },
  {
   "nom": "Mistral Vibe",
@@ -20642,8 +20648,8 @@
    "Gratuit"
   ],
   "statut": "Noté",
-  "description": "Concours de post-entraînement de modèles ouverts en ligne du 1er au 10 décembre 2026, sur le framework open source Halo (SFT jusqu'au RL multi-tours). 19 parcours (gpt-oss, Gemma, Mistral, Inkling, Nemotron…), équipes de 1 à 4.",
-  "offre": "Inscription avant le 30 novembre 2026. 200 000 $ de prix (30 k, 15 k et 10 k pour le podium) et 1,5 M$ de crédits de calcul et d'API (OpenAI, Google DeepMind, Mistral, Hugging Face, Modal, OpenRouter…). Ouvert aux chercheurs, ingénieurs et doctorants IA.",
+  "description": "Concours de post-entraînement de modèles ouverts en ligne du 1er au 10 décembre 2026, sur le framework open source Halo (SFT jusqu'au RL multi-tours). 19 parcours (gpt-oss, Gemma, Mistral, Inkling, Nemotron…), équipes de 1 à 4, organisé avec 14 entreprises d'IA.",
+  "offre": "Inscriptions closes depuis le 30 novembre 2026. Calcul porté à 5 M$, prix portés à 400 000 $ en argent et crédits, plusieurs milliers de participants acceptés.",
   "licence": "",
   "tags": [
    "concours",
@@ -20669,7 +20675,8 @@
     "label": "Framework Halo sur GitHub",
     "url": "https://github.com/whitecircle/halo"
    }
-  ]
+  ],
+  "offre_fin": "2026-12-10"
  },
  {
   "nom": "Zed",
@@ -27860,5 +27867,571 @@
    }
   ],
   "offre_fin": "2027-01-07"
+ },
+ {
+  "nom": "SubQ Savant (Subquadratic)",
+  "theme": "API des grands labos et clouds",
+  "url": "https://subq.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Modèle de raisonnement de Subquadratic, sur une architecture « sous-quadratique » plutôt qu'un transformeur classique, avec une fenêtre de contexte de 4 millions de tokens. Pensé pour raisonner sur de gros dépôts de code, de longs historiques d'agent ou des centaines de documents.",
+  "offre": "Annoncé à 0,10 $ par million de tokens en entrée et 0,50 $ en sortie, sans surcoût pour le contexte long, soit environ 20 fois moins cher que Sonnet selon l'éditeur. Existe aussi SubQ Snap, un modèle de décision à contexte long.",
+  "licence": "",
+  "tags": [
+   "contexte long",
+   "api",
+   "modèle"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/alex_whedon/status/2128158992551587996",
+  "slug": "subq-savant",
+  "accroche": "Modèle à 4 millions de tokens de contexte, pour lire un dépôt entier d'un coup",
+  "usage": [
+   "Analyser un dépôt de code entier en une seule requête",
+   "Interroger des centaines de documents sans découpage RAG"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Manicule",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://manicule.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Outil de visibilité auprès des assistants IA : mesure à quelle fréquence ChatGPT, Gemini, les AI Overviews de Google et Claude recommandent ton produit plutôt que tes concurrents, explique pourquoi et propose quoi corriger (docs, pages, contenus lisibles par les agents).",
+  "offre": "Jusqu'au 1er février 2027 : gratuit, sans carte bancaire (crédits offerts par YC). Ensuite, à partir de 79 $ par mois.",
+  "licence": "",
+  "tags": [
+   "seo ia",
+   "marketing",
+   "visibilité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/NamanBansal0611/status/2128176773854884324",
+  "slug": "manicule",
+  "accroche": "Voir si les assistants IA recommandent ton produit, et pourquoi",
+  "usage": [
+   "Suivre ce que ChatGPT, Gemini ou Claude disent de son projet",
+   "Rendre sa documentation plus facile à recommander par les agents"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "offre_fin": "2027-02-01"
+ },
+ {
+  "nom": "Docker VMM",
+  "theme": "Conteneurs et déploiement",
+  "url": "https://docs.docker.com/desktop/features/vmm/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Moteur de machine virtuelle de Docker Desktop qui remplace WSL 2 (ou le moteur Apple) pour faire tourner la VM Linux des conteneurs. Docker annonce des recherches dans le code 19,5 fois plus rapides et des checkouts de worktrees Git 6,8 fois plus rapides qu'avec WSL 2.",
+  "offre": "Inclus dans Docker Desktop, sous Windows, macOS et Linux ; à activer dans les réglages (Virtual Machine Manager).",
+  "licence": "",
+  "tags": [
+   "docker",
+   "vm",
+   "performance"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/twtayaan/status/2128024945003524340",
+  "slug": "docker-vmm",
+  "accroche": "Le moteur de VM de Docker Desktop, plus rapide que WSL 2",
+  "usage": [
+   "Accélérer les conteneurs de développement sous Windows",
+   "Faire tourner des agents dans des conteneurs avec des accès disque plus rapides"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Mole",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://mole.fit",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Nettoyeur de disque open source pour Mac et PC : vide caches, journaux et restes d'applications, désinstalle proprement et montre ce qui occupe la place. Une CLI rapide plus des applis natives Mac et Windows.",
+  "offre": "Gratuit. Installation par Homebrew ou depuis le dépôt.",
+  "licence": "GPL-3.0",
+  "tags": [
+   "mac",
+   "nettoyage",
+   "cli"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/marcus_hohlbein/status/2128042696640225671",
+  "slug": "mole",
+  "accroche": "Nettoyer son Mac ou son PC, en ligne de commande ou en appli",
+  "usage": [
+   "Libérer de la place prise par les caches de dev et de modèles",
+   "Désinstaller une appli avec tous ses fichiers"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/tw93/Mole"
+   }
+  ]
+ },
+ {
+  "nom": "Mobbin",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://mobbin.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Bibliothèque de références de design : plus de 600 000 écrans d'applis mobiles et de sites réels, cherchables par écran, parcours ou animation. Propose un serveur MCP pour que les agents y cherchent des exemples.",
+  "offre": "Gratuit avec accès limité ; Pro à 10 € par mois (facturé à l'année), avec le MCP et toutes les applis.",
+  "licence": "",
+  "tags": [
+   "inspiration",
+   "ui",
+   "mcp"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/nadirmilleback/status/2093413725705314538",
+  "slug": "mobbin",
+  "accroche": "600 000 écrans d'applis réelles pour s'inspirer, aussi accessibles par MCP",
+  "usage": [
+   "Trouver comment d'autres applis conçoivent un écran ou un parcours",
+   "Donner des références d'interface à un agent par MCP"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "og.computer",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://og.computer",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Galerie d'images et de vidéos Open Graph (les aperçus affichés quand on partage un lien), triées par marque, catégorie et type de page.",
+  "offre": "Gratuit.",
+  "licence": "",
+  "tags": [
+   "inspiration",
+   "open graph"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/AinreekAI/status/2128031559194411157",
+  "slug": "og-computer",
+  "accroche": "Galerie d'images d'aperçu de liens pour s'en inspirer",
+  "usage": [
+   "Trouver des idées pour l'image de partage de son site"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Inference Engineering (guide interactif)",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://inferenceengineering.tech",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Guide interactif sur l'inférence des modèles d'IA, tiré du livre de Philip Kiely (Baseten, 2026) : matériel GPU, vLLM, SGLang, TensorRT-LLM, quantification, cache KV et mise à l'échelle, avec schémas animés, calculateurs et quiz.",
+  "offre": "Gratuit, en ligne.",
+  "licence": "",
+  "tags": [
+   "inférence",
+   "cours",
+   "gpu"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/vineetwts/status/2128048103467171954",
+  "slug": "inference-engineering-guide",
+  "accroche": "Apprendre l'inférence des LLM avec schémas, calculateurs et quiz",
+  "usage": [
+   "Comprendre ce qui rend un modèle rapide ou lent à servir",
+   "Estimer la mémoire nécessaire pour un modèle et son cache KV"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "AI Inference Engineering from Scratch",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://github.com/ItWasYou-SAM/AI-INFERENCE-ENGINEERING-FROM-SCRATCH",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Cours open source sur l'ingénierie de l'inférence, des bases de CUDA jusqu'au service de modèles en production.",
+  "offre": "Gratuit, avec un site de lecture.",
+  "licence": "MIT",
+  "tags": [
+   "inférence",
+   "cours",
+   "cuda"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/ItWasYou_SAM/status/2128062003436794249",
+  "slug": "ai-inference-engineering-from-scratch",
+  "accroche": "Cours open source sur l'inférence, de CUDA à la production",
+  "usage": [
+   "Apprendre l'inférence pas à pas, du noyau GPU au serveur"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "liens": [
+   {
+    "label": "Site du cours",
+    "url": "https://ai-inference-engineering-from-scrat.vercel.app"
+   }
+  ]
+ },
+ {
+  "nom": "Beam",
+  "theme": "Sandboxes et isolation",
+  "url": "https://beam.cloud",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Calcul pour agents : sandboxes, machines virtuelles persistantes et GPU qui démarrent en une demi-seconde et ne sont facturés que pendant l'exécution. Une VM peut être clonée en centaines de copies en quelques secondes.",
+  "offre": "À l'usage : sandboxes et VM à partir de 0,06 $ de l'heure (1 vCPU, 1 Go), H100 à partir de 2,97 $ de l'heure.",
+  "licence": "",
+  "tags": [
+   "sandbox",
+   "vm",
+   "gpu"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/mernit/status/2127874110974013783",
+  "slug": "beam-cloud",
+  "accroche": "Sandboxes, VM et GPU pour agents, démarrés en une demi-seconde",
+  "usage": [
+   "Donner à chaque agent sa propre machine jetable",
+   "Cloner un environnement préparé en dizaines de copies"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Claude Code Templates (aitmpl)",
+  "theme": "Packs, listes et gestionnaires",
+  "url": "https://www.aitmpl.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Catalogue et CLI open source de plus de 2 100 composants pour Claude Code : agents, commandes, skills, hooks, serveurs MCP et réglages, installables en une commande.",
+  "offre": "Gratuit.",
+  "licence": "MIT",
+  "tags": [
+   "claude code",
+   "skills",
+   "mcp"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/k2sbhai/status/2128076220449653020",
+  "slug": "claude-code-templates",
+  "accroche": "Plus de 2 100 agents, skills, hooks et MCP pour Claude Code, installables en une commande",
+  "usage": [
+   "Trouver une skill ou un hook déjà écrit avant d'en créer un",
+   "Installer un composant Claude Code en une commande"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/davila7/claude-code-templates"
+   }
+  ]
+ },
+ {
+  "nom": "Qualia (Quadrillion Labs)",
+  "theme": "Agents cloud et équipes autonomes",
+  "url": "https://q.ua/x",
+  "tarif": [],
+  "statut": "À tester",
+  "description": "Chercheur IA autonome de Quadrillion Labs : il génère des centaines d'idées, lance des expériences en parallèle (par exemple de l'entraînement de modèles sur GPU), interprète les résultats et itère sur de longues durées, sur ta machine ou dans le cloud.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "autoresearch",
+   "agent",
+   "recherche"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/echinaceous/status/2127825053349769663",
+  "slug": "qualia-quadrillion",
+  "accroche": "Agent qui mène des expériences de recherche tout seul, en parallèle",
+  "usage": [
+   "Lancer une série d'expériences d'entraînement sans les piloter une à une"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Claude Corps (Anthropic et CodePath)",
+  "theme": "Opportunités, emplois et concours",
+  "url": "https://www.anthropic.com/claude-corps",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Programme d'Anthropic et CodePath : un an à plein temps pour des jeunes en début de carrière, placés dans des associations pour y construire des outils d'IA. Pas de diplôme exigé.",
+  "offre": "Salaire de 85 000 $, couverture santé, poste salarié de CodePath pendant 12 mois. Les structures d'accueil sont des associations américaines.",
+  "licence": "",
+  "tags": [
+   "emploi",
+   "fellowship",
+   "anthropic"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/benmathew/status/2127581564041326887",
+  "slug": "claude-corps",
+  "accroche": "Un an payé 85 000 $ pour construire des outils d'IA dans une association",
+  "usage": [
+   "Postuler à un premier emploi dans l'IA sans diplôme"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Ling 3.1 Flash Uncensored (Lyber)",
+  "theme": "Modèles sans censure (abliterated)",
+  "url": "https://lyber.ai/models/ling-3-1-flash/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Version sans censure de Ling 3.1 Flash proposée par Lyber, avec un contexte d'un million de tokens. Annoncée à 86,73 % sur CyberGym, devant Mythos 5 (83,8 %).",
+  "offre": "0,29 $ par million de tokens en entrée et 0,99 $ en sortie. Sans conservation des données (ZDR) sur les routes hébergées éligibles.",
+  "licence": "",
+  "tags": [
+   "sans censure",
+   "cybersécurité",
+   "api"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/LyberAI/status/2127846597891326201",
+  "slug": "ling-3-1-flash-uncensored",
+  "accroche": "Modèle sans censure à 1 million de tokens, pensé pour la cybersécurité",
+  "usage": [
+   "Tester un modèle sans refus sur des tâches de sécurité offensive autorisées"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "60fps",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://60fps.design",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Animations d'interface des meilleures applis iOS, enregistrées et décomposées image par image, classées par geste (glisser, pincer, balayer…) et par motif (carrousel, chat, état vide…).",
+  "offre": "Gratuit pour explorer ; PRO à 15 $ par mois ou 150 $ par an (extraits de code, motion bentos). Le MCP est un abonnement séparé.",
+  "licence": "",
+  "tags": [
+   "animation",
+   "ios",
+   "inspiration"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Avimanyutwt/status/2127410166610165970",
+  "slug": "60fps-design",
+  "accroche": "Animations d'applis iOS décomposées image par image",
+  "usage": [
+   "S'inspirer d'une micro-interaction avant de la coder",
+   "Montrer à un agent l'animation à reproduire"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Photopea",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://www.photopea.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Éditeur d'images en ligne proche de Photoshop (calques, PSD, effets, texte), qui tourne entièrement dans le navigateur : les fichiers ne sont pas envoyés sur un serveur.",
+  "offre": "Gratuit avec publicité ; version Premium sans publicité.",
+  "licence": "",
+  "tags": [
+   "image",
+   "éditeur",
+   "navigateur"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/nini_webdev/status/2128110906756456701",
+  "slug": "photopea",
+  "accroche": "Un Photoshop dans le navigateur, sans installation",
+  "usage": [
+   "Ouvrir et modifier un fichier PSD sans Photoshop",
+   "Retoucher une image vite, sans rien installer"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "LeakIX",
+  "theme": "Sécurité et conformité",
+  "url": "https://leakix.net",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Moteur de recherche de services exposés et de fuites sur Internet (bases ouvertes, fichiers de configuration, failles), comme Shodan, avec rapports et alertes.",
+  "offre": "Gratuit avec résultats différés de 15 jours et 3 000 requêtes d'API ; Bounty Hunter à 25 € par mois, Enterprise à 350 € par mois.",
+  "licence": "",
+  "tags": [
+   "sécurité",
+   "osint",
+   "fuites"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/MAXdeg0/status/2127863422922453501",
+  "slug": "leakix",
+  "accroche": "Chercher les services exposés et les fuites sur Internet",
+  "usage": [
+   "Vérifier qu'aucun de ses serveurs n'expose une base ou un fichier .env"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Tongue (Desert Ant Labs)",
+  "theme": "Documents, OCR et voix",
+  "url": "https://desertant.com/models/tongue/",
+  "tarif": [],
+  "statut": "Noté",
+  "description": "Modèle de détection de langue de 2 Mo qui tourne sur l'appareil et reconnaît 84 langues (31 écritures) à partir de trois mots. Sur des extraits de trois mots de FLORES-200, il obtient 0,933 contre 0,887 pour un détecteur de 293 Mo.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "langue",
+   "on-device",
+   "nlp"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/desertantlabs/status/2104951400195059960",
+  "slug": "tongue-desert-ant",
+  "accroche": "Détecter la langue d'un texte de trois mots, sur l'appareil",
+  "usage": [
+   "Router un message vers la bonne langue sans appel au cloud"
+  ],
+  "coeur": false,
+  "lot": 15
+ },
+ {
+  "nom": "Magnitude",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://magnitude.run",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Moteur d'inférence open source qui répartit un modèle entre GPU, RAM et SSD pour faire tourner de gros modèles ouverts sur des Mac et PC ordinaires (Apple Silicon, NVIDIA, AMD, Intel ou CPU seul).",
+  "offre": "Gratuit. Inkling 2 Mini annoncé à 54 tok/s sur une RTX 3060 (12 Go), 80 tok/s sur un Mac mini M5 Pro (48 Go) et 396 tok/s sur une RTX 5090 ; DeepSeek V4.1 Flash sur un seul GPU de jeu.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "modèle local",
+   "inférence"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/tomgreenwald/status/2127791383868063874",
+  "slug": "magnitude",
+  "accroche": "Faire tourner de gros modèles ouverts en répartissant GPU, RAM et SSD",
+  "usage": [
+   "Faire tourner Inkling 2 Mini sur une carte graphique de 12 Go",
+   "Tester un modèle trop gros pour sa VRAM"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/magnitudedev/magnitude"
+   }
+  ]
+ },
+ {
+  "nom": "Hy et HybridClaw (HybridAI)",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://gethy.ai",
+  "tarif": [],
+  "statut": "Noté",
+  "description": "Hy est l'agent personnel d'HybridAI : il surveille mails et agenda (Gmail, Google Agenda ou Microsoft 365) toutes les demi-heures, signale ce qui demande ton attention et agit, en demandant toujours avant d'envoyer ou de modifier quoi que ce soit. Joignable aussi sur WhatsApp. HybridClaw est l'agent d'entreprise de la même société, avec des skills métier, des niveaux d'approbation et un hébergement dans l'UE.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "agent personnel",
+   "mail",
+   "whatsapp"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/hybridai_one/status/2109726928315748682",
+  "slug": "hy-hybridai",
+  "accroche": "Agent mail et agenda qui demande avant d'agir, aussi sur WhatsApp",
+  "usage": [
+   "Recevoir chaque jour ce qui demande une réponse dans ses mails",
+   "Faire répondre un agent depuis WhatsApp"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "liens": [
+   {
+    "label": "HybridAI (HybridClaw)",
+    "url": "https://hybridai.one"
+   }
+  ]
+ },
+ {
+  "nom": "Émilien : un agent IA sur VPS suisse (fils de powlisher)",
+  "theme": "Retours d'expérience et comparatifs",
+  "url": "https://x.com/powlisher/status/2113926146089680954",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "description": "Deux fils en français : la migration d'un agent IA personnel d'un Mac mini à la maison vers un VPS en Suisse après une coupure de courant, puis le « routeur de la muerte » monté sur ce serveur à Zurich (tunnel Cloudflare, ports et protocoles changeants) pour joindre 25 services sur 25 depuis Shanghai, derrière le Great Firewall.",
+  "offre": "",
+  "licence": "",
+  "tags": [
+   "vps",
+   "agent personnel",
+   "réseau"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/powlisher/status/2113926146089680954",
+  "slug": "emilien-powlisher",
+  "accroche": "Retour d'expérience : héberger son agent IA sur un VPS et le joindre depuis la Chine",
+  "usage": [
+   "Préparer la migration de son agent personnel vers un serveur",
+   "Garder l'accès à ses outils d'IA en voyage"
+  ],
+  "coeur": false,
+  "lot": 15,
+  "liens": [
+   {
+    "label": "Fil du routeur (Shanghai)",
+    "url": "https://x.com/powlisher/status/2118573093958639977"
+   }
+  ]
  }
 ]
