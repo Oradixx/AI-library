@@ -1,4 +1,4 @@
-# AI library : index complet (1055 outils)
+# AI library : index complet (1058 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -63,6 +63,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - MonoCode — Claude Code, Codex, Cursor et OpenCode dans une seule fenêtre à onglets. Gratuit, Open source. https://github.com/hardbeat920/monocode (monocode)
 - Nimbalyst — Un espace visuel (documents, maquettes, diffs) autour de Claude Code et Codex. Gratuit, Open source. https://nimbalyst.com (nimbalyst)
 - OpenChamber — L'interface graphique open source pour OpenCode. Gratuit, Open source. https://openchamber.dev (openchamber)
+- OpenWork — Alternative open source à Claude Cowork : des agents travaillent sur vos fichiers, avec le modèle de votre choix. Gratuit, Open source. [Agent : Serveur MCP] https://openworklabs.com (openwork)
 - Orca — Envoyer un prompt à plusieurs agents et comparer leurs diffs. Gratuit, Open source. https://orca.dev (orca-dev)
 - Paperclip — Appli open source pour diriger des agents autonomes comme une équipe. Gratuit, Open source. https://github.com/paperclipai/paperclip (paperclip)
 - Paradev (ex-Superset) — Un worktree et une branche par tâche, pour vos agents CLI existants. Gratuit, Open source. https://github.com/ParadevAI/Paradev (paradev)
@@ -563,7 +564,8 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - DigitalOcean — Fournisseur de cloud et de VPS pour héberger sites et applications. Payant. https://www.digitalocean.com (digitalocean)
 - GitHub Codespaces — Environnement de développement dans le cloud, ouvert depuis un dépôt GitHub. Freemium, Étudiant. https://github.com/features/codespaces (github-codespaces)
 - GitHub Pages — Hébergement gratuit de sites statiques directement depuis un dépôt GitHub. Gratuit. https://pages.github.com (github-pages)
-- Google Cloud (e2-micro + essai) — Petite VM gratuite sans limite de durée et crédit d'essai sur Google Cloud. Freemium, Essai. https://cloud.google.com/free (google-cloud-e2-micro-essai)
+- Google Cloud — Cloud de Google avec 300 $ de crédit pour les nouveaux clients et une vingtaine de produits gratuits chaque mois. Crédits, Freemium. https://cloud.google.com/free (google-cloud)
+- Google Cloud (e2-micro + essai) — Petite VM gratuite sans limite de durée et crédit d'essai sur Google Cloud. Freemium, Essai. Déclinaison de Google Cloud. https://cloud.google.com/free (google-cloud-e2-micro-essai)
 - Heroku — Plateforme pour déployer des applications sans gérer de serveur. Étudiant. [Agent : Serveur MCP] https://www.heroku.com (heroku)
 - Hetzner Cloud — VPS fiable et peu cher pour héberger vos services en continu. Payant. https://www.hetzner.com/cloud (hetzner-cloud)
 - Hugging Face Spaces — Hébergement de démos d'IA et de sites statiques sur Hugging Face. Freemium. https://huggingface.co/spaces (hugging-face-spaces)
@@ -574,7 +576,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Oracle Cloud Always Free — Machines virtuelles ARM et AMD gratuites sans limite de durée chez Oracle. Gratuit. https://www.oracle.com/cloud/free/ (oracle-cloud-always-free)
 - OVH VPS — Serveur privé virtuel sous Debian chez OVHcloud, hébergeur français. Payant. [Agent : Serveur MCP] https://www.ovhcloud.com/fr/vps/ (ovh-vps)
 - Render — Hébergement d'applications web avec une offre gratuite qui se met en veille. Gratuit. [Agent : Serveur MCP] https://render.com (render)
-- Scaleway — Serveurs virtuels d'un hébergeur français, facturés à l'heure. Payant. https://www.scaleway.com (scaleway)
+- Scaleway — Cloud français : VPS à l'heure et GPU à la minute, avec 100 € de crédit pour un compte Business. Crédits, Payant. https://www.scaleway.com (scaleway)
 - Umbrel — Système pour transformer une machine en serveur maison avec des applis à installer. Gratuit, Open source. https://umbrel.com (umbrel)
 - Vercel — Déploiement de sites et d'applications front-end depuis un dépôt Git. Freemium. [Agent : Skill, Serveur MCP, Plugin] https://vercel.com (vercel)
 - Vultr — Cloud de VPS, serveurs dédiés et GPU, avec 250 $ de crédit offert aux nouveaux comptes. Crédits, Payant. https://www.vultr.com (vultr)
@@ -788,6 +790,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Syntax Highlight — Colore le code source dans les aperçus Coup d'œil du Finder. Gratuit. https://github.com/sbarex/SourceCodeSyntaxHighlight (syntax-highlight)
 - Tacit (casque à parole silencieuse) — Casque qui lit les mouvements des lèvres pour écrire ou parler à son IA sans un bruit. Payant. https://www.tacit.ai (tacit-headphones)
 - wBlock — Bloque les publicités et les traqueurs dans Safari. Gratuit. https://github.com/0xCUB3/wBlock (wblock)
+- yt-dlp — Télécharge vidéos, audio et sous-titres de YouTube et de milliers d'autres sites en ligne de commande. Gratuit, Open source. https://github.com/yt-dlp/yt-dlp (yt-dlp)
 
 ### Sites, docs et publication web
 

@@ -346,7 +346,7 @@
   ],
   "statut": "À tester",
   "description": "Outil qui réunit une équipe de collègues IA nommés, chacun pilotant un agent de code ou un modèle : Claude Code, Codex, Gemini CLI, ACP, OpenRouter, Ollama ou LM Studio. Il permet de répartir le travail entre eux et de brancher des modèles locaux. Licence Apache-2.0.",
-  "offre": "Exige CopilotKit Intelligence, télémétrie.",
+  "offre": "Gratuit (Apache-2.0), Docker optionnel. À ne pas confondre avec OpenDuet de CopilotKit, fondu dans OpenBot.",
   "licence": "Apache-2.0",
   "tags": [
    "agent",
@@ -2478,7 +2478,8 @@
    "Surveiller le trafic sortant pour éviter les frais"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "google-cloud"
  },
  {
   "nom": "AWS (Free plan, Lightsail, S3)",
@@ -26085,28 +26086,36 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://www.scaleway.com",
   "tarif": [
+   "Crédits",
    "Payant"
   ],
   "statut": "Noté",
-  "description": "Fournisseur cloud français qui loue des instances virtuelles facturées à l'heure, avec stockage et réseau séparés. Une instance éteinte cesse d'être facturée, sauf l'adresse IPv4 flexible, qui reste facturée tant qu'elle n'est pas supprimée.",
-  "offre": "Pas d'offre gratuite permanente relevée ; facturation à l'heure, stockage facturé à part.",
+  "description": "Fournisseur cloud français qui loue des instances virtuelles facturées à l'heure, avec stockage et réseau séparés, et des instances GPU NVIDIA facturées à la minute (L4, L40S, H100, jusqu'au B300), conformes HDS. Une instance éteinte cesse d'être facturée, sauf l'adresse IPv4 flexible, qui reste facturée tant qu'elle n'est pas supprimée.",
+  "offre": "100 € de crédit offert à la création d'un compte Business (page d'inscription GPU). GPU dès 0,75 € de l'heure (L4), 1,14 € (L40S), 2,73 € (H100 PCIe), facturés à la minute. Pas d'offre gratuite permanente ; stockage facturé à part.",
   "licence": "",
   "tags": [
    "vps",
    "europe",
-   "cloud"
+   "cloud",
+   "gpu"
   ],
   "source": "Recherche des incontournables",
   "post": "",
   "slug": "scaleway",
-  "accroche": "Serveurs virtuels d'un hébergeur français, facturés à l'heure",
+  "accroche": "Cloud français : VPS à l'heure et GPU à la minute, avec 100 € de crédit pour un compte Business",
   "usage": [
    "Héberger un serveur Linux ou un site sur une machine virtuelle en Europe",
-   "Tester une application puis supprimer l'instance",
+   "Tester un fine-tuning ou de l'inférence sur GPU avec le crédit offert",
    "Installer un VPN ou un service personnel sur un petit serveur"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "liens": [
+   {
+    "label": "Offre GPU 100 €",
+    "url": "https://www.scaleway.com/en/gpu-instances-signup/"
+   }
+  ]
  },
  {
   "nom": "RunPod",
@@ -27500,7 +27509,7 @@
   ],
   "statut": "",
   "description": "Concours de création par IA organisé par ElevenLabs, en trois catégories : film et série, clip musical, jeu. Chaque outil partenaire dote ses propres prix pour les œuvres qui l'utilisent et le citent, et propose parfois une réduction ou des crédits aux participants. Inscription gratuite.",
-  "offre": "Inscriptions jusqu'au 7 janv. 2027 ; résultats vers le 11 févr. 2027. Prix partenaires de 500 $ à 22 000 $ par outil. Offres des partenaires : https://submit.chromaawards.com/pack (la plupart épuisées ou expirées début décembre 2026).",
+  "offre": "Inscriptions jusqu'au 7 janv. 2027 ; résultats vers le 11 févr. 2027. Prix partenaires de 500 $ à 22 000 $ par outil. Pack d'offres partenaires (https://submit.chromaawards.com/pack) : au 4 déc. 2026, 14 offres sur 29 sont épuisées ou terminées (ElevenCreative, Runware, Kling, OpenArt, Meshy, fal, MiniMax, PixVerse, LTX, Adobe…) ; restent CapCut, Floyo, Hyper3D, Creatify, TapNow, Wonder Studios, Astorie, Oxen, Reactor, Luma, VEED, Rosebud, SpriteCook, Nimble Fox et Cantina.",
   "licence": "",
   "tags": [
    "concours",
@@ -29674,6 +29683,111 @@
    }
   ],
   "slug": "vultr",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Google Cloud",
+  "slug": "google-cloud",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://cloud.google.com/free",
+  "tarif": [
+   "Crédits",
+   "Freemium"
+  ],
+  "accroche": "Cloud de Google avec 300 $ de crédit pour les nouveaux clients et une vingtaine de produits gratuits chaque mois",
+  "description": "Plateforme cloud de Google : machines virtuelles (Compute Engine), conteneurs (Cloud Run, GKE), BigQuery, stockage et API d'IA (Vertex AI, Gemini). Les nouveaux clients reçoivent un crédit d'essai pour une preuve de concept, et plus de 20 produits ont un palier gratuit mensuel sans date de fin, décompté à part du crédit : une VM e2-micro, 5 Go de stockage, 1 To de requêtes BigQuery, 2 millions de requêtes Cloud Run.",
+  "usage": [
+   "Monter un projet de cours en fine-tuning, RAG ou agents avec le crédit d'essai",
+   "Faire tourner un petit service en continu sur la VM e2-micro gratuite",
+   "Analyser des données dans BigQuery sans payer dans la limite du palier gratuit"
+  ],
+  "offre": "Nouveaux clients : 300 $ de crédit sur 90 jours, carte requise mais rien n'est facturé sans passage volontaire au payant ; pas de GPU pendant l'essai. Palier gratuit permanent (dans les régions et limites indiquées) : 1 VM e2-micro, 5 Go Cloud Storage, 1 To BigQuery, 2 M requêtes Cloud Run par mois, entre autres. Gemini Enterprise Plus : 30 jours d'essai.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "crédits",
+   "gpu",
+   "google"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Essai gratuit et palier gratuit",
+    "url": "https://cloud.google.com/free"
+   }
+  ],
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OpenWork",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://openworklabs.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Alternative open source à Claude Cowork : des agents travaillent sur vos fichiers, avec le modèle de votre choix",
+  "description": "Application de bureau (macOS, Windows, Linux) bâtie sur OpenCode, où des agents font un vrai travail sur vos fichiers. Elle accepte votre propre clé API, une connexion ChatGPT ou tout serveur compatible OpenAI, et reprend les skills, plugins compatibles Claude et serveurs MCP d'une installation Cowork. Son serveur MCP apporte les mêmes skills et connexions dans Claude Code, Codex, Cursor ou OpenCode, et une équipe peut les partager et auto-héberger le plan de contrôle.",
+  "usage": [
+   "Confier des tâches sur ses fichiers à un agent sans abonnement Claude",
+   "Retrouver ses skills et serveurs MCP dans Claude Code, Codex et OpenCode à la fois",
+   "Partager une même configuration d'agents avec une équipe"
+  ],
+  "offre": "Application de bureau gratuite (MIT), sans compte. Le dossier ee/ relève d'une licence séparée ; offre équipe et organisations en plus.",
+  "licence": "MIT",
+  "tags": [
+   "agent",
+   "opencode",
+   "bureau",
+   "open source"
+  ],
+  "source": "Inventaire personnel",
+  "post": "",
+  "integrations": [
+   "mcp"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/different-ai/openwork"
+   }
+  ],
+  "slug": "openwork",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "yt-dlp",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://github.com/yt-dlp/yt-dlp",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Télécharge vidéos, audio et sous-titres de YouTube et de milliers d'autres sites en ligne de commande",
+  "description": "Outil en ligne de commande, très suivi, qui télécharge vidéos, pistes audio et sous-titres depuis YouTube et des milliers d'autres sites, avec choix du format et de la qualité. Souvent utilisé par des agents pour récupérer la transcription d'une vidéo. YouTube bloque souvent les adresses IP de serveurs cloud : depuis un VPS, il faut parfois passer par une connexion résidentielle.",
+  "usage": [
+   "Récupérer les sous-titres d'une vidéo pour qu'un agent la résume",
+   "Extraire l'audio d'une vidéo pour la transcrire",
+   "Archiver une playlist en local"
+  ],
+  "offre": "Gratuit et open source (Unlicense).",
+  "licence": "Unlicense",
+  "tags": [
+   "vidéo",
+   "youtube",
+   "cli",
+   "open source"
+  ],
+  "source": "Inventaire personnel",
+  "post": "",
+  "slug": "yt-dlp",
   "statut": "Noté",
   "coeur": false,
   "lot": 16

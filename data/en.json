@@ -1886,10 +1886,10 @@
    ]
   },
   "chroma-awards": {
-   "_src": "19f17abd20",
+   "_src": "17a5606a91",
    "accroche": "International contest for films, music videos and games made with AI, with a pack of partner offers",
    "description": "AI creation contest run by ElevenLabs, in three categories: film and TV, music video, game. Each partner tool funds its own prizes for works that use and credit it, and sometimes offers entrants a discount or credits. Free to enter.",
-   "offre": "Entries until Jan 7, 2027; results around Feb 11, 2027. Partner prizes from $500 to $22,000 per tool. Partner offers: https://submit.chromaawards.com/pack (most used up or expired by early December 2026).",
+   "offre": "Entries until Jan 7, 2027; results around Feb 11, 2027. Partner prizes from $500 to $22,000 per tool. Partner offer pack (https://submit.chromaawards.com/pack): as of Dec 4, 2026, 14 of 29 offers are used up or ended (ElevenCreative, Runware, Kling, OpenArt, Meshy, fal, MiniMax, PixVerse, LTX, Adobe…); still listed: CapCut, Floyo, Hyper3D, Creatify, TapNow, Wonder Studios, Astorie, Oxen, Reactor, Luma, VEED, Rosebud, SpriteCook, Nimble Fox and Cantina.",
    "usage": [
     "Enter a short film, music video or game made with AI",
     "Get credits and discounts on creative tools",
@@ -4509,6 +4509,20 @@
     "Sync bookmarks and passwords between devices",
     "Install extensions from the Chrome Web Store",
     "Debug a web page with DevTools"
+   ]
+  },
+  "google-cloud": {
+   "_src": "d7166bf450",
+   "accroche": "Google's cloud with $300 in credit for new customers and about twenty free products every month",
+   "description": "Google's cloud platform: virtual machines (Compute Engine), containers (Cloud Run, GKE), BigQuery, storage and AI APIs (Vertex AI, Gemini). New customers get trial credit for a proof of concept, and over 20 products have a monthly free tier with no end date, counted separately from the credit: an e2-micro VM, 5 GB of storage, 1 TB of BigQuery queries, 2 million Cloud Run requests.",
+   "usage": [
+    "Build a course project in fine-tuning, RAG or agents with the trial credit",
+    "Run a small always-on service on the free e2-micro VM",
+    "Analyze data in BigQuery for free within the free tier"
+   ],
+   "offre": "New customers: $300 in credit over 90 days, card required but nothing is billed unless you choose to upgrade; no GPUs during the trial. Permanent free tier (within the stated regions and limits): 1 e2-micro VM, 5 GB Cloud Storage, 1 TB BigQuery, 2M Cloud Run requests per month, among others. Gemini Enterprise Plus: 30-day trial.",
+   "liens": [
+    "Free trial and free tier"
    ]
   },
   "google-cloud-e2-micro-essai": {
@@ -8034,10 +8048,10 @@
    ]
   },
   "open-duet-anil-matcha": {
-   "_src": "6dcc17bac7",
+   "_src": "f7a26d9ab4",
    "accroche": "Team of AI coworkers that controls your code agents and models",
    "description": "Tool that brings together a team of named AI coworkers, each controlling a code agent or model: Claude Code, Codex, Gemini CLI, ACP, OpenRouter, Ollama, or LM Studio. It lets you distribute work among them and connect local models. License Apache-2.0.",
-   "offre": "Requires CopilotKit Intelligence, telemetry.",
+   "offre": "Free (Apache-2.0), Docker optional. Not to be confused with CopilotKit's OpenDuet, merged into OpenBot.",
    "usage": [
     "Distribute work among multiple named AI coworkers",
     "Have Claude Code, Codex, and Gemini CLI work together",
@@ -8408,6 +8422,20 @@
    "usage": [
     "Resume an agent task after a restart",
     "Save an agent's progress on a long task"
+   ]
+  },
+  "openwork": {
+   "_src": "b4cdf3452b",
+   "accroche": "Open-source alternative to Claude Cowork: agents work on your files, with the model of your choice",
+   "description": "Desktop app (macOS, Windows, Linux) built on OpenCode, where agents do real work on your files. It accepts your own API key, a ChatGPT sign-in or any OpenAI-compatible server, and brings over the skills, Claude-compatible plugins and MCP servers of a Cowork setup. Its MCP server brings the same skills and connections into Claude Code, Codex, Cursor or OpenCode, and a team can share them and self-host the control plane.",
+   "usage": [
+    "Hand tasks on your files to an agent without a Claude subscription",
+    "Get your skills and MCP servers in Claude Code, Codex and OpenCode at once",
+    "Share one agent setup with a team"
+   ],
+   "offre": "Free desktop app (MIT), no account needed. The ee/ folder has a separate license; team and organization plans on top.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "opus-5-5-100-fichiers-html-creatifs": {
@@ -9933,14 +9961,17 @@
    ]
   },
   "scaleway": {
-   "_src": "2f067bc56f",
-   "accroche": "Virtual servers from a French hoster, billed by the hour",
-   "description": "French cloud provider that rents virtual instances billed by the hour, with separate storage and network. A stopped instance stops being billed, except for the flexible IPv4 address, which remains billed until deleted.",
-   "offre": "No permanent free offer found; hourly billing, storage billed separately.",
+   "_src": "428bbfd975",
+   "accroche": "French cloud: hourly VPS and per-minute GPUs, with €100 in credit for a Business account",
+   "description": "French cloud provider that rents virtual instances billed by the hour, with separate storage and network, and NVIDIA GPU instances billed by the minute (L4, L40S, H100, up to the B300), HDS compliant. A stopped instance stops being billed, except for the flexible IPv4 address, which remains billed until deleted.",
+   "offre": "€100 in free credit when you create a Business account (GPU signup page). GPUs from €0.75 an hour (L4), €1.14 (L40S), €2.73 (H100 PCIe), billed by the minute. No permanent free offer; storage billed separately.",
    "usage": [
     "Host a Linux server or website on a virtual machine in Europe",
-    "Test an application then delete the instance",
+    "Try fine-tuning or inference on a GPU with the free credit",
     "Install a VPN or personal service on a small server"
+   ],
+   "liens": [
+    "€100 GPU offer"
    ]
   },
   "scrapling": {
@@ -11632,6 +11663,17 @@
     "Prepare documents for search or RAG",
     "Compare results on OmniParsingBench"
    ]
+  },
+  "yt-dlp": {
+   "_src": "003bc5a2fc",
+   "accroche": "Downloads video, audio and subtitles from YouTube and thousands of other sites from the command line",
+   "description": "Widely followed command line tool that downloads videos, audio tracks and subtitles from YouTube and thousands of other sites, with a choice of format and quality. Often used by agents to fetch a video's transcript. YouTube often blocks cloud server IP addresses: from a VPS you sometimes need a residential connection.",
+   "usage": [
+    "Fetch a video's subtitles so an agent can summarize it",
+    "Extract the audio of a video to transcribe it",
+    "Archive a playlist locally"
+   ],
+   "offre": "Free and open source (Unlicense)."
   },
   "yzhang-markdown-all-in-one": {
    "_src": "86fd1bc1bd",
