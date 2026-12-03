@@ -28969,5 +28969,281 @@
    }
   ],
   "annuaire": true
+ },
+ {
+  "nom": "OpenUsage",
+  "theme": "Coûts, cache et observation",
+  "url": "https://www.openusage.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Barre de menus Mac qui montre les limites de tous vos abonnements IA, la plus proche d'être épuisée en premier",
+  "description": "Application macOS native (Swift) qui suit dans la barre de menus les limites de 12 fournisseurs : Claude, ChatGPT, Cursor, Copilot, Antigravity, Devin, Grok, Ollama, OpenCode, OpenRouter, Z.ai… Elle classe les limites selon ce qui va s'épuiser le plus tôt à votre rythme, gère plusieurs comptes par service (perso et travail) et prévient à 30 % et 10 % restants. La commande openusage donne les mêmes chiffres en JSON pour une statusline, un éditeur ou un agent. On se connecte à chaque compte dans l'app, qui ne lit pas les identifiants des autres outils.",
+  "usage": [
+   "Voir d'un coup d'œil quel abonnement va bloquer avant une longue tâche",
+   "Être prévenu avant d'épuiser le quota hebdomadaire de Claude ou de Codex",
+   "Afficher les limites restantes dans une statusline via la commande openusage"
+  ],
+  "offre": "Gratuit et open source (MIT). macOS 15 ou plus récent ; brew install --cask openusage.",
+  "licence": "MIT",
+  "tags": [
+   "coûts",
+   "quotas",
+   "mac",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/robinebers/openusage"
+   }
+  ],
+  "slug": "openusage",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "CodexBar",
+  "theme": "Coûts, cache et observation",
+  "url": "https://codex.bar",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Les limites de Codex, Claude Code et des autres agents de code dans la barre de menus, avec le compte à rebours",
+  "description": "Petite application de barre de menus de Peter Steinberger, la plus suivie du genre. Elle affiche pour chaque fournisseur les fenêtres de session, hebdomadaires et mensuelles avec le temps restant avant la remise à zéro, les soldes de crédits et les dépenses quand le service les expose. Elle réutilise les connexions existantes (OAuth, clés API, cookies, fichiers locaux) au lieu de demander un mot de passe. Existe sur macOS 14+, en application Linux (Qt 6) et en ligne de commande.",
+  "usage": [
+   "Savoir quand le quota de Codex ou de Claude Code se recharge avant de lancer une grosse tâche",
+   "Suivre ses limites sur Linux comme sur Mac",
+   "Lire ses limites en ligne de commande dans un script"
+  ],
+  "offre": "Gratuit et open source (MIT). brew install --cask codexbar ; paquets Linux et AUR.",
+  "licence": "MIT",
+  "tags": [
+   "coûts",
+   "quotas",
+   "mac",
+   "linux",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/steipete/CodexBar"
+   }
+  ],
+  "slug": "codexbar",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "ccusage",
+  "theme": "Coûts, cache et observation",
+  "url": "https://ccusage.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Rapports de tokens et de coûts des agents de code à partir de leurs fichiers locaux, en une commande",
+  "description": "Outil en ligne de commande qui lit les données que les agents de code laissent sur la machine et en tire des rapports par jour, semaine, mois ou session : tokens, coût estimé, modèles utilisés. Il couvre Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI, Hermes Agent, Kilo, Cline, Goose, Antigravity et une dizaine d'autres. Rien n'est envoyé en ligne. Se lance sans installation avec npx ccusage@latest.",
+  "usage": [
+   "Savoir combien aurait coûté en API un mois d'abonnement Claude Code",
+   "Comparer la consommation de plusieurs agents de code sur une semaine",
+   "Repérer la session qui a consommé le plus de tokens"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "licence": "MIT",
+  "tags": [
+   "coûts",
+   "claude code",
+   "cli",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/ccusage/ccusage"
+   }
+  ],
+  "slug": "ccusage",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Tokscale",
+  "theme": "Coûts, cache et observation",
+  "url": "https://tokscale.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Tableau de bord en terminal des tokens et des coûts de tous vos agents de code",
+  "description": "Outil en ligne de commande avec une interface en terminal qui suit les tokens et les coûts de nombreux agents de code (OpenCode, Claude Code, Codex, Gemini CLI, Copilot CLI, Hermes Agent, OpenClaw…) à partir de leurs fichiers locaux : vues par jour, par heure, par modèle et par session. L'envoi des chiffres vers un classement public est facultatif, par une commande à part.",
+  "usage": [
+   "Voir quels modèles consomment le plus sur une semaine",
+   "Suivre heure par heure sa consommation de plusieurs agents",
+   "Comparer son usage à d'autres sur le classement public, si on le souhaite"
+  ],
+  "offre": "Gratuit et open source (MIT). bunx tokscale@latest.",
+  "licence": "MIT",
+  "tags": [
+   "coûts",
+   "terminal",
+   "cli",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/junhoyeo/tokscale"
+   }
+  ],
+  "slug": "tokscale",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "ClaudeBar",
+  "theme": "Coûts, cache et observation",
+  "url": "https://claudebar.tddworks.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Barre de menus Mac pour les quotas de plus de 20 services de code IA, au-delà de Claude",
+  "description": "Application macOS de barre de menus qui montre la part de quota restante et le compte à rebours de chaque service : Claude, Codex, Gemini, Antigravity, Copilot, Cursor, Kiro, Z.ai, Kimi, MiniMax, OpenCode Go, Mistral Vibe, Windsurf, Warp, ainsi que les soldes de DeepSeek, OpenRouter ou AWS Bedrock. Elle prévient avant l'épuisement. Malgré son nom, c'est la plus large de ces barres de menus.",
+  "usage": [
+   "Suivre au même endroit Kiro, Antigravity, Mistral Vibe et Claude",
+   "Surveiller le solde OpenRouter ou DeepSeek sans ouvrir leur site",
+   "Être prévenu avant la fin d'un forfait de code"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0). macOS 15 ou plus récent ; brew install --cask claudebar.",
+  "licence": "Apache-2.0",
+  "tags": [
+   "coûts",
+   "quotas",
+   "mac",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/tddworks/ClaudeBar"
+   }
+  ],
+  "slug": "claudebar",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Claude Usage Tracker",
+  "theme": "Coûts, cache et observation",
+  "url": "https://claudetracker.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Barre de menus et widgets Mac dédiés aux limites de Claude, avec plusieurs comptes",
+  "description": "Application macOS native centrée sur Claude : session de 5 heures, limite hebdomadaire, limites par modèle, usage supplémentaire et dépenses de la console API, avec historique et rythme projeté. Elle gère plusieurs profils (un changement de profil change aussi la connexion de Claude Code), ajoute des widgets de bureau et une statusline pour le terminal, et suit aussi Codex. Elle détecte seule la connexion de Claude Code.",
+  "usage": [
+   "Jongler entre un compte Claude perso et un compte pro",
+   "Voir si on va épuiser la limite hebdomadaire avant sa remise à zéro",
+   "Suivre les dépenses de la console API Anthropic par clé"
+  ],
+  "offre": "Gratuit et open source (MIT). macOS 13 ou plus récent ; Homebrew ou téléchargement direct.",
+  "licence": "MIT",
+  "tags": [
+   "coûts",
+   "quotas",
+   "mac",
+   "claude code"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/hamed-elfayome/Claude-Usage-Tracker"
+   }
+  ],
+  "slug": "claude-usage-tracker",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Claude Code Usage Monitor",
+  "theme": "Coûts, cache et observation",
+  "url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Moniteur en direct de Claude Code dans le terminal, avec prévisions et alertes",
+  "description": "Moniteur en terminal, écrit en Python, qui affiche en direct la consommation de Claude Code, prévoit quand la limite sera atteinte et avertit avant. Il s'appuie sur les limites officielles transmises à la statusline et indique quand un chiffre n'est qu'une estimation locale. Il peut garder un historique au-delà des 30 jours conservés par Claude Code et l'exporter en CSV ou JSON. Fonctionne sur Mac, Linux et Windows.",
+  "usage": [
+   "Suivre en direct une longue session de Claude Code dans un terminal à côté",
+   "Garder un historique de sa consommation au-delà de 30 jours",
+   "Exporter sa consommation en CSV pour la suivre dans un tableur"
+  ],
+  "offre": "Gratuit et open source (MIT). uv tool install claude-monitor.",
+  "licence": "MIT",
+  "tags": [
+   "coûts",
+   "claude code",
+   "terminal",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "claude-code-usage-monitor",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "ccstatusline",
+  "theme": "Coûts, cache et observation",
+  "url": "https://github.com/sirmalloc/ccstatusline",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Statusline personnalisable pour Claude Code : modèle, branche git, tokens et limites",
+  "description": "Outil qui compose la ligne d'état affichée en bas de Claude Code : modèle, branche git, tokens et contexte utilisés, limites et autres widgets, avec thèmes et style powerline. Une interface en terminal permet d'ajouter, d'ordonner et de colorer les widgets, puis de l'installer dans les réglages de Claude Code. Se lance avec npx -y ccstatusline@latest. Une statusline mal faite peut elle-même coûter des tokens : celle-ci ne fait que lire.",
+  "usage": [
+   "Voir en permanence le contexte restant et le modèle actif dans Claude Code",
+   "Afficher la branche git et les limites sans quitter l'agent",
+   "Composer sa statusline sans écrire de script"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "licence": "MIT",
+  "tags": [
+   "claude code",
+   "terminal",
+   "open source"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ccstatusline",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
  }
 ]

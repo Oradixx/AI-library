@@ -86,6 +86,7 @@ def main():
         habituel.setdefault(forme_tag(t), t)
 
     erreurs, avert, nouvelles, majs = [], [], [], []
+    tags_lot = {k: v for f in entree for k, v in f.get("tags_en", {}).items()}  # un tag traduit une fois vaut pour tout le fichier
     for i, f in enumerate(entree):
         f = dict(f)
         maj = f.pop("maj", None)
@@ -130,7 +131,7 @@ def main():
                 print(f"{qui} : tag « {t0} » → « {t} »")
             if t not in tags:
                 tags.append(t)
-            if t not in compte and t not in en["tags"] and t not in tags_en:
+            if t not in compte and t not in en["tags"] and t not in tags_lot:
                 err(f"tag nouveau « {t} » : donne sa traduction dans \"tags_en\" (même texte si identique en anglais)")
         if not 1 <= len(tags) <= 6:
             err("il faut de 1 à 6 tags")

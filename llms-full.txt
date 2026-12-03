@@ -1,4 +1,4 @@
-# AI library : index complet (1045 outils)
+# AI library : index complet (1053 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -212,6 +212,12 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 ### Coûts, cache et observation
 
 - Arize Phoenix — Traçage et évaluation de workflows IA. Gratuit, Open source. https://github.com/Arize-ai/phoenix (arize-phoenix)
+- ccstatusline — Statusline personnalisable pour Claude Code : modèle, branche git, tokens et limites. Gratuit, Open source. https://github.com/sirmalloc/ccstatusline (ccstatusline)
+- ccusage — Rapports de tokens et de coûts des agents de code à partir de leurs fichiers locaux, en une commande. Gratuit, Open source. https://ccusage.com (ccusage)
+- Claude Code Usage Monitor — Moniteur en direct de Claude Code dans le terminal, avec prévisions et alertes. Gratuit, Open source. https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor (claude-code-usage-monitor)
+- Claude Usage Tracker — Barre de menus et widgets Mac dédiés aux limites de Claude, avec plusieurs comptes. Gratuit, Open source. https://claudetracker.com (claude-usage-tracker)
+- ClaudeBar — Barre de menus Mac pour les quotas de plus de 20 services de code IA, au-delà de Claude. Gratuit, Open source. https://claudebar.tddworks.com (claudebar)
+- CodexBar — Les limites de Codex, Claude Code et des autres agents de code dans la barre de menus, avec le compte à rebours. Gratuit, Open source. https://codex.bar (codexbar)
 - Context Mode (MCP) — Serveur MCP qui réduit le contexte consommé par l'agent. Gratuit. (context-mode-mcp)
 - context.dev — Outil qui fournit du contexte aux agents IA. Gratuit. https://context.dev (context-dev)
 - GPTCache — Cache sémantique de réponses de LLM. Gratuit, Open source. https://github.com/zilliztech/GPTCache (gptcache)
@@ -219,9 +225,11 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Langfuse — Traces, évaluations et coûts des appels LLM, open source et auto-hébergeable. Freemium, Open source. https://langfuse.com (langfuse)
 - LangSmith Engine — Transforme les exécutions réelles d'un agent en pistes d'amélioration. Payant. https://www.langchain.com/langsmith/engine (langsmith-engine)
 - LLMLingua (Microsoft) — Compression de prompts qui garde les faits utiles. Gratuit, Open source. https://github.com/microsoft/LLMLingua (llmlingua-microsoft)
+- OpenUsage — Barre de menus Mac qui montre les limites de tous vos abonnements IA, la plus proche d'être épuisée en premier. Gratuit, Open source. https://www.openusage.ai (openusage)
 - Portkey AI Gateway — Passerelle d'API LLM avec cache et règles partagées. Gratuit, Open source. https://github.com/Portkey-AI/gateway (portkey-ai-gateway)
 - rtk — Compresse les sorties de terminal avant l'agent. Gratuit, Open source. https://github.com/rtk-ai/rtk (rtk)
 - Statusline Claude Code coûteuse (gist) — Gist qui montre comment une statusline mal faite gaspille des tokens. Gratuit, Open source. Déclinaison de Claude Code. https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce (statusline-claude-code-couteuse-gist)
+- Tokscale — Tableau de bord en terminal des tokens et des coûts de tous vos agents de code. Gratuit, Open source. https://tokscale.ai (tokscale)
 
 ### Sandboxes et isolation
 

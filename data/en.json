@@ -238,7 +238,8 @@
   "agent personnel": "personal agent",
   "multi-modèles": "multi-model",
   "pas cher": "cheap",
-  "bureau": "desktop"
+  "bureau": "desktop",
+  "quotas": "quotas"
  },
  "outils": {
   "26-routeurs-llm-injectent-des-outils-malveillants": {
@@ -1775,6 +1776,31 @@
     "Save tokens on long sessions"
    ]
   },
+  "ccstatusline": {
+   "_src": "5a94a335ae",
+   "accroche": "Customizable status line for Claude Code: model, git branch, tokens and limits",
+   "description": "Tool that builds the status line shown at the bottom of Claude Code: model, git branch, tokens and context used, limits and other widgets, with themes and powerline style. A terminal interface lets you add, order and color widgets, then install it in Claude Code settings. Runs with npx -y ccstatusline@latest. A badly built status line can itself cost tokens: this one only reads.",
+   "usage": [
+    "Always see the remaining context and the active model in Claude Code",
+    "Show the git branch and limits without leaving the agent",
+    "Build your status line without writing a script"
+   ],
+   "offre": "Free and open source (MIT)."
+  },
+  "ccusage": {
+   "_src": "5bb2d3c746",
+   "accroche": "Token and cost reports for coding agents from their local files, in one command",
+   "description": "Command line tool that reads the data coding agents leave on the machine and turns it into daily, weekly, monthly or per-session reports: tokens, estimated cost, models used. It covers Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI, Hermes Agent, Kilo, Cline, Goose, Antigravity and about ten others. Nothing is sent online. Runs without installing with npx ccusage@latest.",
+   "usage": [
+    "Find out what a month of a Claude Code subscription would have cost through the API",
+    "Compare the usage of several coding agents over a week",
+    "Spot the session that used the most tokens"
+   ],
+   "offre": "Free and open source (MIT).",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "celery": {
    "_src": "5e9eaf4531",
    "accroche": "Background task queue in Python",
@@ -1986,6 +2012,17 @@
     "Add a critic that tries to break the work"
    ]
   },
+  "claude-code-usage-monitor": {
+   "_src": "85b1b2c7b0",
+   "accroche": "Live Claude Code monitor in the terminal, with predictions and warnings",
+   "description": "Terminal monitor, written in Python, that shows Claude Code usage live, predicts when the limit will be reached and warns before. It relies on the official limits passed to the status line and says when a number is only a local estimate. It can keep a history beyond the 30 days Claude Code keeps and export it as CSV or JSON. Works on Mac, Linux and Windows.",
+   "usage": [
+    "Follow a long Claude Code session live in a terminal on the side",
+    "Keep a usage history beyond 30 days",
+    "Export your usage as CSV to track it in a spreadsheet"
+   ],
+   "offre": "Free and open source (MIT). uv tool install claude-monitor."
+  },
   "claude-corps": {
    "_src": "8a3503f442",
    "accroche": "A year paid $85,000 to build AI tools at a nonprofit",
@@ -2110,6 +2147,34 @@
    "usage": [
     "Run multiple Claude Code tasks without a GUI",
     "Isolate each agent in its own worktree"
+   ]
+  },
+  "claude-usage-tracker": {
+   "_src": "af90a5574d",
+   "accroche": "Mac menu bar and widgets dedicated to Claude limits, with several accounts",
+   "description": "Native macOS app focused on Claude: 5-hour session, weekly limit, per-model limits, extra usage and API console spend, with history and projected pace. It handles several profiles (switching profile also switches the Claude Code login), adds desktop widgets and a terminal status line, and also tracks Codex. It finds the Claude Code login on its own.",
+   "usage": [
+    "Juggle a personal and a work Claude account",
+    "See whether you will use up the weekly limit before it resets",
+    "Track Anthropic API console spend per key"
+   ],
+   "offre": "Free and open source (MIT). macOS 13 or later; Homebrew or direct download.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
+  "claudebar": {
+   "_src": "bdbb5687eb",
+   "accroche": "Mac menu bar app for the quotas of over 20 AI coding services, beyond Claude",
+   "description": "macOS menu bar app that shows the share of quota left and the reset countdown for each service: Claude, Codex, Gemini, Antigravity, Copilot, Cursor, Kiro, Z.ai, Kimi, MiniMax, OpenCode Go, Mistral Vibe, Windsurf, Warp, plus DeepSeek, OpenRouter or AWS Bedrock balances. It warns before you run out. Despite its name, it is the broadest of these menu bar apps.",
+   "usage": [
+    "Track Kiro, Antigravity, Mistral Vibe and Claude in one place",
+    "Watch the OpenRouter or DeepSeek balance without opening their site",
+    "Get warned before a coding plan runs out"
+   ],
+   "offre": "Free and open source (Apache 2.0). macOS 15 or later; brew install --cask claudebar.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "clef-flash-9b": {
@@ -2411,6 +2476,20 @@
    "usage": [
     "See an agent configure a VPS end-to-end",
     "Understand how to deploy an MCP server"
+   ]
+  },
+  "codexbar": {
+   "_src": "70e5284802",
+   "accroche": "Limits of Codex, Claude Code and other coding agents in the menu bar, with the reset countdown",
+   "description": "Small menu bar app by Peter Steinberger, the most followed of its kind. For each provider it shows session, weekly and monthly windows with the time left before the reset, credit balances and spend when the service exposes them. It reuses existing sign-ins (OAuth, API keys, cookies, local files) instead of asking for a password. Available on macOS 14+, as a Linux app (Qt 6) and as a command line tool.",
+   "usage": [
+    "Know when the Codex or Claude Code quota resets before starting a big task",
+    "Track your limits on Linux as well as on Mac",
+    "Read your limits from the command line in a script"
+   ],
+   "offre": "Free and open source (MIT). brew install --cask codexbar; Linux and AUR packages.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "cognee": {
@@ -8307,6 +8386,20 @@
     "Accelerate web interface assembly"
    ]
   },
+  "openusage": {
+   "_src": "ee844e4dc6",
+   "accroche": "Mac menu bar app that shows the limits of all your AI subscriptions, closest to running out first",
+   "description": "Native macOS app (Swift) that tracks the limits of 12 providers in the menu bar: Claude, ChatGPT, Cursor, Copilot, Antigravity, Devin, Grok, Ollama, OpenCode, OpenRouter, Z.ai… It sorts limits by what will run out soonest at your pace, handles several accounts per service (personal and work) and warns at 30 % and 10 % left. The openusage command gives the same numbers as JSON for a status line, an editor or an agent. You sign in to each account inside the app, which does not read other tools' credentials.",
+   "usage": [
+    "See at a glance which subscription will block you before a long task",
+    "Get warned before using up the weekly Claude or Codex quota",
+    "Show remaining limits in a status line with the openusage command"
+   ],
+   "offre": "Free and open source (MIT). macOS 15 or later; brew install --cask openusage.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "openviking": {
    "_src": "aa24cf6e43",
    "accroche": "Tool that preserves an agent's state between executions",
@@ -10696,6 +10789,20 @@
    "usage": [
     "Try models via API without providing a credit card",
     "Prototype an AI app with the free allocation"
+   ]
+  },
+  "tokscale": {
+   "_src": "ee44dbed7c",
+   "accroche": "Terminal dashboard of tokens and costs for all your coding agents",
+   "description": "Command line tool with a terminal interface that tracks tokens and costs for many coding agents (OpenCode, Claude Code, Codex, Gemini CLI, Copilot CLI, Hermes Agent, OpenClaw…) from their local files: views by day, hour, model and session. Sending your numbers to a public leaderboard is optional, through a separate command.",
+   "usage": [
+    "See which models use the most over a week",
+    "Track the usage of several agents hour by hour",
+    "Compare your usage with others on the public leaderboard, if you want"
+   ],
+   "offre": "Free and open source (MIT). bunx tokscale@latest.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "tongue-desert-ant": {
