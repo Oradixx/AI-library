@@ -1,4 +1,4 @@
-# AI library : index complet (1044 outils)
+# AI library : index complet (1045 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -487,6 +487,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - cheapllm.shop — DeepSeek V4.1 Flash pas cher, branché en deux lignes dans ses outils de code. Freemium. https://cheapllm.shop/fr/ (cheapllm-shop)
 - DeepAI Code — Chat de code de DeepAI avec une allocation gratuite chaque jour. Gratuit. https://deepai.org/chat/ai-code (deepai-code)
 - Dolphin API — API pour DeepSeek V4.1 Flash, avec un coupon de crédits offerts. Crédits. (dolphin-api)
+- Free-LLM — Annuaire à jour des API de LLM gratuites, avec un routeur qui les regroupe. Gratuit. https://free-llm.com (free-llm-com)
 - Freebuff — Accès gratuit à DeepSeek pendant des heures offertes chaque jour. Gratuit. https://freebuff.com (freebuff)
 - freeinference.org (Harvard) — Service gratuit lié à Harvard qui donne accès à plusieurs modèles. Gratuit. https://freeinference.org (freeinference-org-harvard)
 - Infron — Accès gratuit à DeepSeek V4.1 Flash avec un quota quotidien de requêtes. Gratuit. https://infron.ai (infron)
@@ -512,7 +513,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Kilo Gateway — Une API pour 500 modèles, avec ses propres clés si on veut. Freemium. https://kilo.ai/gateway (kilo-gateway)
 - LiteLLM — Proxy compatible OpenAI qui bascule vers une autre API quand une limite est atteinte. Gratuit, Open source. https://github.com/BerriAI/litellm (litellm)
 - llm-localfirst — Routeur qui essaie d'abord un modèle local, selon la confidentialité des données. Gratuit, Open source. (llm-localfirst)
-- LLM7.io — Une API compatible OpenAI, annoncée moitié moins chère. Freemium. https://llm7.io (llm7-io)
+- LLM7.io — Une API compatible OpenAI, annoncée moitié moins chère. Payant. https://llm7.io (llm7-io)
 - LLMRouter — Bibliothèque Python de l'UIUC pour choisir quel modèle traite chaque requête. Gratuit, Open source. https://github.com/ulab-uiuc/LLMRouter (llmrouter)
 - LLMTR — Une clé d'API pour 590 modèles, dont Inkling 2 Mini gratuit. Freemium. https://llmtr.com/en (llmtr)
 - ogentic-router — Oriente chaque requête vers un modèle selon sa confidentialité. Gratuit, Open source. (ogentic-router)

@@ -3897,6 +3897,20 @@
     "Compare the limits of free offerings"
    ]
   },
+  "free-llm-com": {
+   "_src": "81e91094ce",
+   "accroche": "Up-to-date directory of free LLM APIs, with a router that combines them",
+   "description": "Directory of free LLM APIs: over 85 providers and 462 free models (Gemini, GPT-OSS, Qwen, GLM, DeepSeek…), with rate limits, no-credit-card options and a daily check of every API. A changelog flags offers that appear or disappear. Also offers a local router that puts all these free APIs behind a single address with automatic failover, a playground, a config generator for Claude Code, Cursor or Codex, and a model comparison tool.",
+   "offre": "Free. Community directory, open to contributions on GitHub.",
+   "usage": [
+    "Find a free API for a project based on your needs",
+    "Check that a free offer still exists before relying on it",
+    "Put several free APIs behind a single address"
+   ],
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "freebuff": {
    "_src": "bd299f5b3c",
    "accroche": "Free access to DeepSeek during free hours offered each day",
@@ -6396,10 +6410,10 @@
    ]
   },
   "llm7-io": {
-   "_src": "eb00010169",
+   "_src": "855788e107",
    "accroche": "An OpenAI-compatible API, advertised at half price",
    "description": "Single OpenAI-compatible endpoint for the main models, advertised at prices more than half below the providers'.",
-   "offre": "Prices advertised as over 50% cheaper; check model by model.",
+   "offre": "Free tier ended on November 21, 2026 (according to Free-LLM). Prices advertised as over 50% cheaper; check model by model.",
    "usage": [
     "Compare a model's price with its official provider"
    ]

@@ -28837,11 +28837,11 @@
   "theme": "Routeurs et proxys LLM",
   "url": "https://llm7.io",
   "tarif": [
-   "Freemium"
+   "Payant"
   ],
   "statut": "À tester",
   "description": "Point d'accès unique compatible OpenAI vers les principaux modèles, annoncé à des prix inférieurs de plus de moitié à ceux des fournisseurs.",
-  "offre": "Prix annoncés plus de 50 % moins chers ; à vérifier modèle par modèle.",
+  "offre": "Offre gratuite arrêtée le 21 novembre 2026 (selon Free-LLM). Prix annoncés plus de 50 % moins chers ; à vérifier modèle par modèle.",
   "licence": "",
   "tags": [
    "api",
@@ -28857,5 +28857,39 @@
   ],
   "coeur": false,
   "lot": 16
+ },
+ {
+  "nom": "Free-LLM",
+  "theme": "Accès API gratuits et quotas",
+  "url": "https://free-llm.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Annuaire des API de LLM gratuites : plus de 85 fournisseurs et 462 modèles gratuits (Gemini, GPT-OSS, Qwen, GLM, DeepSeek…), avec limites de débit, options sans carte bancaire et vérification quotidienne de chaque API. Un journal signale les offres qui apparaissent ou disparaissent. Propose aussi un routeur local qui regroupe toutes ces API gratuites derrière une seule adresse avec bascule automatique, un bac à sable, un générateur de configuration pour Claude Code, Cursor ou Codex, et un comparateur de modèles.",
+  "offre": "Gratuit. Annuaire collaboratif, ouvert aux contributions sur GitHub.",
+  "licence": "MIT",
+  "tags": [
+   "api",
+   "gratuit",
+   "annuaire"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "free-llm-com",
+  "accroche": "Annuaire à jour des API de LLM gratuites, avec un routeur qui les regroupe",
+  "usage": [
+   "Trouver une API gratuite pour un projet selon ses besoins",
+   "Vérifier si une offre gratuite existe encore avant de s'en servir",
+   "Brancher plusieurs API gratuites derrière une seule adresse"
+  ],
+  "coeur": false,
+  "lot": 16,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/nejib1/Free-LLM"
+   }
+  ]
  }
 ]
