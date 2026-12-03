@@ -630,16 +630,13 @@
    ]
   },
   "alibaba-cloud": {
-   "_src": "4b4f15fcd3",
+   "_src": "dbad21c8aa",
    "accroche": "Alibaba's cloud: compute, storage and AI services, including the Qwen models",
    "description": "Alibaba's global cloud, with compute, storage and AI services for developers, including API access to the Qwen and Wan models. Free trials on some services, pay as you go.",
    "offre": "",
    "usage": [
     "Call the Qwen or Wan models through an API",
     "Host an application in Asia"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "alirezarezvani-claude-code-skill-factory": {
@@ -1024,16 +1021,16 @@
    ]
   },
   "astorie": {
-   "_src": "56f4301d2c",
+   "_src": "c608771951",
    "accroche": "Agentic canvas for making cinematic videos, from brief to final cut",
    "description": "Agent-driven canvas where creative teams produce cinematic videos while controlling the look, the shots and the performances, from brief to final cut. Advertised from $0.041 per second. Paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): 60% off all plans (up to $1,440) via astorie.ai/promo/chroma-awards; filmmakers can apply for $10,000 in credits.",
+   "offre": "Until Feb 21, 2027, for Chroma Awards entrants: 60% off all plans (up to $1,440) via astorie.ai/promo/chroma-awards; filmmakers can apply for $10,000 in credits.",
    "usage": [
     "Make a short film while controlling every shot",
     "Go from a brief to a final cut"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "astro-starlight": {
@@ -1635,16 +1632,13 @@
    ]
   },
   "cantina": {
-   "_src": "449e6ac5a1",
+   "_src": "ee8a130e32",
    "accroche": "Social network of AI characters, with voices and shareable videos",
    "description": "Social platform where you create AI characters with a personality, a voice and an identity, then turn them into shareable videos, with real-time interaction.",
    "offre": "",
    "usage": [
     "Create an AI character with its own voice",
     "Turn a character into a shareable video"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "canva-design": {
@@ -1807,10 +1801,10 @@
    ]
   },
   "chroma-awards": {
-   "_src": "224abf0f98",
+   "_src": "19f17abd20",
    "accroche": "International contest for films, music videos and games made with AI, with a pack of partner offers",
-   "description": "AI creation contest in three categories: film and TV, music video, game. Each partner tool funds its own prizes for works that use and credit it. The \"Promotions\" page gathers partners' free trials, credits and discounts (over $1M announced). Free to enter.",
-   "offre": "Promotions pack: https://submit.chromaawards.com/pack. Many offers were used up or expired as of Dec 3, 2026; active details are on each tool's entry. Partner prizes range from $500 to $22,000 per tool.",
+   "description": "AI creation contest run by ElevenLabs, in three categories: film and TV, music video, game. Each partner tool funds its own prizes for works that use and credit it, and sometimes offers entrants a discount or credits. Free to enter.",
+   "offre": "Entries until Jan 7, 2027; results around Feb 11, 2027. Partner prizes from $500 to $22,000 per tool. Partner offers: https://submit.chromaawards.com/pack (most used up or expired by early December 2026).",
    "usage": [
     "Enter a short film, music video or game made with AI",
     "Get credits and discounts on creative tools",
@@ -2565,16 +2559,13 @@
    ]
   },
   "creatify": {
-   "_src": "3a3cc8f6d0",
+   "_src": "b81dea0b41",
    "accroche": "Creates and tests AI video ads at scale",
    "description": "Video platform to produce, test and iterate on ads without a shoot, for marketing teams. Limited free tier, paid plans.",
    "offre": "",
    "usage": [
     "Produce several variants of a video ad",
     "Test ad creatives"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "crewai": {
@@ -3047,16 +3038,13 @@
    ]
   },
   "dreamina": {
-   "_src": "c4bfc6f6eb",
+   "_src": "19260a8be6",
    "accroche": "ByteDance's image and video creation platform, on the Seedance models",
    "description": "ByteDance (CapCut) generative design and video platform, powered by the Seedance models, which turns text and images into cinematic visuals. Limited free credits, paid plans.",
    "offre": "",
    "usage": [
     "Generate a video from text with Seedance",
     "Create a visual from an image"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "drex-1-5": {
@@ -3201,7 +3189,7 @@
    ]
   },
   "elevenlabs": {
-   "_src": "45ceb29d50",
+   "_src": "cd715a02d3",
    "accroche": "AI voice synthesis and cloning, dubbing, sound effects and music",
    "description": "AI audio platform: realistic text-to-speech, voice cloning, multilingual dubbing, sound effects and music. ElevenCreative groups the content-creation tools, ElevenAgents the voice agents for customer service; everything is also available through an API. Limited free tier, paid plans.",
    "offre": "",
@@ -3209,9 +3197,6 @@
     "Record a voice-over for a video",
     "Dub a video into another language",
     "Generate sound effects and music"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "elizaos": {
@@ -3448,16 +3433,13 @@
    ]
   },
   "fal": {
-   "_src": "1837c45baa",
+   "_src": "6c79607082",
    "accroche": "Unified API for image, video and audio models, with on-demand GPUs",
    "description": "Generative media platform for developers: the best image, video and audio models behind a single API, a fast inference engine for diffusion models, serverless GPUs and dedicated clusters. Over 2.5 million developers claimed. Pay as you go.",
    "offre": "",
    "usage": [
     "Add image or video generation to an app",
     "Run a model on serverless GPUs"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "fal-ai-community": {
@@ -3664,16 +3646,16 @@
    ]
   },
   "floyo": {
-   "_src": "5792571cea",
+   "_src": "b718762b71",
    "accroche": "Runs open-source AI workflows (ComfyUI-style) in the browser",
    "description": "Production platform for open-source AI workflows: run image and video generation pipelines without installing or managing GPUs, with a governance layer for teams and studios.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): 50% off all subscriptions (up to $12,000 in value).",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: 50% off all subscriptions (up to $12,000 in value).",
    "usage": [
     "Run a ComfyUI workflow without a local GPU",
     "Share workflows across a team"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "fly-io": {
@@ -5210,16 +5192,16 @@
    ]
   },
   "hyper3d": {
-   "_src": "97a6bb3eb2",
+   "_src": "1db775f7fe",
    "accroche": "AI 3D creation: objects with Rodin, scenes with WorldGen",
    "description": "Deemos's 3D creation platform: Rodin generates high-fidelity 3D models, WorldGen entire scenes, with editing, animation and optimization tools for games, film or 3D printing. Limited free tier, paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): 1 free month of the Creator plan ($30).",
+   "offre": "Until Dec 31, 2026, for Chroma Awards entrants: 1 free month of the Creator plan ($30), through the pack page.",
    "usage": [
     "Generate a high-fidelity 3D model with Rodin",
     "Create a complete 3D scene"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "hyperframes": {
@@ -6334,16 +6316,13 @@
    ]
   },
   "ltx": {
-   "_src": "82cb8f6600",
+   "_src": "e663d24325",
    "accroche": "Lightricks' open video models, usable locally or in LTX Studio",
    "description": "Lightricks' open video generation models, downloadable from Hugging Face to run locally, plus a paid online studio to produce films and interactive worlds.",
    "offre": "",
    "usage": [
     "Generate video locally with an open model",
     "Produce a short film in LTX Studio"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "lucide": {
@@ -6368,16 +6347,16 @@
    ]
   },
   "luma-ai": {
-   "_src": "6274711892",
+   "_src": "eb090539ae",
    "accroche": "AI video, image and 3D generation, with the Ray and UNI models",
    "description": "Palo Alto AI lab combining reasoning and generation for video, images and 3D: Ray for controllable video, UNI for image generation and editing, both also available through an API. Limited free tier, paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): 50% off 1 month of Luma Plus.",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: 50% off 1 month of Luma Plus.",
    "usage": [
     "Generate a controllable video with Ray",
     "Edit an image by instruction"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "m5-bridge": {
@@ -6422,16 +6401,13 @@
    ]
   },
   "magnific": {
-   "_src": "7a19b9fd01",
+   "_src": "6c6a3a426f",
    "accroche": "Upscales and enhances images and videos to high resolution with AI",
    "description": "AI upscaler that raises the resolution of images and videos while adding fine detail, adjustable between fidelity and invention. Paid plans.",
    "offre": "",
    "usage": [
     "Upscale a generated image for print",
     "Add detail to a low-resolution video"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "mainplane": {
@@ -6655,16 +6631,13 @@
    ]
   },
   "meshy": {
-   "_src": "cef9f213ab",
+   "_src": "832d142489",
    "accroche": "Generates a 3D model from text or an image",
    "description": "AI 3D model generator: a prompt or an image yields a detailed model in minutes, ready for real-time game engines, 3D printing or product visualization. Over 12 million users claimed. Limited free tier, paid plans.",
    "offre": "",
    "usage": [
     "Create a 3D game asset from an image",
     "Prepare a model for 3D printing"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "meta-ai": {
@@ -6883,16 +6856,13 @@
    ]
   },
   "minimax-hailuo": {
-   "_src": "34d4fd62eb",
+   "_src": "216d76c7f9",
    "accroche": "Chinese multimodal model lab: Hailuo video, voice, music and text",
    "description": "Chinese AI company building its own multimodal models (text, Speech voice, Music, Hailuo video) and products such as MiniMax Design and MiniMax Code. Limited free tier, paid plans and API.",
    "offre": "",
    "usage": [
     "Generate a video with Hailuo",
     "Create voice and music for a project"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "mistral-3-modeles-ouverts": {
@@ -7430,16 +7400,16 @@
    ]
   },
   "nimble-fox": {
-   "_src": "4e98f825a5",
+   "_src": "f693541c27",
    "accroche": "Builds and shares Unity games online through prompts",
    "description": "Online game platform where you build, play and share Unity games by describing them in prompts. Starter credits, paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): free credits for your first game, no credit card needed (one code per person).",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: free credits for your first game, no credit card needed (one code per person).",
    "usage": [
     "Create a Unity game without coding",
     "Share a playable game online"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "node-js": {
@@ -7823,16 +7793,13 @@
    ]
   },
   "openart": {
-   "_src": "15c0f4d625",
+   "_src": "bc207550ae",
    "accroche": "Creative studio for images and videos with the leading AI models",
    "description": "Platform bringing together the leading AI models to generate and edit images and videos, for creators, artists and marketers. Limited free tier, paid plans.",
    "offre": "",
    "usage": [
     "Generate and edit images with several models",
     "Produce short videos"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "openbot-openbot-run": {
@@ -8198,16 +8165,13 @@
    ]
   },
   "oxen-ai": {
-   "_src": "83161c38f1",
+   "_src": "d382c4676b",
    "accroche": "Creative platform with data versioning, models and fine-tuning",
    "description": "Platform used by studios and agencies to produce cinema-quality content, with data versioning and provenance, recent models, fine-tuning and enterprise security. Free account, paid compute credits.",
    "offre": "",
    "usage": [
     "Fine-tune a model on your own images",
     "Version the data of a generation project"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "paddleocr": {
@@ -8456,16 +8420,13 @@
    ]
   },
   "pixverse": {
-   "_src": "549f6c2a6b",
+   "_src": "f7ce6ba20c",
    "accroche": "Video generation from text, a photo or a clip",
    "description": "Video generation platform on its own models, creating cinema-quality videos from a prompt, a photo or a clip. Over 150 million users claimed. Limited free credits, paid plans.",
    "offre": "",
    "usage": [
     "Turn a photo into a video",
     "Generate a clip from a prompt"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "planetscale-claude-plugin": {
@@ -9088,16 +9049,16 @@
    ]
   },
   "reactor": {
-   "_src": "f342b3eddb",
+   "_src": "99a9c27f0b",
    "accroche": "Infrastructure for real-time generative video: world models and avatars",
    "description": "Platform for developers and creators building real-time AI video, from interactive world models to live avatars. Pay as you go.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): $150 in credits (promo code under \"Billing\").",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: $150 in credits (promo code under \"Billing\").",
    "usage": [
     "Build a real-time interactive video experience",
     "Animate a live avatar"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "reason-machines": {
@@ -9302,16 +9263,13 @@
    ]
   },
   "rosebud-ai": {
-   "_src": "c2b8adcd60",
+   "_src": "0a10bfc908",
    "accroche": "Builds a playable browser game from a description",
    "description": "AI game maker: describe the game you imagine, build it in the browser and share it. Limited free tier, paid plans.",
    "offre": "",
    "usage": [
     "Prototype a game from a description",
     "Share a playable game online"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "roundtable02-tutor-skills": {
@@ -9408,16 +9366,13 @@
    ]
   },
   "runware": {
-   "_src": "ff99c8e6f2",
+   "_src": "d038711db6",
    "accroche": "One API for image, video and audio models, at low cost",
    "description": "Inference infrastructure giving access to many generative models (image, video, audio) through a single API, on an in-house server network advertised at half the price. Pay as you go.",
    "offre": "",
    "usage": [
     "Call several image or video models through one API",
     "Cut an app's generation costs"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "runway": {
@@ -9777,16 +9732,13 @@
    ]
   },
   "spritecook": {
-   "_src": "61061ce343",
+   "_src": "7a5e04da45",
    "accroche": "Generates sprites, animations, tilesets and UI for a game",
    "description": "Generates game-ready art (sprites, animations, tilesets, UI elements), in the browser or from a coding agent, then exports it to the game engine. Limited free tier, paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): 30% off the first month of the Adventurer plan ($9).",
+   "offre": "",
    "usage": [
     "Create animated sprites for a 2D game",
     "Generate tilesets from a coding agent"
-   ],
-   "liens": [
-    "Chroma Awards pack"
    ]
   },
   "sqlite": {
@@ -10075,16 +10027,16 @@
    ]
   },
   "tapnow": {
-   "_src": "04a903c334",
+   "_src": "c6a67c074b",
    "accroche": "AI visual creation platform, with the TapTV showcase",
    "description": "AI image and video creation tool designed to be easy to pick up, with TapTV to publish your work. Limited free tier, paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): $100 in credits after registering for the TapTV arena and getting a previous work approved.",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: $100 in credits after registering for the TapTV arena and getting a previous work approved.",
    "usage": [
     "Create AI images and videos",
     "Publish your creations on TapTV"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "taste-skill-senlindesign": {
@@ -10766,16 +10718,16 @@
    ]
   },
   "veed": {
-   "_src": "d7df696e5b",
+   "_src": "046c710ba9",
    "accroche": "Online video editing and video API: talking avatars, lip sync, background removal",
    "description": "Online video editor and API providing talking-avatar videos, lip sync, background removal and audio cleanup. Limited free tier, paid plans.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): $50 in API credits (form, code sent within 24 h), valid until the contest deadline.",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: $50 in API credits (form, code sent within 24 h).",
    "usage": [
     "Edit and subtitle a video in the browser",
     "Add lip sync to an app through the API"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "venice-ai": {
@@ -11012,16 +10964,16 @@
    ]
   },
   "wonder-studios": {
-   "_src": "ff3c831d37",
+   "_src": "ba44736d5f",
    "accroche": "AI film studio and community platform for AI filmmakers",
    "description": "\"AI-native\" film studio producing original content and running a community of AI filmmakers, creatives and technologists around the Wonder Platform. Paid subscription.",
-   "offre": "Chroma Awards pack (entrants, Chroma account required, checked Dec 3, 2026): 2 free months of the Wonder Platform ($8) with code ELEVEN11.",
+   "offre": "Until Jan 7, 2027 (contest deadline), for Chroma Awards entrants: 2 free months of the Wonder Platform ($8) with code ELEVEN11.",
    "usage": [
     "Join a community of AI filmmakers",
     "Follow AI film productions"
    ],
    "liens": [
-    "Chroma Awards pack"
+    "Chroma Awards offer"
    ]
   },
   "wordpress-wordpress": {

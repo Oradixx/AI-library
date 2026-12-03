@@ -27105,8 +27105,8 @@
    "Gratuit"
   ],
   "statut": "",
-  "description": "Concours de création par IA en trois catégories : film et série, clip musical, jeu. Chaque outil partenaire dote ses propres prix pour les œuvres qui l'utilisent et le citent. La page « Promotions » rassemble les essais gratuits, crédits et réductions des partenaires (plus de 1 M$ annoncés). Inscription gratuite.",
-  "offre": "Pack de promotions : https://submit.chromaawards.com/pack. Beaucoup d'offres sont épuisées ou expirées au 3 déc. 2026 ; le détail actif est noté sur la fiche de chaque outil. Prix partenaires de 500 $ à 22 000 $ par outil.",
+  "description": "Concours de création par IA organisé par ElevenLabs, en trois catégories : film et série, clip musical, jeu. Chaque outil partenaire dote ses propres prix pour les œuvres qui l'utilisent et le citent, et propose parfois une réduction ou des crédits aux participants. Inscription gratuite.",
+  "offre": "Inscriptions jusqu'au 7 janv. 2027 ; résultats vers le 11 févr. 2027. Prix partenaires de 500 $ à 22 000 $ par outil. Offres des partenaires : https://submit.chromaawards.com/pack (la plupart épuisées ou expirées début décembre 2026).",
   "licence": "",
   "tags": [
    "concours",
@@ -27124,7 +27124,8 @@
    "Viser les prix dotés par chaque outil partenaire"
   ],
   "coeur": false,
-  "lot": 14
+  "lot": 14,
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "ElevenLabs",
@@ -27152,13 +27153,7 @@
    "Générer effets sonores et musique"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/elevenlabs"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Cantina",
@@ -27184,13 +27179,7 @@
    "Transformer un personnage en vidéo partageable"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/cantina"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Runware",
@@ -27218,13 +27207,7 @@
    "Réduire le coût de génération d'une appli"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/runware"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "OpenArt",
@@ -27250,13 +27233,7 @@
    "Produire des vidéos courtes"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/openart"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Meshy",
@@ -27282,13 +27259,7 @@
    "Préparer un modèle pour l'impression 3D"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/meshy"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Floyo",
@@ -27299,7 +27270,7 @@
   ],
   "statut": "",
   "description": "Plateforme de production pour les workflows d'IA open source : on exécute des chaînes de génération d'images et de vidéos sans installer ni gérer de GPU, avec une couche de gouvernance pour les équipes et les studios.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 50 % sur tous les abonnements (jusqu'à 12 000 $ de valeur).",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : 50 % sur tous les abonnements (jusqu'à 12 000 $ de valeur).",
   "licence": "",
   "tags": [
    "comfyui",
@@ -27318,10 +27289,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/floyo"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "Dreamina",
@@ -27348,13 +27320,7 @@
    "Créer un visuel à partir d'une image"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/dreamina-ai"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Alibaba Cloud",
@@ -27381,13 +27347,7 @@
    "Héberger une application en Asie"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/alibaba-cloud"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Magnific",
@@ -27413,13 +27373,7 @@
    "Ajouter du détail à une vidéo basse résolution"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/magnific"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Hyper3D (Rodin)",
@@ -27430,7 +27384,7 @@
   ],
   "statut": "",
   "description": "Plateforme de création 3D de Deemos : Rodin génère des modèles 3D haute fidélité, WorldGen des scènes entières, avec des outils d'édition, d'animation et d'optimisation pour le jeu, le cinéma ou l'impression 3D. Offre gratuite limitée, formules payantes.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 1 mois de formule Creator offert (30 $).",
+  "offre": "Jusqu'au 31 déc. 2026, pour les participants aux Chroma Awards : 1 mois de formule Creator offert (30 $), via la page du pack.",
   "licence": "",
   "tags": [
    "3d",
@@ -27448,10 +27402,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/hyper3d"
    }
-  ]
+  ],
+  "offre_fin": "2026-12-31"
  },
  {
   "nom": "fal",
@@ -27479,13 +27434,7 @@
    "Lancer un modèle sur GPU serverless"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/fal"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Creatify",
@@ -27512,13 +27461,7 @@
    "Tester des créations publicitaires"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/creatify"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "MiniMax (Hailuo)",
@@ -27546,13 +27489,7 @@
    "Créer voix et musique pour un projet"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/minimax"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "PixVerse",
@@ -27577,13 +27514,7 @@
    "Générer un clip à partir d'un prompt"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/pixverse"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "LTX (Lightricks)",
@@ -27611,25 +27542,18 @@
    "Produire un court métrage dans LTX Studio"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/ltx"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "TapNow",
   "theme": "Image, vidéo et motion par IA",
   "url": "https://www.tapnow.ai/",
   "tarif": [
-   "Freemium",
-   "Crédits"
+   "Freemium"
   ],
   "statut": "",
   "description": "Outil de création d'images et de vidéos par IA pensé pour être simple à prendre en main, avec TapTV pour publier ses œuvres. Offre gratuite limitée, formules payantes.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 100 $ de crédits après inscription à l'arène TapTV et validation d'une œuvre précédente.",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : 100 $ de crédits après inscription à l'arène TapTV et validation d'une œuvre précédente.",
   "licence": "",
   "tags": [
    "vidéo",
@@ -27647,10 +27571,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/tapnow"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "Wonder Studios",
@@ -27661,7 +27586,7 @@
   ],
   "statut": "",
   "description": "Studio de cinéma « IA natif » qui produit des contenus originaux et anime une communauté de réalisateurs IA, de créatifs et de technologues autour de la Wonder Platform. Abonnement payant.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 2 mois de Wonder Platform offerts (8 $) avec le code ELEVEN11.",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : 2 mois de Wonder Platform offerts (8 $) avec le code ELEVEN11.",
   "licence": "",
   "tags": [
    "film",
@@ -27680,10 +27605,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/wonder-studios"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "Astorie",
@@ -27694,7 +27620,7 @@
   ],
   "statut": "",
   "description": "Canevas à agents où les équipes créatives produisent des vidéos cinématographiques en gardant la main sur le style, les plans et le jeu des personnages, du brief au montage final. Annoncé à partir de 0,041 $ la seconde. Abonnements payants.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 60 % sur toutes les formules (jusqu'à 1 440 $) via astorie.ai/promo/chroma-awards ; candidature possible à 10 000 $ de crédits pour les réalisateurs.",
+  "offre": "Jusqu'au 21 févr. 2027, pour les participants aux Chroma Awards : 60 % sur toutes les formules (jusqu'à 1 440 $) via astorie.ai/promo/chroma-awards ; candidature possible à 10 000 $ de crédits pour les réalisateurs.",
   "licence": "",
   "tags": [
    "vidéo",
@@ -27713,10 +27639,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/astorie"
    }
-  ]
+  ],
+  "offre_fin": "2027-02-21"
  },
  {
   "nom": "Oxen",
@@ -27743,25 +27670,18 @@
    "Versionner les données d'un projet de génération"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/oxen"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Reactor",
   "theme": "Image, vidéo et motion par IA",
   "url": "https://reactor.inc/",
   "tarif": [
-   "Payant",
-   "Crédits"
+   "Payant"
   ],
   "statut": "",
   "description": "Plateforme pour les développeurs et créateurs de vidéo IA en temps réel, des modèles de monde interactifs aux avatars en direct. Paiement à l'usage.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 150 $ de crédits (code promo dans « Billing »).",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : 150 $ de crédits (code promo dans « Billing »).",
   "licence": "",
   "tags": [
    "vidéo",
@@ -27780,10 +27700,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/reactor"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "Luma AI (Dream Machine)",
@@ -27794,7 +27715,7 @@
   ],
   "statut": "",
   "description": "Laboratoire d'IA de Palo Alto qui combine raisonnement et génération pour la vidéo, l'image et la 3D : Ray pour la vidéo contrôlable, UNI pour la génération et la retouche d'images, aussi disponibles par API. Offre gratuite limitée, formules payantes.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 50 % sur 1 mois de Luma Plus.",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : 50 % sur 1 mois de Luma Plus.",
   "licence": "",
   "tags": [
    "vidéo",
@@ -27814,22 +27735,22 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/luma"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "VEED",
   "theme": "Image, vidéo et motion par IA",
   "url": "https://www.veed.io/",
   "tarif": [
-   "Freemium",
-   "Crédits"
+   "Freemium"
   ],
   "statut": "",
   "description": "Éditeur vidéo en ligne et API qui fournissent vidéos d'avatars parlants, synchronisation labiale, suppression d'arrière-plan et nettoyage audio. Offre gratuite limitée, formules payantes.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 50 $ de crédits API (formulaire, code envoyé sous 24 h), valable jusqu'à la date limite du concours.",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : 50 $ de crédits API (formulaire, code envoyé sous 24 h).",
   "licence": "",
   "tags": [
    "vidéo",
@@ -27848,10 +27769,11 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/veed"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  },
  {
   "nom": "Rosebud AI",
@@ -27877,13 +27799,7 @@
    "Partager un jeu jouable en ligne"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/rosebud"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "SpriteCook",
@@ -27894,7 +27810,7 @@
   ],
   "statut": "",
   "description": "Génère des graphismes prêts pour le jeu (sprites, animations, tilesets, éléments d'interface), dans le navigateur ou depuis un agent de code, puis les exporte vers le moteur de jeu. Offre gratuite limitée, formules payantes.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : 30 % sur le premier mois de la formule Adventurer (9 $).",
+  "offre": "",
   "licence": "",
   "tags": [
    "jeu",
@@ -27910,25 +27826,18 @@
    "Générer des tilesets depuis un agent de code"
   ],
   "coeur": false,
-  "lot": 14,
-  "liens": [
-   {
-    "label": "Pack Chroma Awards",
-    "url": "https://submit.chromaawards.com/pack/spritecook"
-   }
-  ]
+  "lot": 14
  },
  {
   "nom": "Nimble Fox",
   "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://app.nimblefox.ai/",
   "tarif": [
-   "Freemium",
-   "Crédits"
+   "Freemium"
   ],
   "statut": "",
   "description": "Plateforme de jeux en ligne où l'on construit, joue et partage des jeux Unity en les décrivant par prompts. Crédits pour démarrer, formules payantes.",
-  "offre": "Pack Chroma Awards (participants, compte Chroma requis, relevé le 3 déc. 2026) : crédits offerts pour son premier jeu, sans carte bancaire (un code par personne).",
+  "offre": "Jusqu'au 7 janv. 2027 (clôture du concours), pour les participants aux Chroma Awards : crédits offerts pour son premier jeu, sans carte bancaire (un code par personne).",
   "licence": "",
   "tags": [
    "jeu",
@@ -27946,9 +27855,10 @@
   "lot": 14,
   "liens": [
    {
-    "label": "Pack Chroma Awards",
+    "label": "Offre Chroma Awards",
     "url": "https://submit.chromaawards.com/pack/nimble-fox"
    }
-  ]
+  ],
+  "offre_fin": "2027-01-07"
  }
 ]

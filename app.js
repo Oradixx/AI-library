@@ -98,7 +98,7 @@ const lab = {
   tag: (s) => T.tags[s] || s,
   tarif: (s) => UI[LANG].tarifs[s] || s,
 };
-const tr = (it, f) => { const v = (T.outils[it.slug] || {})[f]; return v && (!Array.isArray(v) || v.length) ? v : it[f]; };
+const tr = (it, f) => { if (f === "offre" && !it.offre) return ""; const v = (T.outils[it.slug] || {})[f]; return v && (!Array.isArray(v) || v.length) ? v : it[f]; };
 const trLiens = (it) => (it.liens || []).map((l, i) => ({ ...l, label: (T.outils[it.slug]?.liens || [])[i] || l.label }));
 // Page statique en anglais : titres, méta, libellés (data-i18n = texte, data-i18n-attr = « attribut:clé, … »).
 function applyStatic() {
@@ -827,10 +827,13 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     data = data.filter((it) => rayonOf[it.theme] || console.warn(`Fiche ignorée, thème inconnu : ${it.slug} (${it.theme})`));
     // Recherche : le français toujours, plus l'anglais quand il est chargé (les deux langues trouvent la fiche).
     const enOf = (it) => T.outils[it.slug] || {};
+    // Offre datée (promotion) : passé « offre_fin », elle disparaît de la fiche, de la comparaison et de la recherche.
+    const auj = new Date().toISOString().slice(0, 10);
+    for (const it of data) if (it.offre_fin && it.offre_fin < auj) it.offre = "";
     items = data.map((it) => {
       const e = enOf(it), tags = [...(it.tags || []), ...(LANG === "en" ? (it.tags || []).map(lab.tag) : [])];
       return { ...it, coeur: !!it.coeur, _nom: [...new Set([norm(it.nom).trim(), norm(e.nom || "").trim()].filter(Boolean))], _tags: norm(tags.join(" ")), _acc: norm([it.accroche, e.accroche].join(" ")),
-        _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags].join(" ")) };
+        _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, it.offre && e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags].join(" ")) };
     });
     for (const it of items) bySlug[it.slug] = it;
     for (const it of items) if (it.famille && bySlug[it.famille]) (enfants[it.famille] ||= []).push(it);

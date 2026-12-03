@@ -16,6 +16,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://oradixx.github.io/AI-library/"
 DATA = json.loads((ROOT / "data/outils.json").read_text())
+# Offre datée (promotion, crédits ponctuels) : passé « offre_fin » (AAAA-MM-JJ), elle n'est plus publiée.
+_AUJOURDHUI = __import__("datetime").date.today().isoformat()
+for _e in DATA:
+    if _e.get("offre_fin") and _e["offre_fin"] < _AUJOURDHUI:
+        _e["offre"] = ""
 RAYONS = json.loads((ROOT / "data/rayons.json").read_text())
 MEDIAS = json.loads((ROOT / "data/medias.json").read_text()) if (ROOT / "data/medias.json").exists() else {}
 

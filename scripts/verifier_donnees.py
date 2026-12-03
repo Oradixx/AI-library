@@ -3,7 +3,7 @@
 Usage : python3 scripts/verifier_donnees.py   (code de sortie 1 s'il y a une erreur)
 Erreurs bloquantes : thème inconnu, slug manquant ou en double, nom vide, tarif inconnu, url non http(s), lot non entier,
 famille (produit parent) inconnue, écartée ou elle-même déclinaison.
-Avertissements : licence écrite sous une variante, fiche sans lien.
+Avertissements : licence écrite sous une variante, fiche sans lien, offre datée expirée (offre_fin passée).
 data/en.json : clé (rayon, thème, slug) inconnue = erreur ; fiches non traduites ou périmées = simple décompte.
 """
 import json
@@ -45,6 +45,11 @@ def verifier(outils, rayons):
         for l in it.get("liens", []):
             if not l.get("label") or not re.match(r"https?://", l.get("url", "")):
                 erreurs.append(f"{qui} : lien supplémentaire incomplet")
+        fin = it.get("offre_fin")
+        if fin and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(fin)):
+            erreurs.append(f"{qui} : offre_fin « {fin} » n'est pas une date AAAA-MM-JJ")
+        elif fin and str(fin) < __import__("datetime").date.today().isoformat():
+            avert.append(f"{qui} : offre expirée le {fin} (masquée sur le site) → retirer offre et offre_fin")
         if not isinstance(it.get("lot", 1), int):
             erreurs.append(f"{qui} : lot non entier")
         if it.get("licence") in LICENCES:
