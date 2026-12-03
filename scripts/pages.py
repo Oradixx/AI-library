@@ -137,7 +137,8 @@ def llms():
     rayons = "\n".join(f"- {r['nom']} : {', '.join(r['themes'])}" for r in RAYONS)
     (ROOT / "llms.txt").write_text(LLMS.format(n=len(actifs), base=BASE, rayons=rayons))
     lignes = [f"# AI library : index complet ({len(actifs)} outils)", "",
-              "Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)", ""]
+              "Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)",
+              "[Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.", ""]
     for r in RAYONS:
         lignes.append(f"## {r['nom']}")
         for t in r["themes"]:
@@ -150,7 +151,8 @@ def llms():
                 tarif = ", ".join(e.get("tarif") or []) or "tarif non précisé"
                 lien = f" {e['url']}" if e.get("url") else ""
                 fam = f" Déclinaison de {PAR_SLUG[e['famille']]['nom']}." if e.get("famille") in PAR_SLUG else ""
-                lignes.append(f"- {e['nom']} — {accroche}. {tarif}.{fam}{lien} ({e['slug']})")
+                ann = "[Annuaire] " if e.get("annuaire") else ""
+                lignes.append(f"- {ann}{e['nom']} — {accroche}. {tarif}.{fam}{lien} ({e['slug']})")
         lignes.append("")
     (ROOT / "llms-full.txt").write_text("\n".join(lignes))
 
@@ -186,7 +188,7 @@ def main():
         url = f"{BASE}outil/{e['slug']}/"
         rayon = rayon_de.get(e.get("theme"), "")
         lecture = bool(e.get("article")) or rayon == "Lire et apprendre"
-        pills = list(e.get("tarif") or []) + ([e["licence"]] if e.get("licence") else [])
+        pills = ["Annuaire"] * bool(e.get("annuaire")) + list(e.get("tarif") or []) + ([e["licence"]] if e.get("licence") else [])
         page = PAGE.format(
             titre=h(e["nom"]),
             desc=h(e.get("accroche") or e.get("description") or "Fiche de la bibliothèque AI library"),

@@ -3012,7 +3012,8 @@
    "Comparer les conditions des offres de calcul gratuit"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "Tailscale",
@@ -10798,11 +10799,12 @@
    "Comparer des agents avant de choisir où les héberger"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "free-llm-api-resources (cheahjs)",
-  "theme": "Annuaires, listes et données ouvertes",
+  "theme": "Accès API gratuits et quotas",
   "url": "https://github.com/jtig37/free-llm-api-resources",
   "tarif": [
    "Gratuit"
@@ -10823,7 +10825,8 @@
    "Comparer les limites des offres gratuites"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "agents-radar",
@@ -10848,7 +10851,8 @@
    "Faire une veille régulière des projets IA"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "Hermes Agent docs : fallback providers",
@@ -11323,7 +11327,8 @@
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "hermes-agent"
+  "famille": "hermes-agent",
+  "annuaire": true
  },
  {
   "nom": "Yeta",
@@ -12232,7 +12237,8 @@
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HNH6BhrXgAA1h-6?format=jpg&name=medium",
   "article": true,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "Claude Code : crédit offert (/claim-credit)",
@@ -13641,7 +13647,8 @@
    "Trouver un outil pour une tâche précise"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "learn.ratishfolio.com",
@@ -13691,7 +13698,8 @@
    "Chercher une alternative à un outil déjà utilisé"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "context.dev",
@@ -13741,7 +13749,8 @@
    "Découvrir des logiciels portés sur le web"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "driftbase.app",
@@ -13969,7 +13978,8 @@
    "Varier ses sources d'inspiration visuelle"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "designeer.xyz",
@@ -14019,7 +14029,8 @@
    "Équiper sa pratique de design engineer"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "insposite.com",
@@ -16012,7 +16023,8 @@
    "Trouver une skill adaptée à son besoin"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "obra/superpowers",
@@ -17870,7 +17882,8 @@
    "Trouver une skill pour un besoin précis"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "alirezarezvani/claude-code-skill-factory",
@@ -18171,7 +18184,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HWfs-DWXAAAdo5D?format=jpg&name=medium",
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "FrankYouChill : stack d'agent personnel",
@@ -18197,7 +18211,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HWySjGjbYAAuFdp?format=jpg&name=medium",
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "FrankYouChill : stack d'infra d'agents",
@@ -18223,7 +18238,8 @@
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/media/HWp8SmkWQAEHm1A?format=jpg&name=medium",
-  "lot": 1
+  "lot": 1,
+  "annuaire": true
  },
  {
   "nom": "FrankYouChill : stack IA locale",
@@ -19842,7 +19858,8 @@
   ],
   "image_post": "https://pbs.twimg.com/amplify_video_thumb/2122663479241052160/img/7K66uOMvO29OiG8W.jpg",
   "slug": "300-grok-bots-pour-0-02-par-semaine-20-depots",
-  "lot": 2
+  "lot": 2,
+  "annuaire": true
  },
  {
   "nom": "Harness, Loops, Graphs : les 7 niveaux (m4lka)",
@@ -21787,7 +21804,8 @@
   ],
   "slug": "carte-des-ade-hot-crazy-matrix",
   "lot": 9,
-  "image_post": "https://pbs.twimg.com/media/HYRDel2bQAAuwtA?format=jpg&name=large"
+  "image_post": "https://pbs.twimg.com/media/HYRDel2bQAAuwtA?format=jpg&name=large",
+  "annuaire": true
  },
  {
   "nom": "Carte des API d'IA non censurées (Paul Klay)",
@@ -21816,7 +21834,8 @@
   ],
   "slug": "carte-api-ia-non-censurees",
   "lot": 9,
-  "image_post": "https://pbs.twimg.com/media/HYNgqFHXYAA_wNf?format=jpg&name=large"
+  "image_post": "https://pbs.twimg.com/media/HYNgqFHXYAA_wNf?format=jpg&name=large",
+  "annuaire": true
  },
  {
   "nom": "Gas Town",
@@ -23438,7 +23457,8 @@
    "Faire installer un serveur par son agent avec le prompt fourni"
   ],
   "coeur": false,
-  "lot": 11
+  "lot": 11,
+  "annuaire": true
  },
  {
   "nom": "Ergo (Amazon)",
@@ -23751,7 +23771,8 @@
    "Comparer les modèles selon le classement UGI"
   ],
   "coeur": false,
-  "lot": 12
+  "lot": 12,
+  "annuaire": true
  },
  {
   "nom": "Uncensored NSFW AI (annuaire 18+)",
@@ -23778,7 +23799,8 @@
    "Repérer les outils d'image qui acceptent les contenus adultes"
   ],
   "coeur": false,
-  "lot": 12
+  "lot": 12,
+  "annuaire": true
  },
  {
   "nom": "Edge0 (modèles sur l'appareil)",
@@ -26242,7 +26264,8 @@
    "Repérer les serveurs à vérifier de près (auteur, licence, permissions)"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "annuaire": true
  },
  {
   "nom": "awesome-claude-code",
@@ -26270,7 +26293,8 @@
    "Comparer des skills avant d'en installer une"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "annuaire": true
  },
  {
   "nom": "Awesome LLM Apps (Shubhamsaboo)",
@@ -26298,7 +26322,8 @@
    "Repérer un exemple d'intégration MCP"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "annuaire": true
  },
  {
   "nom": "Data on AI Models (Epoch AI)",
@@ -27052,7 +27077,8 @@
    "Suivre les nouveautés de l'écosystème des skills Claude"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "annuaire": true
  },
  {
   "nom": "Replicate",
@@ -28890,6 +28916,7 @@
     "label": "Dépôt GitHub",
     "url": "https://github.com/nejib1/Free-LLM"
    }
-  ]
+  ],
+  "annuaire": true
  }
 ]

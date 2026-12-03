@@ -495,6 +495,8 @@ main:focus { outline: none; }
 /* Produit qui regroupe ses offres et extensions : la mention reste visible même quand les pastilles sont masquées. */
 .famille-mark { white-space: nowrap; margin-left: 6px; color: var(--lin-2); font-size: 0.85rem; }
 .fiche .famille { margin: -4px 0 10px; color: var(--lin-2); }
+/* Annuaire ou liste qui renvoie vers d'autres outils : petite étiquette encadrée, pour ne pas le confondre avec un outil. */
+.annuaire-mark { white-space: nowrap; margin-left: 6px; padding: 0 6px; border: 1px solid currentColor; border-radius: 3px; color: var(--lin-2); font: 500 0.75rem var(--sc); letter-spacing: 0.04em; vertical-align: 1px; }
 /* Lecture sans image : le monogramme prend le format de la miniature, la rangée reste alignée. */
 .entry.reading .mono { width: 96px; height: 54px; border-radius: 3px; font-size: 1.5rem; }
 .thumb { width: 96px; height: 54px; border-radius: 3px; object-fit: cover; background: #36251a; }
@@ -527,6 +529,7 @@ main:focus { outline: none; }
 .t-Payant { color: #ec9f93; }
 .s-Écarté { color: var(--lin-3); border-style: dashed; }
 .s-coeur { color: var(--or); }
+.s-annuaire { color: var(--lin-2); border-radius: 3px; }
 
 .empty { margin: 48px 0; color: var(--lin-2); font-size: 1.1rem; }
 .empty p { margin: 0 0 16px; max-width: 60ch; }

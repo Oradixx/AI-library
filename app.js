@@ -18,7 +18,7 @@ const UI = {
     outil: ["outil", "outils"], resultat: ["résultat", "résultats"], fiche: ["fiche", "fiches"], nouveaute: ["nouveauté", "nouveautés"],
     declinaison: ["déclinaison", "déclinaisons"], chapitre: ["chapitre", "chapitres"],
     et: "et", tarifs: {}, chips: { Gratuit: "Gratuit", Étudiant: "Étudiant", "Open source": "Open source", Crédits: "Crédits offerts", Freemium: "Freemium", Payant: "Payant" },
-    ecarte: "Écarté", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
+    ecarte: "Écarté", annuaireMark: "Annuaire", annuaireTitre: "Liste ou annuaire qui renvoie vers d'autres outils", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
     proposerAria: "Proposer un outil (ouvre GitHub dans un nouvel onglet)", raccourcis: "Raccourcis", selection: "Sélection",
     dosAria: (nom, n) => `${nom}, ${n} outils`, declinaisonsN: (n) => `+ ${n} ${n > 1 ? "déclinaisons" : "déclinaison"}`,
     laSelection: "La sélection", introSel: "Trois coups de cœur par rayon. Ouvrez un livre de l'étagère pour parcourir tout le rayon.",
@@ -49,7 +49,7 @@ const UI = {
     declinaison: ["variant", "variants"], chapitre: ["chapter", "chapters"],
     et: "and", tarifs: { Gratuit: "Free", Payant: "Paid", Crédits: "Credits", Étudiant: "Student", Essai: "Trial" },
     chips: { Gratuit: "Free", Étudiant: "Student", "Open source": "Open source", Crédits: "Free credits", Freemium: "Freemium", Payant: "Paid" },
-    ecarte: "Set aside", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
+    ecarte: "Set aside", annuaireMark: "Directory", annuaireTitre: "List or directory that points to other tools", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
     proposerAria: "Suggest a tool (opens GitHub in a new tab)", raccourcis: "Shortcuts", selection: "Featured",
     dosAria: (nom, n) => `${nom}, ${plural(n, "outil")}`, declinaisonsN: (n) => `+ ${plural(n, "declinaison")}`,
     laSelection: "The selection", introSel: "Three top picks per shelf. Open a book on the shelf to browse the whole shelf.",
@@ -226,9 +226,9 @@ function sorted(list) {
   if ($("tri").value === "nom") return list.sort(byName);
   if (state.q) {
     const sc = new Map(list.map((it) => [it, score(it)]));
-    return list.sort((a, b) => sc.get(b) - sc.get(a) || (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
+    return list.sort((a, b) => sc.get(b) - sc.get(a) || (!!a.annuaire - !!b.annuaire) || (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
   }
-  return list.sort((a, b) => (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
+  return list.sort((a, b) => (!!a.annuaire - !!b.annuaire) || (b.coeur - a.coeur) || ((RANK[a.statut] ?? 2) - (RANK[b.statut] ?? 2)) || byName(a, b));
 }
 const filtersActive = () => state.q || state.tarifs.size || $("source").value;
 
@@ -290,7 +290,7 @@ function row(it, skip, plain = false) {
   const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
   return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
     ${visual}
-    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
+    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it, 3, [...(Array.isArray(skip) ? skip : []), "Gratuit"])}</span>
   </a></li>`;
 }
@@ -542,10 +542,11 @@ function openFiche(slug, push = true) {
   const img = coverUrl(it);
   const idx = lastList.findIndex((x) => x.slug === slug);
   // Outil payant ou freemium : trois voisins du même thème entièrement gratuits, open source ou offerts aux étudiants.
+  // Les voisins sont de même nature : un annuaire ne se propose pas en alternative à un outil, et inversement.
   const libre = (x) => (x.tarif || []).some((t) => ["Gratuit", "Open source", "Étudiant"].includes(t)) && !(x.tarif || []).includes("Payant");
   const gratuits = (it.tarif || []).some((t) => t === "Payant" || t === "Freemium") && !(it.tarif || []).includes("Gratuit")
-    ? sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.famille && !memeFamille(x, it) && libre(x))).slice(0, 3) : [];
-  const alts = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.famille && !memeFamille(x, it) && !gratuits.includes(x))).slice(0, 5);
+    ? sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.annuaire === !it.annuaire && !x.famille && !memeFamille(x, it) && libre(x))).slice(0, 3) : [];
+  const alts = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.annuaire === !it.annuaire && !x.famille && !memeFamille(x, it) && !gratuits.includes(x))).slice(0, 5);
   const parent = it.famille && bySlug[it.famille];
   const kids = sorted(declinaisons(it));
   const soeurs = parent ? sorted(declinaisons(parent).filter((k) => k.slug !== it.slug)) : [];
@@ -561,7 +562,7 @@ function openFiche(slug, push = true) {
     <div class="body">
       ${it.accroche ? `<p class="acc">${esc(tr(it, "accroche"))}</p>` : ""}
       ${parent ? `<p class="famille">${t("partieDe")} <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(tr(parent, "nom"))}</a></p>` : ""}
-      <div class="tags">${pills(it, 4)}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
+      <div class="tags">${pills(it, 4)}${it.annuaire ? `<span class="pill s-annuaire" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
       <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">${t("copierFiche")}</button>${pileBtn(it)}</div>
       ${utileDesc(it) ? `<h3>${t("sert")}</h3><p>${esc(tr(it, "description"))}</p>` : ""}
       ${(tr(it, "usage") || []).length ? `<h3>${t("usage")}</h3><ul>${tr(it, "usage").map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
@@ -601,7 +602,7 @@ function showPanel(f, push, slug, avec) {
 // ---------- Comparaison de deux outils ----------
 // Candidats : le même thème, ou le même rayon quand le thème est seul.
 function peersOf(it) {
-  const ok = (x) => x.slug !== it.slug && x.statut !== "Écarté";
+  const ok = (x) => x.slug !== it.slug && x.statut !== "Écarté" && !x.annuaire === !it.annuaire; // on compare un outil à un outil, un annuaire à un annuaire
   const same = items.filter((x) => x.theme === it.theme && ok(x));
   return sorted(same.length ? same : items.filter((x) => rayonName(x) === rayonName(it) && ok(x)));
 }
