@@ -592,7 +592,9 @@
  },
  "cloudflare-tunnel": {
   "verifie": "2026-12-03",
-  "status": 403
+  "status": 200,
+  "logo": "https://developers.cloudflare.com/favicon.png",
+  "image": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/og.png?v=cd1ba19f8454ac06"
  },
  "cloudflare-warp": {
   "verifie": "2026-12-03",
@@ -618,7 +620,9 @@
  },
  "cloudflare-workers-durable-objects": {
   "verifie": "2026-12-03",
-  "status": 403
+  "status": 200,
+  "logo": "https://www.cloudflare.com/favicon.ico",
+  "image": "https://www.cloudflare.com/preview.png"
  },
  "n8n": {
   "verifie": "2026-12-03",
@@ -1245,7 +1249,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/e5f7772704d41d8a7977b676442409e1d326fb178fe0cf598bbb943c7149bd51/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/32a1b47d7a07d71883a56b8473a4a62edd92df41a337521856752556360ac828/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-03",
@@ -2038,8 +2042,9 @@
  },
  "ban-anthropic-des-jetons-d-abonnement-tiers": {
   "verifie": "2026-12-03",
-  "status": 202,
-  "logo": "data:;"
+  "status": 200,
+  "logo": "https://cybersecuritynews.com/wp-content/uploads/2025/12/cropped-CSN-Favico-180x180.webp",
+  "image": "http://cybersecuritynews.com/wp-content/uploads/2026/04/Claude-Ends-OpenClaw-Subscriptions.webp"
  },
  "bans-google-antigravity-via-outils-tiers": {
   "verifie": "2026-12-03",
@@ -3450,8 +3455,7 @@
  "backdoor-ai": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico",
-  "image": "https://backdoorai.app/match/market/us/opengraph-image-1j715r?565e4959bc555ddf"
+  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico"
  },
  "bun": {
   "verifie": "2026-12-03",
@@ -3942,7 +3946,7 @@
   "verifie": "2026-12-03",
   "status": 200,
   "logo": "https://nano-gpt.com/favicon/apple-touch-icon.png",
-  "image": "https://nano-gpt.com/og/home.png?v=9b363003"
+  "image": "https://nano-gpt.com/og/home.png?v=0093ba5b"
  },
  "uncensoredllm-ai": {
   "verifie": "2026-12-03",
@@ -4516,7 +4520,9 @@
  },
  "scaleway": {
   "verifie": "2026-12-03",
-  "status": 403
+  "status": 200,
+  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
+  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
  },
  "runpod": {
   "verifie": "2026-12-03",
@@ -4778,7 +4784,9 @@
  },
  "cloudflare-pages": {
   "verifie": "2026-12-03",
-  "status": 403
+  "status": 200,
+  "logo": "https://www.cloudflare.com/favicon.ico",
+  "image": "https://www.cloudflare.com/preview.png"
  },
  "chroma-awards": {
   "verifie": "2026-12-03",
@@ -5190,5 +5198,23 @@
  "vultr": {
   "verifie": "2026-12-03",
   "status": 403
+ },
+ "google-cloud": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://www.gstatic.com/cgc/super_cloud_gradient.png",
+  "image": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png"
+ },
+ "openwork": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://openworklabs.com/apple-icon.png?328d7ab129ae7f25",
+  "image": "https://openworklabs.com/openwork-social.png"
+ },
+ "yt-dlp": {
+  "verifie": "2026-12-03",
+  "status": 200,
+  "logo": "https://github.com/yt-dlp.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/yt-dlp/yt-dlp"
  }
 }
