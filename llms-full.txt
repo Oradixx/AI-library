@@ -1,4 +1,4 @@
-# AI library : index complet (1029 outils)
+# AI library : index complet (1044 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 
@@ -414,12 +414,19 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Google AI Plus — Abonnement Google qui regroupe l'app Gemini, du stockage et des outils de recherche. Étudiant, Payant. Déclinaison de Gemini. https://one.google.com/ai (google-ai-plus)
 - Google AI Pro / Ultra — Abonnements Google donnant accès aux modèles Gemini Pro et Gemini 4 Argon. Payant. Déclinaison de Gemini. https://one.google.com/ai (google-ai-pro-ultra)
 - Grok — L'assistant de xAI, relié aux publications de X. Freemium. https://grok.com (grok)
+- HuggingChat — Chatter gratuitement avec les meilleurs modèles ouverts. Gratuit. https://huggingface.co/chat (huggingchat)
 - Kimi — L'assistant de Moonshot AI, à l'aise avec les longs contextes. Freemium. https://www.kimi.com (kimi)
 - Le Chat (Mistral) — L'assistant de Mistral AI, entreprise française. Freemium. https://chat.mistral.ai (le-chat-mistral)
+- LibreChat — Un ChatGPT multi-modèles open source, hébergé chez soi. Gratuit, Open source. https://www.librechat.ai (librechat)
 - Meta AI — L'assistant de Meta, intégré à WhatsApp, Instagram et Messenger. Gratuit. https://www.meta.ai (meta-ai)
 - Microsoft Copilot — L'assistant grand public de Microsoft, intégré à Windows et Edge. Freemium. https://copilot.microsoft.com (microsoft-copilot)
+- Msty Studio — Appli de bureau qui mélange modèles locaux et en ligne. Freemium. https://msty.ai (msty-studio)
+- Open WebUI — Interface de chat auto-hébergée pour modèles locaux et cloud. Gratuit, Open source. https://openwebui.com (open-webui)
 - Perplexity — Moteur de réponses qui cite ses sources. Freemium. https://www.perplexity.ai (perplexity)
+- Poe (Quora) — Des centaines de modèles et de bots dans une seule appli. Freemium. https://poe.com (poe)
+- Quad Chat — Tous les grands modèles dans une seule appli de chat, avec changement en cours de conversation. Freemium. https://www.quad.chat (quad-chat)
 - Qwen Chat — L'assistant d'Alibaba, fondé sur les modèles Qwen. Gratuit. https://chat.qwen.ai (qwen-chat)
+- T3 Chat — Chat multi-modèles rapide, par l'équipe de T3 Code. Freemium. https://t3.chat (t3-chat)
 
 ### API des grands labos et clouds
 
@@ -456,6 +463,8 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Bel-0 (Belfort Labs) — Premier LLM chiffré de bout en bout : le serveur ne voit jamais ni la question ni la réponse. Gratuit. https://bel.belfortlabs.com (bel-0-belfort)
 - Cerebras — Service d'inférence rapide avec un quota gratuit par jour. Freemium. https://cloud.cerebras.ai (cerebras)
+- Chutes — Modèles ouverts pas chers par API, dont beaucoup sur GPU confidentiels. Payant. https://chutes.ai (chutes)
+- DeepInfra — API à l'usage pour modèles ouverts, compatible OpenAI. Payant. https://deepinfra.com (deepinfra)
 - fal — API unifiée pour les modèles d'image, de vidéo et d'audio, avec GPU à la demande. Payant. https://fal.ai/ (fal)
 - Fireworks AI — Plateforme d'inférence qui offre pour un temps le fine-tuning de Muse Glimmer 30B. Freemium. https://fireworks.ai/pricing (fireworks-ai)
 - Frontier Access — Revendeur tiers d'accès payants aux modèles d'IA frontière. Payant. https://whop.com/frontierhq/frontier-access (frontier-access)
@@ -468,12 +477,14 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Replicate — Lancer des milliers de modèles ouverts par API, payé à l'usage. Payant. https://replicate.com (replicate-plateforme)
 - Runware — Une seule API pour les modèles d'image, de vidéo et d'audio, à bas coût. Payant. https://runware.ai/ (runware)
 - SambaNova — Service d'inférence rapide, avec un quota quotidien par modèle. Gratuit. https://cloud.sambanova.ai (sambanova)
+- SiliconFlow — API pas chère pour DeepSeek, Qwen et 200 autres modèles. Payant. https://www.siliconflow.com (siliconflow)
 - Together AI — API pour modèles open source, facturée au million de jetons, avec fine-tuning. Payant. https://www.together.ai (together-ai)
 
 ### Accès API gratuits et quotas
 
 - AiSpace — Accès à DeepSeek V4.1 Flash sans compte ni clé API. Gratuit. (aispace)
 - BeatAPI — API bêta gratuite pour appeler DeepSeek, GLM, Gemini et JEV. Gratuit. https://beatapi.io (beatapi)
+- cheapllm.shop — DeepSeek V4.1 Flash pas cher, branché en deux lignes dans ses outils de code. Freemium. https://cheapllm.shop/fr/ (cheapllm-shop)
 - DeepAI Code — Chat de code de DeepAI avec une allocation gratuite chaque jour. Gratuit. https://deepai.org/chat/ai-code (deepai-code)
 - Dolphin API — API pour DeepSeek V4.1 Flash, avec un coupon de crédits offerts. Crédits. (dolphin-api)
 - Freebuff — Accès gratuit à DeepSeek pendant des heures offertes chaque jour. Gratuit. https://freebuff.com (freebuff)
@@ -492,14 +503,18 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### Routeurs et proxys LLM
 
+- AIHubMix — Une API pour les modèles occidentaux et chinois. Payant. https://aihubmix.com (aihubmix)
 - claude-code-router — Fait passer les requêtes de Claude Code vers d'autres modèles. Gratuit, Open source. https://github.com/musistudio/claude-code-router (claude-code-router)
 - CLIProxyAPI — Proxy qui expose des CLI d'IA comme API compatibles OpenAI. Gratuit, Open source. https://github.com/router-for-me/CLIProxyAPI (cliproxyapi)
 - Cloudflare AI Gateway — Passerelle Cloudflare pour suivre, mettre en cache et limiter les appels aux modèles. Freemium. https://developers.cloudflare.com/ai-gateway/ (cloudflare-ai-gateway)
 - freeride-h — Plugin Hermes qui passe à un autre modèle gratuit quand un quota est épuisé. Gratuit, Open source. (freeride-h)
 - hermes proxy — Proxy qui présente un abonnement comme une API OpenAI pour d'autres outils. Gratuit. https://hermesagents.net/fr/blog/hermes-proxy-claude-pro-aider-cline-codex/ (hermes-proxy)
+- Kilo Gateway — Une API pour 500 modèles, avec ses propres clés si on veut. Freemium. https://kilo.ai/gateway (kilo-gateway)
 - LiteLLM — Proxy compatible OpenAI qui bascule vers une autre API quand une limite est atteinte. Gratuit, Open source. https://github.com/BerriAI/litellm (litellm)
 - llm-localfirst — Routeur qui essaie d'abord un modèle local, selon la confidentialité des données. Gratuit, Open source. (llm-localfirst)
+- LLM7.io — Une API compatible OpenAI, annoncée moitié moins chère. Freemium. https://llm7.io (llm7-io)
 - LLMRouter — Bibliothèque Python de l'UIUC pour choisir quel modèle traite chaque requête. Gratuit, Open source. https://github.com/ulab-uiuc/LLMRouter (llmrouter)
+- LLMTR — Une clé d'API pour 590 modèles, dont Inkling 2 Mini gratuit. Freemium. https://llmtr.com/en (llmtr)
 - ogentic-router — Oriente chaque requête vers un modèle selon sa confidentialité. Gratuit, Open source. (ogentic-router)
 - Requesty — Routeur d'API qui publie la liste des modèles gratuits et leurs dates de fin. Freemium. https://requesty.ai (requesty)
 - RouteLabs Router — Envoie chaque requête vers un modèle local ou cloud selon sa confidentialité. Gratuit. (routelabs-router)

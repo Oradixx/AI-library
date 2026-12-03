@@ -148,7 +148,7 @@
   "modèle": "model",
   "modèle local": "local-model",
   "modèle ouvert": "open-model",
-  "modèles ouverts": "open-models",
+  "modèles ouverts": "open models",
   "montage": "editing",
   "multi-agents": "multi-agent",
   "multi-appareils": "multi-device",
@@ -240,7 +240,10 @@
   "seo ia": "AI SEO",
   "visibilité": "visibility",
   "agent personnel": "personal agent",
-  "sans censure": "uncensored"
+  "sans censure": "uncensored",
+  "multi-modèles": "multi-model",
+  "pas cher": "cheap",
+  "bureau": "desktop"
  },
  "outils": {
   "26-routeurs-llm-injectent-des-outils-malveillants": {
@@ -605,6 +608,15 @@
    "usage": [
     "Regularly monitor new job offers",
     "Compare coverage with other monitoring tools"
+   ]
+  },
+  "aihubmix": {
+   "_src": "09f4697b04",
+   "accroche": "One API for Western and Chinese models",
+   "description": "OpenAI-compatible API gateway for ChatGPT, Claude, Gemini, DeepSeek, Doubao, Qwen and others, behind a single endpoint. Notably gives access to Chinese models that are hard to reach elsewhere.",
+   "offre": "Pay as you go.",
+   "usage": [
+    "Call Doubao or Qwen with the same client as GPT"
    ]
   },
   "airllm": {
@@ -1819,6 +1831,16 @@
     "Compare with student offers available in France"
    ]
   },
+  "cheapllm-shop": {
+   "_src": "2d3bb7d7e3",
+   "accroche": "Cheap DeepSeek V4.1 Flash, plugged into your coding tools in two lines",
+   "description": "API reseller for DeepSeek V4.1 Flash (version 1017, a reasoning model), compatible with OpenAI and Anthropic: just change the base URL and key in Claude Code, Codex CLI, OpenCode, Cline, Zed and about forty other tools. No rate limit on paid accounts; says it never stores prompts or answers. Unofficial third-party service: keep it for public content.",
+   "offre": "Free beta over. Free account: 25,000 input and 5,000 output tokens per hour. From December 9, 2026: $0.06 per million input tokens, $0.011 cached input, $0.50 output; priority credit at half price ($2 of credit for $1, once per account).",
+   "usage": [
+    "Run Claude Code or OpenCode on DeepSeek cheaply",
+    "Try DeepSeek V4.1 Flash for free, within the hourly limit"
+   ]
+  },
   "chonkie": {
    "_src": "c43081bcf3",
    "accroche": "Document chunking for RAG",
@@ -1860,6 +1882,16 @@
     "Let an agent read console errors",
     "Have an agent analyze a page's network requests",
     "Inspect a page's DOM with a code assistant"
+   ]
+  },
+  "chutes": {
+   "_src": "9433304a54",
+   "accroche": "Cheap open models over API, many on confidential GPUs",
+   "description": "Decentralized inference platform (Bittensor network) for open-source models, with an OpenAI-compatible API. Many models run on confidential GPUs (TEE). You can also deploy your own model, billed by the second.",
+   "offre": "Pay per token, no subscription or minimum: for example Inkling-2-Mini-Uncensored at $0.10 input and $0.40 output per million tokens, Gemma 4 31B at $0.12 and $0.37. Private GPUs from $2.25 per hour.",
+   "usage": [
+    "Run an open or uncensored model cheaply",
+    "Deploy your own model without managing a server"
    ]
   },
   "claude-ai": {
@@ -2871,6 +2903,15 @@
    "usage": [
     "Serve DeepSeek models on your own servers",
     "Study how DeepSeek serves models in production"
+   ]
+  },
+  "deepinfra": {
+   "_src": "dc28b82126",
+   "accroche": "Pay-as-you-go API for open models, OpenAI-compatible",
+   "description": "Inference provider for open models (text, image, voice, embeddings) with an OpenAI-compatible API, billed by usage with no commitment.",
+   "offre": "Pay as you go, no contract or upfront fees; per-model prices at deepinfra.com/pricing.",
+   "usage": [
+    "Replace a closed API with a hosted open model"
    ]
   },
   "deepseek-api": {
@@ -5240,6 +5281,15 @@
     "Publish your own models and datasets"
    ]
   },
+  "huggingchat": {
+   "_src": "d599b251c1",
+   "accroche": "Chat for free with the best open models",
+   "description": "Hugging Face's chat for talking with the best open models (Qwen, DeepSeek, Llama, Mistral…), with automatic model selection based on the request.",
+   "offre": "Free with a Hugging Face account, within the limits of the inference offer.",
+   "usage": [
+    "Compare open models before running them locally"
+   ]
+  },
   "huggingface-skills": {
    "_src": "aa93c39473",
    "accroche": "Official Hugging Face skills: hf CLI, model training, Spaces and Gradio",
@@ -5423,7 +5473,7 @@
    ]
   },
   "inkling-2-mini": {
-   "_src": "2c81f2c9b7",
+   "_src": "fb8b06d7b5",
    "accroche": "Small open model designed for agentic code on a laptop",
    "description": "Open and multimodal model (text and images) from Thinking Machines, 26 billion parameters, \"looped\" transformer that passes three times through its central layers. Announced as a leader among open models under 100 billion parameters in agentic code (DeepSWE v1.1: 48.2%).",
    "offre": "Weights on Hugging Face (thinkingmachines/Inkling-2-Mini), GGUF versions at Unsloth and ggml-org for llama.cpp, also available on Tinker. Runs on a laptop: Atomic Chat publishes 6 GGUF quantizations from 27.7 to 6.88 GB, the best under 8 GB being AD-IQ1_M (7.26 GB, 81% agreement with BF16), so playable on 8 GB RAM. EXL3 version from grant-ai (10.1 GB with draft model DFlash2): 259 tok/s on M5 Ultra, runs on a 16 GB GPU or a 24 GB Mac.",
@@ -5434,7 +5484,8 @@
    "liens": [
     "GGUF quantizations (Atomic Chat)",
     "EXL3 for Mac and 16 GB VRAM (grant-ai)",
-    "Compressed GGUF from 18.9 to 8.4 GB, vision included (Ora Computing)"
+    "Compressed GGUF from 18.9 to 8.4 GB, vision included (Ora Computing)",
+    "Free via API (LLMTR)"
    ]
   },
   "inkling-2-mini-uncensored-gguf": {
@@ -5848,6 +5899,15 @@
     "Compare multiple model providers on the same task"
    ]
   },
+  "kilo-gateway": {
+   "_src": "459ba91ce6",
+   "accroche": "One API for 500 models, with your own keys if you want",
+   "description": "Kilo's inference gateway: one OpenAI-compatible API for over 500 models, with automatic routing, and the option to bring your own keys (Z.ai, MiniMax…) to pay only for routing. Built into Kilo Code.",
+   "offre": "Pay as you go, or your own keys (BYOK).",
+   "usage": [
+    "Centralize your API keys behind a single endpoint"
+   ]
+  },
   "kimi": {
    "_src": "503ab2ee26",
    "accroche": "Moonshot AI's assistant comfortable with long contexts",
@@ -6142,6 +6202,19 @@
     "Compare this model to LFM2.5 for extraction"
    ]
   },
+  "librechat": {
+   "_src": "5c45a958f6",
+   "accroche": "An open-source multi-model ChatGPT, self-hosted",
+   "description": "Open-source chat interface to self-host, bringing together OpenAI, Anthropic, Google, Mistral, OpenRouter, Ollama and any compatible API in one interface: agents, MCP, search, files, multi-user.",
+   "offre": "Free, with your own API keys.",
+   "usage": [
+    "Share a multi-model chat with your family or team on your server",
+    "Use your API keys instead of subscriptions"
+   ],
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "lightning-ai": {
    "_src": "ffa840514f",
    "accroche": "Online development studios with GPU and free monthly credits",
@@ -6322,6 +6395,15 @@
     "Follow leads to run very large models on consumer hardware"
    ]
   },
+  "llm7-io": {
+   "_src": "eb00010169",
+   "accroche": "An OpenAI-compatible API, advertised at half price",
+   "description": "Single OpenAI-compatible endpoint for the main models, advertised at prices more than half below the providers'.",
+   "offre": "Prices advertised as over 50% cheaper; check model by model.",
+   "usage": [
+    "Compare a model's price with its official provider"
+   ]
+  },
   "llmfit": {
    "_src": "11f19cc691",
    "accroche": "Checks if a model file fits in your machine's memory",
@@ -6351,6 +6433,20 @@
     "Send each request to the appropriate model",
     "Experiment with model routing strategies in Python",
     "Integrate routing into an agent plugin"
+   ]
+  },
+  "llmtr": {
+   "_src": "6816a08a29",
+   "accroche": "One API key for 590 models, including free Inkling 2 Mini",
+   "description": "Turkish OpenAI-compatible API gateway: one key for over 590 text models (OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Qwen, Z.AI…), plus image, audio, video and embedding models. Catalog filterable by models hosted in Turkey or the EU, per-key usage tracking, and free models.",
+   "offre": "Free models that don't spend credit, including Inkling 2 Mini (65,536-token context) and Kimi K3.1 Pro until December 14, 2026. Provider prices unchanged, with a flat 8% margin taken at top-up. Check each model's data policy before serious use.",
+   "usage": [
+    "Try Inkling 2 Mini for free over an API",
+    "Pick an EU-hosted model from a single catalog"
+   ],
+   "liens": [
+    "Free Inkling 2 Mini",
+    "Free models"
    ]
   },
   "lm-evaluation-harness": {
@@ -7324,6 +7420,16 @@
     "Tag cells to make a slide deck"
    ]
   },
+  "msty-studio": {
+   "_src": "d7ddcfd18e",
+   "accroche": "Desktop app mixing local and online models",
+   "description": "Desktop AI workspace that mixes local and online models: chat, knowledge bases, personas, agent mode, prompt and media studios. Designed to keep your data on your machine.",
+   "offre": "Free for the essentials; Aurum at $149 per year or $349 lifetime (web version, Azure and Bedrock providers, advanced features).",
+   "usage": [
+    "Chat with a local model and a cloud model in the same app",
+    "Query your folders without uploading them"
+   ]
+  },
   "mtplx": {
    "_src": "42d349a9e6",
    "accroche": "Local engine that accelerates dense model generation through multi-token prediction",
@@ -7862,6 +7968,19 @@
     "Process files by describing the task in natural language",
     "Analyze local data without writing the script yourself",
     "Automatize repetitive tasks from the terminal"
+   ]
+  },
+  "open-webui": {
+   "_src": "f57509da10",
+   "accroche": "Self-hosted chat interface for local and cloud models",
+   "description": "Self-hosted chat interface widely used with Ollama and OpenAI-compatible APIs: local and cloud models, RAG over documents, Python tools and functions, multi-user.",
+   "offre": "Free. Custom license derived from BSD-3, with a branding clause.",
+   "usage": [
+    "Give your Ollama models a chat interface",
+    "Chat with your documents on your own server"
+   ],
+   "liens": [
+    "GitHub repository"
    ]
   },
   "openaeo": {
@@ -8691,6 +8810,16 @@
     "Speed up a Node.js CI with store caching"
    ]
   },
+  "poe": {
+   "_src": "bdb5387b53",
+   "accroche": "Hundreds of models and bots in one app",
+   "description": "Quora's chat platform giving access to hundreds of models and bots (text, image, video, audio) in a single app, with a points system and the ability to create your own bots.",
+   "offre": "Free daily points; paid subscriptions for more points.",
+   "usage": [
+    "Try image or video models without separate subscriptions",
+    "Create a bot from a prompt"
+   ]
+  },
   "ponytail": {
    "_src": "81cc7d824d",
    "accroche": "Prevents Claude from writing useless code in projects",
@@ -9065,6 +9194,16 @@
     "Code with an agent integrated into the editor",
     "Use Flash models for free to code",
     "Delegate a coding task to the IDE's agent"
+   ]
+  },
+  "quad-chat": {
+   "_src": "7b9c173b05",
+   "accroche": "Every major model in one chat app, with switching mid-conversation",
+   "description": "Chat app that brings together over 70 models (OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Moonshot…) in one workspace: switch models mid-conversation while keeping files and history, or compare answers side by side. Adds \"Bots\" that work on a schedule, connected apps, MCP and a desktop agent. Conversations are not used to train models.",
+   "offre": "Free: 100 credits per month and 20 messages a day on free models. Go at $8, Pro at $15 (Claude Sonnet, Gemini Pro, MCP), Ultra at $40 (Claude Opus), Max at $200 per month; 50% off the first 3 months of a monthly plan for new members.",
+   "usage": [
+    "Compare several models' answers to the same question",
+    "Replace several chat subscriptions with one"
    ]
   },
   "qualia-quadrillion": {
@@ -9847,6 +9986,15 @@
     "Compare inference engines based on real measurements"
    ]
   },
+  "siliconflow": {
+   "_src": "ead50a0522",
+   "accroche": "Cheap API for DeepSeek, Qwen and 200 other models",
+   "description": "Inference platform for over 200 text and multimodal models (DeepSeek, Qwen, MiniMax, FLUX…), with a simple API, fine-tuning and deployment.",
+   "offre": "Pay as you go: DeepSeek V4.1 Flash at $0.15 input and $0.60 output per million tokens (1M context), Qwen3.6-35B-A3B at $0.24 and $1.80.",
+   "usage": [
+    "Call DeepSeek V4.1 Flash through an established provider"
+   ]
+  },
   "simon-hiberg-qualite-opus-avec-qwen-27b": {
    "_src": "57be22964a",
    "nom": "Simon Høiberg: Opus-level quality with Qwen 27B",
@@ -10184,6 +10332,15 @@
     "Learn to design application architecture",
     "Prepare for a system design technical interview",
     "Understand architecture trade-offs"
+   ]
+  },
+  "t3-chat": {
+   "_src": "dd9e56dd53",
+   "accroche": "Fast multi-model chat, by the T3 Code team",
+   "description": "Fast chat app giving access to models from OpenAI, Anthropic, Google, DeepSeek and others in one interface, with on-the-fly model switching. Made by the T3 team (Theo), like T3 Code.",
+   "offre": "Limited free version; Pro subscription for premium models.",
+   "usage": [
+    "Switch from one model to another in the same conversation"
    ]
   },
   "t3-code": {

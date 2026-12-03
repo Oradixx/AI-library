@@ -20129,6 +20129,10 @@
    {
     "label": "GGUF compressé de 18,9 à 8,4 Go, vision incluse (Ora Computing)",
     "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF"
+   },
+   {
+    "label": "Gratuit par API (LLMTR)",
+    "url": "https://llmtr.com/en/models/thinkingmachines/inkling-2-mini-free"
    }
   ]
  },
@@ -28433,5 +28437,425 @@
     "url": "https://x.com/powlisher/status/2118573093958639977"
    }
   ]
+ },
+ {
+  "nom": "Quad Chat",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://www.quad.chat",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Appli de chat qui réunit plus de 70 modèles (OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Moonshot…) dans un seul espace : on change de modèle en cours de conversation en gardant fichiers et historique, ou on compare les réponses côte à côte. Ajoute des « Bots » qui travaillent à heure fixe, des applis connectées, MCP et un agent de bureau. Les conversations ne servent pas à entraîner les modèles.",
+  "offre": "Gratuit : 100 crédits par mois et 20 messages par jour sur les modèles gratuits. Go à 8 $, Pro à 15 $ (Claude Sonnet, Gemini Pro, MCP), Ultra à 40 $ (Claude Opus), Max à 200 $ par mois ; 50 % de réduction sur les 3 premiers mois d'un forfait mensuel pour les nouveaux inscrits.",
+  "licence": "",
+  "tags": [
+   "chat",
+   "multi-modèles",
+   "abonnement"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "quad-chat",
+  "accroche": "Tous les grands modèles dans une seule appli de chat, avec changement en cours de conversation",
+  "usage": [
+   "Comparer les réponses de plusieurs modèles sur la même question",
+   "Remplacer plusieurs abonnements de chat par un seul"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "cheapllm.shop",
+  "theme": "Accès API gratuits et quotas",
+  "url": "https://cheapllm.shop/fr/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "description": "Revendeur d'API pour DeepSeek V4.1 Flash (version 1017, modèle de raisonnement), compatible OpenAI et Anthropic : il suffit de changer l'URL de base et la clé dans Claude Code, Codex CLI, OpenCode, Cline, Zed et une quarantaine d'autres outils. Pas de limite de débit sur les comptes payants ; dit ne jamais stocker les prompts ni les réponses. Service tiers non officiel : à réserver aux contenus publics.",
+  "offre": "Bêta gratuite terminée. Compte gratuit : 25 000 tokens d'entrée et 5 000 de sortie par heure. À partir du 9 décembre 2026 : 0,06 $ par million de tokens en entrée, 0,011 $ en entrée mise en cache, 0,50 $ en sortie ; crédit prioritaire à moitié prix (2 $ de crédit pour 1 $, une fois par compte).",
+  "licence": "",
+  "tags": [
+   "deepseek",
+   "api",
+   "pas cher"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "cheapllm-shop",
+  "accroche": "DeepSeek V4.1 Flash pas cher, branché en deux lignes dans ses outils de code",
+  "usage": [
+   "Faire tourner Claude Code ou OpenCode sur DeepSeek à petit prix",
+   "Tester DeepSeek V4.1 Flash gratuitement, dans la limite horaire"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "LLMTR",
+  "theme": "Routeurs et proxys LLM",
+  "url": "https://llmtr.com/en",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle d'API turque compatible OpenAI : une seule clé pour plus de 590 modèles de texte (OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Qwen, Z.AI…), plus des modèles d'image, audio, vidéo et embeddings. Catalogue filtrable par modèles hébergés en Turquie ou dans l'UE, suivi d'usage par clé, et des modèles gratuits.",
+  "offre": "Modèles gratuits sans dépenser de crédit, dont Inkling 2 Mini (contexte de 65 536 tokens) et Kimi K3.1 Pro jusqu'au 14 décembre 2026. Prix des fournisseurs inchangés, avec une marge fixe de 8 % prélevée à la recharge. Vérifier la politique de données de chaque modèle avant un usage sérieux.",
+  "licence": "",
+  "tags": [
+   "api",
+   "passerelle",
+   "gratuit"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "llmtr",
+  "accroche": "Une clé d'API pour 590 modèles, dont Inkling 2 Mini gratuit",
+  "usage": [
+   "Essayer Inkling 2 Mini gratuitement par API",
+   "Choisir un modèle hébergé dans l'UE depuis un seul catalogue"
+  ],
+  "coeur": false,
+  "lot": 16,
+  "liens": [
+   {
+    "label": "Inkling 2 Mini gratuit",
+    "url": "https://llmtr.com/en/models/thinkingmachines/inkling-2-mini-free"
+   },
+   {
+    "label": "Modèles gratuits",
+    "url": "https://llmtr.com/en/models"
+   }
+  ]
+ },
+ {
+  "nom": "T3 Chat",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://t3.chat",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Appli de chat rapide qui donne accès aux modèles d'OpenAI, Anthropic, Google, DeepSeek et d'autres dans une même interface, avec changement de modèle à la volée. Créée par l'équipe de T3 (Theo), comme T3 Code.",
+  "offre": "Version gratuite limitée ; abonnement Pro pour les modèles premium.",
+  "licence": "",
+  "tags": [
+   "chat",
+   "multi-modèles",
+   "t3"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "t3-chat",
+  "accroche": "Chat multi-modèles rapide, par l'équipe de T3 Code",
+  "usage": [
+   "Passer d'un modèle à l'autre dans la même conversation"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Poe (Quora)",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://poe.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme de chat de Quora qui donne accès à des centaines de modèles et de bots (texte, image, vidéo, audio) dans une seule appli, avec un système de points et la possibilité de créer ses propres bots.",
+  "offre": "Points quotidiens gratuits ; abonnements payants pour plus de points.",
+  "licence": "",
+  "tags": [
+   "chat",
+   "multi-modèles",
+   "bots"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "poe",
+  "accroche": "Des centaines de modèles et de bots dans une seule appli",
+  "usage": [
+   "Essayer des modèles d'image ou de vidéo sans abonnements séparés",
+   "Créer un bot à partir d'un prompt"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "LibreChat",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://www.librechat.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Interface de chat open source à héberger soi-même, qui réunit OpenAI, Anthropic, Google, Mistral, OpenRouter, Ollama et toute API compatible dans une même interface : agents, MCP, recherche, fichiers, multi-utilisateurs.",
+  "offre": "Gratuit, avec ses propres clés d'API.",
+  "licence": "MIT",
+  "tags": [
+   "chat",
+   "auto-hébergé",
+   "mcp"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "librechat",
+  "accroche": "Un ChatGPT multi-modèles open source, hébergé chez soi",
+  "usage": [
+   "Partager un chat multi-modèles avec sa famille ou son équipe sur son serveur",
+   "Utiliser ses clés d'API au lieu d'abonnements"
+  ],
+  "coeur": false,
+  "lot": 16,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/danny-avila/LibreChat"
+   }
+  ]
+ },
+ {
+  "nom": "Open WebUI",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://openwebui.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "description": "Interface de chat à héberger soi-même, très utilisée avec Ollama et les API compatibles OpenAI : modèles locaux et cloud, RAG sur documents, outils et fonctions en Python, multi-utilisateurs.",
+  "offre": "Gratuit. Licence maison dérivée de BSD-3, avec une clause sur la marque.",
+  "licence": "",
+  "tags": [
+   "chat",
+   "auto-hébergé",
+   "ollama"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "open-webui",
+  "accroche": "Interface de chat auto-hébergée pour modèles locaux et cloud",
+  "usage": [
+   "Donner une interface de chat à ses modèles Ollama",
+   "Chatter avec ses documents sur son propre serveur"
+  ],
+  "coeur": false,
+  "lot": 16,
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/open-webui/open-webui"
+   }
+  ]
+ },
+ {
+  "nom": "Msty Studio",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://msty.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Espace de travail IA de bureau qui mélange modèles locaux et en ligne : chat, bases de connaissances, personas, mode agent, studios de prompts et de médias. Pensé pour garder ses données sur sa machine.",
+  "offre": "Gratuit pour l'essentiel ; Aurum à 149 $ par an ou 349 $ à vie (version web, fournisseurs Azure et Bedrock, fonctions avancées).",
+  "licence": "",
+  "tags": [
+   "chat",
+   "local",
+   "bureau"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "msty-studio",
+  "accroche": "Appli de bureau qui mélange modèles locaux et en ligne",
+  "usage": [
+   "Chatter avec un modèle local et un modèle cloud dans la même appli",
+   "Interroger ses dossiers sans les envoyer en ligne"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "HuggingChat",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://huggingface.co/chat",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "description": "Chat de Hugging Face pour discuter avec les meilleurs modèles ouverts (Qwen, DeepSeek, Llama, Mistral…), avec choix automatique du modèle selon la demande.",
+  "offre": "Gratuit avec un compte Hugging Face, dans les limites de l'offre d'inférence.",
+  "licence": "",
+  "tags": [
+   "chat",
+   "modèles ouverts",
+   "hugging face"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "huggingchat",
+  "accroche": "Chatter gratuitement avec les meilleurs modèles ouverts",
+  "usage": [
+   "Comparer des modèles ouverts avant de les faire tourner en local"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Chutes",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://chutes.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme d'inférence décentralisée (réseau Bittensor) pour modèles open source, avec une API compatible OpenAI. Beaucoup de modèles tournent sur des GPU confidentiels (TEE). On peut aussi déployer son propre modèle à la seconde.",
+  "offre": "Paiement au token, sans abonnement ni minimum : par exemple Inkling-2-Mini-Uncensored à 0,10 $ en entrée et 0,40 $ en sortie par million de tokens, Gemma 4 31B à 0,12 $ et 0,37 $. GPU privés à partir de 2,25 $ de l'heure.",
+  "licence": "",
+  "tags": [
+   "api",
+   "pas cher",
+   "tee"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "chutes",
+  "accroche": "Modèles ouverts pas chers par API, dont beaucoup sur GPU confidentiels",
+  "usage": [
+   "Faire tourner un modèle ouvert ou sans censure à petit prix",
+   "Déployer son propre modèle sans gérer de serveur"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "SiliconFlow",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://www.siliconflow.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Plateforme d'inférence pour plus de 200 modèles de texte et multimodaux (DeepSeek, Qwen, MiniMax, FLUX…), avec API simple, fine-tuning et déploiement.",
+  "offre": "À l'usage : DeepSeek V4.1 Flash à 0,15 $ en entrée et 0,60 $ en sortie par million de tokens (1 M de contexte), Qwen3.6-35B-A3B à 0,24 $ et 1,80 $.",
+  "licence": "",
+  "tags": [
+   "api",
+   "pas cher",
+   "deepseek"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "siliconflow",
+  "accroche": "API pas chère pour DeepSeek, Qwen et 200 autres modèles",
+  "usage": [
+   "Appeler DeepSeek V4.1 Flash par un fournisseur établi"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "DeepInfra",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://deepinfra.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Fournisseur d'inférence pour modèles ouverts (texte, image, voix, embeddings) avec une API compatible OpenAI, facturé à l'usage sans engagement.",
+  "offre": "Paiement à l'usage, sans contrat ni frais d'entrée ; prix par modèle sur deepinfra.com/pricing.",
+  "licence": "",
+  "tags": [
+   "api",
+   "modèles ouverts"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "deepinfra",
+  "accroche": "API à l'usage pour modèles ouverts, compatible OpenAI",
+  "usage": [
+   "Remplacer une API fermée par un modèle ouvert hébergé"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Kilo Gateway",
+  "theme": "Routeurs et proxys LLM",
+  "url": "https://kilo.ai/gateway",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle d'inférence de Kilo : une API compatible OpenAI pour plus de 500 modèles, avec routage automatique, et la possibilité d'apporter ses propres clés (Z.ai, MiniMax…) pour ne payer que le routage. Intégrée à Kilo Code.",
+  "offre": "Paiement à l'usage, ou ses propres clés (BYOK).",
+  "licence": "",
+  "tags": [
+   "api",
+   "passerelle",
+   "byok"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "kilo-gateway",
+  "accroche": "Une API pour 500 modèles, avec ses propres clés si on veut",
+  "usage": [
+   "Centraliser ses clés d'API derrière un seul point d'accès"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "AIHubMix",
+  "theme": "Routeurs et proxys LLM",
+  "url": "https://aihubmix.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "description": "Passerelle d'API compatible OpenAI pour ChatGPT, Claude, Gemini, DeepSeek, Doubao, Qwen et d'autres, derrière un seul point d'accès. Donne notamment accès à des modèles chinois difficiles à joindre ailleurs.",
+  "offre": "Paiement à l'usage.",
+  "licence": "",
+  "tags": [
+   "api",
+   "passerelle"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "aihubmix",
+  "accroche": "Une API pour les modèles occidentaux et chinois",
+  "usage": [
+   "Appeler Doubao ou Qwen avec le même client que GPT"
+  ],
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "LLM7.io",
+  "theme": "Routeurs et proxys LLM",
+  "url": "https://llm7.io",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "description": "Point d'accès unique compatible OpenAI vers les principaux modèles, annoncé à des prix inférieurs de plus de moitié à ceux des fournisseurs.",
+  "offre": "Prix annoncés plus de 50 % moins chers ; à vérifier modèle par modèle.",
+  "licence": "",
+  "tags": [
+   "api",
+   "passerelle",
+   "pas cher"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "llm7-io",
+  "accroche": "Une API compatible OpenAI, annoncée moitié moins chère",
+  "usage": [
+   "Comparer le prix d'un modèle avec son fournisseur officiel"
+  ],
+  "coeur": false,
+  "lot": 16
  }
 ]
