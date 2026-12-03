@@ -592,9 +592,7 @@
  },
  "cloudflare-tunnel": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://developers.cloudflare.com/favicon.png",
-  "image": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/og.png?v=cd1ba19f8454ac06"
+  "status": 403
  },
  "cloudflare-warp": {
   "verifie": "2026-12-03",
@@ -620,9 +618,7 @@
  },
  "cloudflare-workers-durable-objects": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://www.cloudflare.com/favicon.ico",
-  "image": "https://www.cloudflare.com/preview.png"
+  "status": 403
  },
  "n8n": {
   "verifie": "2026-12-03",
@@ -2042,9 +2038,8 @@
  },
  "ban-anthropic-des-jetons-d-abonnement-tiers": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://cybersecuritynews.com/wp-content/uploads/2025/12/cropped-CSN-Favico-180x180.webp",
-  "image": "http://cybersecuritynews.com/wp-content/uploads/2026/04/Claude-Ends-OpenClaw-Subscriptions.webp"
+  "status": 202,
+  "logo": "data:;"
  },
  "bans-google-antigravity-via-outils-tiers": {
   "verifie": "2026-12-03",
@@ -3181,7 +3176,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/e157607a9507fa20769f187852599abb29b0eacf/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/2f9b931663d189f4ba29bbb494b663a79dba2f6d/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -4435,7 +4430,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-03",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/172e0f533542c9a725f9cbeccd03bdbe58c0e322/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/31b92f7cf481b04fbac83001faf01771d7f30b39/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-03",
@@ -4521,9 +4516,7 @@
  },
  "scaleway": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
-  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
+  "status": 403
  },
  "runpod": {
   "verifie": "2026-12-03",
@@ -4785,9 +4778,7 @@
  },
  "cloudflare-pages": {
   "verifie": "2026-12-03",
-  "status": 200,
-  "logo": "https://www.cloudflare.com/favicon.ico",
-  "image": "https://www.cloudflare.com/preview.png"
+  "status": 403
  },
  "chroma-awards": {
   "verifie": "2026-12-03",
@@ -5195,5 +5186,9 @@
   "status": 200,
   "logo": "https://www.runcrate.ai/apple-touch-icon.png",
   "image": "https://www.runcrate.ai/runcrate_branding/runcrate_banner.png"
+ },
+ "vultr": {
+  "verifie": "2026-12-03",
+  "status": 403
  }
 }

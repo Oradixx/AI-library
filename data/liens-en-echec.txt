@@ -5,6 +5,9 @@ claude-ai
 claude-code-credit-offert-claim-credit
 claude-in-chrome
 claude-pro
+cloudflare-pages
+cloudflare-tunnel
+cloudflare-workers-durable-objects
 cursor-cloud-agents
 datacamp
 designeer-xyz
@@ -21,7 +24,9 @@ perplexity-pro-edu
 ported2browser-com
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
+scaleway
 skill-issue-in
 snowflake
 t3-chat
 uber-software-factory
+vultr
