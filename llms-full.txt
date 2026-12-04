@@ -1,4 +1,4 @@
-# AI library : index complet (1064 outils)
+# AI library : index complet (1065 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -548,6 +548,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - IBM watsonx — Plateforme d'IA d'IBM pour construire et déployer des modèles. Essai. https://www.ibm.com/watsonx (ibm-watsonx)
 - JetBrains (licence étudiante) — Licence étudiante donnant accès à tous les IDE JetBrains. Étudiant. https://www.jetbrains.com/community/education/ (jetbrains-licence-etudiante)
 - OpenAI Codex for OSS — Crédits Codex offerts par OpenAI aux mainteneurs open source. Crédits. Déclinaison de Codex CLI. https://openai.com/form/codex-open-source-fund/ (openai-codex-for-oss)
+- OVHcloud Startup Program — Programme d'OVHcloud qui donne 10 000 € de crédits cloud aux startups, jusqu'à 100 000 € aux scale-ups. Crédits. Déclinaison de OVHcloud. https://startup.ovhcloud.com/fr/ (ovhcloud-startup-program)
 - Perplexity Pro (.edu) — Perplexity Pro offert un an aux étudiants ayant un e-mail .edu. Étudiant. Déclinaison de Perplexity. https://www.perplexity.ai (perplexity-pro-edu)
 - Weights & Biases — Outil de suivi des expériences de machine learning, avec licence académique gratuite. Étudiant. https://wandb.ai (weights-biases)
 

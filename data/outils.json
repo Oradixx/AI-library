@@ -29808,7 +29808,7 @@
    "Héberger un agent ou un service chez un fournisseur européen",
    "Garder ses données en Europe pour un projet sensible"
   ],
-  "offre": "200 € de crédit offert à la création du premier projet Public Cloud (une fois par compte, valable 1 mois après activation, services Public Cloud seulement). Le reste est payant : VPS dès 3,81 € HT/mois, serveurs Kimsufi dès 16,99 € HT/mois, GPU dès 0,75 € HT/heure.",
+  "offre": "200 € de crédit offert à la création du premier projet Public Cloud (une fois par compte, valable 1 mois après activation, services Public Cloud seulement). Gratuit à vie : le control plane de Managed Kubernetes (offre Free, jusqu'à 100 nœuds payés à part), les réseaux privés et les images système. Bases de données gérées : coupon d'essai « DBaaS Free Trial » sur le premier projet, non cumulable avec les 200 €. Object Storage sans frais de sortie ni d'appels API. Nom de domaine : webmail de 15 Go inclus. Startups : jusqu'à 100 000 € de crédits (Startup Program). Le reste est payant : VPS dès 3,81 € HT/mois, serveurs Kimsufi dès 16,99 € HT/mois, GPU dès 0,75 € HT/heure.",
   "licence": "",
   "tags": [
    "cloud",
@@ -29967,6 +29967,36 @@
   "source": "Ajout éditorial",
   "post": "",
   "slug": "ovhcloud-hebergement-web",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OVHcloud Startup Program",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://startup.ovhcloud.com/fr/",
+  "tarif": [
+   "Crédits"
+  ],
+  "famille": "ovhcloud",
+  "accroche": "Programme d'OVHcloud qui donne 10 000 € de crédits cloud aux startups, jusqu'à 100 000 € aux scale-ups",
+  "description": "Programme d'accompagnement d'OVHcloud pour les jeunes entreprises : crédits cloud gratuits pendant 12 mois, entretiens individuels avec un ingénieur, visibilité et accès à des marchés et financements. Il passe aussi par des accélérateurs partenaires, qui peuvent faire bénéficier leurs membres des crédits.",
+  "usage": [
+   "Lancer le produit d'une startup sur un cloud européen sans payer l'infrastructure la première année",
+   "Faire relire son architecture par un ingénieur OVHcloud",
+   "Passer par son incubateur ou accélérateur pour obtenir les crédits"
+  ],
+  "offre": "Niveau Start (12 mois) : 10 000 € de crédits cloud et 6 h d'entretien avec un ingénieur. Niveau Scale (12 mois) : jusqu'à 100 000 € de crédits et jusqu'à 20 h d'entretien. Sur candidature, réservé aux entreprises.",
+  "licence": "",
+  "tags": [
+   "crédits",
+   "startup",
+   "cloud",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ovhcloud-startup-program",
   "statut": "Noté",
   "coeur": false,
   "lot": 16
