@@ -118,7 +118,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Kilo Code — Agent de code open source en extension VS Code, JetBrains et CLI, au modèle de votre choix. Freemium, Open source. https://kilo.ai (kilo-code)
 - Kiro — IDE et CLI d'AWS pour coder avec des agents, à partir de spécifications. Crédits. https://kiro.dev (kiro)
 - Local Code (Draw Things) — Agent de code qui tourne entièrement sur l'iPhone avec Inkling 2 Mini. Gratuit. https://releases.drawthings.ai/p/inkling-2-mini-on-an-iphone-announcing (local-code-draw-things)
-- Mistral Vibe — Agent de code de Mistral pour écrire et corriger du code. Essai, Étudiant. https://mistral.ai (mistral-vibe)
+- Mistral Vibe — Agent de code de Mistral pour écrire et corriger du code. Étudiant, Payant. https://mistral.ai (mistral-vibe)
 - OpenCode — Agent de code open source qui marche avec Gemini, Zen ou des modèles locaux. Gratuit, Open source. https://opencode.ai (opencode)
 - Pi — Harnais d'agent de code minimal, utile à étudier avant d'écrire le vôtre. Gratuit, Open source. https://github.com/earendil-works/pi (pi)
 - Qoder — IDE avec agent de code, utilisable gratuitement avec des modèles Flash. Gratuit. https://qoder.com (qoder)

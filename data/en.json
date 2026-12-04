@@ -7262,10 +7262,10 @@
    ]
   },
   "mistral-vibe": {
-   "_src": "25bc922816",
+   "_src": "6cb038d75a",
    "accroche": "Mistral's coding agent for writing and fixing code",
    "description": "Mistral Vibe (formerly Le Chat): Mistral's AI chat and coding agent, available as a desktop app and CLI. Product, model, and inference are European.",
-   "offre": "In Europe: one month of Vibe Pro free with code MISTRALVIBE (admin.mistral.ai, subscription section). Education plan at $5.99/month.",
+   "offre": "Education plan at $5.99/month. The free month of Vibe Pro with code MISTRALVIBE is no longer available (reported on Dec 4, 2026).",
    "usage": [
     "Code with a European Mistral model",
     "Use the education plan for student usage"
