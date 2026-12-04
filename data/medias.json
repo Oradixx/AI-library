@@ -489,7 +489,7 @@
  "render": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=3064cb2f3f22",
+  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=ee5b4e5a2b37",
   "image": "https://cdn.sanity.io/images/hvk0tap5/production/5a3d09340caee8e7a85e7daa6eef416b4197581e-1200x630.png?fit=max&auto=format"
  },
  "heroku": {
@@ -1707,8 +1707,8 @@
  "capcut": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-12-04",
@@ -3455,8 +3455,7 @@
  "backdoor-ai": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico",
-  "image": "https://backdoorai.app/match/market/us/opengraph-image-1j715r?565e4959bc555ddf"
+  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico"
  },
  "bun": {
   "verifie": "2026-12-04",
@@ -3528,7 +3527,7 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://delta.dev/favicon.svg",
-  "image": "https://delta.dev/index.png?v=1796332596857"
+  "image": "https://delta.dev/index.png?v=1796342790073"
  },
  "halo-competition-white-circle": {
   "verifie": "2026-12-04",
@@ -4435,7 +4434,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/31b92f7cf481b04fbac83001faf01771d7f30b39/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/c6f608bb2913ef1d7f007598901dfb6efe8d6187/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-04",
@@ -4521,7 +4520,9 @@
  },
  "scaleway": {
   "verifie": "2026-12-04",
-  "status": 403
+  "status": 200,
+  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
+  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
  },
  "runpod": {
   "verifie": "2026-12-04",
@@ -5215,5 +5216,36 @@
   "status": 200,
   "logo": "https://github.com/yt-dlp.png?size=64",
   "image": "https://opengraph.githubassets.com/1/yt-dlp/yt-dlp"
+ },
+ "ovhcloud": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.ovhcloud.com/apple-touch-icon.png"
+ },
+ "ovhcloud-ai-endpoints": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.ovhcloud.com/apple-touch-icon.png"
+ },
+ "ovhcloud-cloud-gpu": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.ovhcloud.com/apple-touch-icon.png"
+ },
+ "ovhcloud-ai-notebooks": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.ovhcloud.com/apple-touch-icon.png"
+ },
+ "kimsufi": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.kimsufi.com/apple-touch-icon.d22176fe.png",
+  "image": "https://www.kimsufi.com/og.39a435ff/kimsufi-og.png"
+ },
+ "ovhcloud-hebergement-web": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.ovhcloud.com/favicon.ico"
  }
 }
