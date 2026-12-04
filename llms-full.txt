@@ -1,4 +1,4 @@
-# AI library : index complet (1065 outils)
+# AI library : index complet (1100 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -9,6 +9,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 ### Agents personnels et messagerie
 
 - CowAgent — Agent personnel permanent pour déléguer des tâches, à évaluer avant adoption. Gratuit, Open source. https://github.com/zhayujie/CowAgent (cowagent)
+- Dusk Bot — Équipe de bots IA sur vos abonnements ChatGPT, Claude, Gemini ou Grok, chacun avec son ordinateur et sa mémoire. Freemium. https://dusk.bot (dusk-bot)
 - Fo (Wajo) — Assistant IA qui passe des appels, réserve, réclame des remboursements et paie à votre place. Freemium. https://wajo.ai (fo-wajo)
 - Gemini Spark — Agent personnel de Google, inclus à partir de l'abonnement Google AI Pro. Payant. Déclinaison de Gemini. https://gemini.google.com (gemini-spark)
 - Grok Bot — Bot permanent de xAI qui travaille sur son propre ordinateur dans le cloud. Payant. https://x.ai (grok-bot)
@@ -60,6 +61,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - keel (Avid) — Harnais macOS où un décideur choisit parmi des options préparées, avec journal des décisions. Gratuit, Open source. (keel-avid)
 - Maestro — Un centre de commande pour lancer plusieurs agents et des lots de tâches. Gratuit, Open source. https://github.com/RunMaestro/Maestro (maestro-runmaestro)
 - Mainplane — Harnais d'agents auto-hébergé qui relie vos ordinateurs et se pilote depuis le téléphone. Gratuit, Open source. https://mainplane.ai (mainplane)
+- Melon — Navigateur Mac où chaque projet a son espace : onglets, agents Claude et Codex, terminaux, code et notes. Gratuit, Open source. https://melon.surf (melon)
 - MonoCode — Claude Code, Codex, Cursor et OpenCode dans une seule fenêtre à onglets. Gratuit, Open source. https://github.com/hardbeat920/monocode (monocode)
 - Nimbalyst — Un espace visuel (documents, maquettes, diffs) autour de Claude Code et Codex. Gratuit, Open source. https://nimbalyst.com (nimbalyst)
 - OpenChamber — L'interface graphique open source pour OpenCode. Gratuit, Open source. https://openchamber.dev (openchamber)
@@ -102,7 +104,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - ADCode — Éditeur de code gratuit, financé par la publicité, avec plusieurs modèles intégrés. Gratuit. (adcode)
 - Aider — Agent de code en terminal qui modifie votre dépôt Git à votre demande. Gratuit, Open source. https://aider.chat (aider)
-- Amp — L'agent de code de Sourcegraph, facturé à l'usage sans marge. Freemium. https://ampcode.com (amp-sourcegraph)
+- Amp — L'agent de code de Sourcegraph, facturé à l'usage sans marge. Freemium, Étudiant. https://ampcode.com (amp-sourcegraph)
 - Antigravity (IDE, appli, agy) — Plateforme de Google pour coder avec des agents, en IDE, chat ou CLI. Étudiant. https://antigravity.google (antigravity-ide-appli-agy)
 - Antigravity CLI (agy) — CLI agentique de Google qui remplace la version hébergée de Gemini CLI. Étudiant. Déclinaison de Antigravity (IDE, appli, agy). https://antigravity.google (antigravity-cli-agy)
 - Claude Code — Agent de code d'Anthropic, utilisable en terminal, dans VS Code ou dans T3. Payant. https://code.claude.com (claude-code)
@@ -116,7 +118,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Grok Build (ex-Cursor) — Éditeur de code avec IA intégrée (ex-Cursor) pour écrire et modifier du code. Freemium. https://grok.com/product/build (cursor)
 - Grok CLI — Agent de code de xAI pour travailler sur un projet depuis le terminal. Payant. https://github.com/superagent-ai/grok-cli (grok-cli)
 - Kilo Code — Agent de code open source en extension VS Code, JetBrains et CLI, au modèle de votre choix. Freemium, Open source. https://kilo.ai (kilo-code)
-- Kiro — IDE et CLI d'AWS pour coder avec des agents, à partir de spécifications. Crédits. https://kiro.dev (kiro)
+- Kiro — IDE et CLI d'AWS pour coder avec des agents, à partir de spécifications. Crédits, Étudiant. https://kiro.dev (kiro)
 - Local Code (Draw Things) — Agent de code qui tourne entièrement sur l'iPhone avec Inkling 2 Mini. Gratuit. https://releases.drawthings.ai/p/inkling-2-mini-on-an-iphone-announcing (local-code-draw-things)
 - Mistral Vibe — Agent de code de Mistral pour écrire et corriger du code. Freemium, Étudiant. https://mistral.ai (mistral-vibe)
 - OpenCode — Agent de code open source qui marche avec Gemini, Zen ou des modèles locaux. Gratuit, Open source. https://opencode.ai (opencode)
@@ -125,7 +127,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Qwen Code — Agent de code en terminal de l'équipe Qwen, compatible ACP. Gratuit, Open source. https://github.com/QwenLM/qwen-code (qwen-code)
 - Unharnessed — Harnais d'agent réduit à un seul outil, un REPL Python. Gratuit. (unharnessed)
 - ZCode (Z.ai) — Outil de Z.ai pour coder avec GLM 5.3 et GLM 5.3 Flash. Gratuit. https://zcode.z.ai/en (zcode-z-ai)
-- Zed — Éditeur ultra-rapide qui accueille Claude, Codex ou OpenCode en agents parallèles. Open source, Freemium. https://zed.dev (zed)
+- Zed — Éditeur ultra-rapide qui accueille Claude, Codex ou OpenCode en agents parallèles. Open source, Freemium, Étudiant. https://zed.dev (zed)
 
 ### Frameworks et runtimes d'agents
 
@@ -224,7 +226,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - context.dev — Outil qui fournit du contexte aux agents IA. Gratuit. [Agent : Skill, Serveur MCP] https://context.dev (context-dev)
 - GPTCache — Cache sémantique de réponses de LLM. Gratuit, Open source. https://github.com/zilliztech/GPTCache (gptcache)
 - Headroom (proxy) — Proxy qui économise le contexte envoyé au modèle. Gratuit. (headroom-proxy)
-- Langfuse — Traces, évaluations et coûts des appels LLM, open source et auto-hébergeable. Freemium, Open source. [Agent : Serveur MCP] https://langfuse.com (langfuse)
+- Langfuse — Traces, évaluations et coûts des appels LLM, open source et auto-hébergeable. Freemium, Open source, Étudiant. [Agent : Serveur MCP] https://langfuse.com (langfuse)
 - LangSmith Engine — Transforme les exécutions réelles d'un agent en pistes d'amélioration. Payant. https://www.langchain.com/langsmith/engine (langsmith-engine)
 - LLMLingua (Microsoft) — Compression de prompts qui garde les faits utiles. Gratuit, Open source. https://github.com/microsoft/LLMLingua (llmlingua-microsoft)
 - OpenUsage — Barre de menus Mac qui montre les limites de tous vos abonnements IA, la plus proche d'être épuisée en premier. Gratuit, Open source. https://www.openusage.ai (openusage)
@@ -241,9 +243,9 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Cloudflare Sandbox SDK — Environnements Linux isolés sur Cloudflare, en version générale depuis avril 2026. Payant. https://developers.cloudflare.com/sandbox/ (cloudflare-sandbox-sdk)
 - Coder — Plateforme auto-hébergée pour créer des environnements de développement à distance. Gratuit, Open source. https://coder.com (coder)
 - CubeSandbox — Sandbox pour exécuter des agents dans un environnement isolé. Gratuit. https://github.com/TencentCloud/CubeSandbox (cubesandbox)
-- Daytona — Environnements isolés à la demande pour exécuter le code d'agents. Freemium, Open source. https://www.daytona.io (daytona)
+- Daytona — Environnements isolés à la demande pour exécuter le code d'agents. Freemium, Open source, Crédits. https://www.daytona.io (daytona)
 - Docker Sandboxes — Sandboxes Docker qui isolent un agent du reste de la machine. Gratuit. Déclinaison de Docker. https://docs.docker.com/ai/sandboxes/ (docker-sandboxes)
-- E2B — Sandboxes cloud jetables où un agent exécute du code hors de votre machine. Freemium. [Agent : Serveur MCP] https://e2b.dev (e2b)
+- E2B — Sandboxes cloud jetables où un agent exécute du code hors de votre machine. Freemium, Crédits. [Agent : Serveur MCP] https://e2b.dev (e2b)
 - Firecracker — Technologie d'AWS pour lancer des micro-machines virtuelles légères et isolées. Gratuit, Open source. https://firecracker-microvm.github.io (firecracker)
 - gVisor — Noyau de Google en espace utilisateur qui renforce l'isolation des conteneurs. Gratuit, Open source. https://gvisor.dev (gvisor)
 - Modal Sandboxes — Sandboxes serverless de Modal pour exécuter du code à la demande. Crédits. Déclinaison de Modal. https://modal.com (modal-sandboxes)
@@ -256,6 +258,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Arete-27B (Nous Research) — Version de Qwen3.8-27B post-entraînée par Nous Research. Gratuit, Open source. https://nousresearch.com (arete-27b-nous-research)
 - Bonsai 2 27B — Modèle 27B utilisable seulement via le fork PrismML ou MTPLX. Gratuit, Open source. (bonsai-2-27b)
+- Cyber-Frost-35B — Qwen4-35B-A3B affiné par Blackfrost pour la cybersécurité offensive et défensive (red team, purple team). Gratuit, Open source. https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B (cyber-frost-35b)
 - DeepSeek V4 (poids ouverts) — Modèles MoE ouverts à contexte de 1 million de tokens, V4-Pro et V4-Flash. Gratuit, Open source. https://huggingface.co/deepseek-ai (deepseek-v4-poids-ouverts)
 - Edge0 (modèles sur l'appareil) — Modèles ouverts de 120 et 145 milliards de paramètres pensés pour tourner sur un PC ou un portable. Gratuit. https://edge0.ai (edge0)
 - Ergo (Amazon) — Modèle ouvert d'Amazon : MoE de 1,1 billion de paramètres, 55 milliards actifs. Gratuit. https://huggingface.co/Amazon-FMR/Ergo (ergo-amazon)
@@ -266,6 +269,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Jackrong v2 — Modèle local présenté comme une distillation de « Claude 4.6 Opus ». Gratuit, Open source. (jackrong-v2)
 - LFM2.5-2.6B (Liquid) — Petit modèle de Liquid pour extraire des informations de textes. Gratuit, Open source. https://www.liquid.ai/models (lfm2-5-2-6b-liquid)
 - LFM3-1.7B (Liquid) — Petit modèle de Liquid à tester comme extracteur de données. Gratuit, Open source. https://www.liquid.ai/models (lfm3-1-7b-liquid)
+- MiniCPM5-15B-A2.5B — Modèle MoE d'OpenBMB pour les agents sur appareil : 15 milliards de paramètres, 2,5 milliards actifs. Gratuit, Open source. https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B (minicpm5-15b-a2-5b)
 - Mistral 3 (modèles ouverts) — Gamme de LLM ouverts de Mistral, du petit modèle local au grand modèle MoE. Gratuit, Open source. https://huggingface.co/mistralai (mistral-3-modeles-ouverts)
 - Modèle 1,7B dans Pi — Petit modèle de 1,7B qui utilise le navigateur, géré dans le harness Pi. Gratuit, Open source. (modele-1-7b-dans-pi)
 - Nemotron 3.5 Lightning 30B-A3B — Modèle MoE de NVIDIA, utilisable sur 24 Go seulement en quantification Q2. Gratuit, Open source. https://huggingface.co/nvidia (nemotron-3-5-lightning-30b-a3b)
@@ -278,6 +282,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Qwen3.8 Flash Next — Modèle MoE de 125B paramètres, utilisable sur une carte grand public via Strata. Gratuit, Open source. https://huggingface.co/Qwen/Qwen3.8-Flash-Next (qwen3-8-flash-next)
 - Qwen3.8-27B GSQ-RCO (ISTA-DASLab) — Version quantifiée lente de Qwen3.8-27B, réservée aux traitements par lots de nuit. Gratuit, Open source. https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF (qwen3-8-27b-gsq-rco-ista-daslab)
 - Qwen4-27B / Qwen4-Max (annonce) — Annonce de Qwen4-27B et Qwen4-Max avec poids ouverts publiés en même temps. Gratuit, Open source. (qwen4-27b-qwen4-max-annonce)
+- Qwen4-35B-A3B — Modèle ouvert multimodal de Qwen (35 milliards de paramètres, 3 milliards actifs) avec un million de jetons de contexte. Gratuit, Open source. https://huggingface.co/Qwen/Qwen4-35B-A3B (qwen4-35b-a3b)
 - Tiel-Coder-35B-A3B — Modèle local orienté code, candidat pour départager les modèles de code. Gratuit, Open source. (tiel-coder-35b-a3b)
 - TwIL-8B — Modèle open source de 8,8B paramètres à faire tourner en local. Gratuit, Open source. (twil-8b)
 - Underdog Saluki 27B — Version compressée de Qwen 3.8 27B qui tient en 7,9 Go. Gratuit, Open source. (underdog-saluki-27b)
@@ -311,7 +316,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - BERT multilingue — Modèle BERT multilingue qui sert de base pour affiner un encodeur de texte. Gratuit, Open source. https://huggingface.co/bert-base-multilingual-cased (bert-multilingue)
 - ColPali — Recherche dans des documents traités comme des images de pages, sans passer par l'OCR. Gratuit, Open source. https://github.com/illuin-tech/colpali (colpali)
 - Docling (IBM) — Convertit des PDF en Markdown en gardant tableaux et formules. Gratuit, Open source. [Agent : Serveur MCP] https://github.com/docling-project/docling (docling-ibm)
-- ElevenLabs — Synthèse et clonage de voix, doublage, effets sonores et musique par IA. Freemium. [Agent : Serveur MCP] https://elevenlabs.io/ (elevenlabs)
+- ElevenLabs — Synthèse et clonage de voix, doublage, effets sonores et musique par IA. Freemium, Étudiant. [Agent : Serveur MCP] https://elevenlabs.io/ (elevenlabs)
 - EmbeddingGemma 2 — Modèle d'embeddings de Google qui transforme des textes en vecteurs via llama-server. Gratuit, Open source. https://huggingface.co/ggml-org/embeddinggemma-2-GGUF (embeddinggemma-2)
 - kreuzberg-dev/kreuzberg — Outil d'extraction documentaire écrit en Rust. Gratuit, Open source. [Agent : Skill, Serveur MCP, Plugin] https://github.com/kreuzberg-dev/kreuzberg (kreuzberg-dev-kreuzberg)
 - MarkItDown (Microsoft) — Convertit fichiers Office, PDF, audio et images en Markdown lisible par un LLM. Gratuit, Open source. https://github.com/microsoft/markitdown (markitdown-microsoft)
@@ -333,6 +338,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - DeepInfer (DeepSeek) — Moteur d'inférence open source utilisé par DeepSeek en production. Gratuit, Open source. https://github.com/deepseek-ai/DeepInfer (deepinfer-deepseek)
 - glm-flash-lite — Fait tourner GLM-5.3-Flash avec 16 Go de RAM et une RTX 3090. Gratuit, Open source. [Agent : Skill] https://github.com/sybil-solutions/glm-flash-lite (glm-flash-lite)
 - Google Foresight — Outil Google pour faire tourner l'IA directement sur l'appareil. Gratuit, Open source. https://developers.google.com/edge/foresight (google-foresight)
+- Inkling 2 Small sur DGX Spark (recette Mia AI) — Recette pour servir Inkling 2 Small sur deux ou quatre DGX Spark avec une API compatible OpenAI. Gratuit, Open source. https://mia-ai.net/models/Inkling-2-Small-DGX-Sparks (inkling-2-small-sur-dgx-spark-recette-mia-ai)
 - llama-bench — Outil de llama.cpp qui mesure la vitesse d'un modèle en jetons par seconde. Gratuit. Déclinaison de llama.cpp / llama-server. https://github.com/ggml-org/llama.cpp (llama-bench)
 - llama.cpp / llama-server — Moteur d'inférence local qui fait tourner les modèles GGUF et expose une API. Gratuit, Open source. https://github.com/ggml-org/llama.cpp (llama-cpp-llama-server)
 - llmfit — Vérifie si un fichier de modèle tient dans la mémoire de sa machine. Gratuit. [Agent : Skill] https://github.com/AlexsJones/llmfit (llmfit)
@@ -387,6 +393,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Hugging Face / transformers — Plateforme de partage de modèles et bibliothèque Python pour les utiliser. Gratuit, Open source. https://huggingface.co (hugging-face-transformers)
 - LIME — Bibliothèque Python qui explique les prédictions une par une, quel que soit le modèle. Open source. https://github.com/marcotcr/lime (lime)
 - LLaMA-Factory — Outils pour affiner plus de 100 LLM, en ligne de commande ou via interface web. Gratuit, Open source. https://github.com/hiyouga/LlamaFactory (llama-factory)
+- Lyra 326M — Petit LLM de 326 millions de paramètres entraîné de zéro sur une seule RTX 3060 Ti, avec tout le code d'entraînement. Gratuit, Open source. https://github.com/luka0x12/Lyra (lyra-326m)
 - PyTorch — Bibliothèque Python pour construire et entraîner des réseaux de neurones. Open source. https://pytorch.org (pytorch)
 - SHAP — Bibliothèque Python qui explique les prédictions d'un modèle avec les valeurs de Shapley. Open source. https://github.com/shap/shap (shap)
 - TensorFlow — Bibliothèque de Google pour créer et entraîner des modèles d'apprentissage profond. Open source. https://www.tensorflow.org (tensorflow)
@@ -405,6 +412,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Ling 3.1 Flash Uncensored (Lyber) — Modèle sans censure à 1 million de tokens, pensé pour la cybersécurité. Payant. https://lyber.ai/models/ling-3-1-flash/ (ling-3-1-flash-uncensored)
 - Modèles abliterated / uncensored (spark-x2.6-4b, Gemma 4, DeepSeek, GLM, Qwen) — Signets de modèles ouverts modifiés pour ne plus refuser de répondre. Gratuit, Open source. (modeles-abliterated-uncensored-spark-x2-6-4b-gemma-4-deepsee)
 - NODECODE Cyber v1 (DeepSeek abliterated) — Version de DeepSeek sans filtre, orientée cybersécurité. tarif non précisé. (nodecode-cyber-v1-deepseek-abliterated)
+- Qwen4-35B-A3B sans refus (abliterated) — Versions sans refus de Qwen4-35B-A3B : GGUF d'Atomic Chat pour 16 Go de RAM et MLX d'OrcaRouter pour Mac. Gratuit, Open source. Déclinaison de Qwen4-35B-A3B. https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (qwen4-35b-a3b-sans-refus-abliterated)
 - RouterHub — Une clé pour les modèles de pointe et des DeepSeek et GLM abliterated. Crédits. https://routerhub.si (routerhub)
 - UncensoredLLM.ai — Des centaines de modèles non censurés derrière une clé compatible OpenAI et Anthropic. Crédits. https://uncensoredllm.ai (uncensoredllm-ai)
 - unrestricted.sh — Des modèles abliterated prêts pour les agents de code, compatibles OpenAI et Anthropic. Payant. https://unrestricted.sh (unrestricted-sh)
@@ -456,7 +464,8 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Grok (xAI) — Modèles et assistant conversationnel de xAI, accessibles en appli et par API. Freemium. Déclinaison de Grok. https://x.ai (grok-xai)
 - Hal-X THX-01 API — API gratuite pour interroger le modèle de décision THX-01. Gratuit. Déclinaison de THX-01. https://api.hal-x.ai/docs/thx-01 (hal-x-thx-01-api)
 - Hugging Face Inference — Inférence sans serveur pour appeler des modèles hébergés sur Hugging Face. Freemium. https://huggingface.co/inference-api (hugging-face-inference)
-- Inception Mercury — Modèles de langage par diffusion d'Inception, utilisables notamment dans OpenBot. Payant. https://www.inceptionlabs.ai (inception-mercury)
+- Inception Mercury — Modèles de langage par diffusion d'Inception, utilisables notamment dans OpenBot. Payant, Crédits. https://www.inceptionlabs.ai (inception-mercury)
+- Infomaniak AI Services — API d'IA souveraine suisse sur modèles ouverts, avec un million de crédits gratuits pendant un mois. Crédits, Payant, Étudiant. https://www.infomaniak.com/en/hosting/ai-services (infomaniak-ai-services)
 - Kimi K3 — Modèle de Moonshot, cité pour une cascade de modèles sur confiance calibrée. Payant. https://platform.moonshot.ai (kimi-k3)
 - Microsoft Foundry (Azure OpenAI) — Plateforme Microsoft pour modèles Azure OpenAI et agents IA gérés. Payant, Essai. https://azure.microsoft.com/en-us/products/ai-foundry (microsoft-foundry-azure-openai)
 - Mistral La Plateforme — API de Mistral pour ses modèles de texte, de code et de vision. Gratuit. https://console.mistral.ai (mistral-la-plateforme)
@@ -473,9 +482,10 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 ### Plateformes d'inférence et agrégateurs
 
 - Bel-0 (Belfort Labs) — Premier LLM chiffré de bout en bout : le serveur ne voit jamais ni la question ni la réponse. Gratuit. https://bel.belfortlabs.com (bel-0-belfort)
+- Berget AI — Inférence suédoise de modèles ouverts, avec 5 € de crédit offert à l'inscription. Crédits, Payant. https://berget.ai (berget-ai)
 - Cerebras — Service d'inférence rapide avec un quota gratuit par jour. Freemium. https://cloud.cerebras.ai (cerebras)
 - Chutes — Modèles ouverts pas chers par API, dont beaucoup sur GPU confidentiels. Payant. https://chutes.ai (chutes)
-- DeepInfra — API à l'usage pour modèles ouverts, compatible OpenAI. Payant. https://deepinfra.com (deepinfra)
+- DeepInfra — API à l'usage pour modèles ouverts, compatible OpenAI. Payant, Crédits. https://deepinfra.com (deepinfra)
 - fal — API unifiée pour les modèles d'image, de vidéo et d'audio, avec GPU à la demande. Payant. [Agent : Serveur MCP] https://fal.ai/ (fal)
 - Fireworks AI — Plateforme d'inférence et de fine-tuning de modèles ouverts. Freemium. https://fireworks.ai/pricing (fireworks-ai)
 - Frontier Access — Revendeur tiers d'accès payants aux modèles d'IA frontière. Payant. https://whop.com/frontierhq/frontier-access (frontier-access)
@@ -486,12 +496,13 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - OVHcloud AI Endpoints — API compatible OpenAI d'OVHcloud pour 33 modèles ouverts hébergés en Europe, sans conservation des données. Gratuit, Payant. Déclinaison de OVHcloud. https://endpoints.ai.cloud.ovh.net/ (ovhcloud-ai-endpoints)
 - Phala Private Inference — Inférence en enclave sécurisée avec un reçu vérifiable pour chaque réponse. Crédits. https://phala.com (phala-private-inference)
 - RedPill — Une API qui prouve, réponse par réponse, que le modèle tourne en enclave. Crédits. https://redpill.ai (redpill-ai)
+- Regolo.ai — Inférence italienne de modèles ouverts, avec un essai de 30 jours à un million de jetons par jour, sans carte. Essai, Payant. https://regolo.ai (regolo-ai)
 - Replicate — Lancer des milliers de modèles ouverts par API, payé à l'usage. Payant. https://replicate.com (replicate-plateforme)
 - Runcrate — GPU à la seconde et 116 modèles par une API compatible OpenAI, pilotables par votre agent, avec des modèles ouverts gratuits. Gratuit, Payant. [Agent : Skill, Serveur MCP, Plugin] https://www.runcrate.ai (runcrate)
 - Runware — Une seule API pour les modèles d'image, de vidéo et d'audio, à bas coût. Payant. [Agent : Skill, Serveur MCP] https://runware.ai/ (runware)
 - SambaNova — Service d'inférence rapide, avec un quota quotidien par modèle. Gratuit. https://cloud.sambanova.ai (sambanova)
 - SiliconFlow — API pas chère pour DeepSeek, Qwen et 200 autres modèles. Payant. https://www.siliconflow.com (siliconflow)
-- Together AI — API pour modèles open source, facturée au million de jetons, avec fine-tuning. Payant. https://www.together.ai (together-ai)
+- Together AI — API pour modèles open source, facturée au million de jetons, avec fine-tuning. Payant, Crédits. https://www.together.ai (together-ai)
 
 ### Accès API gratuits et quotas
 
@@ -538,27 +549,35 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### Offres étudiantes, OSS et crédits
 
+- Anthropic AI for Science — Jusqu'à 20 000 $ de crédits API Claude pendant six mois pour les chercheurs, surtout en biologie. Crédits. Déclinaison de Anthropic API. https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program (anthropic-ai-for-science)
+- [Annuaire] buildaicurrent (crédits de calcul IA) — Registre daté des crédits gratuits et paliers gratuits de 55 fournisseurs de VPS, GPU, serverless et sandboxes. Gratuit. https://buildaicurrent.com/credits/ (buildaicurrent-credits-de-calcul-ia)
 - Claude Code : crédit offert (/claim-credit) — Commande Claude Code qui permettait de réclamer un crédit, offre expirée. Crédits. Déclinaison de Claude Code. https://claude.ai/code (claude-code-credit-offert-claim-credit)
 - Claude for Education — Accès à Claude proposé par certaines universités partenaires d'Anthropic. Étudiant. Déclinaison de Claude. https://www.anthropic.com/education (claude-for-education)
-- Claude Max pour mainteneurs open source — Claude Max offert six mois aux mainteneurs de projets open source. Gratuit. Déclinaison de Claude. https://claude.com/contact-sales/claude-for-oss (claude-max-pour-mainteneurs-open-source)
+- Claude pour l'open source (Claude Ultra) — Six mois de Claude Ultra offerts aux mainteneurs et contributeurs de projets open source. Gratuit. Déclinaison de Claude. https://claude.com/contact-sales/claude-for-oss (claude-max-pour-mainteneurs-open-source)
 - Cursor Pro étudiant — Offre étudiante pour obtenir Cursor Pro, conditions à vérifier. Étudiant. Déclinaison de Grok Build (ex-Cursor). https://cursor.com/students (cursor-pro-etudiant)
 - GitHub Copilot via Student Pack — Copilot gratuit pour les étudiants via le GitHub Student Pack. Étudiant. Déclinaison de GitHub Copilot. https://education.github.com (github-copilot-via-student-pack)
 - GitHub Student Developer Pack — Pack d'offres gratuites pour étudiants : GitHub Pro, IDE, hébergement, cours et domaine. Étudiant. https://education.github.com/pack (github-student-developer-pack)
 - GitKraken — Client Git graphique pour visualiser et gérer l'historique de vos dépôts. Étudiant. [Agent : Serveur MCP] https://www.gitkraken.com (gitkraken)
 - IBM watsonx — Plateforme d'IA d'IBM pour construire et déployer des modèles. Essai. https://www.ibm.com/watsonx (ibm-watsonx)
 - JetBrains (licence étudiante) — Licence étudiante donnant accès à tous les IDE JetBrains. Étudiant. https://www.jetbrains.com/community/education/ (jetbrains-licence-etudiante)
+- Kimi for Science — Jusqu'à 20 000 $ de crédits API Kimi (environ 7 milliards de jetons) pour des projets de recherche. Crédits. Déclinaison de Kimi. https://www.kimi.ai/news/kimi-for-science-program (kimi-for-science)
 - OpenAI Codex for OSS — Crédits Codex offerts par OpenAI aux mainteneurs open source. Crédits. Déclinaison de Codex CLI. https://openai.com/form/codex-open-source-fund/ (openai-codex-for-oss)
+- OpenAI Researcher Access Program — Jusqu'à 1 000 $ de crédits API OpenAI pour les chercheurs aux moyens limités. Crédits. Déclinaison de OpenAI API (crédits d'essai). https://openai.com/form/researcher-access-program/ (openai-researcher-access-program)
 - OVHcloud Startup Program — Programme d'OVHcloud qui donne 10 000 € de crédits cloud aux startups, jusqu'à 100 000 € aux scale-ups. Crédits. Déclinaison de OVHcloud. https://startup.ovhcloud.com/fr/ (ovhcloud-startup-program)
 - Perplexity Pro (.edu) — Perplexity Pro offert un an aux étudiants ayant un e-mail .edu. Étudiant. Déclinaison de Perplexity. https://www.perplexity.ai (perplexity-pro-edu)
+- [Annuaire] Perq — Annuaire de 447 offres de crédits IA, paliers gratuits, programmes startups et offres étudiantes, vérifiées sur la page du fournisseur. Gratuit. [Agent : Skill, Serveur MCP, Plugin] https://perq.sh (perq)
+- [Annuaire] startupcredits.fyi — Annuaire de 265 programmes de crédits pour startups (cloud, IA, outils), avec un prompt d'agent qui remplit les candidatures. Gratuit. https://startupcredits.fyi (startupcredits-fyi)
 - Weights & Biases — Outil de suivi des expériences de machine learning, avec licence académique gratuite. Étudiant. https://wandb.ai (weights-biases)
 
 ## Héberger
 
 ### Hébergement, VPS et PaaS
 
-- AWS (Free plan, Lightsail, S3) — Crédits AWS pour les nouveaux clients, valables pendant une durée limitée. Essai. https://aws.amazon.com/free/ (aws-free-plan-lightsail-s3)
-- Azure for Students — Crédit Azure et heures de VM gratuites pour les étudiants, sans carte bancaire. Étudiant. https://azure.microsoft.com/free/students/ (azure-for-students)
+- Akamai Cloud (Linode) — Ancien Linode : VPS, Kubernetes et GPU avec 100 $ de crédit pour les nouveaux comptes. Crédits, Payant. https://www.akamai.com/lp/free-credit-100 (akamai-cloud-linode)
+- AWS (Free plan, Lightsail, S3) — Crédits AWS pour les nouveaux clients, valables pendant une durée limitée. Crédits, Essai. https://aws.amazon.com/free/ (aws-free-plan-lightsail-s3)
+- Azure for Students — Crédit Azure et heures de VM gratuites pour les étudiants, sans carte bancaire. Étudiant. Déclinaison de Microsoft Azure. https://azure.microsoft.com/free/students/ (azure-for-students)
 - boat.dev — Machines cloud facturées à la minute, utilisées par t3boat et OpenBot. Payant. https://boat.dev (boat-dev)
+- Civo — Cloud Kubernetes et GPU britannique avec 250 $ de crédit le premier mois. Crédits, Payant. https://www.civo.com (civo)
 - Cloudflare (Durable Objects pour Codex) — Fait tourner des agents comme Codex sur les Durable Objects de Cloudflare. Gratuit. Déclinaison de Cloudflare Workers / Durable Objects. https://developers.cloudflare.com/durable-objects/ (cloudflare-durable-objects-pour-codex)
 - Cloudflare Pages — Hébergement de sites statiques et front-ends sur le réseau de Cloudflare. Freemium. https://pages.cloudflare.com (cloudflare-pages)
 - Coolify — PaaS auto-hébergé open source pour déployer sur son propre serveur. Open source, Freemium. [Agent : Serveur MCP] https://coolify.io (coolify)
@@ -573,13 +592,14 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Hugging Face Spaces — Hébergement de démos d'IA et de sites statiques sur Hugging Face. Freemium. https://huggingface.co/spaces (hugging-face-spaces)
 - InstaBox — Machine cloud gratuite pour des sessions de travail limitées dans le temps. Freemium. [Agent : Skill, Serveur MCP] https://instabox.sh (instabox)
 - Kimsufi — Serveurs dédiés d'entrée de gamme d'OVHcloud, dès 16,99 € HT par mois. Payant. Déclinaison de OVHcloud. https://www.kimsufi.com/fr/ (kimsufi)
-- Koyeb — Hébergement d'applications avec une petite instance gratuite à Francfort. Gratuit. https://www.koyeb.com (koyeb)
+- Koyeb — Hébergement d'applications avec une petite instance gratuite à Francfort. Gratuit, Crédits. https://www.koyeb.com (koyeb)
+- Microsoft Azure — Cloud de Microsoft avec 200 $ de crédit pendant 30 jours et plus de 65 services gratuits chaque mois. Crédits, Payant. https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account (microsoft-azure)
 - Netlify — Hébergement de sites statiques et de fonctions, déployés depuis Git. Freemium. [Agent : Serveur MCP] https://www.netlify.com (netlify)
 - Northflank — Plateforme d'hébergement avec services toujours actifs, base de données et cron, sans carte. Gratuit. https://northflank.com (northflank)
-- Oracle Cloud Always Free — Machines virtuelles ARM et AMD gratuites sans limite de durée chez Oracle. Gratuit. https://www.oracle.com/cloud/free/ (oracle-cloud-always-free)
+- Oracle Cloud Always Free — Machines virtuelles ARM et AMD gratuites sans limite de durée chez Oracle. Gratuit, Crédits. https://www.oracle.com/cloud/free/ (oracle-cloud-always-free)
 - OVH VPS — Serveurs privés virtuels d'OVHcloud, dès 3,81 € HT par mois avec trafic illimité. Payant. Déclinaison de OVHcloud. https://www.ovhcloud.com/fr/vps/ (ovh-vps)
 - OVHcloud — Cloud français : VPS, serveurs dédiés, GPU et API d'IA, avec 200 € de crédit sur le premier projet Public Cloud. Crédits, Payant. [Agent : Serveur MCP] https://www.ovhcloud.com/fr/public-cloud/ (ovhcloud)
-- Render — Hébergement d'applications web avec une offre gratuite qui se met en veille. Gratuit. [Agent : Serveur MCP] https://render.com (render)
+- Render — Hébergement d'applications web avec une offre gratuite qui se met en veille. Gratuit, Crédits. [Agent : Serveur MCP] https://render.com (render)
 - Scaleway — Cloud français : VPS à l'heure et GPU à la minute, avec 100 € de crédit pour un compte Business. Crédits, Payant. https://www.scaleway.com (scaleway)
 - Umbrel — Système pour transformer une machine en serveur maison avec des applis à installer. Gratuit, Open source. https://umbrel.com (umbrel)
 - Vercel — Déploiement de sites et d'applications front-end depuis un dépôt Git. Freemium. [Agent : Skill, Serveur MCP, Plugin] https://vercel.com (vercel)
@@ -588,19 +608,25 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### GPU et calcul cloud
 
+- AMD Developer Cloud — GPU AMD Instinct dans le cloud, avec 100 $ de crédit offerts aux membres du programme développeur gratuit d'AMD. Crédits, Payant. https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html (amd-developer-cloud)
+- Anyscale — Plateforme gérée pour Ray (données, entraînement, inférence distribués), avec 100 $ de crédit au départ. Crédits, Payant. https://www.anyscale.com (anyscale)
+- Autoresearch (SF Compute) — Plateforme qui donne des GPU H100 à vos agents, par MCP, pour mener eux-mêmes des expériences de machine learning. Payant. [Agent : Serveur MCP] https://autoresearch.sfcompute.com (autoresearch-sf-compute)
+- CoreWeave — Cloud spécialisé IA qui loue des grappes de GPU NVIDIA (H100 à GB300) aux labos et aux entreprises. Payant. https://www.coreweave.com (coreweave)
 - Google Colab — Notebooks Python en ligne de Google, avec accès possible à un GPU T4. Gratuit. https://colab.research.google.com (google-colab)
 - Kaggle — Notebooks gratuits avec GPU, jeux de données et compétitions de data science. Gratuit. https://www.kaggle.com (kaggle)
-- Lambda Cloud — Instances GPU à la demande pour entraîner et servir des modèles. Payant. https://lambda.ai (lambda-cloud)
+- Lambda Cloud — Instances GPU à la demande pour entraîner et servir des modèles. Payant, Crédits. https://lambda.ai (lambda-cloud)
 - Lightning AI — Studios de développement en ligne avec GPU et crédits mensuels offerts. Freemium. https://lightning.ai (lightning-ai)
 - Modal — Calcul GPU sans serveur et bacs à sable, lancés depuis du code Python. Crédits. https://modal.com (modal)
+- Nebius — Cloud IA européen (GPU, Token Factory) avec 25 $ de GPU et 25 $ d'inférence offerts par son programme gratuit. Crédits, Payant. https://nebius.com (nebius)
 - nvdriver (QuixiAI) — Pilote NVIDIA open source en Rust qui débloque P2P et performances sur Linux. Gratuit, Open source. https://github.com/QuixiAI/nvdriver (nvdriver)
 - OVHcloud AI Notebooks — Notebooks Jupyter ou VS Code gérés sur GPU chez OVHcloud, lancés en quelques secondes. Payant. Déclinaison de OVHcloud. https://www.ovhcloud.com/fr/public-cloud/ai-notebooks/ (ovhcloud-ai-notebooks)
 - OVHcloud Cloud GPU — Instances GPU NVIDIA à l'heure chez OVHcloud, de la L4 à la H200, hébergées en Europe. Payant. Déclinaison de OVHcloud. https://www.ovhcloud.com/fr/public-cloud/gpu/ (ovhcloud-cloud-gpu)
-- RunPod — Location de GPU à la seconde pour entraîner ou servir des modèles. Payant. https://www.runpod.io (runpod)
+- RunPod — Location de GPU à la seconde pour entraîner ou servir des modèles. Payant, Crédits. https://www.runpod.io (runpod)
 - Vast.ai — Marché de GPU loués à la seconde auprès d'hébergeurs indépendants. Payant. https://vast.ai (vast-ai)
 
 ### Réseau, tunnels et sécurité
 
+- BLA (Blind LLM Agents) — CLI et serveur MCP qui rendent vos applis plus coûteuses à analyser pour les agents de rétro-ingénierie. Gratuit, Open source. [Agent : Skill, Serveur MCP, Plugin] https://bla.tools (bla-blind-llm-agents)
 - Caddy — Serveur web et reverse proxy avec HTTPS automatique. Gratuit, Open source. https://caddyserver.com (caddy)
 - Cloudflare Tunnel — Rend un service accessible sur Internet sans IP publique ni port ouvert. Gratuit. https://www.cloudflare.com/products/tunnel/ (cloudflare-tunnel)
 - Cloudflare WARP — VPN et résolveur DNS 1.1.1.1 de Cloudflare pour protéger votre connexion. Gratuit. https://one.one.one.one (cloudflare-warp)
@@ -627,6 +653,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - OrbStack — Fait tourner conteneurs Docker et machines virtuelles Linux sur Mac. Gratuit, Open source. https://orbstack.dev (orbstack)
 - Preflight — Scanne un projet avant déploiement et signale ce qui ferait honte en production. Gratuit, Open source. [Agent : Skill] https://preflight.sh (preflight-sh)
 - Terraform — Infrastructure cloud décrite en code déclaratif et versionné. Freemium. [Agent : Serveur MCP] https://developer.hashicorp.com/terraform (terraform)
+- Terraform provider Anthropic — Provider Terraform officiel pour décrire en code les agents gérés Claude, les espaces de travail et les membres. Gratuit, Open source. https://github.com/anthropics/terraform-provider-anthropic (terraform-provider-anthropic)
 
 ## Construire
 
@@ -705,7 +732,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Brave Search API — API de recherche web avec un index indépendant de Google et Bing. Freemium. [Agent : Serveur MCP] https://brave.com/search/api/ (brave-search-api)
 - Chonkie — Découpage de documents pour le RAG. Gratuit, Open source. [Agent : Skill, Plugin] https://github.com/feyninc/chonkie (chonkie)
 - Chroma — Base vectorielle légère pour stocker et chercher des embeddings. Gratuit, Open source. https://www.trychroma.com (chroma)
-- Exa — Moteur de recherche web par le sens, conçu pour les LLM. Freemium. [Agent : Serveur MCP] https://exa.ai (exa)
+- Exa — Moteur de recherche web par le sens, conçu pour les LLM. Freemium, Étudiant. [Agent : Serveur MCP] https://exa.ai (exa)
 - FAISS — Bibliothèque de Meta pour chercher rapidement des vecteurs similaires. Open source. https://github.com/facebookresearch/faiss (faiss)
 - Firecrawl — Service qui convertit un site web entier en Markdown exploitable par un LLM. Freemium. [Agent : Skill, Serveur MCP, Plugin] https://firecrawl.dev (firecrawl)
 - FlagEmbedding (BGE) — Embeddings et reranking pour garder les bons passages. Gratuit, Open source. https://github.com/FlagOpen/FlagEmbedding (flagembedding-bge)
@@ -721,7 +748,8 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Pinecone — Base vectorielle hébergée pour la recherche sémantique à grande échelle. Freemium. [Agent : Plugin] https://www.pinecone.io (pinecone)
 - Qdrant — Base vectorielle écrite en Rust, légère à faire tourner sur un VPS. Gratuit, Open source. https://qdrant.tech (qdrant)
 - RAGFlow — Moteur RAG open source clé en main, avec interface web. Gratuit, Open source. [Agent : Serveur MCP, Plugin] https://github.com/infiniflow/ragflow (ragflow)
-- Tavily — API de recherche web pensée pour les agents et les LLM. Freemium. [Agent : Serveur MCP] https://tavily.com (tavily)
+- Tavily — API de recherche web pensée pour les agents et les LLM. Freemium, Étudiant. [Agent : Serveur MCP] https://tavily.com (tavily)
+- Voyage AI — Embeddings et reranking de MongoDB, avec 200 millions de jetons gratuits par modèle. Freemium. https://www.voyageai.com (voyage-ai)
 - Weaviate — Base vectorielle open source pour la recherche sémantique et hybride. Gratuit, Open source. [Agent : Skill] https://weaviate.io (weaviate)
 
 ### Terminal et shell
@@ -781,6 +809,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Hammerspoon — Automatisation de macOS par scripts Lua : raccourcis, fenêtres, événements. Gratuit, Open source. https://hammerspoon.org (hammerspoon)
 - Ice — Masque et réorganise les icônes de la barre de menus du Mac. Gratuit. https://github.com/jordanbaird/Ice (ice)
 - IINA — Lecteur vidéo pour Mac basé sur mpv, qui lit de nombreux formats. Gratuit. https://iina.io (iina)
+- Jellykit — Plus de 540 outils gratuits qui traitent images, PDF, données et code dans le navigateur, sans envoi de fichier. Gratuit. https://jellykit.site (jellykit)
 - Karabiner-Elements — Remappe les touches du clavier Mac selon des règles personnalisées. Gratuit. https://karabiner-elements.pqrs.org (karabiner-elements)
 - KeyClu — Affiche les raccourcis clavier de l'application active sur Mac. Gratuit. https://sergii.tatarenkov.name/keyclu/ (keyclu)
 - Loop — Place et redimensionne les fenêtres du Mac avec un menu radial. Gratuit. https://github.com/MrKai77/Loop (loop)
@@ -820,11 +849,12 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - elayadesign AI designer skill — Skill open source qui fait concevoir des landing pages par l'IA. Gratuit. [Agent : Skill] https://github.com/elayadesign (elayadesign-ai-designer-skill)
 - Figma — Outil collaboratif de conception d'interfaces, de prototypes et de systèmes de design. Freemium. [Agent : Serveur MCP] https://www.figma.com (figma-design)
 - gui (brijr) — Outil open source où un agent conçoit des interfaces, avec Paper. Gratuit. [Agent : Serveur MCP] https://github.com/brijr/gui (gui-brijr)
-- Lovable — Crée une application web complète à partir d'une conversation, puis la fait évoluer. Freemium. https://lovable.dev (lovable)
+- Lovable — Crée une application web complète à partir d'une conversation, puis la fait évoluer. Freemium, Étudiant. https://lovable.dev (lovable)
 - Nimble Fox — Construit et partage des jeux Unity en ligne par prompts. Freemium. https://app.nimblefox.ai/ (nimble-fox)
 - Paper — Outil de design où des agents IA travaillent sur les maquettes. Gratuit. [Agent : Serveur MCP] https://paper.design (paper)
 - Rosebud AI — Crée un jeu jouable dans le navigateur en le décrivant. Freemium. https://rosebud.ai/ (rosebud-ai)
-- v0 (Vercel) — Génère des interfaces web React à partir d'une description, avec code à intégrer. Freemium. https://v0.app (v0-vercel)
+- v0 (Vercel) — Génère des interfaces web React à partir d'une description, avec code à intégrer. Freemium, Étudiant. https://v0.app (v0-vercel)
+- Variant (Gestalt) — Générateur de designs à faire défiler, avec Gestalt, un modèle de design qui dirige des modèles de code. Freemium. https://variant.com (variant-gestalt)
 
 ### Bibliothèques de composants UI
 
@@ -833,6 +863,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Astryx — Design system React personnalisable. Gratuit. https://astryx.atmeta.com (astryx)
 - BoardUI — Composants d'interface pour produits modernes. Freemium. [Agent : Skill, Serveur MCP] https://boardui.com (boardui)
 - Effect UI — Bibliothèque frontend sur Effect et l'architecture Elm, alternative à React. Gratuit, Open source. [Agent : Serveur MCP] https://ui.effect.website (effect-ui)
+- Glisse — Le Liquid Glass d'Apple pour le web : des composants React dont le verre déforme et éclaire ce qui est derrière. Gratuit, Open source. [Agent : Skill] https://glisse.kelvinzhang.com (glisse)
 - GPUI (Zed) — Le framework d'interface en Rust de l'éditeur Zed, maintenant à part. Gratuit, Open source. https://github.com/zed-industries/gpui (gpui-zed)
 - kite.new — Système de composants et de design tokens pour des interfaces cohérentes. Gratuit. https://kite.new (kite-new)
 - Material UI (MUI) — Bibliothèque de composants React suivant les principes Material Design. Gratuit, Open source. https://mui.com (material-ui)
@@ -880,6 +911,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - browser-use/video-use — Outil pour monter des vidéos assisté par l'IA. Gratuit, Open source. [Agent : Skill] https://github.com/browser-use/video-use (browser-use-video-use)
 - Cantina — Réseau social de personnages IA, avec voix et vidéos à partager. Freemium. https://cantina.com/ (cantina)
 - CapCut — Logiciel de montage vidéo de ByteDance, avec sous-titres automatiques et effets. Freemium. [Agent : Serveur MCP] https://www.capcut.com (capcut)
+- Clothify — Créer et lancer une marque de vêtements avec l'IA : logo, collection, boutique en ligne et contenus sociaux. Essai, Payant. https://clothify.io (clothify)
 - ComfyUI (challenge Open Source Higgsfield) — Interface en nœuds pour générer des images et des vidéos par IA. Gratuit. https://www.comfy.org (comfyui-challenge-open-source-higgsfield)
 - Creatify — Crée et teste des vidéos publicitaires par IA à grande échelle. Freemium. [Agent : Serveur MCP] https://creatify.ai/ (creatify)
 - Dreamina — Plateforme de création d'images et de vidéos de ByteDance, sur les modèles Seedance. Freemium. https://dreamina.capcut.com/ (dreamina)
@@ -1137,6 +1169,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Learn to Cloud — Guide gratuit pour apprendre le cloud pas à pas. Gratuit. https://learntocloud.guide (learn-to-cloud)
 - learn.ratishfolio.com — Ressources d'apprentissage réunies sur un même site. Gratuit. https://learn.ratishfolio.com (learn-ratishfolio-com)
 - Masterclass SEO d'Anthropic — Masterclass sur le référencement proposée par Anthropic. Gratuit. (masterclass-seo-d-anthropic)
+- pqc101 — Guide gratuit qui explique la cryptographie post-quantique depuis zéro. Gratuit. https://pqc101.com (pqc101)
 - RAG vs Graph RAG vs Agentic RAG — Cours qui compare RAG classique, Graph RAG et Agentic RAG. Gratuit. (rag-vs-graph-rag-vs-agentic-rag)
 - refactoring.guru (design patterns) — Explique les patrons de conception avec des schémas et des exemples de code. Gratuit. https://refactoring.guru/design-patterns (refactoring-guru-design-patterns)
 - Setup IA 100 % gratuit (Hermes + OpenCode) — Exemple de configuration IA gratuite autour de Hermes Agent et OpenCode. Gratuit. (setup-ia-100-gratuit-hermes-opencode)
@@ -1203,6 +1236,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 ### Annuaires, listes et données ouvertes
 
 - [Annuaire] agents-radar — Suit les dépôts IA en tendance pour repérer de nouveaux projets. Gratuit. [Agent : Serveur MCP] https://github.com/duanyytop/agents-radar (agents-radar)
+- Appslight (Apps That Print Money) — Classements des nouvelles applis de petites équipes qui gagnent déjà de l'argent, dans 17 pays. Payant. https://www.appslight.com (appslight-apps-that-print-money)
 - [Annuaire] Article « Hidden Free Tiers of Every Major AI Lab » — Article qui recense les offres gratuites et crédits des grands labos d'IA. Gratuit. https://x.com/zefirium/status/2077025191561961519 (article-hidden-free-tiers-of-every-major-ai-lab)
 - [Annuaire] Awesome LLM Apps (Shubhamsaboo) — Collection de plus de 100 applications LLM et agents, prêtes à cloner et lancer. Open source. https://github.com/Shubhamsaboo/awesome-llm-apps (awesome-llm-apps-shubhamsaboo)
 - [Annuaire] awesome-claude-code — Liste communautaire de ressources pour Claude Code : skills, hooks, commandes et plugins. Open source. https://github.com/hesreallyhim/awesome-claude-code (awesome-claude-code-hesreallyhim)
@@ -1240,3 +1274,4 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Muse Spark Open Kernel Challenge — Concours doté pour exécuter Muse Spark le plus vite. Gratuit. https://openkernelchallenge.dev (muse-spark-open-kernel-challenge)
 - OpenAI problème n°109 (multiplication entière) — Problème ouvert d'OpenAI sur la multiplication entière. Gratuit. https://github.com/CrocSwap/integer-mult-bounds (openai-probleme-n109-multiplication-entiere)
 - Programmes startups (OpenAI, Anthropic, Google Cloud, NVIDIA Inception) — Programmes qui offrent des crédits API et cloud aux startups. Crédits. https://cloud.google.com/startup (programmes-startups-openai-anthropic-google-cloud-nvidia-inc)
+- xMas Performance Challenge (CodSpeed) — Concours de décembre : accélérer des projets open source, 20 000 $ de prix. Gratuit. https://xmas.codspeed.io (xmas-performance-challenge-codspeed)

@@ -637,6 +637,20 @@
     "Analyze long documents with 1M context"
    ]
   },
+  "akamai-cloud-linode": {
+   "_src": "fd82fe0134",
+   "accroche": "Formerly Linode: VPS, Kubernetes and GPUs with $100 in credit for new accounts",
+   "description": "Akamai's cloud, from its Linode acquisition: virtual machines, GPUs for inference, managed Kubernetes, object storage, spread across Akamai's data centers with public prices and no commitment. Sign up with Google, GitHub or email.",
+   "usage": [
+    "Host an agent or a small service on a VPS",
+    "Try an inference GPU with the free credit",
+    "Set up a simple Kubernetes cluster"
+   ],
+   "offre": "New accounts: $100 in credit (promo page); duration and terms in the promotion rules.",
+   "liens": [
+    "Pricing"
+   ]
+  },
   "aldente": {
    "_src": "fac3520289",
    "accroche": "Limits MacBook battery charge to preserve it",
@@ -732,6 +746,20 @@
     "Deploy a managed agent on AWS infrastructure"
    ]
   },
+  "amd-developer-cloud": {
+   "_src": "b8f7458a1d",
+   "accroche": "AMD Instinct GPUs in the cloud, with $100 in credit for members of AMD's free developer program",
+   "description": "Online access to AMD Instinct GPUs (MI300X and later) with ROCm preinstalled and Python notebooks in the browser. Joining the AMD AI Developer Program is free and gives starting credit, training and ROCm certification; beyond that, you rent the same GPUs pay-as-you-go at DigitalOcean or Vultr.",
+   "usage": [
+    "Try training or inference on AMD GPUs for free",
+    "Check that a project runs on ROCm",
+    "Compare AMD and NVIDIA on your own workload"
+   ],
+   "offre": "AMD AI Developer Program members (free): one starting credit of your choice, either $100 on AMD Developer Cloud (about 50 hours), $50 at Fireworks AI, or Token Lab points; terms on AMD's page.",
+   "liens": [
+    "AMD AI Developer Program"
+   ]
+  },
   "amicro-dev": {
    "_src": "5b414271c8",
    "accroche": "Design resource for those creating sites with AI",
@@ -743,10 +771,10 @@
    ]
   },
   "amp-sourcegraph": {
-   "_src": "44735df8e3",
+   "_src": "68c3baea85",
    "accroche": "Sourcegraph's code agent, billed at usage without markup",
    "description": "Sourcegraph code agent, with \"orbs\" cloud to run agents, and usage-based pricing without markup.",
-   "offre": "Free trial, can use your own subscription; paid usage without surcharge. Mac, iPhone, Android, Windows, Linux, web and terminal.",
+   "offre": "Hobby with no subscription: use your own subscription or key and buy Amp credits as needed. Megawatt at $20/month with $20 of credits; students and teachers: Megawatt at $10/month. Mac, iPhone, Android, Windows, Linux, web and terminal.",
    "usage": [
     "Code with an agent on all your machines",
     "Launch agents in the cloud"
@@ -807,6 +835,17 @@
     "Understand how a system self-prompts",
     "Get inspired to automate prompt generation"
    ]
+  },
+  "anthropic-ai-for-science": {
+   "_src": "80bf50608e",
+   "accroche": "Up to $20,000 in Claude API credits for six months for researchers, especially in biology",
+   "description": "Anthropic program that gives API credits to researchers in academia and nonprofits applying AI to high-priority scientific topics, especially biology and the life sciences. Applications are reviewed on the first Monday of each month; a program with several researchers files one application and then distributes the credits.",
+   "usage": [
+    "Fund Claude usage in a research project",
+    "Automate a lab's data analysis with the API",
+    "Share a credit budget among team members"
+   ],
+   "offre": "Up to $20,000 in API credits over six months, on application; not valid in the Claude app."
   },
   "anthropic-api": {
    "_src": "ac303d3068",
@@ -931,6 +970,20 @@
     "Discuss a project in the chat app"
    ]
   },
+  "anyscale": {
+   "_src": "f46c67762a",
+   "accroche": "Managed platform for Ray (distributed data, training, inference), with $100 of starting credit",
+   "description": "Platform from Ray's creators: run data processing, distributed training and model serving on managed GPU clusters, at Anyscale or in your own cloud account. Template projects (fine-tuning an LLM or a vision-language model) launch for a few dollars.",
+   "usage": [
+    "Distribute a data job or a training run with Ray",
+    "Fine-tune an LLM on several GPUs without managing the cluster",
+    "Try Ray in production with the free credit"
+   ],
+   "offre": "$100 of credit to start, then pay-as-you-go (for example A100 at about $4.96/hour).",
+   "liens": [
+    "Pricing"
+   ]
+  },
   "apache-spark-pyspark": {
    "_src": "dbdc376368",
    "accroche": "Distributed data processing engine usable in Python with PySpark",
@@ -962,6 +1015,17 @@
     "Find preferences and caches left by an app",
     "Free up disk space"
    ]
+  },
+  "appslight-apps-that-print-money": {
+   "_src": "426945848e",
+   "accroche": "Rankings of new apps from small teams that already make money, in 17 countries",
+   "description": "Tracks the App Store Top Grossing charts in 17 countries: each week, the apps launched this year by small teams that already appear there, with an estimate of their monthly revenue. Search by niche or by country, and a free report (\"Apps That Print Money\"): 2,539 new apps made $46.2M in October. The Mac app lets you ask Claude the questions.",
+   "usage": [
+    "Find an app idea based on what already earns",
+    "Check that a niche isn't held by a single big app",
+    "Spot the markets outside the US where small teams break through"
+   ],
+   "offre": "Free report. Mac app on pre-order at $99 (one-time payment, instead of $249), shipping by Dec. 8, 2026 or refunded."
   },
   "apscheduler": {
    "_src": "9efe28e917",
@@ -1123,6 +1187,20 @@
     "Serve a local model behind an OpenAI-compatible API"
    ]
   },
+  "autoresearch-sf-compute": {
+   "_src": "05e48750ca",
+   "accroche": "Platform that gives your agents H100 GPUs, over MCP, to run machine learning experiments themselves",
+   "description": "SF Compute's PaaS built for agent-driven research: through an MCP server, the agent gets a container on an H100 with a persistent encrypted disk and launches batch GPU jobs (hyperparameter sweeps, training on 1 to 8 H100s or more). Billed per minute; when you stop a node, billing stops and the files stay on the disk.",
+   "usage": [
+    "Let an agent launch and monitor GPU training runs",
+    "Run a hyperparameter sweep across several H100s",
+    "Keep a persistent research environment without paying while it sleeps"
+   ],
+   "offre": "Pay per minute of use; billing stops when the node is stopped.",
+   "liens": [
+    "Documentation"
+   ]
+  },
   "awesome-claude-code-hesreallyhim": {
    "_src": "041f600f19",
    "accroche": "Community list of Claude Code resources: skills, hooks, commands and plugins",
@@ -1178,10 +1256,10 @@
    ]
   },
   "aws-free-plan-lightsail-s3": {
-   "_src": "07bc1ede9a",
+   "_src": "c4bf98ab26",
    "accroche": "AWS credits for new customers valid for a limited time",
    "description": "AWS credits for new customers valid for six months, usable with Lightsail for a small server and S3 for file storage. The account is closed at the end of the period, hence the need to plan a migration.",
-   "offre": "Account closed afterwards.",
+   "offre": "New customers: up to $200 in credits ($100 at sign-up, up to $100 more by trying services), usable for up to 6 months on the free plan. The account closes afterwards unless you move to the paid plan. Startups: up to $5,000 (self-funded) or $200,000 (with an investor) through AWS Activate.",
    "usage": [
     "Host a small server on Lightsail",
     "Store files on S3 during the free period",
@@ -1221,10 +1299,10 @@
    ]
   },
   "azure-for-students": {
-   "_src": "08e14a92f0",
+   "_src": "e3cd386506",
    "accroche": "Azure credit and free VM hours for students without a credit card",
    "description": "Azure offer for students without a credit card: $100 in credit and 750 hours per month on certain VM sizes. Allows hosting a small server, choosing a covered VM size, and discovering Azure services.",
-   "offre": "12 months renewable per year of study. Wrong VM or disk size consumes credit.",
+   "offre": "$100 in credit to use within 12 months, renewable each year of study, no credit card, with a university address (full-time students, 18+). A wrong VM or disk size burns the credit fast.",
    "usage": [
     "Host a small server on a B1s VM",
     "Choose a covered VM size to preserve credit",
@@ -1351,6 +1429,20 @@
     "Rely on metrics before a technical choice"
    ]
   },
+  "berget-ai": {
+   "_src": "cde99520c1",
+   "accroche": "Swedish open-model inference, with €5 of credit at sign-up",
+   "description": "Inference hosted in Sweden: open text models (Mistral Small, GLM, Kimi, Gemma…), embeddings, reranking and transcription, plus Berget Code, a per-seat coding offer with no per-token billing.",
+   "usage": [
+    "Try a European open-model API",
+    "Transcribe audio while staying in Europe",
+    "Add embeddings to a RAG without leaving the EU"
+   ],
+   "offre": "Trial plan: €5 of starting credit, no subscription. Starter at €25/month (€25 of credits), Team at €50/month (€55 of credits); unused balance rolls over.",
+   "liens": [
+    "Pricing"
+   ]
+  },
   "bernstein": {
    "_src": "686f0cb9dd",
    "accroche": "Orchestrates multiple agents from the command line by assigning them roles",
@@ -1445,6 +1537,20 @@
     "Replace Prettier and ESLint in a JavaScript project with one tool",
     "Run linting and formatting in CI with a single command",
     "Sort and auto-fix imports in a TypeScript project"
+   ]
+  },
+  "bla-blind-llm-agents": {
+   "_src": "8a86055f22",
+   "accroche": "CLI and MCP server that make your apps more costly to analyze for reverse-engineering agents",
+   "description": "Defensive Node.js tool for developers who ship proprietary logic on the client side: it adds format-specific decoys and structures (JS/TS, Electron ASAR, WASM, Python, native binaries, SQLite, GGUF and safetensors, Android DEX, 26 formats in all) so that analysis by a reverse-engineering agent becomes slower, partial or expensive. 31 MCP tools, a plugin for Claude Code and Codex, and agent skills. BLA does not encrypt and does not guarantee secrecy: keys stay on the server.",
+   "usage": [
+    "Harden an Electron app or an npm package before release",
+    "Protect model weights shipped to customers",
+    "Measure how long an agent takes to analyze your own app"
+   ],
+   "offre": "Free and open source (MIT). Use only on your own software.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "blaxel-sandboxes": {
@@ -1605,6 +1711,21 @@
     "Spot a process that is maxing out memory",
     "Stop a process from the interface",
     "Monitor network traffic in real time"
+   ]
+  },
+  "buildaicurrent-credits-de-calcul-ia": {
+   "_src": "1cbe6156ed",
+   "nom": "buildaicurrent (AI compute credits)",
+   "accroche": "Dated ledger of the free credits and free tiers of 55 VPS, GPU, serverless and sandbox providers",
+   "description": "Independent notes on AI compute. The credits page records, for 55 providers (VPS, GPU cloud, serverless, sandboxes), the amount, duration and card requirement as the official pages state them, with the check date; anything not stated officially is marked as such. The data is open as JSON and CSV.",
+   "usage": [
+    "Find the largest credits with no credit card",
+    "Compare GPU cloud trial offers",
+    "Grab the list as JSON for your own tool"
+   ],
+   "offre": "Free; open data as JSON and CSV.",
+   "liens": [
+    "JSON data"
    ]
   },
   "bun": {
@@ -1918,6 +2039,21 @@
     "Deploy your own model without managing a server"
    ]
   },
+  "civo": {
+   "_src": "aae49f191b",
+   "accroche": "British Kubernetes and GPU cloud with $250 in credit for the first month",
+   "description": "Cloud centered on Kubernetes (clusters ready in minutes), virtual machines, GPUs, managed databases and sovereign AI offers (relaxAI). Simple hourly billing, free and unlimited data transfer, machines from $5/month.",
+   "usage": [
+    "Set up a Kubernetes cluster for a project on a budget",
+    "Try GPUs with the first-month credit",
+    "Host services with traffic and no egress fees"
+   ],
+   "offre": "New customers: $250 in credit for the first month. Startups: $1,000 to $50,000 in credits with the Civo Startup Program, on application.",
+   "liens": [
+    "Pricing",
+    "Startup Program"
+   ]
+  },
   "claude-ai": {
    "_src": "349e685767",
    "accroche": "Anthropic's assistant renowned for writing, code and long documents",
@@ -2099,14 +2235,15 @@
    ]
   },
   "claude-max-pour-mainteneurs-open-source": {
-   "_src": "9f05186b2e",
-   "nom": "Claude Max for open source maintainers",
-   "accroche": "Claude Max offered for six months to open source project maintainers",
-   "description": "Offer providing Claude Max 20x for six months to open source project maintainers. It allows maintaining projects with this plan, subject to criteria of dependent repositories and merged pull requests.",
-   "offre": "6 months free if 500+ dependent repos, 100+ PRs merged/year.",
+   "_src": "1215c9049b",
+   "nom": "Claude for Open Source (Claude Ultra)",
+   "accroche": "Six months of Claude Ultra free for maintainers and contributors of open source projects",
+   "offre": "6 months of Claude Ultra for free, on application. Maintainers and library authors: for example 500 dependent repos, 100 dependent packages or 200,000 combined monthly downloads.",
+   "description": "Anthropic program that thanks open source contributors with six months of free Claude Ultra. It targets maintainers and library authors whose packages are widely used (dependent repos or packages, monthly downloads), on application.",
    "usage": [
-    "Maintain open source projects with Claude Max 20x",
-    "Verify criteria for dependent repos and merged PRs"
+    "Get Claude Ultra for free to maintain an open source project",
+    "Have Claude Code review and fix your library's issues",
+    "Try Claude's highest quotas without paying"
    ]
   },
   "claude-mem": {
@@ -2241,6 +2378,17 @@
     "Distribute a project between Claude Code, Codex and Cursor from a single conversation"
    ]
   },
+  "clothify": {
+   "_src": "6e2481a5d8",
+   "accroche": "Create and launch a clothing brand with AI: logo, collection, online store and social content",
+   "description": "Service that guides you through creating a clothing brand: name, logo and colors, design of a first collection (garments and artwork), a store website with domain and SSL set up, then images and captions for social media. Partnered with Cloudflare and GitHub.",
+   "usage": [
+    "Test a clothing brand idea without a designer",
+    "Generate the visuals for a collection",
+    "Set up a store with its own domain quickly"
+   ],
+   "offre": "Free trial; a $1 special offer shown on the site; full pricing not recorded."
+  },
   "cloudai-x-threejs-skills": {
    "_src": "32d722e4ef",
    "accroche": "Skills for creating web 3D scenes with Three.js",
@@ -2361,10 +2509,10 @@
    ]
   },
   "cloudflare-workers-ai": {
-   "_src": "650ae37a81",
+   "_src": "4463d37094",
    "accroche": "AI models running on Cloudflare's network, callable from your Workers",
    "description": "AI models running on Cloudflare's network, callable from Workers. It allows adding AI to a Worker function and prototyping within the free daily quota.",
-   "offre": "10,000 neurons/day.",
+   "offre": "10,000 neurons/day. US students (.edu address): Workers Paid plan free for 12 months. Startups: up to $350,000 in Cloudflare credits, but Workers AI is no longer covered for new startups since Dec. 1, 2026.",
    "usage": [
     "Add AI to a Cloudflare Worker",
     "Prototype within the free daily quota"
@@ -2699,6 +2847,20 @@
     "Display an agent's actions live to the user"
    ]
   },
+  "coreweave": {
+   "_src": "f80518d8ba",
+   "accroche": "AI-focused cloud that rents NVIDIA GPU clusters (H100 to GB300) to labs and companies",
+   "description": "Cloud built for large AI workloads: 8-GPU NVIDIA servers (A100, H100, H200, L40S, RTX PRO 6000, B200, B300) and GB200 or GB300 NVL72 InfiniBand clusters, managed Kubernetes, AI object storage, AMD and Intel CPU instances. Nine of the ten big model providers run on it according to CoreWeave, the only cloud rated Platinum three times by SemiAnalysis' ClusterMAX. Prices are public, but the offer mostly targets reservations and whole clusters.",
+   "usage": [
+    "Compare GPU cluster prices across the big AI clouds",
+    "Reserve a cluster for a large training run",
+    "Run inference on recent GPUs with no data egress fees"
+   ],
+   "offre": "No free offer or public startup program found. Per hour, for an 8-GPU server on demand: $33.92 (A100), $64.56 (H100), $115.04 (B200); spot is cheaper. Data transfer to the internet is free.",
+   "liens": [
+    "Pricing"
+   ]
+  },
   "coreyhaines31-marketingskills": {
    "_src": "4b34ca15ad",
    "accroche": "Skills for marketing tasks",
@@ -2839,6 +3001,21 @@
     "Connect Claude Code to a self-hosted model"
    ]
   },
+  "cyber-frost-35b": {
+   "_src": "b1205155a1",
+   "accroche": "Qwen4-35B-A3B fine-tuned by Blackfrost for offensive and defensive cybersecurity (red team, purple team)",
+   "description": "Blackfrost AI model derived from Qwen4-35B-A3B (MoE, one-million-token context, image input), trained for cybersecurity: red team, purple team, analysis and deep reasoning, with derisking baked into the weights. Available in BF16 and as FP8 and NVFP4 quantized versions for recent GPUs.",
+   "usage": [
+    "Assist a security audit or a red team exercise locally",
+    "Analyze code or a configuration for vulnerabilities",
+    "Try a specialized cyber model on your own machine"
+   ],
+   "offre": "Free weights under the Apache-2.0 license.",
+   "liens": [
+    "FP8 version",
+    "NVFP4 version"
+   ]
+  },
   "cyrilxbt-premiere-equipe-d-agents-avec-opus-5-5": {
    "_src": "5fc11d8ca0",
    "nom": "CyrilXBT: first team of agents with Opus 5.5",
@@ -2912,10 +3089,10 @@
    ]
   },
   "daytona": {
-   "_src": "64a709e855",
+   "_src": "6a7a05ca56",
    "accroche": "Isolated on-demand environments for executing agent code",
    "description": "Isolated on-demand environments for executing agent code without touching the user's machine. You can create an isolated workspace for each agent. Freemium, with open source components.",
-   "offre": "",
+   "offre": "$200 of free compute at sign-up, no card; billed per second after that. Startups: up to $50,000 in credits.",
    "usage": [
     "Run AI-generated code without touching your machine",
     "Create an isolated workspace for each agent"
@@ -2984,10 +3161,10 @@
    ]
   },
   "deepinfra": {
-   "_src": "dc28b82126",
+   "_src": "242fa873b5",
    "accroche": "Pay-as-you-go API for open models, OpenAI-compatible",
    "description": "Inference provider for open models (text, image, voice, embeddings) with an OpenAI-compatible API, billed by usage with no commitment.",
-   "offre": "Pay as you go, no contract or upfront fees; per-model prices at deepinfra.com/pricing.",
+   "offre": "Pay-as-you-go, no contract or setup fee; per-model prices on deepinfra.com/pricing. Startups (raised $250,000 to $10M, under 2 years old): about 50 billion free tokens with DeepStart, valid for 1 year.",
    "usage": [
     "Replace a closed API with a hosted open model"
    ]
@@ -3296,6 +3473,20 @@
     "Write fast SQL queries with DuckDB"
    ]
   },
+  "dusk-bot": {
+   "_src": "939fb6e4ba",
+   "accroche": "Team of AI bots on your ChatGPT, Claude, Gemini or Grok subscriptions, each with its own computer and memory",
+   "description": "App (Mac, Windows, Linux, iOS, Android) that creates specialized bots: one bot per job and per chat (research, inbox, code review, bookkeeping, travel, social media). Each bot has its own browser and desktop, which you can watch and take the mouse back from, and its own memory. A request can become a routine on a schedule or triggered by an event. Works with ChatGPT, Claude, Gemini, Grok, Cursor, Copilot, DeepSeek or an API key. Pitched as a free alternative to Grok Bot.",
+   "usage": [
+    "Hand your email triage or a watch task to a dedicated bot",
+    "Have pull requests reviewed by a bot that opens the fixes",
+    "Schedule a recurring task that runs on your existing subscriptions"
+   ],
+   "offre": "Free for personal use on your computer, no account or card. Plus at $20/month (bots keep running with the computer off, 2 vCPU, 4 GB); Pro at $50/month with a work license; 3-day trial.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "e-means-dans-faiss": {
    "_src": "5b13bd1e71",
    "accroche": "Course on e-means in FAISS, Meta's vector search library",
@@ -3307,10 +3498,10 @@
    ]
   },
   "e2b": {
-   "_src": "69052fe1ab",
+   "_src": "f84ddfe1a3",
    "accroche": "Disposable cloud sandboxes where an agent executes code off your machine",
    "description": "Disposable cloud sandboxes where an agent executes code off the user's machine. They are used to run LLM-generated code in an isolated environment, analyze data files in the cloud or launch a sandbox per task. Freemium.",
-   "offre": "",
+   "offre": "Free Hobby plan with $100 of one-time usage credit (some accounts must pay $5 by card, added to the credit). Startups (under $5M raised, under 3 years old): $20,000 in credits and the Pro plan.",
    "usage": [
     "Run LLM-generated code in an isolated environment",
     "Have an agent analyze a data file in the cloud",
@@ -3385,10 +3576,10 @@
    ]
   },
   "elevenlabs": {
-   "_src": "cd715a02d3",
+   "_src": "330fc40bac",
    "accroche": "AI voice synthesis and cloning, dubbing, sound effects and music",
    "description": "AI audio platform: realistic text-to-speech, voice cloning, multilingual dubbing, sound effects and music. ElevenCreative groups the content-creation tools, ElevenAgents the voice agents for customer service; everything is also available through an API. Limited free tier, paid plans.",
-   "offre": "",
+   "offre": "Free: 10,000 credits per month. Students (18+, US, Canada, EU, UK, Australia): Creator plan free for 3 months and a year of ElevenReader Ultra with a university address. Startups: 12 months of free access (33 million characters) on application.",
    "usage": [
     "Record a voice-over for a video",
     "Dub a video into another language",
@@ -3537,10 +3728,10 @@
    ]
   },
   "exa": {
-   "_src": "418b3cdf30",
+   "_src": "ef363769f8",
    "accroche": "Semantic web search engine designed for LLMs",
    "description": "Web search engine that works by meaning rather than keywords, designed for LLMs. Allows finding pages close to an idea, searching for articles similar to a given page, and providing web sources to a research agent. Freemium.",
-   "offre": "",
+   "offre": "Free: $10 in credits per month plus a $10 bonus, no payment method. Students: $100 in credits on request; educators and researchers up to $1,000. Startups: up to $15,000 in credits.",
    "usage": [
     "Find pages close to an idea rather than keywords",
     "Search for articles similar to a given page",
@@ -3871,10 +4062,10 @@
    ]
   },
   "fly-io": {
-   "_src": "45185d51ed",
+   "_src": "5c0dfbf12c",
    "accroche": "Platform for deploying containers on servers worldwide",
    "description": "Container PaaS.",
-   "offre": "No real free offer anymore.",
+   "offre": "No real free offer anymore. Seed or Series A startups backed by a fund or an accelerator: up to $15,000 in credits, valid for 1 year.",
    "usage": [
     "Deploy a containerized application in multiple regions",
     "Host a Docker application without managing a server"
@@ -4301,10 +4492,10 @@
    ]
   },
   "github-codespaces": {
-   "_src": "7889e6f355",
+   "_src": "4d35ac5e52",
    "accroche": "Cloud development environment opened from a GitHub repository",
    "description": "Cloud development environment opened from a GitHub repository. You can code from a browser without installing anything, test a branch in a clean environment. The hours included with GitHub Pro are limited and the environment shuts down after inactivity.",
-   "offre": "180 core-hours and 20 GB per month with GitHub Pro; shuts down after inactivity.",
+   "offre": "Free personal accounts: 120 core-hours and 15 GB per month; GitHub Pro: 180 core-hours and 20 GB. Organizations get no free quota. Shuts down after inactivity.",
    "usage": [
     "Code from a browser without installing anything",
     "Test a branch in a clean environment",
@@ -4406,6 +4597,17 @@
     "Get the offer via GitHub Student Pack"
    ]
   },
+  "glisse": {
+   "_src": "40c65a32e5",
+   "accroche": "Apple's Liquid Glass for the web: React components whose glass bends and lights what's behind it",
+   "description": "React component library by Kelvin Zhang that recreates Apple's Liquid Glass in Chrome and Safari: the glass bends, frosts and lights the content behind it, with settings for depth, bend, dispersion and frost. About twenty components (button, switch, slider, tab bar, menus, sheet, dialog, sidebar, fields, pickers…), theming, and a skill so your coding agent can use them.",
+   "usage": [
+    "Give a React web app a Liquid Glass look",
+    "Prototype an iOS-style interface in the browser",
+    "Let your coding agent add the components through the skill"
+   ],
+   "offre": "Free and open source (MIT)."
+  },
   "glm-5-3": {
    "_src": "469415b951",
    "accroche": "Zhipu model available for free in Flash version via OpenCode Zen",
@@ -4470,10 +4672,10 @@
    ]
   },
   "google-ai-plus": {
-   "_src": "8fa3d7eaa6",
+   "_src": "100813cff7",
    "accroche": "Google subscription combining the Gemini app, storage, and search tools",
    "description": "Google subscription combining the Gemini application (with Flash), 400 GB of storage, Gemini Notebook, Deep Research, and Antigravity. Allows launching in-depth searches and querying sources in Gemini Notebook.",
-   "offre": "4.99 €/month; one year free for students, activate before Dec 31, 2026, cancel before first charge.",
+   "offre": "€4.99/month; one year free for students, activate before Dec. 31, 2026, cancel before the first charge. In the US, students get Google AI Pro (not Plus) free for one year, to activate before the same date.",
    "usage": [
     "Launch in-depth research with Deep Research",
     "Query sources in Gemini Notebook",
@@ -5542,10 +5744,10 @@
    ]
   },
   "inception-mercury": {
-   "_src": "ef78397fac",
+   "_src": "3c5220a9f4",
    "accroche": "Inception diffusion language models usable in OpenBot among others",
    "description": "Inception diffusion language models that generate text using a different approach than classic models. They are supported by OpenBot and allow testing a diffusion model. Paid.",
-   "offre": "",
+   "offre": "100 million free tokens with every new API key (up from 10 million), then pay-as-you-go.",
    "usage": [
     "Test a diffusion model for text generation",
     "Connect Mercury as a model in OpenBot"
@@ -5570,6 +5772,21 @@
    "usage": [
     "Speed up a local model with agent help",
     "Adjust inference engine configuration"
+   ]
+  },
+  "infomaniak-ai-services": {
+   "_src": "1e2c5e4143",
+   "accroche": "Swiss sovereign AI API on open models, with one million free credits for a month",
+   "description": "Infomaniak, a Swiss hosting provider, offers open models (text, transcription, images) hosted in Switzerland, usable through a web interface, an OpenAI-compatible API or its apps. It also has a Public Cloud with GPUs (T4, L4, L40S, A100, H100) cheaper than the big clouds, and an education program.",
+   "usage": [
+    "Call an LLM without data leaving Switzerland",
+    "Try a European AI API with the trial credit",
+    "Host your student website for free"
+   ],
+   "offre": "AI Services: one million free credits to test for a month, card required; usage-based billing after that. Students: web hosting (250 GB, 20 sites), mail and kDrive free during your studies, with proof.",
+   "liens": [
+    "AI Services getting started guide",
+    "Student program"
    ]
   },
   "infron": {
@@ -5606,6 +5823,21 @@
    "usage": [
     "Run Inkling 2 Mini on a modest machine",
     "Choose a quantization based on available memory"
+   ]
+  },
+  "inkling-2-small-sur-dgx-spark-recette-mia-ai": {
+   "_src": "4007a6be22",
+   "nom": "Inkling 2 Small on DGX Spark (Mia AI recipe)",
+   "accroche": "Recipe to serve Inkling 2 Small on two or four DGX Sparks with an OpenAI-compatible API",
+   "description": "Mia AI Lab recipe that serves Thinking Machines' Inkling 2 Small on two or four DGX Sparks, with TensorFold's Zig engine (85 patches) and a 2.55-bit EXL3 quant: 4 requests at once with a 524,288-token window each, image input and DSpark drafts. Measured on two Sparks: 40.7 tokens/s for one request, 83.4 tokens/s for four and 2,471.9 tokens/s prompt prefill. One command builds the engine, downloads the weights and starts the server. According to Mia AI, Inkling 2 Small ranks first in Game Dev Arena.",
+   "usage": [
+    "Serve a large open model on a pair of DGX Sparks",
+    "Expose an OpenAI-compatible API to your local agents",
+    "Use the measurements to size your hardware"
+   ],
+   "offre": "Free recipe (Apache-2.0); requires two or four DGX Sparks.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "insideout-sh": {
@@ -5765,6 +5997,17 @@
     "Automate deployment with Terraform",
     "Implement monitoring"
    ]
+  },
+  "jellykit": {
+   "_src": "3be75f5a41",
+   "accroche": "Over 540 free tools that process images, PDFs, data and code in the browser, with no file upload",
+   "description": "Online toolbox of 548 tools in 12 categories: images, PDF, data, developer, text, design, files, security, media, social… Everything runs in the browser, files never leave the device. Drop any file and the site suggests the right tools; keyboard-shortcut search.",
+   "usage": [
+    "Convert or compress a PDF or an image without sending it to a server",
+    "Format JSON or CSV quickly",
+    "Have a student toolbox without installing software"
+   ],
+   "offre": "Free, funded by sponsors."
   },
   "jetbrains-licence-etudiante": {
    "_src": "1d5fd95461",
@@ -6028,6 +6271,17 @@
     "Run a multi-step web search"
    ]
   },
+  "kimi-for-science": {
+   "_src": "4a73557bbe",
+   "accroche": "Up to $20,000 in Kimi API credits (about 7 billion tokens) for research projects",
+   "description": "Moonshot AI program for researchers and teams in the natural sciences, engineering and related fields: API credits based on the project's needs, technical support, early access to new models and research resources. The application describes the research context, the task, the data and the planned use of Kimi.",
+   "usage": [
+    "Fund a research project that needs a lot of tokens",
+    "Try Kimi models on a scientific task",
+    "Get early access to Moonshot's new models"
+   ],
+   "offre": "Up to $20,000 in API credits, amount set per project. First cohort: apply until Dec. 8, 2026; more cohorts are announced."
+  },
   "kimi-k3": {
    "_src": "4fdaecea7a",
    "accroche": "Moonshot model cited for a cascade of models with calibrated trust",
@@ -6050,10 +6304,10 @@
    "offre": "KS servers from €16.99 excl. VAT/month (Gravelines); KS-A (i7, 32 GB, 480 GB) at €54.99 excl. VAT; SYS range from €39.99 excl. VAT, Rise from €56.99 excl. VAT."
   },
   "kiro": {
-   "_src": "dbe6e022a8",
+   "_src": "31d62b4ade",
    "accroche": "AWS IDE and CLI for coding with agents from specifications",
    "description": "AWS agentic IDE and CLI that turns specifications into code: first write a specification for the agent to follow. It can trigger automatic actions on file save. Works with credits, including a free portion each month.",
-   "offre": "Temporary bonus credits then 50 free credits/month. Prohibited via a third-party harness.",
+   "offre": "Temporary bonus credits then 50 free credits/month. Not allowed through a third-party harness. Students at a listed university (SheerID check): 1,000 credits per month for a year, no card.",
    "usage": [
     "Write a specification before letting the agent code",
     "Use your free monthly credits for small tasks",
@@ -6082,10 +6336,10 @@
    ]
   },
   "koyeb": {
-   "_src": "e1bf159d63",
+   "_src": "657c5f3804",
    "accroche": "Application hosting with a small free instance in Frankfurt",
    "description": "Application hosting platform with a small free instance of 512 MB and 0.1 vCPU located in Frankfurt. Suitable for a small API, a lightweight site, or a service deployed from a GitHub repository.",
-   "offre": "Too small for Hermes.",
+   "offre": "Free instance (0.25 vCPU, 1 GB); too small for Hermes. GPUs from $0.50/hour. Early-stage startups: up to $30,000 in credits. Koyeb is joining Mistral AI.",
    "usage": [
     "Host a small API or a lightweight site",
     "Deploy a service in Europe from a GitHub repository"
@@ -6113,10 +6367,10 @@
    ]
   },
   "lambda-cloud": {
-   "_src": "95e277fa61",
+   "_src": "68fcac86e6",
    "accroche": "On-demand GPU instances for training and serving models",
    "description": "GPU cloud provider that rents instances on demand, such as H100, B200 and A100 according to its official pages, as well as clusters for training. Hourly rates are not reproduced here as the visited pages did not match.",
-   "offre": "No free offer found; pay-as-you-go billing; check rates on the official page.",
+   "offre": "No free offer for everyone; usage-based billing. Researchers: up to $5,000 in cloud credits on application (research program).",
    "usage": [
     "Rent an H100 to fine-tune an open-source model",
     "Launch a B200 instance for a one-off training",
@@ -6135,10 +6389,10 @@
    ]
   },
   "langfuse": {
-   "_src": "6c2b81b9fd",
+   "_src": "892f0e939e",
    "accroche": "Traces, evaluations and costs of LLM calls, open source and self-hostable",
    "description": "Open-source observability platform for LLM applications: traces, cost and token tracking, evaluations and prompt management. The core is MIT licensed, the ee/ folders have a separate license. It is self-hostable or available in the cloud.",
-   "offre": "Cloud: free Hobby tier at 50,000 units per month; Core with 100,000 units included then $8 per additional 100,000 units; Pro indicated at $199/month by a third-party source (rates to verify on langfuse.com/pricing). Self-hosting MIT is free; Enterprise edition (SSO, RBAC) is paid.",
+   "offre": "Cloud: free Hobby tier at 50,000 units per month; Core with 100,000 units included then $8 per extra 100,000 units. Researchers, students and teachers: $2,000 in Cloud credits for 12 months (non-commercial work). Startups: $2,000 for 12 months. MIT self-hosting is free; the Enterprise edition (SSO, RBAC) is paid.",
    "usage": [
     "Track cost per agent request in production",
     "Debug an agent call chain from its traces",
@@ -6656,10 +6910,10 @@
    ]
   },
   "lovable": {
-   "_src": "9824a5cb72",
+   "_src": "05ca2fd668",
    "accroche": "Creates a complete web application from a conversation, then evolves it",
    "description": "Lovable generates a web application from a natural language description, with its interface and logic, then modifies it through conversation. The free plan gives daily build credits within a monthly limit; Pro and Business plans add monthly credits.",
-   "offre": "Free plan: 5 build credits per day (30 max per month) and 20 Cloud credits per month; Pro and Business plans with monthly credits, amounts not collected (Supabase integration included from Pro plan according to a comparison).",
+   "offre": "Free plan: 5 build credits per day (30 max per month) and 20 Cloud credits per month. Students and teachers: 50% off Pro for up to 12 months ($12.50 instead of $25 per month, 100 credits), with a school address. Pro and Business plans with monthly credits.",
    "usage": [
     "Prototype an internal tool or MVP from a description",
     "Create a showcase site with form and database",
@@ -6708,6 +6962,21 @@
    ],
    "liens": [
     "Chroma Awards offer"
+   ]
+  },
+  "lyra-326m": {
+   "_src": "625e6a804d",
+   "accroche": "Small 326-million-parameter LLM trained from scratch on a single RTX 3060 Ti, with all the training code",
+   "description": "326-million-parameter decoder Transformer trained in a week on 6.4 billion tokens with a single RTX 3060 Ti. The repository holds the whole pipeline: pretraining, SFT and inference. The model is limited, but it is a complete, reproducible example of training an LLM on a consumer GPU.",
+   "usage": [
+    "Learn to pretrain an LLM end to end at home",
+    "Reuse the training pipeline for a small specialized model",
+    "See what a consumer GPU can do in a week"
+   ],
+   "offre": "Code under Apache-2.0; weights for non-commercial use only.",
+   "liens": [
+    "Base model",
+    "Instruct model"
    ]
   },
   "m5-bridge": {
@@ -6919,6 +7188,20 @@
     "MCP 2026-07-28 in Claude"
    ]
   },
+  "melon": {
+   "_src": "8e50c1c07d",
+   "accroche": "Mac browser where each project gets its own space: tabs, Claude and Codex agents, terminals, code and notes",
+   "description": "Chromium-based browser (MV3 extensions) that groups, per project in \"Spaces\", the tabs, AI agents (Claude Code, Codex), terminals, code and notes. You switch projects in one click instead of juggling nine windows. Agents run locally or on a remote machine over SSH, and work goes on when you close the laptop.",
+   "usage": [
+    "Keep browser, agent and terminal together for each project",
+    "Drive agents on a remote server over SSH",
+    "Replace Arc with a browser designed for working with agents"
+   ],
+   "offre": "Free, no account. macOS 13 or later on Apple silicon.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "melty-mcp": {
    "_src": "590b21baef",
    "accroche": "MCP server creating a musical mashup from a prompt",
@@ -7089,6 +7372,20 @@
     "Have a group work on a repository translated into multiple languages"
    ]
   },
+  "microsoft-azure": {
+   "_src": "71d19999a9",
+   "accroche": "Microsoft's cloud with $200 in credit for 30 days and more than 65 services free every month",
+   "description": "Microsoft's cloud: virtual machines, containers, databases, GPUs, AI services (Azure OpenAI, AI Foundry, AI Search). The free account gives credit to spend on the whole catalog for 30 days, then keeps monthly free amounts on more than 65 services. Students have a separate offer with no credit card.",
+   "usage": [
+    "Try Azure OpenAI or GPUs with the starting credit",
+    "Host a small service within the free amounts",
+    "Compare Azure with other clouds before a project"
+   ],
+   "offre": "New customers: $200 in credit to use within 30 days, plus more than 65 always-free services within their limits; card required (temporary $1 authorization), nothing is charged unless you move to pay-as-you-go. Startups: up to $150,000 in credits with Microsoft for Startups ($5,000 once the company is verified). Students: see Azure for Students.",
+   "liens": [
+    "Microsoft for Startups"
+   ]
+  },
   "microsoft-azure-skills": {
    "_src": "d0d1704225",
    "accroche": "Official MCP servers for managing Azure and Foundry",
@@ -7218,6 +7515,17 @@
     "Move from a local prototype to a distributed deployment"
    ]
   },
+  "minicpm5-15b-a2-5b": {
+   "_src": "80163423d1",
+   "accroche": "OpenBMB MoE model for on-device agents: 15 billion parameters, 2.5 billion active",
+   "description": "Open model from OpenBMB designed to run agents on devices with limited memory and compute: MoE architecture with 2.5 billion active parameters out of 15, long context and tool calling. OpenBMB ranks it first in capability density in its class.",
+   "usage": [
+    "Run an agent with tool calling on a laptop or a mini PC",
+    "Try a light model for local reasoning",
+    "Embed an LLM in an offline app"
+   ],
+   "offre": "Free weights under the Apache-2.0 license."
+  },
   "miniforge": {
    "_src": "2a429c1862",
    "accroche": "Installs conda configured on the community conda-forge channel without Anaconda",
@@ -7346,10 +7654,10 @@
    ]
   },
   "modal": {
-   "_src": "6f765ae107",
+   "_src": "d3bc34d458",
    "accroche": "Serverless GPU compute and sandboxes launched from Python code",
    "description": "Serverless GPU compute and sandbox platform launched from Python code. You can run a function on GPU on demand, isolate an agent's code in a sandbox, and use the monthly credit offered for testing.",
-   "offre": "$30/month free (~50 h of T4).",
+   "offre": "$30/month free (~50 h of T4) on the Starter plan. Researchers, labs and graduate students: up to $10,000 in credits on request. Funded startups: credits valid for 1 year.",
    "usage": [
     "Run a Python function on GPU on demand",
     "Isolate agent code in a sandbox",
@@ -7673,6 +7981,21 @@
    "usage": [
     "Use a model with hardware-based confidentiality proof",
     "Access abliterated models in an attested environment"
+   ]
+  },
+  "nebius": {
+   "_src": "0ac14bb9a6",
+   "accroche": "European AI cloud (GPUs, Token Factory) with $25 of GPU and $25 of inference from its free program",
+   "description": "AI cloud born in the Netherlands: NVIDIA GPUs on demand or spot (H100, B300…), reserved clusters, and Token Factory for open-model inference through an API. The AI Builder Program, free and open to everyone, gives credits at Nebius and at partners, ready-to-run examples and a $1 certification.",
+   "usage": [
+    "Run a few hours of spot H100 with the free credit",
+    "Try open-model inference on Token Factory",
+    "Compare spot GPU prices across regions"
+   ],
+   "offre": "AI Builder Program (free, no card): $25 of AI Cloud credit, $25 on Token Factory, $25 at Tavily and $50 at Toloka. Startups: up to $50,000 in credits, only for companies that raised at least $5M from a partner fund, no public application.",
+   "liens": [
+    "AI Builder Program",
+    "Nebius for Startups"
    ]
   },
   "nemotron-3-5-lightning-30b-a3b": {
@@ -8221,6 +8544,17 @@
     "Work on an open multiplication problem"
    ]
   },
+  "openai-researcher-access-program": {
+   "_src": "6c53a2f161",
+   "accroche": "Up to $1,000 in OpenAI API credits for researchers with limited resources",
+   "description": "OpenAI program that subsidizes researchers studying the responsible deployment of AI and its effects, prioritizing those with limited financial or institutional resources. Applications go through SurveyMonkey Apply and are reviewed once a quarter (March, June, September, December); credits arrive 4 to 6 weeks after the decision.",
+   "usage": [
+    "Fund experiments with OpenAI models for a thesis or a paper",
+    "Evaluate models on a research topic",
+    "Compare OpenAI models with others in a study"
+   ],
+   "offre": "Up to $1,000 in API credits valid for 12 months, not renewable."
+  },
   "openart": {
    "_src": "bc207550ae",
    "accroche": "Creative studio for images and videos with the leading AI models",
@@ -8392,10 +8726,10 @@
    ]
   },
   "openrouter": {
-   "_src": "4771e95e84",
+   "_src": "8b1c68ff76",
    "accroche": "Aggregator providing access to many models through a single API",
    "description": "API aggregator providing access to many models from different providers through a single interface. It allows testing free models marked with the :free suffix, comparing multiple models without opening multiple accounts, and reserving free models for non-sensitive data.",
-   "offre": "20 req/min, 50/day, 1,000/day after a one-time $10 purchase. Free models may train on your data.",
+   "offre": "20 req/min, 50/day, 1,000/day after a one-time $10 purchase. Free models may train on your data. Startups (pre-Series B, referred by a partner): up to $3,000 in credits and 0% fees for 12 months.",
    "usage": [
     "Test free models marked :free",
     "Compare multiple models without opening multiple accounts",
@@ -8484,10 +8818,10 @@
    ]
   },
   "oracle-cloud-always-free": {
-   "_src": "3765ab6bc3",
+   "_src": "0298eb11a7",
    "accroche": "Free ARM and AMD virtual machines without time limit at Oracle",
    "description": "Oracle's free offer without time limit: one ARM Ampere VM and two AMD micro-VMs. Allows hosting a permanent agent, running small web services continuously, or testing a Linux server for free.",
-   "offre": "Reduced to 2 ARM cores / 12 GB in June 2026; card required; capacity breaks; account deleted after 30 days of inactivity.",
+   "offre": "New accounts: $300 in credit to use within 30 days on all OCI services, on top of the Always Free services that remain afterwards. Always Free cut to 2 ARM cores / 12 GB in June 2026; card required; capacity shortages; account deleted after 30 days of inactivity.",
    "usage": [
     "Host a permanent agent on a free ARM VM",
     "Run small web services continuously",
@@ -8837,6 +9171,21 @@
     "Prepare a presentation from sourced research"
    ]
   },
+  "perq": {
+   "_src": "506fc1b2fb",
+   "accroche": "Directory of 447 AI credit offers, free tiers, startup programs and student deals, verified on the vendor's page",
+   "description": "Lists the free credits, free tiers, startup programs and student deals of AI tools (LLMs, GPUs, agents, voice, databases…). Each offer quotes the vendor's page word for word, with its link and last-verified date; closed offers stay listed with their closing date. Search API, keyless MCP server, Claude Code skill and plugin, change feed and JSON data.",
+   "usage": [
+    "Ask your agent which free credits exist for a specific need",
+    "Follow the offers that open and close each week",
+    "Filter offers for students or with no application"
+   ],
+   "offre": "Free (API and MCP limited to 1,000 requests per day); Pro API at $19/month. Some claim links are referral links, labeled as such.",
+   "liens": [
+    "Skill and plugin (GitHub)",
+    "Agent docs"
+   ]
+  },
   "pgvector": {
    "_src": "996e961817",
    "accroche": "PostgreSQL extension adding vector storage and search",
@@ -9117,6 +9466,17 @@
     "Convert a PDF report into slides",
     "Prepare a presentation from a Word document"
    ]
+  },
+  "pqc101": {
+   "_src": "e14ece2e10",
+   "accroche": "Free guide that explains post-quantum cryptography from scratch",
+   "description": "Guide by Alvaro Cintas, who worked on post-quantum cryptography for about ten years: what encryption does, why a quantum computer would break RSA and elliptic curves, the new standards (ML-KEM, ML-DSA, SLH-DSA), the migration timeline, the Bitcoin case and what to do right now. A 60-second version and a glossary.",
+   "usage": [
+    "Understand the news about quantum computing and encryption",
+    "Know what to migrate first in your projects",
+    "Explain the topic to a team"
+   ],
+   "offre": "Free, updated Dec. 3, 2026."
   },
   "prefect": {
    "_src": "bc12a6a356",
@@ -9538,6 +9898,36 @@
     "Prepare a local test of Qwen4-27B upon release"
    ]
   },
+  "qwen4-35b-a3b": {
+   "_src": "f374de88e1",
+   "accroche": "Qwen's open multimodal model (35 billion parameters, 3 billion active) with a one-million-token context",
+   "description": "Natively multimodal MoE from the Qwen team: 35 billion parameters with 3 billion active, native one-million-token context. According to Qwen, it beats the dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at about a third of the size. From day one: Unsloth GGUF builds for llama.cpp and MLX builds for Macs. A naive 4-bit quantization loses a lot; the LayerFit builds keep attention and shared experts at 8 bits.",
+   "usage": [
+    "Run a recent multimodal model on a 24 GB GPU or a Mac",
+    "Process very long documents locally",
+    "Replace a Qwen3.6 or 3.8 in your local tooling"
+   ],
+   "offre": "Free weights under the Apache-2.0 license.",
+   "liens": [
+    "Unsloth GGUF",
+    "LayerFit 4-bit MLX"
+   ]
+  },
+  "qwen4-35b-a3b-sans-refus-abliterated": {
+   "_src": "a41e9ea3a4",
+   "nom": "Qwen4-35B-A3B without refusals (abliterated)",
+   "accroche": "Refusal-free versions of Qwen4-35B-A3B: Atomic Chat GGUF for 16 GB of RAM and OrcaRouter MLX for Macs",
+   "description": "Two versions of Qwen4-35B-A3B with refusals removed. Atomic Chat claims 0% refusals at 99.7% of the original quality, with a 24 GB GGUF that fits in 16 GB of RAM by keeping the 12 GB Engram table on the SSD. OrcaRouter publishes an MLX version for Apple silicon Macs.",
+   "usage": [
+    "Run a recent model without refusals on a 16 GB laptop",
+    "Try an uncensored model on a Mac with MLX",
+    "Compare a model's behavior before and after abliteration"
+   ],
+   "offre": "Free weights.",
+   "liens": [
+    "OrcaRouter MLX"
+   ]
+  },
   "qwen4-max": {
    "_src": "9b83d55c2b",
    "accroche": "Large Qwen MoE model accessible only via cloud and paid API",
@@ -9699,6 +10089,20 @@
     "Identify patterns to include in a skill"
    ]
   },
+  "regolo-ai": {
+   "_src": "3dc4e58f00",
+   "accroche": "Italian open-model inference, with a 30-day trial at one million tokens per day, no card",
+   "description": "Inference platform hosted in Italy: API for open models (DeepSeek V4.1 Flash, GLM 5.3, Qwen 3.8, Gemma 4, Mistral Small 4, gpt-oss…), subscriptions or pay-as-you-go, and per-minute GPUs (L4 to H200) to deploy your own models.",
+   "usage": [
+    "Try open models hosted in Europe for free",
+    "Connect a coding agent to a European API",
+    "Deploy a custom model on a per-minute GPU"
+   ],
+   "offre": "30-day free trial: one million tokens per day on the Core models, no card or commitment, with stricter rate limits. After that, for example DeepSeek V4.1 Flash at €0.45 input and €1.80 output per million tokens.",
+   "liens": [
+    "Pricing"
+   ]
+  },
   "remark-math-katex": {
    "_src": "ed672414a5",
    "accroche": "Displays mathematical formulas written in Markdown on a web page",
@@ -9732,10 +10136,10 @@
    ]
   },
   "render": {
-   "_src": "c10ddd39a9",
+   "_src": "2e23798a6e",
    "accroche": "Web application hosting with a free plan that goes to sleep",
    "description": "Web application hosting platform with a free 512 MB plan. The free instance sleeps after 15 minutes of inactivity, suitable for a demo that can wait for wake-up or a site deployed from a Git repository.",
-   "offre": "",
+   "offre": "Hobby plan at $0 with free instances (web service 512 MB, Postgres 256 MB). Startups: $500 in credits (at least $25,000 raised), up to $100,000 through a partner fund; credits valid for 1 year.",
    "usage": [
     "Host a demo that can wait for wake-up",
     "Deploy a website from a Git repository"
@@ -9933,10 +10337,10 @@
    ]
   },
   "runpod": {
-   "_src": "ac9b249195",
+   "_src": "f95f1a37ab",
    "accroche": "GPU rental by the second for training or serving models",
    "description": "On-demand GPU rental platform with pods billed by the second and a serverless offer for serving models. To launch an on-demand instance, you need credits covering at least one hour.",
-   "offre": "No free offer found; per-second billing; prepaid credits required. Rates vary across official pages.",
+   "offre": "No free offer for individuals; per-second billing; prepaid credits required. Startups: $1,000 in credits (under $1M raised), $5,000 with a verified VC (a16z, Neo, South Park Commons), $10,000 to $25,000 bonus with a commitment; credits valid for 1 year.",
    "usage": [
     "Fine-tune an open-source model on a rented H100 by the hour",
     "Serve an image or language model in serverless",
@@ -10040,10 +10444,10 @@
    ]
   },
   "scaleway": {
-   "_src": "428bbfd975",
+   "_src": "85af48a1bb",
    "accroche": "French cloud: hourly VPS and per-minute GPUs, with €100 in credit for a Business account",
    "description": "French cloud provider that rents virtual instances billed by the hour, with separate storage and network, and NVIDIA GPU instances billed by the minute (L4, L40S, H100, up to the B300), HDS compliant. A stopped instance stops being billed, except for the flexible IPv4 address, which remains billed until deleted.",
-   "offre": "€100 in free credit when you create a Business account (GPU signup page). GPUs from €0.75 an hour (L4), €1.14 (L40S), €2.73 (H100 PCIe), billed by the minute. No permanent free offer; storage billed separately.",
+   "offre": "€100 in credit when you create a Business account (GPU sign-up page). Generative APIs: the first million tokens and 60 minutes of transcription free. GPUs from €0.75 per hour (L4), €1.14 (L40S), €2.73 (H100 PCIe), billed per minute; storage billed separately. Startups: €1,000 voucher (Founders), then up to €36,000 in credits (Growth).",
    "usage": [
     "Host a Linux server or website on a virtual machine in Europe",
     "Try fine-tuning or inference on a GPU with the free credit",
@@ -10364,6 +10768,17 @@
     "Keep the same prompt in zsh, bash or fish"
    ]
   },
+  "startupcredits-fyi": {
+   "_src": "392019975c",
+   "accroche": "Directory of 265 startup credit programs (cloud, AI, tools), with an agent prompt that fills in the applications",
+   "description": "Sortable list of the free credit programs that 276 companies offer startups: cloud (Google Cloud, AWS, Cloudflare…), AI, data, dev tools, analytics, design, legal. Each row gives the maximum amount and says whether the program requires an investor; a filter isolates those that don't. A seven-question quiz shows what you qualify for, and a prompt to paste into Cursor, Claude Code or Codex finds the programs you can access and prepares the applications, sent only after you approve.",
+   "usage": [
+    "Find the cloud and AI credits available without an investor for a project",
+    "Have your coding agent prepare the applications",
+    "Compare the amounts of the big clouds' startup programs"
+   ],
+   "offre": "Free site. The site claims $5.3M in credits in total, $2.4M of it with no investor needed; check the amounts on each provider's page."
+  },
   "statusline-claude-code-couteuse-gist": {
    "_src": "2b2348efaf",
    "nom": "Costly Claude Code statusline (gist)",
@@ -10682,10 +11097,10 @@
    ]
   },
   "tavily": {
-   "_src": "1c1d667f35",
+   "_src": "4650dbcaea",
    "accroche": "Web search API designed for agents and LLMs",
    "description": "Web search API designed for agents and LLMs. Provides an agent with ready-to-use web excerpts, integrates with a framework like LangChain, and can power a monitoring assistant with cited sources. Freemium.",
-   "offre": "",
+   "offre": "Free: 1,000 API credits per month, no card. Students: 4 free months of the Project plan (4,000 credits per month), by emailing support from your student address. Startups: 100,000 free credits.",
    "usage": [
     "Provide an agent with ready-to-use web excerpts",
     "Connect web search in a framework like LangChain",
@@ -10754,6 +11169,18 @@
     "Preview changes with terraform plan before applying in CI",
     "Manage multiple environments with reusable modules"
    ]
+  },
+  "terraform-provider-anthropic": {
+   "_src": "0b8e6d565b",
+   "nom": "Anthropic Terraform provider",
+   "accroche": "Official Terraform provider to describe Claude managed agents, workspaces and members as code",
+   "description": "Anthropic's Terraform provider, in public beta: it describes Claude Managed Agents, workspaces and an organization's members as code, versioned with the rest of the infrastructure. Each change can be reviewed with terraform plan before it is applied. Enable it with the anthropics/anthropic source.",
+   "usage": [
+    "Version your Claude managed agents with the rest of your infrastructure",
+    "Create workspaces and manage a team's access as code",
+    "Review configuration changes before applying them"
+   ],
+   "offre": "Free provider; Claude API usage is still paid."
   },
   "tesseract-ocr": {
    "_src": "250cf7ed7d",
@@ -10895,10 +11322,10 @@
    ]
   },
   "together-ai": {
-   "_src": "09e2beff43",
+   "_src": "49f7db3d43",
    "accroche": "API for open-source models billed per million tokens with fine-tuning",
    "description": "API platform for open-source models (Qwen, GLM, Kimi, gpt-oss, Gemma and others), billed per million tokens. It also offers batch processing, SFT and DPO fine-tuning and GPU clusters.",
-   "offre": "Pay-as-you-go per million tokens, depending on the model; Batch API for asynchronous processing. Detailed rates on the official page.",
+   "offre": "Usage-based billing per million tokens, depending on the model; Batch API for asynchronous jobs. Startups: $15,000 (under $5M raised) to $50,000 in credits with the Startup Accelerator, excluding reserved GPU clusters.",
    "usage": [
     "Call an open-source model from an application without managing GPUs",
     "Run SFT or DPO fine-tuning on an open-source model",
@@ -11322,15 +11749,26 @@
    ]
   },
   "v0-vercel": {
-   "_src": "bd35be8310",
+   "_src": "9376ae540c",
    "accroche": "Generates React web interfaces from a description with code to integrate",
    "description": "v0 by Vercel creates web interfaces from text or image and produces code ready to integrate into a project. The free plan includes credits on signup and daily credits; the Plus offer is paid per user.",
-   "offre": "Free: $5 in credits on signup and $2 in daily credits per user; Plus at $30/user/month with $30 in monthly credits included (official page).",
+   "offre": "Free: $5 in credits at sign-up and $2 of daily credits per user; Plus at $30/user/month with $30 of monthly credits included (official page). Students at a listed school (mostly US): one year of v0 free.",
    "usage": [
     "Prototype a homepage from a description",
     "Turn a mockup into React components to integrate into a project",
     "Iterate on an existing screen through conversation"
    ]
+  },
+  "variant-gestalt": {
+   "_src": "357c07ea30",
+   "accroche": "Scrollable design generator, with Gestalt, a design model that directs coding models",
+   "description": "Variant shows endless designs for an idea: you scroll through proposals instead of describing what you want, as with an art director. Its new Gestalt model thinks through the design, explores options, then directs teams of coding models to build it: landing pages, desktop and mobile apps, posters, labels, slides. The claimed scores come from Contra Labs' leaderboard, with no independent verification.",
+   "usage": [
+    "Explore dozens of visual directions for a page or an app",
+    "Get a coded mockup from an idea",
+    "Find inspiration for a poster or a presentation"
+   ],
+   "offre": "Free sign-up; pricing only visible after signing in."
   },
   "vast-ai": {
    "_src": "7b63dc2c05",
@@ -11502,6 +11940,20 @@
    "usage": [
     "Entrust routine engineering work to agents in Slack",
     "Receive PRs with test videos"
+   ]
+  },
+  "voyage-ai": {
+   "_src": "ac6b5929c6",
+   "accroche": "MongoDB's embeddings and reranking, with 200 million free tokens per model",
+   "description": "Embedding models (voyage-4, voyage-4-large, voyage-4-lite, code, context and multimodal versions) and reranking models for semantic search and RAG, acquired by MongoDB. Simple API, Python client, discounted Batch API.",
+   "usage": [
+    "Index a document base for a RAG without paying at first",
+    "Improve search results with a reranker",
+    "Create code embeddings for an agent"
+   ],
+   "offre": "200 million free tokens per account on each recent model (150 billion pixels for multimodal); not valid on the Batch API. Then $0.02 to $0.12 per million tokens.",
+   "liens": [
+    "Pricing"
    ]
   },
   "vs-code": {
@@ -11710,6 +12162,17 @@
     "Get $150 per month by accepting data sharing"
    ]
   },
+  "xmas-performance-challenge-codspeed": {
+   "_src": "1bc166da66",
+   "accroche": "December contest: make open source projects faster, $20,000 in prizes",
+   "description": "CodSpeed contest: you pick open source projects (monty, swc-next, dav2d, more arriving all month), pull a private copy with the CodSpeed CLI and optimize their performance. Each submission runs the benchmarks on bare metal and updates the project leaderboard and the global one. At the end of December, the maintainers pick what gets merged. A prompt is provided to put your coding agent to work.",
+   "usage": [
+    "Win prizes by optimizing code with your agent",
+    "Practice measuring and improving performance",
+    "Contribute to well-known open source projects"
+   ],
+   "offre": "Free to enter; $20,000 in total prizes; until Dec. 31, 2026."
+  },
   "yeta": {
    "_src": "bb50e88f85",
    "accroche": "Platform providing access to DeepSeek V4.1 Flash via API with sign-up credits",
@@ -11807,10 +12270,10 @@
    ]
   },
   "zed": {
-   "_src": "7d6ff4d4b5",
+   "_src": "d528183b9e",
    "accroche": "Ultra-fast editor that hosts Claude, Codex or OpenCode as parallel agents",
    "description": "Native code editor in Rust (on GPUI), very fast, which also serves as an agent harness: built-in Zed Agent, external agents via ACP protocol (Claude Agent, Codex, Cursor, OpenCode, Gemini CLI), multiple agents in parallel on multiple projects, terminal threads, Zeta edit predictions and live collaboration. macOS, Linux and Windows.",
-   "offre": "Personal free forever, unlimited with your own API keys or external agents. Pro at $10/month: models hosted by Zed, $5 tokens included, unlimited edit predictions. Business at $30 per seat per month. The same account covers Delta.",
+   "offre": "Personal free forever, unlimited with your own API keys or external agents. Pro at $10/month: Zed-hosted models, $5 of tokens included, unlimited edit predictions; 14-day trial. Students (18+, accredited university, worldwide): free Student plan for one year, $10 of credits per month for GPT Luna. Business at $30 per seat per month. The same account covers Delta.",
    "usage": [
     "Code with Claude Code or Codex in a real editor via ACP",
     "Run multiple agents in parallel on different projects",

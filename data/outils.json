@@ -1037,11 +1037,12 @@
   "theme": "Agents de code (IDE et terminal)",
   "url": "https://kiro.dev",
   "tarif": [
-   "Crédits"
+   "Crédits",
+   "Étudiant"
   ],
   "statut": "",
   "description": "IDE et CLI agentique d'AWS qui transforme des spécifications en code : on rédige d'abord une spécification que l'agent suit. Il peut déclencher des actions automatiques à l'enregistrement d'un fichier. Fonctionne avec des crédits, dont une part gratuite chaque mois.",
-  "offre": "Crédits bonus temporaires puis 50 crédits/mois gratuits. Interdit via un harnais tiers.",
+  "offre": "Crédits bonus temporaires puis 50 crédits/mois gratuits. Interdit via un harnais tiers. Étudiants d'une université de la liste (vérification SheerID) : 1 000 crédits par mois pendant un an, sans carte.",
   "licence": "",
   "tags": [
    "ide",
@@ -1725,7 +1726,7 @@
   ],
   "statut": "À tester",
   "description": "Agrégateur d'API qui donne accès à de nombreux modèles, de différents fournisseurs, par une seule interface. Il permet de tester des modèles gratuits signalés par le suffixe :free, de comparer plusieurs modèles sans ouvrir plusieurs comptes, et de réserver les modèles gratuits aux données non sensibles.",
-  "offre": "20 req/min, 50/jour, 1 000/jour après un achat unique de 10 $. Les modèles gratuits peuvent entraîner sur vos données.",
+  "offre": "20 req/min, 50/jour, 1 000/jour après un achat unique de 10 $. Les modèles gratuits peuvent entraîner sur vos données. Startups (avant la série B, recommandées par un partenaire) : jusqu'à 3 000 $ de crédits et 0 % de frais pendant 12 mois.",
   "licence": "",
   "tags": [
    "api",
@@ -1909,7 +1910,7 @@
   ],
   "statut": "Noté",
   "description": "Modèles d'IA exécutés sur le réseau de Cloudflare, appelables depuis les Workers. Il permet d'ajouter de l'IA à une fonction Worker et de prototyper dans la limite du quota gratuit quotidien.",
-  "offre": "10 000 neurones/jour.",
+  "offre": "10 000 neurones/jour. Étudiants américains (adresse .edu) : plan Workers Paid offert 12 mois. Startups : jusqu'à 350 000 $ de crédits Cloudflare, mais Workers AI n'est plus couvert pour les nouvelles startups depuis le 1er déc. 2026.",
   "licence": "",
   "tags": [
    "api"
@@ -2211,11 +2212,12 @@
   "theme": "API des grands labos et clouds",
   "url": "https://www.inceptionlabs.ai",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Modèles de langage par diffusion d'Inception, qui génèrent du texte selon une autre approche que les modèles classiques. Ils sont pris en charge par OpenBot et permettent de tester un modèle de diffusion. Formule payante.",
-  "offre": "",
+  "offre": "100 millions de jetons gratuits avec chaque nouvelle clé API (contre 10 millions avant), puis paiement à l'usage.",
   "licence": "",
   "tags": [
    "modèle"
@@ -2269,7 +2271,7 @@
   ],
   "statut": "",
   "description": "Abonnement Google qui regroupe l'application Gemini (avec Flash), 400 Go de stockage, Gemini Notebook, Deep Research et Antigravity. Il permet de lancer des recherches approfondies et d'interroger ses sources dans Gemini Notebook.",
-  "offre": "4,99 €/mois ; un an offert aux étudiants, activation avant le 31 déc. 2026, résilier avant le premier prélèvement.",
+  "offre": "4,99 €/mois ; un an offert aux étudiants, activation avant le 31 déc. 2026, résilier avant le premier prélèvement. Aux États-Unis, les étudiants ont droit à Google AI Pro (et non Plus) gratuit pendant un an, à activer avant la même date.",
   "licence": "",
   "tags": [
    "abonnement",
@@ -2404,11 +2406,12 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://www.oracle.com/cloud/free/",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Crédits"
   ],
   "statut": "À tester",
   "description": "Offre gratuite d'Oracle sans limite de durée : une VM ARM Ampere et deux micro-VM AMD. Elle permet d'héberger un agent permanent, de faire tourner de petits services web en continu ou de tester un serveur Linux sans frais.",
-  "offre": "Réduit à 2 cœurs ARM / 12 Go en juin 2026 ; carte requise ; ruptures de capacité ; compte supprimé après 30 jours d'inactivité.",
+  "offre": "Nouveaux comptes : 300 $ de crédit à utiliser en 30 jours sur tous les services OCI, en plus des services Always Free qui restent ensuite. Always Free réduit à 2 cœurs ARM / 12 Go en juin 2026 ; carte requise ; ruptures de capacité ; compte supprimé après 30 jours d'inactivité.",
   "licence": "",
   "tags": [
    "vps"
@@ -2434,7 +2437,7 @@
   ],
   "statut": "À tester",
   "description": "Offre Azure pour étudiants, sans carte bancaire : 100 $ de crédit et 750 heures par mois sur certaines tailles de VM. Elle permet d'héberger un petit serveur, de choisir une taille de VM couverte et de découvrir les services Azure.",
-  "offre": "12 mois renouvelables par année d'études. Une mauvaise taille de VM ou de disque consomme le crédit.",
+  "offre": "100 $ de crédit à utiliser en 12 mois, renouvelable chaque année d'études, sans carte bancaire, avec une adresse universitaire (étudiants à temps plein, 18 ans et plus). Une mauvaise taille de VM ou de disque consomme vite le crédit.",
   "licence": "",
   "tags": [
    "vps",
@@ -2450,7 +2453,8 @@
    "Découvrir les services Azure dans le cadre de ses études"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "famille": "microsoft-azure"
  },
  {
   "nom": "Google Cloud (e2-micro + essai)",
@@ -2486,11 +2490,12 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://aws.amazon.com/free/",
   "tarif": [
+   "Crédits",
    "Essai"
   ],
   "statut": "Noté",
   "description": "Crédits AWS pour les nouveaux clients, valables six mois, utilisables avec Lightsail pour un petit serveur et S3 pour stocker des fichiers. Le compte est fermé à la fin de la période, d'où l'intérêt de prévoir une migration.",
-  "offre": "Compte fermé ensuite.",
+  "offre": "Nouveaux clients : jusqu'à 200 $ de crédits (100 $ à l'inscription, jusqu'à 100 $ de plus en essayant des services), utilisables pendant 6 mois au plus sur le forfait gratuit. Compte fermé ensuite si on ne passe pas au forfait payant. Startups : jusqu'à 5 000 $ (autofinancées) ou 200 000 $ (avec investisseur) via AWS Activate.",
   "licence": "",
   "tags": [
    "cloud"
@@ -2538,11 +2543,12 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://www.koyeb.com",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Plateforme d'hébergement d'applications avec une petite instance gratuite, de 512 Mo et 0,1 vCPU, située à Francfort. Elle convient à une petite API, à un site léger ou à un service déployé depuis un dépôt GitHub.",
-  "offre": "Trop petit pour Hermes.",
+  "offre": "Instance gratuite (0,25 vCPU, 1 Go) ; trop petite pour Hermes. GPU dès 0,50 $/heure. Startups en démarrage : jusqu'à 30 000 $ de crédits. Koyeb rejoint Mistral AI.",
   "licence": "",
   "tags": [
    "paas"
@@ -2563,11 +2569,12 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://render.com",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Plateforme d'hébergement d'applications web avec une offre gratuite de 512 Mo. L'instance gratuite s'endort après 15 minutes d'inactivité, ce qui convient à une démo qui peut attendre son réveil ou à un site déployé depuis un dépôt Git.",
-  "offre": "",
+  "offre": "Plan Hobby à 0 $ avec instances gratuites (service web 512 Mo, Postgres 256 Mo). Startups : 500 $ de crédits (levée de 25 000 $ minimum), jusqu'à 100 000 $ via un fonds partenaire ; crédits valables 1 an.",
   "licence": "",
   "tags": [
    "paas"
@@ -2730,11 +2737,12 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://fly.io",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Crédits"
   ],
   "statut": "Écarté",
   "description": "PaaS de conteneurs.",
-  "offre": "Plus de vraie offre gratuite.",
+  "offre": "Plus de vraie offre gratuite. Startups en seed ou série A soutenues par un fonds ou un accélérateur : jusqu'à 15 000 $ de crédits, valables 1 an.",
   "licence": "",
   "tags": [
    "paas"
@@ -2810,7 +2818,7 @@
   ],
   "statut": "Noté",
   "description": "Environnement de développement dans le cloud, ouvert depuis un dépôt GitHub. On peut coder depuis un navigateur sans rien installer, tester une branche dans un environnement propre. Les heures incluses avec GitHub Pro sont limitées et l'environnement s'éteint après inactivité.",
-  "offre": "180 heures-cœur et 20 Go par mois avec GitHub Pro ; s'éteint après inactivité.",
+  "offre": "Comptes personnels gratuits : 120 heures-cœur et 15 Go par mois ; GitHub Pro : 180 heures-cœur et 20 Go. Les organisations n'ont pas de quota gratuit. S'éteint après inactivité.",
   "licence": "",
   "tags": [
    "dev",
@@ -2939,7 +2947,7 @@
   ],
   "statut": "Noté",
   "description": "Plateforme de calcul GPU sans serveur et de bacs à sable, lancés depuis du code Python. On peut exécuter une fonction sur GPU à la demande, isoler le code d'un agent dans un bac à sable, et utiliser le crédit mensuel offert pour des essais.",
-  "offre": "30 $/mois offerts (~50 h de T4).",
+  "offre": "30 $/mois offerts (~50 h de T4) sur le plan Starter. Chercheurs, labos et doctorants : jusqu'à 10 000 $ de crédits sur demande. Startups financées : crédits valables 1 an.",
   "licence": "",
   "tags": [
    "gpu",
@@ -5667,11 +5675,12 @@
   "theme": "RAG, recherche et bases vectorielles",
   "url": "https://tavily.com",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "API de recherche web pensée pour les agents et les LLM. Elle fournit à un agent des extraits web prêts à exploiter, s'intègre à un framework comme LangChain et peut alimenter un assistant de veille avec des sources citées. Formule freemium.",
-  "offre": "",
+  "offre": "Gratuit : 1 000 crédits API par mois, sans carte. Étudiants : 4 mois gratuits du plan Project (4 000 crédits par mois), en écrivant au support depuis son adresse étudiante. Startups : 100 000 crédits gratuits.",
   "licence": "",
   "tags": [
    "rag"
@@ -5696,11 +5705,12 @@
   "theme": "RAG, recherche et bases vectorielles",
   "url": "https://exa.ai",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Moteur de recherche web qui fonctionne par le sens plutôt que par mots-clés, conçu pour les LLM. Il permet de trouver des pages proches d'une idée, de chercher des articles similaires à une page donnée et de fournir des sources web à un agent de recherche. Formule freemium.",
-  "offre": "",
+  "offre": "Gratuit : 10 $ de crédits par mois plus 10 $ de bonus, sans moyen de paiement. Étudiants : 100 $ de crédits sur demande ; enseignants et chercheurs jusqu'à 1 000 $. Startups : jusqu'à 15 000 $ de crédits.",
   "licence": "",
   "tags": [
    "rag"
@@ -6814,11 +6824,12 @@
   "theme": "Sandboxes et isolation",
   "url": "https://e2b.dev",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Sandboxes cloud jetables où un agent exécute du code hors de la machine de l'utilisateur. Elles servent à exécuter le code généré par un LLM dans un environnement isolé, à faire analyser un fichier de données dans le cloud ou à lancer une sandbox par tâche. Formule freemium.",
-  "offre": "",
+  "offre": "Plan Hobby gratuit avec 100 $ de crédit d'usage unique (certains comptes doivent payer 5 $ par carte, ajoutés au crédit). Startups (moins de 5 M$ levés, moins de 3 ans) : 20 000 $ de crédits et le plan Pro.",
   "licence": "",
   "tags": [
    "sandbox"
@@ -6844,11 +6855,12 @@
   "url": "https://www.daytona.io",
   "tarif": [
    "Freemium",
-   "Open source"
+   "Open source",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Environnements isolés, à la demande, pour exécuter le code d'agents sans toucher à la machine de l'utilisateur. On peut créer un environnement de travail isolé pour chaque agent. Formule freemium, avec une part open source.",
-  "offre": "",
+  "offre": "200 $ de calcul offert à l'inscription, sans carte ; ensuite facturé à la seconde. Startups : jusqu'à 50 000 $ de crédits.",
   "licence": "",
   "tags": [
    "sandbox"
@@ -12294,26 +12306,27 @@
   "famille": "github-copilot-free"
  },
  {
-  "nom": "Claude Max pour mainteneurs open source",
+  "nom": "Claude pour l'open source (Claude Ultra)",
   "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://claude.com/contact-sales/claude-for-oss",
   "tarif": [
    "Gratuit"
   ],
   "statut": "Noté",
-  "description": "Offre qui donne Claude Max 20x pendant six mois aux mainteneurs de projets open source. Elle permet de maintenir ses projets avec cette formule, sous réserve de critères de dépôts dépendants et de pull requests fusionnées.",
-  "offre": "6 mois gratuits si 500+ dépôts dépendants, 100+ PR fusionnées/an.",
+  "description": "Programme d'Anthropic qui remercie les contributeurs open source avec six mois de Claude Ultra gratuits. Il vise les mainteneurs et auteurs de bibliothèques dont les paquets sont largement utilisés (dépôts ou paquets dépendants, téléchargements mensuels), sur candidature.",
+  "offre": "6 mois de Claude Ultra gratuits, sur candidature. Mainteneurs et auteurs de bibliothèques : par exemple 500 dépôts dépendants, 100 paquets dépendants ou 200 000 téléchargements mensuels cumulés.",
   "licence": "",
   "tags": [
    "étudiant"
   ],
   "source": "Signets X",
-  "post": "https://x.com/zefirium/status/2077025191561961519",
+  "post": "https://x.com/RitOnchain/status/2128847815589978366",
   "slug": "claude-max-pour-mainteneurs-open-source",
-  "accroche": "Claude Max offert six mois aux mainteneurs de projets open source",
+  "accroche": "Six mois de Claude Ultra offerts aux mainteneurs et contributeurs de projets open source",
   "usage": [
-   "Maintenir ses projets open source avec Claude Max 20x",
-   "Vérifier les critères de dépôts dépendants et de PR fusionnées"
+   "Obtenir Claude Ultra gratuitement pour maintenir un projet open source",
+   "Faire relire et corriger les issues de sa bibliothèque par Claude Code",
+   "Tester les plus hauts quotas de Claude sans payer"
   ],
   "coeur": false,
   "lot": 1,
@@ -21019,11 +21032,12 @@
   "url": "https://zed.dev",
   "tarif": [
    "Open source",
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Éditeur de code natif en Rust (sur GPUI), très rapide, qui sert aussi de harnais d'agents : Zed Agent intégré, agents externes via le protocole ACP (Claude Agent, Codex, Cursor, OpenCode, Gemini CLI), plusieurs agents en parallèle sur plusieurs projets, fils dans le terminal, prédictions d'édition Zeta et collaboration en direct. macOS, Linux et Windows.",
-  "offre": "Personal gratuit pour toujours, illimité avec ses propres clés API ou agents externes. Pro à 10 $/mois : modèles hébergés par Zed, 5 $ de jetons inclus, prédictions d'édition illimitées. Business à 30 $ par siège et par mois. Le même compte couvre Delta.",
+  "offre": "Personal gratuit pour toujours, illimité avec ses propres clés API ou agents externes. Pro à 10 $/mois : modèles hébergés par Zed, 5 $ de jetons inclus, prédictions d'édition illimitées ; essai de 14 jours. Étudiants (18 ans et plus, université accréditée, dans le monde entier) : plan Student gratuit un an, 10 $ de crédits par mois pour GPT Luna. Business à 30 $ par siège et par mois. Le même compte couvre Delta.",
   "licence": "GPL-3.0",
   "tags": [
    "éditeur",
@@ -22711,11 +22725,12 @@
   "theme": "Agents de code (IDE et terminal)",
   "url": "https://ampcode.com",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Agent de code de Sourcegraph, avec des « orbs » cloud pour faire tourner des agents, et une tarification à l'usage sans marge.",
-  "offre": "Essai gratuit, on peut utiliser son abonnement ; usage payant sans majoration. Mac, iPhone, Android, Windows, Linux, web et terminal.",
+  "offre": "Hobby sans abonnement : on utilise son abonnement ou sa clé et on achète des crédits Amp au besoin. Megawatt à 20 $/mois avec 20 $ de crédits ; étudiants et enseignants : Megawatt à 10 $/mois. Mac, iPhone, Android, Windows, Linux, web et terminal.",
   "licence": "",
   "tags": [
    "agent",
@@ -24509,11 +24524,12 @@
   "url": "https://langfuse.com",
   "tarif": [
    "Freemium",
-   "Open source"
+   "Open source",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Plateforme open source d'observabilité pour applications LLM : traces, suivi des coûts et des tokens, évaluations et gestion de prompts. Le cœur est sous licence MIT, les dossiers ee/ relèvent d'une licence séparée. Elle est auto-hébergeable ou disponible en cloud.",
-  "offre": "Cloud : palier Hobby gratuit à 50 000 unités par mois ; Core avec 100 000 unités incluses puis 8 $ par tranche de 100 000 unités supplémentaires ; Pro indiqué à 199 $/mois par une source tierce (tarifs à vérifier sur langfuse.com/pricing). Auto-hébergement MIT gratuit ; l'édition Enterprise (SSO, RBAC) est payante.",
+  "offre": "Cloud : palier Hobby gratuit à 50 000 unités par mois ; Core avec 100 000 unités incluses puis 8 $ par tranche de 100 000 unités supplémentaires. Chercheurs, étudiants et enseignants : 2 000 $ de crédits Cloud pour 12 mois (travail non commercial). Startups : 2 000 $ pour 12 mois. Auto-hébergement MIT gratuit ; l'édition Enterprise (SSO, RBAC) est payante.",
   "licence": "MIT",
   "tags": [
    "observabilite",
@@ -24662,11 +24678,12 @@
   "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://www.together.ai",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Plateforme d'API pour des modèles open source (Qwen, GLM, Kimi, gpt-oss, Gemma et autres), facturés au million de jetons. Elle propose aussi le traitement par lots, le fine-tuning SFT et DPO et des clusters GPU.",
-  "offre": "Facturation à l'usage au million de jetons, selon le modèle ; API Batch pour les traitements asynchrones. Tarifs détaillés sur la page officielle.",
+  "offre": "Facturation à l'usage au million de jetons, selon le modèle ; API Batch pour les traitements asynchrones. Startups : de 15 000 $ (moins de 5 M$ levés) à 50 000 $ de crédits avec le Startup Accelerator, hors grappes GPU réservées.",
   "licence": "",
   "tags": [
    "api",
@@ -25678,11 +25695,12 @@
   "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://v0.app",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "v0, de Vercel, crée des interfaces web à partir d'un texte ou d'une image et produit du code prêt à intégrer dans un projet. Le plan gratuit inclut des crédits à l'inscription et des crédits quotidiens ; l'offre Plus est payante par utilisateur.",
-  "offre": "Gratuit : 5 $ de crédits à l'inscription et 2 $ de crédits quotidiens par utilisateur ; Plus à 30 $/utilisateur/mois avec 30 $ de crédits mensuels inclus (page officielle)",
+  "offre": "Gratuit : 5 $ de crédits à l'inscription et 2 $ de crédits quotidiens par utilisateur ; Plus à 30 $/utilisateur/mois avec 30 $ de crédits mensuels inclus (page officielle). Étudiants d'une école de la liste (surtout américaines) : un an de v0 offert.",
   "licence": "",
   "tags": [
    "génération ui",
@@ -25706,11 +25724,12 @@
   "theme": "Maquettes et création d'interfaces par IA",
   "url": "https://lovable.dev",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Lovable génère une application web à partir d'une description en langage naturel, avec son interface et sa logique, puis la modifie par conversation. Le plan gratuit donne des crédits de construction quotidiens dans une limite mensuelle ; les formules Pro et Business ajoutent des crédits mensuels.",
-  "offre": "Plan gratuit : 5 crédits de construction par jour (30 max par mois) et 20 crédits Cloud par mois ; formules Pro et Business à crédits mensuels, montants non relevés (intégration Supabase incluse à partir du plan Pro selon un comparatif)",
+  "offre": "Plan gratuit : 5 crédits de construction par jour (30 max par mois) et 20 crédits Cloud par mois. Étudiants et enseignants : -50 % sur Pro pendant 12 mois au plus (12,50 $ au lieu de 25 $ par mois, 100 crédits), avec une adresse scolaire. Formules Pro et Business à crédits mensuels.",
   "licence": "",
   "tags": [
    "génération d'app",
@@ -26091,7 +26110,7 @@
   ],
   "statut": "Noté",
   "description": "Fournisseur cloud français qui loue des instances virtuelles facturées à l'heure, avec stockage et réseau séparés, et des instances GPU NVIDIA facturées à la minute (L4, L40S, H100, jusqu'au B300), conformes HDS. Une instance éteinte cesse d'être facturée, sauf l'adresse IPv4 flexible, qui reste facturée tant qu'elle n'est pas supprimée.",
-  "offre": "100 € de crédit offert à la création d'un compte Business (page d'inscription GPU). GPU dès 0,75 € de l'heure (L4), 1,14 € (L40S), 2,73 € (H100 PCIe), facturés à la minute. Pas d'offre gratuite permanente ; stockage facturé à part.",
+  "offre": "100 € de crédit offert à la création d'un compte Business (page d'inscription GPU). API génératives : le premier million de jetons et 60 minutes de transcription offerts. GPU dès 0,75 € de l'heure (L4), 1,14 € (L40S), 2,73 € (H100 PCIe), facturés à la minute ; stockage facturé à part. Startups : bon de 1 000 € (Founders), puis jusqu'à 36 000 € de crédits (Growth).",
   "licence": "",
   "tags": [
    "vps",
@@ -26122,11 +26141,12 @@
   "theme": "GPU et calcul cloud",
   "url": "https://www.runpod.io",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Plateforme de location de GPU à la demande, avec des pods facturés à la seconde et une offre serverless pour servir des modèles. Pour lancer une instance à la demande, il faut disposer de crédits couvrant au moins une heure.",
-  "offre": "Pas d'offre gratuite relevée ; facturation à la seconde ; crédits prépayés requis. Tarifs variables selon les pages officielles.",
+  "offre": "Pas d'offre gratuite pour les particuliers ; facturation à la seconde ; crédits prépayés requis. Startups : 1 000 $ de crédits (moins de 1 M$ levé), 5 000 $ avec un fonds vérifié (a16z, Neo, South Park Commons), bonus de 10 000 à 25 000 $ sur engagement ; crédits valables 1 an.",
   "licence": "",
   "tags": [
    "gpu",
@@ -26178,11 +26198,12 @@
   "theme": "GPU et calcul cloud",
   "url": "https://lambda.ai",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Fournisseur de cloud GPU qui loue des instances à la demande, comme des H100, des B200 et des A100 selon ses pages officielles, ainsi que des clusters pour l'entraînement. Les tarifs horaires ne sont pas repris ici, car les pages consultées ne concordaient pas.",
-  "offre": "Pas d'offre gratuite relevée ; facturation à l'usage ; tarifs à vérifier sur la page officielle.",
+  "offre": "Pas d'offre gratuite pour tous ; facturation à l'usage. Chercheurs : jusqu'à 5 000 $ de crédits cloud sur candidature (programme de recherche).",
   "licence": "",
   "tags": [
    "gpu",
@@ -27535,11 +27556,12 @@
   "theme": "Documents, OCR et voix",
   "url": "https://elevenlabs.io/",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "",
   "description": "Plateforme audio par IA : synthèse vocale réaliste, clonage de voix, doublage multilingue, effets sonores et musique. ElevenCreative regroupe les outils de création de contenu, ElevenAgents les agents vocaux pour le service client ; tout est aussi accessible par API. Offre gratuite limitée, formules payantes.",
-  "offre": "",
+  "offre": "Gratuit : 10 000 crédits par mois. Étudiants (18 ans et plus, États-Unis, Canada, UE, Royaume-Uni, Australie) : plan Creator gratuit pendant 3 mois et un an d'ElevenReader Ultra avec une adresse universitaire. Startups : 12 mois d'accès gratuit (33 millions de caractères) sur candidature.",
   "licence": "",
   "tags": [
    "voix",
@@ -29186,11 +29208,12 @@
   "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://deepinfra.com",
   "tarif": [
-   "Payant"
+   "Payant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Fournisseur d'inférence pour modèles ouverts (texte, image, voix, embeddings) avec une API compatible OpenAI, facturé à l'usage sans engagement.",
-  "offre": "Paiement à l'usage, sans contrat ni frais d'entrée ; prix par modèle sur deepinfra.com/pricing.",
+  "offre": "Paiement à l'usage, sans contrat ni frais d'entrée ; prix par modèle sur deepinfra.com/pricing. Startups (levée de 250 000 à 10 M$, moins de 2 ans) : environ 50 milliards de jetons gratuits avec DeepStart, valables 1 an.",
   "licence": "",
   "tags": [
    "api",
@@ -30000,5 +30023,1226 @@
   "statut": "Noté",
   "coeur": false,
   "lot": 16
+ },
+ {
+  "nom": "startupcredits.fyi",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://startupcredits.fyi",
+  "tarif": [
+   "Gratuit"
+  ],
+  "annuaire": true,
+  "accroche": "Annuaire de 265 programmes de crédits pour startups (cloud, IA, outils), avec un prompt d'agent qui remplit les candidatures",
+  "description": "Liste triable des programmes de crédits gratuits offerts aux startups par 276 entreprises : cloud (Google Cloud, AWS, Cloudflare…), IA, données, outils de dev, analytics, design, juridique. Chaque ligne donne le montant maximal et dit si le programme exige un investisseur ; un filtre isole ceux qui n'en demandent pas. Un questionnaire en sept questions indique à quoi on a droit, et un prompt à coller dans Cursor, Claude Code ou Codex cherche les programmes accessibles et prépare les candidatures, envoyées seulement après validation.",
+  "usage": [
+   "Repérer les crédits cloud et IA accessibles sans investisseur pour un projet",
+   "Faire préparer les candidatures par son agent de code",
+   "Comparer les montants des programmes startups des grands clouds"
+  ],
+  "offre": "Site gratuit. Le site annonce 5,3 M$ de crédits au total, dont 2,4 M$ sans investisseur ; montants à revérifier sur la page de chaque fournisseur.",
+  "tags": [
+   "crédits",
+   "startup",
+   "annuaire",
+   "cloud"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/sahilypatel/status/2128765361420198357",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "startupcredits-fyi",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Variant (Gestalt)",
+  "theme": "Maquettes et création d'interfaces par IA",
+  "url": "https://variant.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Générateur de designs à faire défiler, avec Gestalt, un modèle de design qui dirige des modèles de code",
+  "description": "Variant propose des designs à l'infini pour une idée : on fait défiler les propositions au lieu de décrire ce qu'on veut, comme avec un directeur artistique. Son nouveau modèle Gestalt réfléchit au design, explore des pistes puis dirige des équipes de modèles de code pour le construire : pages d'accueil, applis de bureau et mobiles, affiches, étiquettes, slides. Les scores annoncés viennent du classement de Contra Labs, sans vérification indépendante.",
+  "usage": [
+   "Explorer des dizaines de directions visuelles pour une page ou une appli",
+   "Obtenir une maquette codée à partir d'une idée",
+   "Chercher l'inspiration pour une affiche ou une présentation"
+  ],
+  "offre": "Inscription gratuite ; tarifs visibles seulement après connexion.",
+  "tags": [
+   "design",
+   "prototypage",
+   "génération",
+   "inspiration"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/bnj/status/2128237377483350340",
+  "licence": "",
+  "statut": "À tester",
+  "slug": "variant-gestalt",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Autoresearch (SF Compute)",
+  "theme": "GPU et calcul cloud",
+  "url": "https://autoresearch.sfcompute.com",
+  "tarif": [
+   "Payant"
+  ],
+  "integrations": [
+   "mcp"
+  ],
+  "accroche": "Plateforme qui donne des GPU H100 à vos agents, par MCP, pour mener eux-mêmes des expériences de machine learning",
+  "description": "PaaS de SF Compute conçu pour la recherche menée par des agents : par un serveur MCP, l'agent obtient un conteneur sur un H100 avec un disque chiffré persistant et lance des jobs GPU par lots (balayages d'hyperparamètres, entraînements sur 1 à 8 H100 ou plus). Facturation à la minute ; quand on arrête un nœud, la facturation s'arrête et les fichiers restent sur le disque.",
+  "usage": [
+   "Laisser un agent lancer et suivre des entraînements sur GPU",
+   "Faire un balayage d'hyperparamètres sur plusieurs H100",
+   "Garder un environnement de recherche persistant sans payer quand il dort"
+  ],
+  "offre": "Paiement à la minute d'utilisation ; la facturation s'arrête quand le nœud est arrêté.",
+  "tags": [
+   "gpu",
+   "agent",
+   "mcp",
+   "entraînement"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/sfcompute/status/2128676114478571704",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Documentation",
+    "url": "https://autoresearch.sfcompute.com/docs"
+   }
+  ],
+  "slug": "autoresearch-sf-compute",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Cyber-Frost-35B",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Qwen4-35B-A3B affiné par Blackfrost pour la cybersécurité offensive et défensive (red team, purple team)",
+  "description": "Modèle de Blackfrost AI dérivé de Qwen4-35B-A3B (MoE, contexte d'un million de jetons, entrée image), entraîné pour la cybersécurité : red team, purple team, analyse et raisonnement poussé, avec un dérisquage intégré aux poids. Disponible en BF16 et en versions quantifiées FP8 et NVFP4 pour les GPU récents.",
+  "usage": [
+   "Assister un audit de sécurité ou un exercice red team en local",
+   "Analyser du code ou une configuration à la recherche de failles",
+   "Tester un modèle cyber spécialisé sur sa propre machine"
+  ],
+  "offre": "Poids gratuits sous licence Apache-2.0.",
+  "tags": [
+   "cybersécurité",
+   "modèle local",
+   "qwen",
+   "moe"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Blackfrost_AI/status/2128845264245187055",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Version FP8",
+    "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-FP8"
+   },
+   {
+    "label": "Version NVFP4",
+    "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-NVFP4"
+   }
+  ],
+  "slug": "cyber-frost-35b",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "MiniCPM5-15B-A2.5B",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Modèle MoE d'OpenBMB pour les agents sur appareil : 15 milliards de paramètres, 2,5 milliards actifs",
+  "description": "Modèle ouvert d'OpenBMB pensé pour faire tourner des agents sur des appareils à mémoire et calcul limités : architecture MoE avec 2,5 milliards de paramètres actifs sur 15, long contexte et appel d'outils. OpenBMB le classe premier en densité de capacité dans sa catégorie.",
+  "usage": [
+   "Faire tourner un agent avec appel d'outils sur un portable ou un mini PC",
+   "Tester un modèle léger pour du raisonnement en local",
+   "Embarquer un LLM dans une appli hors ligne"
+  ],
+  "offre": "Poids gratuits sous licence Apache-2.0.",
+  "tags": [
+   "modèle local",
+   "moe",
+   "edge",
+   "agent"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/OpenBMB/status/2128481966773452987",
+  "statut": "Noté",
+  "slug": "minicpm5-15b-a2-5b",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Qwen4-35B-A3B",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Modèle ouvert multimodal de Qwen (35 milliards de paramètres, 3 milliards actifs) avec un million de jetons de contexte",
+  "description": "MoE nativement multimodal de l'équipe Qwen : 35 milliards de paramètres dont 3 milliards actifs, contexte natif d'un million de jetons. Selon Qwen, il dépasse le Qwen3.8-27B dense et égale Qwen3.8-Flash-Next pour environ un tiers de la taille. Dès la sortie : versions GGUF d'Unsloth pour llama.cpp et versions MLX pour les Mac. Une quantification 4 bits naïve lui fait perdre beaucoup ; les versions LayerFit gardent l'attention et les experts partagés en 8 bits.",
+  "usage": [
+   "Faire tourner un modèle multimodal récent sur un GPU de 24 Go ou un Mac",
+   "Traiter de très longs documents en local",
+   "Remplacer un Qwen3.6 ou 3.8 dans son outillage local"
+  ],
+  "offre": "Poids gratuits sous licence Apache-2.0.",
+  "tags": [
+   "modèle local",
+   "qwen",
+   "moe",
+   "gguf"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "GGUF Unsloth",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+   },
+   {
+    "label": "MLX 4 bits LayerFit",
+    "url": "https://huggingface.co/netprojects/Qwen4-35B-A3B-LayerFit-MLX-4bit"
+   }
+  ],
+  "slug": "qwen4-35b-a3b",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "pqc101",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://pqc101.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Guide gratuit qui explique la cryptographie post-quantique depuis zéro",
+  "description": "Guide d'Alvaro Cintas, qui a travaillé une dizaine d'années sur la cryptographie post-quantique : ce que fait le chiffrement, pourquoi un ordinateur quantique casserait RSA et les courbes elliptiques, les nouveaux standards (ML-KEM, ML-DSA, SLH-DSA), le calendrier de migration, le cas de Bitcoin et ce qu'il faut faire dès maintenant. Une version en 60 secondes et un glossaire.",
+  "usage": [
+   "Comprendre l'actualité sur le quantique et le chiffrement",
+   "Savoir quoi migrer en premier dans ses projets",
+   "Expliquer le sujet à une équipe"
+  ],
+  "offre": "Gratuit, mis à jour le 3 déc. 2026.",
+  "tags": [
+   "cours",
+   "sécurité",
+   "chiffrement",
+   "crypto"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/dr_cintas/status/2128684852169859549",
+  "licence": "",
+  "statut": "À lire",
+  "slug": "pqc101",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Terraform provider Anthropic",
+  "theme": "Conteneurs et déploiement",
+  "url": "https://github.com/anthropics/terraform-provider-anthropic",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Provider Terraform officiel pour décrire en code les agents gérés Claude, les espaces de travail et les membres",
+  "description": "Provider Terraform d'Anthropic, en bêta publique : il décrit en code les Claude Managed Agents, les workspaces et les membres d'une organisation, versionnés avec le reste de l'infrastructure. Chaque changement se relit avec terraform plan avant d'être appliqué. Il s'active avec la source anthropics/anthropic.",
+  "usage": [
+   "Versionner ses agents gérés Claude avec le reste de son infrastructure",
+   "Créer des workspaces et gérer les accès d'une équipe en code",
+   "Relire les changements de configuration avant de les appliquer"
+  ],
+  "offre": "Provider gratuit ; l'usage de l'API Claude reste payant.",
+  "tags": [
+   "anthropic",
+   "devops",
+   "agent",
+   "déploiement"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/ClaudeDevs/status/2128621163396088106",
+  "statut": "Noté",
+  "slug": "terraform-provider-anthropic",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "BLA (Blind LLM Agents)",
+  "theme": "Réseau, tunnels et sécurité",
+  "url": "https://bla.tools",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "MIT",
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ],
+  "accroche": "CLI et serveur MCP qui rendent vos applis plus coûteuses à analyser pour les agents de rétro-ingénierie",
+  "description": "Outil défensif en Node.js pour les développeurs qui livrent de la logique propriétaire côté client : il ajoute des leurres et des structures propres à chaque format (JS/TS, ASAR d'Electron, WASM, Python, binaires natifs, SQLite, GGUF et safetensors, DEX Android, 26 formats en tout) pour rendre l'analyse par un agent de rétro-ingénierie plus lente, partielle ou chère. 31 outils MCP, plugin pour Claude Code et Codex, et skills d'agent. BLA ne chiffre pas et ne garantit pas le secret : les clés restent côté serveur.",
+  "usage": [
+   "Durcir une appli Electron ou un paquet npm avant publication",
+   "Protéger des poids de modèle distribués aux clients",
+   "Mesurer combien de temps un agent met à analyser sa propre appli"
+  ],
+  "offre": "Gratuit et open source (MIT). À n'utiliser que sur ses propres logiciels.",
+  "tags": [
+   "sécurité",
+   "mcp",
+   "cli",
+   "plugin"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/_jaydeepkarale/status/2128510226328658427",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/qybaihe/bla"
+   }
+  ],
+  "slug": "bla-blind-llm-agents",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Glisse",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://glisse.kelvinzhang.com",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "MIT",
+  "integrations": [
+   "skill"
+  ],
+  "accroche": "Le Liquid Glass d'Apple pour le web : des composants React dont le verre déforme et éclaire ce qui est derrière",
+  "description": "Bibliothèque de composants React de Kelvin Zhang qui reproduit le Liquid Glass d'Apple dans Chrome et Safari : le verre courbe, dépolit et éclaire le contenu en arrière-plan, avec des réglages de profondeur, de courbure, de dispersion et de flou. Une vingtaine de composants (bouton, interrupteur, curseur, barre d'onglets, menus, feuille, dialogue, barre latérale, champs, sélecteurs…), un thème et une skill pour que l'agent de code s'en serve.",
+  "usage": [
+   "Donner un style Liquid Glass à une appli web React",
+   "Prototyper une interface façon iOS dans le navigateur",
+   "Laisser son agent de code intégrer les composants grâce à la skill"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "react",
+   "composants",
+   "ui",
+   "design"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/AinreekAI/status/2128539093558874600",
+  "statut": "Noté",
+  "slug": "glisse",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Lyra 326M",
+  "theme": "Entraînement et fine-tuning",
+  "url": "https://github.com/luka0x12/Lyra",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Petit LLM de 326 millions de paramètres entraîné de zéro sur une seule RTX 3060 Ti, avec tout le code d'entraînement",
+  "description": "Transformer décodeur de 326 millions de paramètres entraîné en une semaine sur 6,4 milliards de jetons avec une seule RTX 3060 Ti. Le dépôt contient toute la chaîne : préentraînement, SFT et inférence. Le modèle reste limité, mais c'est un exemple complet et reproductible d'entraînement d'un LLM sur un GPU grand public.",
+  "usage": [
+   "Apprendre à préentraîner un LLM de bout en bout chez soi",
+   "Réutiliser la chaîne d'entraînement pour un petit modèle spécialisé",
+   "Mesurer ce qu'un GPU grand public permet en une semaine"
+  ],
+  "offre": "Code sous Apache-2.0 ; poids réservés à un usage non commercial.",
+  "tags": [
+   "fine-tuning",
+   "gpu",
+   "modèle local",
+   "cours"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/luka0x12/status/2128235562738041012",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Modèle de base",
+    "url": "https://huggingface.co/luka0x12/Lyra-326M-base"
+   },
+   {
+    "label": "Modèle Instruct",
+    "url": "https://huggingface.co/luka0x12/Lyra-326M-Instruct"
+   }
+  ],
+  "slug": "lyra-326m",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "xMas Performance Challenge (CodSpeed)",
+  "theme": "Opportunités, emplois et concours",
+  "url": "https://xmas.codspeed.io",
+  "tarif": [
+   "Gratuit"
+  ],
+  "offre_fin": "2026-12-31",
+  "accroche": "Concours de décembre : accélérer des projets open source, 20 000 $ de prix",
+  "description": "Concours de CodSpeed : on choisit des projets open source (monty, swc-next, dav2d, d'autres arrivent tout le mois), on récupère une copie privée avec la CLI CodSpeed et on optimise leurs performances. Chaque soumission passe les benchmarks sur machine dédiée et met à jour le classement du projet et le classement général. Fin décembre, les mainteneurs choisissent ce qui sera fusionné. Un prompt est fourni pour faire travailler son agent de code.",
+  "usage": [
+   "Gagner des prix en optimisant du code avec son agent",
+   "S'entraîner à mesurer et améliorer des performances",
+   "Contribuer à des projets open source connus"
+  ],
+  "offre": "Participation gratuite ; 20 000 $ de prix au total ; jusqu'au 31 déc. 2026.",
+  "tags": [
+   "concours",
+   "performance",
+   "open source",
+   "benchmark"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/codspeed/status/2127866779724607800",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "xmas-performance-challenge-codspeed",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Dusk Bot",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://dusk.bot",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Équipe de bots IA sur vos abonnements ChatGPT, Claude, Gemini ou Grok, chacun avec son ordinateur et sa mémoire",
+  "description": "Appli (Mac, Windows, Linux, iOS, Android) qui crée des bots spécialisés : un bot par tâche et par conversation (recherche, boîte mail, revue de code, comptabilité, voyages, réseaux sociaux). Chaque bot a son propre navigateur et bureau, qu'on regarde travailler et dont on peut reprendre la souris, et sa propre mémoire. Une demande peut devenir une routine planifiée ou déclenchée par un événement. Fonctionne avec ChatGPT, Claude, Gemini, Grok, Cursor, Copilot, DeepSeek ou une clé API. Se présente comme une alternative gratuite à Grok Bot.",
+  "usage": [
+   "Confier le tri de ses mails ou une veille à un bot dédié",
+   "Faire relire des pull requests par un bot qui ouvre les correctifs",
+   "Programmer une tâche récurrente qui tourne sur ses abonnements existants"
+  ],
+  "offre": "Gratuit pour un usage personnel sur son ordinateur, sans compte ni carte. Plus à 20 $/mois (bots qui tournent ordinateur éteint, 2 vCPU, 4 Go) ; Pro à 50 $/mois avec licence professionnelle ; essai de 3 jours.",
+  "tags": [
+   "agent personnel",
+   "bot",
+   "always-on",
+   "computer use"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/buildwithsid/status/2128386450127503507",
+  "licence": "",
+  "statut": "À tester",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/DuskBotAI/duskbot"
+   }
+  ],
+  "slug": "dusk-bot",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Inkling 2 Small sur DGX Spark (recette Mia AI)",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://mia-ai.net/models/Inkling-2-Small-DGX-Sparks",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Recette pour servir Inkling 2 Small sur deux ou quatre DGX Spark avec une API compatible OpenAI",
+  "description": "Recette de Mia AI Lab qui sert Inkling 2 Small de Thinking Machines sur deux ou quatre DGX Spark, avec le moteur Zig de TensorFold (85 correctifs) et une quantification EXL3 à 2,55 bits : 4 requêtes à la fois avec une fenêtre de 524 288 jetons chacune, entrée image et brouillons DSpark. Mesuré sur deux Spark : 40,7 jetons/s pour une requête, 83,4 jetons/s à quatre et 2 471,9 jetons/s de lecture du prompt. Une commande construit le moteur, télécharge les poids et lance le serveur. Selon Mia AI, Inkling 2 Small est premier du Game Dev Arena.",
+  "usage": [
+   "Servir un grand modèle ouvert sur une paire de DGX Spark",
+   "Exposer une API compatible OpenAI à ses agents en local",
+   "Reprendre les mesures pour dimensionner son matériel"
+  ],
+  "offre": "Recette gratuite (Apache-2.0) ; il faut deux ou quatre DGX Spark.",
+  "tags": [
+   "inkling",
+   "spark",
+   "inférence",
+   "local"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/MiaAI_lab/status/2128265960805089660",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/MiaAI-Lab/Inkling-2-Small-DGX-Sparks"
+   }
+  ],
+  "slug": "inkling-2-small-sur-dgx-spark-recette-mia-ai",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Melon",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://melon.surf",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "accroche": "Navigateur Mac où chaque projet a son espace : onglets, agents Claude et Codex, terminaux, code et notes",
+  "description": "Navigateur basé sur Chromium (extensions MV3) qui regroupe par projet, dans des « Spaces », les onglets, les agents IA (Claude Code, Codex), les terminaux, le code et les notes. On passe d'un projet à l'autre en un clic au lieu de jongler entre neuf fenêtres. Les agents tournent en local ou sur une machine distante par SSH, et le travail continue quand on ferme le portable.",
+  "usage": [
+   "Garder ensemble navigateur, agent et terminal pour chaque projet",
+   "Piloter des agents sur un serveur distant par SSH",
+   "Remplacer Arc par un navigateur pensé pour le travail avec agents"
+  ],
+  "offre": "Gratuit, sans compte. macOS 13 ou plus sur puce Apple.",
+  "tags": [
+   "navigateur",
+   "cockpit",
+   "mac",
+   "claude code"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/ybouane/status/2128304349671493708",
+  "statut": "À tester",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/ybouane/melon"
+   }
+  ],
+  "slug": "melon",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Appslight (Apps That Print Money)",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://www.appslight.com",
+  "tarif": [
+   "Payant"
+  ],
+  "accroche": "Classements des nouvelles applis de petites équipes qui gagnent déjà de l'argent, dans 17 pays",
+  "description": "Suivi des classements Top Grossing de l'App Store dans 17 pays : chaque semaine, les applis lancées dans l'année par de petites équipes qui y figurent déjà, avec une estimation de leurs revenus mensuels. Recherche par niche ou par pays, et un rapport gratuit (« Apps That Print Money ») : 2 539 nouvelles applis ont fait 46,2 M$ en octobre. L'appli Mac permet de poser les questions à Claude.",
+  "usage": [
+   "Trouver une idée d'appli à partir de ce qui rapporte déjà",
+   "Vérifier qu'une niche n'est pas tenue par une seule grosse appli",
+   "Repérer les marchés hors États-Unis où percent les petites équipes"
+  ],
+  "offre": "Rapport gratuit. Appli Mac en précommande à 99 $ (paiement unique, au lieu de 249 $), livrée d'ici le 8 déc. 2026 ou remboursée.",
+  "tags": [
+   "mobile",
+   "produit",
+   "tendances",
+   "data"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/rushabtated4/status/2126945000823128206",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "appslight-apps-that-print-money",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Jellykit",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://jellykit.site",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Plus de 540 outils gratuits qui traitent images, PDF, données et code dans le navigateur, sans envoi de fichier",
+  "description": "Boîte à outils en ligne de 548 outils en 12 catégories : images, PDF, données, développeur, texte, design, fichiers, sécurité, médias, réseaux sociaux… Tout est traité dans le navigateur, les fichiers ne quittent pas l'appareil. On dépose n'importe quel fichier et le site propose les outils adaptés ; recherche par raccourci clavier.",
+  "usage": [
+   "Convertir ou compresser un PDF ou une image sans l'envoyer sur un serveur",
+   "Formater du JSON ou du CSV en vitesse",
+   "Avoir une boîte à outils étudiante sans installer de logiciel"
+  ],
+  "offre": "Gratuit, financé par des sponsors.",
+  "tags": [
+   "outils",
+   "pdf",
+   "image",
+   "confidentialité"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/AbhinavXJ/status/2127243601809928271",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "jellykit",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Clothify",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://clothify.io",
+  "tarif": [
+   "Essai",
+   "Payant"
+  ],
+  "accroche": "Créer et lancer une marque de vêtements avec l'IA : logo, collection, boutique en ligne et contenus sociaux",
+  "description": "Service qui accompagne la création d'une marque de vêtements : nom, logo et couleurs, conception d'une première collection (choix des vêtements et des visuels), site boutique avec nom de domaine et SSL configurés, puis images et légendes pour les réseaux sociaux. Partenaire de Cloudflare et GitHub.",
+  "usage": [
+   "Tester une idée de marque de vêtements sans graphiste",
+   "Générer les visuels d'une collection",
+   "Monter rapidement une boutique avec son domaine"
+  ],
+  "offre": "Essai gratuit ; offre spéciale à 1 $ affichée sur le site ; tarifs complets non relevés.",
+  "tags": [
+   "image",
+   "génération",
+   "produit",
+   "web"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/EvanYadegari/status/2127827380224016858",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "clothify",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Qwen4-35B-A3B sans refus (abliterated)",
+  "theme": "Modèles sans censure (abliterated)",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "licence": "Apache-2.0",
+  "famille": "qwen4-35b-a3b",
+  "accroche": "Versions sans refus de Qwen4-35B-A3B : GGUF d'Atomic Chat pour 16 Go de RAM et MLX d'OrcaRouter pour Mac",
+  "description": "Deux versions de Qwen4-35B-A3B dont les refus ont été retirés. Atomic Chat annonce 0 % de refus pour 99,7 % de la qualité d'origine, avec un GGUF de 24 Go qui tient dans 16 Go de RAM en laissant la table Engram de 12 Go sur le SSD. OrcaRouter publie une version MLX pour les Mac à puce Apple.",
+  "usage": [
+   "Faire tourner un modèle récent sans refus sur un portable de 16 Go",
+   "Tester un modèle non censuré sur Mac avec MLX",
+   "Comparer le comportement d'un modèle avant et après ablitération"
+  ],
+  "offre": "Poids gratuits.",
+  "tags": [
+   "non censuré",
+   "qwen",
+   "gguf",
+   "modèle local"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/atomic_chat_hq/status/2128838254036402264",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "MLX OrcaRouter",
+    "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-MLX"
+   }
+  ],
+  "slug": "qwen4-35b-a3b-sans-refus-abliterated",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "CoreWeave",
+  "theme": "GPU et calcul cloud",
+  "url": "https://www.coreweave.com",
+  "tarif": [
+   "Payant"
+  ],
+  "accroche": "Cloud spécialisé IA qui loue des grappes de GPU NVIDIA (H100 à GB300) aux labos et aux entreprises",
+  "description": "Cloud pensé pour les gros travaux d'IA : serveurs de 8 GPU NVIDIA (A100, H100, H200, L40S, RTX PRO 6000, B200, B300) et grappes GB200 ou GB300 NVL72 en InfiniBand, Kubernetes géré, stockage objet pour l'IA, instances CPU AMD et Intel. Neuf des dix grands fournisseurs de modèles y tournent selon CoreWeave, seul cloud noté trois fois Platinum par le ClusterMAX de SemiAnalysis. Les prix sont publics, mais l'offre vise surtout des réservations et des grappes entières.",
+  "usage": [
+   "Comparer les prix des grappes GPU des grands clouds IA",
+   "Réserver un cluster pour un entraînement de grande taille",
+   "Lancer de l'inférence sur des GPU récents sans frais de sortie de données"
+  ],
+  "offre": "Pas d'offre gratuite ni de programme startup public relevé. À l'heure, pour un serveur de 8 GPU à la demande : 33,92 $ (A100), 64,56 $ (H100), 115,04 $ (B200) ; spot moins cher. Sortie de données vers internet gratuite.",
+  "tags": [
+   "gpu",
+   "cloud",
+   "entreprise",
+   "inférence"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://www.coreweave.com/pricing"
+   }
+  ],
+  "slug": "coreweave",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Microsoft Azure",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Cloud de Microsoft avec 200 $ de crédit pendant 30 jours et plus de 65 services gratuits chaque mois",
+  "description": "Cloud de Microsoft : machines virtuelles, conteneurs, bases de données, GPU, services d'IA (Azure OpenAI, AI Foundry, AI Search). Le compte gratuit donne un crédit à dépenser sur tout le catalogue pendant 30 jours, puis garde des montants gratuits mensuels sur plus de 65 services. Les étudiants ont une offre séparée sans carte bancaire.",
+  "usage": [
+   "Tester Azure OpenAI ou des GPU avec le crédit de départ",
+   "Héberger un petit service dans les montants gratuits",
+   "Comparer Azure aux autres clouds avant un projet"
+  ],
+  "offre": "Nouveaux clients : 200 $ de crédit à utiliser en 30 jours, plus de 65 services toujours gratuits dans leurs limites ; carte demandée (autorisation temporaire de 1 $), rien n'est facturé sans passage au paiement à l'usage. Startups : jusqu'à 150 000 $ de crédits avec Microsoft for Startups (5 000 $ dès la vérification de l'entreprise). Étudiants : voir Azure for Students.",
+  "tags": [
+   "cloud",
+   "microsoft",
+   "crédits",
+   "azure"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Microsoft for Startups",
+    "url": "https://www.microsoft.com/en-us/startups"
+   }
+  ],
+  "slug": "microsoft-azure",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Akamai Cloud (Linode)",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.akamai.com/lp/free-credit-100",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Ancien Linode : VPS, Kubernetes et GPU avec 100 $ de crédit pour les nouveaux comptes",
+  "description": "Le cloud d'Akamai, issu du rachat de Linode : machines virtuelles, GPU pour l'inférence, Kubernetes géré, stockage objet, réparti dans les centres de données d'Akamai avec des prix publics et sans engagement. Inscription par Google, GitHub ou e-mail.",
+  "usage": [
+   "Héberger un agent ou un petit service sur un VPS",
+   "Tester un GPU d'inférence avec le crédit offert",
+   "Monter un cluster Kubernetes simple"
+  ],
+  "offre": "Nouveaux comptes : 100 $ de crédit (page promotionnelle) ; durée et conditions dans les règles de la promotion.",
+  "tags": [
+   "vps",
+   "cloud",
+   "gpu",
+   "crédits"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://www.akamai.com/cloud/pricing"
+   }
+  ],
+  "slug": "akamai-cloud-linode",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Civo",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.civo.com",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Cloud Kubernetes et GPU britannique avec 250 $ de crédit le premier mois",
+  "description": "Cloud centré sur Kubernetes (clusters prêts en quelques minutes), machines virtuelles, GPU, bases de données gérées et offres d'IA souveraine (relaxAI). Facturation simple à l'heure, transfert de données gratuit et illimité, machines dès 5 $/mois.",
+  "usage": [
+   "Monter un cluster Kubernetes pour un projet sans se ruiner",
+   "Tester des GPU avec le crédit du premier mois",
+   "Héberger des services avec du trafic sans frais de sortie"
+  ],
+  "offre": "Nouveaux clients : 250 $ de crédit pour le premier mois. Startups : de 1 000 à 50 000 $ de crédits avec le Civo Startup Program, sur candidature.",
+  "tags": [
+   "cloud",
+   "gpu",
+   "crédits",
+   "startup"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://www.civo.com/pricing"
+   },
+   {
+    "label": "Startup Program",
+    "url": "https://www.civo.com/startups"
+   }
+  ],
+  "slug": "civo",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "AMD Developer Cloud",
+  "theme": "GPU et calcul cloud",
+  "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "GPU AMD Instinct dans le cloud, avec 100 $ de crédit offerts aux membres du programme développeur gratuit d'AMD",
+  "description": "Accès en ligne aux GPU AMD Instinct (MI300X et suivants) avec ROCm préinstallé et notebooks Python dans le navigateur. L'adhésion à l'AMD AI Developer Program est gratuite et donne un crédit de départ, des formations et la certification ROCm ; au-delà, on loue les mêmes GPU à l'usage chez DigitalOcean ou Vultr.",
+  "usage": [
+   "Tester un entraînement ou une inférence sur GPU AMD sans payer",
+   "Vérifier qu'un projet tourne sous ROCm",
+   "Comparer AMD et NVIDIA sur sa propre charge"
+  ],
+  "offre": "Membres de l'AMD AI Developer Program (gratuit) : un crédit de départ au choix, soit 100 $ sur AMD Developer Cloud (environ 50 heures), soit 50 $ chez Fireworks AI, soit des points Token Lab ; conditions sur la page AMD.",
+  "tags": [
+   "gpu",
+   "crédits",
+   "cloud",
+   "matériel"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "AMD AI Developer Program",
+    "url": "https://developer.amd.com/ai-developer-program/"
+   }
+  ],
+  "slug": "amd-developer-cloud",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Nebius",
+  "theme": "GPU et calcul cloud",
+  "url": "https://nebius.com",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Cloud IA européen (GPU, Token Factory) avec 25 $ de GPU et 25 $ d'inférence offerts par son programme gratuit",
+  "description": "Cloud d'IA né aux Pays-Bas : GPU NVIDIA à la demande ou en spot (H100, B300…), grappes réservées, et Token Factory pour l'inférence de modèles ouverts par API. L'AI Builder Program, gratuit et ouvert à tous, donne des crédits chez Nebius et chez des partenaires, des exemples prêts à lancer et une certification à 1 $.",
+  "usage": [
+   "Lancer quelques heures de H100 en spot avec le crédit offert",
+   "Tester l'inférence de modèles ouverts sur Token Factory",
+   "Comparer les prix spot des GPU entre régions"
+  ],
+  "offre": "AI Builder Program (gratuit, sans carte) : 25 $ de crédit AI Cloud, 25 $ sur Token Factory, 25 $ chez Tavily et 50 $ chez Toloka. Startups : jusqu'à 50 000 $ de crédits, réservés aux sociétés ayant levé au moins 5 M$ auprès d'un fonds partenaire, sans candidature publique.",
+  "tags": [
+   "gpu",
+   "cloud",
+   "crédits",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "AI Builder Program",
+    "url": "https://dev.nebius.com/builders"
+   },
+   {
+    "label": "Nebius for Startups",
+    "url": "https://nebius.com/startups"
+   }
+  ],
+  "slug": "nebius",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Infomaniak AI Services",
+  "theme": "API des grands labos et clouds",
+  "url": "https://www.infomaniak.com/en/hosting/ai-services",
+  "tarif": [
+   "Crédits",
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "API d'IA souveraine suisse sur modèles ouverts, avec un million de crédits gratuits pendant un mois",
+  "description": "Infomaniak, hébergeur suisse, propose des modèles ouverts (texte, transcription, images) hébergés en Suisse, utilisables par une interface web, par API compatible OpenAI ou dans ses applis. Il a aussi un Public Cloud avec GPU (T4, L4, L40S, A100, H100) moins cher que les grands clouds, et un programme éducation.",
+  "usage": [
+   "Appeler un LLM sans que les données quittent la Suisse",
+   "Tester une API d'IA européenne avec le crédit d'essai",
+   "Héberger son site d'étudiant gratuitement"
+  ],
+  "offre": "AI Services : un million de crédits gratuits pour tester pendant un mois, carte demandée ; ensuite facturé à l'usage. Étudiants : hébergement web (250 Go, 20 sites), messagerie et kDrive gratuits pendant les études, sur justificatif.",
+  "tags": [
+   "api",
+   "europe",
+   "confidentialité",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Guide de démarrage AI Services",
+    "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services"
+   },
+   {
+    "label": "Programme étudiant",
+    "url": "https://www.infomaniak.com/en/education"
+   }
+  ],
+  "slug": "infomaniak-ai-services",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Regolo.ai",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://regolo.ai",
+  "tarif": [
+   "Essai",
+   "Payant"
+  ],
+  "accroche": "Inférence italienne de modèles ouverts, avec un essai de 30 jours à un million de jetons par jour, sans carte",
+  "description": "Plateforme d'inférence hébergée en Italie : API pour des modèles ouverts (DeepSeek V4.1 Flash, GLM 5.3, Qwen 3.8, Gemma 4, Mistral Small 4, gpt-oss…), abonnements ou paiement à l'usage, et GPU à la minute (L4 à H200) pour déployer ses propres modèles.",
+  "usage": [
+   "Tester gratuitement des modèles ouverts hébergés en Europe",
+   "Brancher un agent de code sur une API européenne",
+   "Déployer un modèle personnalisé sur un GPU loué à la minute"
+  ],
+  "offre": "Essai gratuit de 30 jours : un million de jetons par jour sur les modèles Core, sans carte ni engagement, avec des limites de débit plus strictes. Ensuite, par exemple DeepSeek V4.1 Flash à 0,45 € en entrée et 1,80 € en sortie par million de jetons.",
+  "tags": [
+   "inférence",
+   "europe",
+   "modèles ouverts",
+   "api"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://regolo.ai/pricing/"
+   }
+  ],
+  "slug": "regolo-ai",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Berget AI",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://berget.ai",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Inférence suédoise de modèles ouverts, avec 5 € de crédit offert à l'inscription",
+  "description": "Inférence hébergée en Suède : modèles ouverts de texte (Mistral Small, GLM, Kimi, Gemma…), embeddings, reranking et transcription, plus Berget Code, une offre de code par siège sans facturation au jeton.",
+  "usage": [
+   "Tester une API européenne de modèles ouverts",
+   "Transcrire de l'audio en restant en Europe",
+   "Ajouter des embeddings à un RAG sans quitter l'UE"
+  ],
+  "offre": "Plan Trial : 5 € de crédit de départ, sans abonnement. Starter à 25 €/mois (25 € de crédits), Team à 50 €/mois (55 € de crédits) ; le solde non utilisé est reporté.",
+  "tags": [
+   "inférence",
+   "europe",
+   "api",
+   "crédits"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://berget.ai/en/pricing"
+   }
+  ],
+  "slug": "berget-ai",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Anyscale",
+  "theme": "GPU et calcul cloud",
+  "url": "https://www.anyscale.com",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Plateforme gérée pour Ray (données, entraînement, inférence distribués), avec 100 $ de crédit au départ",
+  "description": "Plateforme des créateurs de Ray : on y lance des traitements de données, des entraînements distribués et du service de modèles sur des grappes de GPU gérées, chez Anyscale ou dans son propre compte cloud. Des projets modèles (fine-tuning d'un LLM, d'un modèle vision-langage) se lancent pour quelques dollars.",
+  "usage": [
+   "Distribuer un traitement de données ou un entraînement avec Ray",
+   "Fine-tuner un LLM sur plusieurs GPU sans gérer le cluster",
+   "Tester Ray en production avec le crédit offert"
+  ],
+  "offre": "100 $ de crédit pour commencer, puis paiement à l'usage (par exemple A100 à environ 4,96 $/heure).",
+  "tags": [
+   "gpu",
+   "ml",
+   "crédits",
+   "fine-tuning"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://www.anyscale.com/pricing"
+   }
+  ],
+  "slug": "anyscale",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Voyage AI",
+  "theme": "RAG, recherche et bases vectorielles",
+  "url": "https://www.voyageai.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Embeddings et reranking de MongoDB, avec 200 millions de jetons gratuits par modèle",
+  "description": "Modèles d'embeddings (voyage-4, voyage-4-large, voyage-4-lite, versions code, contexte et multimodal) et de reranking pour la recherche sémantique et le RAG, rachetés par MongoDB. API simple, client Python, API Batch à prix réduit.",
+  "usage": [
+   "Indexer une base documentaire pour un RAG sans payer au début",
+   "Améliorer les résultats d'une recherche avec un reranker",
+   "Créer des embeddings de code pour un agent"
+  ],
+  "offre": "200 millions de jetons gratuits par compte sur chaque modèle récent (150 milliards de pixels pour le multimodal) ; pas valable sur l'API Batch. Ensuite de 0,02 à 0,12 $ par million de jetons.",
+  "tags": [
+   "embeddings",
+   "rag",
+   "api",
+   "gratuit"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://docs.voyageai.com/docs/pricing"
+   }
+  ],
+  "slug": "voyage-ai",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Perq",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://perq.sh",
+  "tarif": [
+   "Gratuit"
+  ],
+  "annuaire": true,
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ],
+  "accroche": "Annuaire de 447 offres de crédits IA, paliers gratuits, programmes startups et offres étudiantes, vérifiées sur la page du fournisseur",
+  "description": "Recense les crédits gratuits, paliers gratuits, programmes startups et offres étudiantes des outils d'IA (LLM, GPU, agents, voix, bases de données…). Chaque offre cite mot pour mot la page du fournisseur, avec son lien et la date de dernière vérification ; les offres fermées restent affichées avec leur date de fermeture. API de recherche, serveur MCP sans clé, skill et plugin Claude Code, flux des changements et données en JSON.",
+  "usage": [
+   "Demander à son agent quels crédits gratuits existent pour un besoin précis",
+   "Suivre les offres qui ouvrent et ferment chaque semaine",
+   "Filtrer les offres réservées aux étudiants ou sans candidature"
+  ],
+  "offre": "Gratuit (API et MCP limités à 1 000 requêtes par jour) ; API Pro à 19 $/mois. Certains liens de réclamation sont des liens de parrainage, signalés comme tels.",
+  "tags": [
+   "crédits",
+   "annuaire",
+   "mcp",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Skill et plugin (GitHub)",
+    "url": "https://github.com/f-o-x11/perq-skill"
+   },
+   {
+    "label": "Documentation pour agents",
+    "url": "https://perq.sh/agents"
+   }
+  ],
+  "slug": "perq",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "buildaicurrent (crédits de calcul IA)",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://buildaicurrent.com/credits/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "annuaire": true,
+  "accroche": "Registre daté des crédits gratuits et paliers gratuits de 55 fournisseurs de VPS, GPU, serverless et sandboxes",
+  "description": "Notes indépendantes sur le calcul pour l'IA. La page des crédits relève, pour 55 fournisseurs (VPS, cloud GPU, serverless, sandboxes), le montant, la durée et la nécessité d'une carte tels que les pages officielles les donnent, avec la date de vérification ; ce qui n'est pas écrit officiellement est marqué comme tel. Les données sont ouvertes en JSON et CSV.",
+  "usage": [
+   "Trouver les plus gros crédits sans carte bancaire",
+   "Comparer les offres d'essai des clouds GPU",
+   "Récupérer la liste en JSON pour son propre outil"
+  ],
+  "offre": "Gratuit ; données ouvertes en JSON et CSV.",
+  "tags": [
+   "crédits",
+   "annuaire",
+   "gpu",
+   "open data"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Données JSON",
+    "url": "https://buildaicurrent.com/credits.json"
+   }
+  ],
+  "slug": "buildaicurrent-credits-de-calcul-ia",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Anthropic AI for Science",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program",
+  "tarif": [
+   "Crédits"
+  ],
+  "famille": "anthropic-api",
+  "accroche": "Jusqu'à 20 000 $ de crédits API Claude pendant six mois pour les chercheurs, surtout en biologie",
+  "description": "Programme d'Anthropic qui offre des crédits API aux chercheurs du monde académique et des organisations à but non lucratif qui appliquent l'IA à des sujets scientifiques prioritaires, en particulier la biologie et les sciences de la vie. Les candidatures sont examinées le premier lundi de chaque mois ; un programme de plusieurs chercheurs dépose une seule demande et répartit ensuite les crédits.",
+  "usage": [
+   "Financer l'usage de Claude dans un projet de recherche",
+   "Automatiser l'analyse de données d'un labo avec l'API",
+   "Partager un budget de crédits entre les membres d'une équipe"
+  ],
+  "offre": "Jusqu'à 20 000 $ de crédits API sur six mois, sur candidature ; pas valable sur l'appli Claude.",
+  "tags": [
+   "crédits",
+   "sciences",
+   "anthropic",
+   "éducation"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "anthropic-ai-for-science",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "OpenAI Researcher Access Program",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://openai.com/form/researcher-access-program/",
+  "tarif": [
+   "Crédits"
+  ],
+  "famille": "openai-api-credits-d-essai",
+  "accroche": "Jusqu'à 1 000 $ de crédits API OpenAI pour les chercheurs aux moyens limités",
+  "description": "Programme d'OpenAI qui subventionne les chercheurs qui étudient le déploiement responsable de l'IA et ses effets, en priorité ceux qui ont peu de moyens financiers ou institutionnels. Les candidatures se déposent sur SurveyMonkey Apply et sont examinées une fois par trimestre (mars, juin, septembre, décembre) ; les crédits arrivent 4 à 6 semaines après la décision.",
+  "usage": [
+   "Financer des expériences avec les modèles d'OpenAI pour un mémoire ou un article",
+   "Évaluer des modèles sur un sujet de recherche",
+   "Comparer les modèles OpenAI avec d'autres dans une étude"
+  ],
+  "offre": "Jusqu'à 1 000 $ de crédits API valables 12 mois, non renouvelables.",
+  "tags": [
+   "crédits",
+   "openai",
+   "sciences",
+   "éducation"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "openai-researcher-access-program",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Kimi for Science",
+  "theme": "Offres étudiantes, OSS et crédits",
+  "url": "https://www.kimi.ai/news/kimi-for-science-program",
+  "tarif": [
+   "Crédits"
+  ],
+  "famille": "kimi",
+  "offre_fin": "2026-12-08",
+  "accroche": "Jusqu'à 20 000 $ de crédits API Kimi (environ 7 milliards de jetons) pour des projets de recherche",
+  "description": "Programme de Moonshot AI pour les chercheurs et équipes en sciences de la nature, ingénierie et domaines voisins : crédits API selon les besoins du projet, accompagnement technique, accès anticipé aux nouveaux modèles et ressources de recherche. La candidature décrit le contexte de recherche, la tâche, les données et l'usage prévu de Kimi.",
+  "usage": [
+   "Financer un projet de recherche qui demande beaucoup de jetons",
+   "Tester les modèles Kimi sur une tâche scientifique",
+   "Obtenir un accès anticipé aux nouveaux modèles de Moonshot"
+  ],
+  "offre": "Jusqu'à 20 000 $ de crédits API, montant fixé selon le projet. Première vague : candidatures jusqu'au 8 déc. 2026 ; d'autres vagues sont annoncées.",
+  "tags": [
+   "crédits",
+   "sciences",
+   "api",
+   "éducation"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "kimi-for-science",
+  "coeur": false,
+  "lot": 17
  }
 ]

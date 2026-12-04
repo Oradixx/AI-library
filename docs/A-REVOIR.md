@@ -6,10 +6,7 @@ réessayer depuis un autre réseau avant de les trier.
 
 | Site | Signet | Ce qu'en dit le post |
 |---|---|---|
-| https://melon.surf | https://x.com/ybouane/status/2128304349671493708 | « Arc is dead, T3 Code lost our trust » : sans doute un navigateur ou un cockpit d'agents |
-| https://appsthatprintmoney.xyz | https://x.com/rushabtated4/status/2126945000823128206 | « thank me later », sans description |
-| https://jellykit.site | https://x.com/AbhinavXJ/status/2127243601809928271 | « college students thank me later » |
-| https://clothify.io | https://x.com/EvanYadegari/status/2127827380224016858 | Concevoir et lancer une marque de vêtements avec l'IA, essai gratuit |
+| (aucun : les 4 sites du 3 décembre s'ouvrent depuis le 4 décembre et ont été ajoutés au lot 17) | | |
 
 À vérifier aussi : https://lyber.ai/models/ling-3-1-flash/ (temps d'attente dépassé). La fiche
 `ling-3-1-flash-uncensored` a été rédigée d'après le post seulement.
