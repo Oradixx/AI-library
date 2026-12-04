@@ -240,9 +240,23 @@
   "pas cher": "cheap",
   "bureau": "desktop",
   "quotas": "quotas",
-  "serveur dédié": "dedicated server"
+  "serveur dédié": "dedicated server",
+  "scraping": "scraping",
+  "notes": "notes",
+  "productivité": "productivity"
  },
  "outils": {
+  "1password": {
+   "_src": "d1d4909deb",
+   "accroche": "Password manager with developer tools: SSH keys, CLI secrets, Git signing",
+   "description": "Password and secrets manager. Its developer tools handle SSH keys, sign Git commits, and inject secrets through the CLI into scripts and agents without writing them in plain text.",
+   "usage": [
+    "Keep passwords and API keys in one place",
+    "Manage your SSH keys and sign your commits",
+    "Give secrets to a script without a plain-text file"
+   ],
+   "offre": "Students (GitHub Student Pack): free for 2 years, developer tools included."
+  },
   "26-routeurs-llm-injectent-des-outils-malveillants": {
    "_src": "ef2be79831",
    "nom": "26 LLM routers inject malicious tools",
@@ -1027,6 +1041,17 @@
    ],
    "offre": "Free report. Mac app on pre-order at $99 (one-time payment, instead of $249), shipping by Dec. 8, 2026 or refunded."
   },
+  "appwrite": {
+   "_src": "62d1c59f95",
+   "accroche": "Open source backend for web, mobile and AI apps: databases, auth, storage, functions and hosting",
+   "description": "Open source platform that provides an app's backend (database, authentication, storage, functions, messaging) and hosting for its frontend, static or server-rendered. Self-hostable or in the cloud.",
+   "usage": [
+    "Give a project app a complete backend",
+    "Host front and back in one place",
+    "Replace Firebase with an open source option"
+   ],
+   "offre": "Limited free cloud. Students (GitHub Student Pack): Education plan (2 projects with Pro limits, worth $40 per month) for 6 months."
+  },
   "apscheduler": {
    "_src": "9efe28e917",
    "accroche": "Lightweight task scheduler in Python",
@@ -1299,10 +1324,10 @@
    ]
   },
   "azure-for-students": {
-   "_src": "e3cd386506",
+   "_src": "2ab23fd226",
    "accroche": "Azure credit and free VM hours for students without a credit card",
    "description": "Azure offer for students without a credit card: $100 in credit and 750 hours per month on certain VM sizes. Allows hosting a small server, choosing a covered VM size, and discovering Azure services.",
-   "offre": "$100 in credit to use within 12 months, renewable each year of study, no credit card, with a university address (full-time students, 18+). A wrong VM or disk size burns the credit fast.",
+   "offre": "$100 in credit to use within 12 months, renewable each year of study, no credit card, with a university address (full-time students, 18+); also in the GitHub Student Pack, with more than 25 free services. Ages 13-17 get a version without credit (App Services, Functions, Azure DevOps…). A wrong VM or disk size burns the credit fast.",
    "usage": [
     "Host a small server on a B1s VM",
     "Choose a covered VM size to preserve credit",
@@ -1604,6 +1629,17 @@
     "Test the model with MTPLX"
    ]
   },
+  "boot-dev": {
+   "_src": "b6ed3dab4e",
+   "accroche": "Game-like backend and DevOps learning: Python, Go, TypeScript, SQL",
+   "description": "Interactive, game-like path to become a backend or DevOps developer: Python, Go, TypeScript, SQL, Docker, data analysis, with projects and gamified progress.",
+   "usage": [
+    "Learn backend with guided exercises",
+    "Get started with Go or Docker",
+    "Build portfolio projects"
+   ],
+   "offre": "Students (GitHub Student Pack): 3 free months of the full membership."
+  },
   "boring-notch": {
    "_src": "3ab3bdb44b",
    "accroche": "Turns the MacBook notch into a widget zone like Dynamic Island",
@@ -1701,6 +1737,17 @@
     "Run web automations without a local server",
     "Execute browser sessions in parallel"
    ]
+  },
+  "browserstack": {
+   "_src": "fd41b8865b",
+   "accroche": "Testing on more than 2,000 browsers and real iOS and Android devices in the cloud",
+   "description": "Testing cloud that gives access to real browsers and real iOS and Android phones, for manual or automated tests (Selenium, Playwright, Appium).",
+   "usage": [
+    "Check a site on iOS Safari without an iPhone",
+    "Run automated tests on real devices",
+    "Reproduce a browser-specific bug"
+   ],
+   "offre": "Students (GitHub Student Pack): free Automate Mobile plan for 1 year (1 user, 1 parallel test)."
   },
   "btop": {
    "_src": "88e037bacd",
@@ -1802,6 +1849,17 @@
     "Follow React Native best practices"
    ],
    "nom": "React Native skills (Callstack)"
+  },
+  "camber": {
+   "_src": "3da7fef7f4",
+   "accroche": "Coding agent for data and science: it writes, runs and scales analyses on your own data",
+   "description": "Agent built for data analysis and scientific work: connect Postgres, Trino or S3, and it writes, debugs and runs real analyses, then produces dashboards, reports and figures. You drive it from the browser, or from Cursor and Claude Code through its MCP server, and long jobs keep running in the cloud after you close your laptop.",
+   "usage": [
+    "Have an agent analyze a dataset for a course or a thesis",
+    "Launch a long cloud computation from Claude Code",
+    "Produce figures and a report from a Postgres database"
+   ],
+   "offre": "Students (GitHub Student Pack): free Student plan for as long as you are enrolled, with 40 compute hours, 50 GB of storage and 50 agent messages per month."
   },
   "cantina": {
    "_src": "ee8a130e32",
@@ -2336,6 +2394,17 @@
     "Integrate a decision model into an app via CoreML"
    ]
   },
+  "clerk": {
+   "_src": "611482d0ee",
+   "accroche": "Ready-made authentication, user management and billing, with components and APIs",
+   "description": "Authentication and user management service (sign-in, organizations, B2B) with built-in billing, ready-made components and APIs for React, Next.js and other frameworks.",
+   "usage": [
+    "Add secure sign-in to an app in minutes",
+    "Manage teams and organizations in a SaaS",
+    "Set up subscription billing"
+   ],
+   "offre": "Free tier. Students (GitHub Student Pack): Pro plan free while you study."
+  },
   "clickhouse-clickhouse": {
    "_src": "502fbdd8dc",
    "accroche": "Skills for working with ClickHouse analytical database",
@@ -2591,6 +2660,17 @@
     "Code Mode (Cloudflare)"
    ]
   },
+  "codecov": {
+   "_src": "278c95b402",
+   "accroche": "Code coverage measurement for tests, commented directly in pull requests",
+   "description": "Service that measures how much code the tests cover and shows it in each pull request, with thresholds to block a coverage drop.",
+   "usage": [
+    "See which lines are untested in a PR",
+    "Prevent coverage from dropping",
+    "Check the tests written by a coding agent"
+   ],
+   "offre": "Free for open source. Students (GitHub Student Pack): free on public and private repositories."
+  },
   "coder": {
    "_src": "c1da08c8b1",
    "accroche": "Self-hosted platform for creating remote development environments",
@@ -2601,6 +2681,17 @@
     "Define reproducible development environments with Terraform",
     "Keep code on your own servers"
    ]
+  },
+  "codescene": {
+   "_src": "6da543cd36",
+   "accroche": "Code health and technical debt analysis, with automated pull request reviews",
+   "description": "Tool that scores code health, spots technical debt and risky areas, and runs automated reviews in pull requests with quality gates. More than 25 languages.",
+   "usage": [
+    "Spot a project's riskiest files",
+    "Block a PR that degrades quality",
+    "Check the quality of code written by an agent"
+   ],
+   "offre": "Students (GitHub Student Pack): free Student account to analyze private GitHub repositories."
   },
   "codex-cli": {
    "_src": "d7b2c3e6dd",
@@ -3088,6 +3179,17 @@
     "Take data courses during the free period"
    ]
   },
+  "datadog": {
+   "_src": "9eb873ff70",
+   "accroche": "Cloud infrastructure and application monitoring: servers, containers, logs, traces",
+   "description": "Monitoring service that collects metrics, logs and traces from servers, containers, databases and apps, with dashboards, alerts and hundreds of integrations.",
+   "usage": [
+    "Monitor a project's servers and containers",
+    "Create alerts on an app's metrics",
+    "Practice on a tool widely used in companies"
+   ],
+   "offre": "Students (GitHub Student Pack): Pro account with 10 servers, free for 2 years."
+  },
   "daytona": {
    "_src": "6a7a05ca56",
    "accroche": "Isolated on-demand environments for executing agent code",
@@ -3168,6 +3270,17 @@
    "usage": [
     "Replace a closed API with a hosted open model"
    ]
+  },
+  "deepnote": {
+   "_src": "7bfb192bd3",
+   "accroche": "Collaborative data notebook, Jupyter-compatible, that runs in the cloud and is shared with a link",
+   "description": "Data notebook in the browser, Jupyter-compatible, built for teamwork: real-time editing, sharing by link, connections to data warehouses (Snowflake, BigQuery, Redshift, SQL Server…) and an AI assistant to write and fix code.",
+   "usage": [
+    "Work on a project notebook with others",
+    "Query a SQL database and visualize the results",
+    "Share an analysis with a simple link"
+   ],
+   "offre": "Students (GitHub Student Pack): free Team plan while you study (unlimited members and projects, machines up to 5 GB of RAM and 2 vCPU, premium integrations, 30-day history)."
   },
   "deepseek-api": {
    "_src": "d707fb09e3",
@@ -3410,6 +3523,17 @@
     "Test DeepSeek V4.1 Flash without budget commitment"
    ]
   },
+  "doppler": {
+   "_src": "2e71190cfb",
+   "accroche": "Central management of secrets and environment variables, from the dev machine to production",
+   "description": "Secrets vault that replaces .env files: API keys and variables live in one place and are injected into local development, CI and production, with history and access control.",
+   "usage": [
+    "Stop sharing .env files in a team",
+    "Inject an agent's API keys without writing them in plain text",
+    "Sync secrets across local, CI and production"
+   ],
+   "offre": "Free tier. Students (GitHub Student Pack): Team subscription free while you study."
+  },
   "dreamina": {
    "_src": "19260a8be6",
    "accroche": "ByteDance's image and video creation platform, on the Seedance models",
@@ -3509,10 +3633,10 @@
    ]
   },
   "eamodio-gitlens": {
-   "_src": "8d32638993",
+   "_src": "5f09b0df0d",
    "accroche": "Displays Git history for each line directly in VS Code",
    "description": "Extension that displays Git history for each line directly in VS Code. It lets you see who modified a line and when, browse a file's history and compare branches or commits. Free.",
-   "offre": "",
+   "offre": "Free extension; Pro features are paid. Students (GitHub Student Pack): GitKraken Student plan free for 6 months, then up to 80% off Pro while you study.",
    "usage": [
     "See who modified a line and when",
     "Browse a file's history",
@@ -3543,6 +3667,17 @@
    "liens": [
     "Models on Hugging Face"
    ]
+  },
+  "educative": {
+   "_src": "927275f4fa",
+   "accroche": "Interactive programming courses with runnable code in the browser and hands-on labs",
+   "description": "Platform for interactive text-based programming courses: you code in the browser, with labs and guided tutorials (web development, Python, Java, machine learning, technical interviews).",
+   "usage": [
+    "Learn a language by coding right in the browser",
+    "Prepare for technical interviews",
+    "Discover machine learning hands-on"
+   ],
+   "offre": "Students (GitHub Student Pack): 6 free months on more than 70 courses, then 30% off a subscription."
   },
   "effect-ui": {
    "_src": "4b5c0b90c1",
@@ -4224,6 +4359,17 @@
     "Have your agent install a server with the provided prompt"
    ]
   },
+  "frontend-masters": {
+   "_src": "a300f3da0d",
+   "accroche": "In-depth video courses on JavaScript, Node.js and front-end engineering",
+   "description": "Long video workshops by well-known developers: JavaScript, TypeScript, React, Node.js, CSS, algorithms.",
+   "usage": [
+    "Go deeper into JavaScript or React",
+    "Follow a complete Node.js workshop",
+    "Prepare for an algorithms interview"
+   ],
+   "offre": "Students (GitHub Student Pack): 6 free months on all courses and workshops."
+  },
   "frontier-access": {
    "_src": "7022b664b5",
    "accroche": "Third-party reseller of paid access to frontier AI models",
@@ -4492,10 +4638,10 @@
    ]
   },
   "github-codespaces": {
-   "_src": "4d35ac5e52",
+   "_src": "4b830eeadb",
    "accroche": "Cloud development environment opened from a GitHub repository",
    "description": "Cloud development environment opened from a GitHub repository. You can code from a browser without installing anything, test a branch in a clean environment. The hours included with GitHub Pro are limited and the environment shuts down after inactivity.",
-   "offre": "Free personal accounts: 120 core-hours and 15 GB per month; GitHub Pro: 180 core-hours and 20 GB. Organizations get no free quota. Shuts down after inactivity.",
+   "offre": "Free personal accounts: 120 core-hours and 15 GB per month; GitHub Pro: 180 core-hours and 20 GB. Students: Pro-level access through the GitHub Student Pack. Organizations get no free quota. Shuts down after inactivity.",
    "usage": [
     "Code from a browser without installing anything",
     "Test a branch in a clean environment",
@@ -4524,10 +4670,10 @@
    ]
   },
   "github-copilot-free": {
-   "_src": "0674c6f386",
+   "_src": "2134591fe1",
    "accroche": "GitHub AI code assistant in VS Code and IDEs, with a limited free tier",
    "description": "GitHub code assistant that provides completions as you type, chat, and an agent mode in VS Code and other IDEs. The free tier is capped each month; Pro and Pro+ plans are paid.",
-   "offre": "Copilot Student: activations paused since Apr 20, 2026.",
+   "offre": "Copilot Free for everyone. Verified students (GitHub Student Pack): Copilot Student with unlimited completions, an allowance of GitHub AI credits, and limited chat and agent use, with the model picked automatically. Copilot Student activations were paused on Apr. 20, 2026; the pack lists it as available again on Dec. 4, 2026.",
    "usage": [
     "Complete lines of code as you type",
     "Generate repetitive code in VS Code"
@@ -4565,10 +4711,10 @@
    ]
   },
   "github-pages": {
-   "_src": "d486f40549",
+   "_src": "4099786332",
    "accroche": "Free static site hosting directly from a GitHub repository",
    "description": "Free static site hosting directly from a GitHub repository. Allows publishing a portfolio or project documentation, putting a site online with each push, and linking your own domain name.",
-   "offre": "",
+   "offre": "Free: one site per account and per organization, and unlimited project sites (offer also listed in the GitHub Student Pack).",
    "usage": [
     "Publish a portfolio or project documentation",
     "Put a site online with each push",
@@ -4576,14 +4722,17 @@
    ]
   },
   "github-student-developer-pack": {
-   "_src": "3f4375f8d2",
-   "accroche": "Pack of free offers for students: GitHub Pro, IDEs, hosting, courses, and domain",
+   "_src": "9647d688ea",
+   "accroche": "Bundle of 83 free offers for students: Copilot, IDEs, cloud, monitoring, courses, domains",
    "description": "Pack of free offers for students that includes GitHub Pro, JetBrains IDEs, Heroku, Azure, GitKraken for six months, DataCamp for three months, and a domain name. Each offer has its own duration to activate when needed.",
-   "offre": "Durations start upon activation: claim when needed.",
+   "offre": "83 offers, each with its own duration that starts at activation: claim them when you need them. AI and code: GitHub Copilot Student, Camber (40 h of compute per month), Deepnote (Team plan), JetBrains (license renewed every year), GitHub Pro, Codespaces (Pro level), GitKraken and GitLens (6 months then up to 80% off), Tower (6 months then 70% off), Visual Studio Dev Essentials, Visual Studio Code, GitHub Desktop, Xojo, Bootstrap Studio, Vaadin, WorkingCopy, Termius, PopSQL, SQLGate (1 year), DeepScan (6 months), CodeScene, Codecov, Travis CI. Cloud and services: Microsoft Azure ($100 of credit and more than 25 services for ages 18 and up, separate version for ages 13-17), Heroku ($13/month for 24 months), MongoDB Atlas ($50), Appwrite (6 months), LocalStack, Clerk (Pro), Doppler (Team), Stripe ($25), Zyte (1 Scrapy Cloud unit), ConfigCat, DevCycle (1 year), Pageclip, Imgbot, Blockchair (100,000 requests), CARTO, GitHub Pages. Monitoring, testing and security: Sentry (1 year, renewable), New Relic, Datadog (2 years, 10 servers), Honeybadger (1 year), Blackfire, BrowserStack (1 year), LambdaTest (1 year), Requestly (1 year), Polypane (1 year), SimpleAnalytics (1 year), Appfigures (1 year), AstraSecurity (6 months), 1Password (2 years), Testmail. Domains: Name.com, Namecheap (.me and SSL certificate, 1 year), .TECH (1 year). Courses: DataCamp (3 months), Educative (6 months), Frontend Masters (6 months), Boot.dev (3 months), Scrimba (1 month), Codédex (1 month), GoRails (12 months), SymfonyCasts (3 months), InterviewCake (1 week), AlgoExpert, GitHub Campus Experts. Productivity and design: Microsoft 365, Notion (Education plan with more AI responses), Notion Template Collection, Icons8 (3 months), IconScout (1 year), Visme (3 months), PomoDone (2 years), HazeOver, Dashlane (6 months), Themeisle (1 year), ToDiagram, POEditor (1 year), Octicons, Arduino (6 months), Adafruit (1 year). Checked on Dec. 4, 2026.",
    "usage": [
     "Get a free domain name for a project",
     "Activate each offer only when needed",
     "Use JetBrains IDEs for free during studies"
+   ],
+   "liens": [
+    "List of offers"
    ]
   },
   "gitkraken": {
@@ -5464,6 +5613,17 @@
     "Personalize an assistant used by multiple people"
    ]
   },
+  "honeybadger": {
+   "_src": "e36fad9ab4",
+   "accroche": "Exception, uptime and cron monitoring for web apps",
+   "description": "Service that tracks exceptions, checks a site's uptime and monitors cron jobs, with alerts and a dashboard.",
+   "usage": [
+    "Get notified when your site goes down",
+    "Track a web app's errors",
+    "Check that a scheduled job actually ran"
+   ],
+   "offre": "Students (GitHub Student Pack): free Small account for 1 year."
+  },
   "hoodie-harness-zero-code-en-5-min": {
    "_src": "33aae78512",
    "nom": "Hoodie: zero-code harness in 5 min",
@@ -5701,6 +5861,17 @@
     "Show hidden icons on hover or click",
     "Find icons hidden behind the notch"
    ]
+  },
+  "icons8": {
+   "_src": "abbf3f6064",
+   "accroche": "Icons, illustrations, photos and music for your projects, with generation tools",
+   "description": "Library of design assets: icons in many styles, UI illustrations, royalty-free photos and music, plus tools (upscaling, background removal, face generation).",
+   "usage": [
+    "Find a consistent icon set for an app",
+    "Illustrate a landing page",
+    "Add royalty-free music to a project video"
+   ],
+   "offre": "Free with an attribution link. Students (GitHub Student Pack): free 3-month subscription (icons, photos, illustrations, music)."
   },
   "iina": {
    "_src": "4d138e46dd",
@@ -6377,6 +6548,17 @@
     "Deploy an inference server on a dedicated GPU instance"
    ]
   },
+  "lambdatest-testmu-ai": {
+   "_src": "32b5c2a5ac",
+   "accroche": "Manual and automated testing on more than 2,000 browsers and systems, now TestMu AI",
+   "description": "Cloud cross-browser testing platform, live or automated, on more than 2,000 browser and OS combinations. The site now redirects to TestMu AI.",
+   "usage": [
+    "Test a site on old browsers",
+    "Automate UI tests in CI",
+    "Compare a page's rendering across systems"
+   ],
+   "offre": "Students (GitHub Student Pack): free Live plan for 1 year."
+  },
   "langchain": {
    "_src": "f6b83200cd",
    "accroche": "Python and JavaScript framework for LLM chains, RAG and agent tools",
@@ -6887,6 +7069,17 @@
     "Publish your own measurements with the lmx CLI"
    ]
   },
+  "localstack": {
+   "_src": "d7e355225d",
+   "accroche": "Emulator for AWS services on your computer, to build and test without touching the real cloud",
+   "description": "Emulates AWS services (S3, Lambda, DynamoDB, SQS…) locally to build and test cloud apps with no AWS account or bill, including in CI.",
+   "usage": [
+    "Test an AWS app with no risk of a bill",
+    "Run cloud integration tests in CI",
+    "Learn AWS without a credit card"
+   ],
+   "offre": "Students (GitHub Student Pack): free license for the most complete emulator, in a ready-to-use cloud environment."
+  },
   "loop": {
    "_src": "a4510d6d6d",
    "accroche": "Positions and resizes Mac windows with a radial menu",
@@ -7340,10 +7533,10 @@
    ]
   },
   "microsoft-365": {
-   "_src": "2fe90f327d",
+   "_src": "62f998b8d4",
    "accroche": "Microsoft's suite for writing, calculating, presenting and teamwork",
    "description": "Microsoft's suite for writing, calculating, presenting and teamwork with Word, Excel, PowerPoint, Teams and OneDrive. It lets you write and share documents, analyze data in Excel and organize meetings on Teams. Student offer.",
-   "offre": "",
+   "offre": "Students: free or discounted access to the apps with Copilot built in, 1 TB of cloud storage and advanced security (offer also listed in the GitHub Student Pack).",
    "usage": [
     "Write and share Word documents",
     "Analyze data in Excel",
@@ -7710,10 +7903,10 @@
    ]
   },
   "mongodb": {
-   "_src": "ab47304f84",
+   "_src": "5735e97408",
    "accroche": "Database that stores documents in a JSON-like format",
    "description": "Database that stores documents in a JSON-like format, without fixed tables. It suits flexible schema data and prototyping an app whose data structure evolves. Free, open source.",
-   "offre": "",
+   "offre": "Free and open source Community edition; Atlas has a free tier. Students (GitHub Student Pack): $50 of Atlas credits and a free MongoDB University certification (worth $150).",
    "usage": [
     "Store data with a flexible schema without fixed tables",
     "Prototype an app with evolving data structure"
@@ -8084,6 +8277,17 @@
     "Add a serverless function to a static site"
    ]
   },
+  "new-relic": {
+   "_src": "872d3ee1e3",
+   "accroche": "Observability platform: metrics, traces, logs and alerts to understand what your software does",
+   "description": "Observability platform that collects metrics, traces, logs and errors from apps and infrastructure, with dashboards, alerts and an AI assistant to query the data.",
+   "usage": [
+    "Monitor the performance of a project app",
+    "Correlate logs and traces during an outage",
+    "Learn observability on a professional tool"
+   ],
+   "offre": "Permanent free tier. Students (GitHub Student Pack): New Relic free while you study (stated value of $300 per month)."
+  },
   "nftables": {
    "_src": "91dfd549f3",
    "accroche": "Linux firewall to decide which network traffic enters or leaves",
@@ -8173,6 +8377,17 @@
     "Schedule recurring tasks with included cron",
     "Associate a database with a small application"
    ]
+  },
+  "notion": {
+   "_src": "e731e55d18",
+   "accroche": "Workspace for notes, docs, databases and projects, with Notion AI to write, search and summarize",
+   "description": "All-in-one tool to take notes, write documents, organize databases and track projects, alone or as a team. Notion AI writes, summarizes and searches the workspace and connected tools.",
+   "usage": [
+    "Organize your courses and projects in one space",
+    "Summarize your notes with Notion AI",
+    "Track a group project with a shared database"
+   ],
+   "offre": "Free plan. Students: Education plan (Plus with more sharing and longer history); through the GitHub Student Pack, with extra AI responses."
   },
   "nous-portal": {
    "_src": "8d6444ddaf",
@@ -9385,6 +9600,17 @@
     "Create a bot from a prompt"
    ]
   },
+  "polypane": {
+   "_src": "401dba0d47",
+   "accroche": "Developer browser that shows a page at several screen sizes at once",
+   "description": "Development browser that shows a page in several synchronized screen sizes, with accessibility checks, CSS debugging and emulation.",
+   "usage": [
+    "Check a site's responsiveness at a glance",
+    "Audit a page's accessibility",
+    "Compare mobile, tablet and desktop side by side"
+   ],
+   "offre": "Students (GitHub Student Pack): individual plan free for 1 year."
+  },
   "ponytail": {
    "_src": "81cc7d824d",
    "accroche": "Prevents Claude from writing useless code in projects",
@@ -9394,6 +9620,17 @@
     "Keep changes short and targeted with Claude",
     "Reduce code to review after a session"
    ]
+  },
+  "popsql": {
+   "_src": "d4b2ab1803",
+   "accroche": "Collaborative SQL editor: write queries, visualize data and share results",
+   "description": "Modern, collaborative SQL editor that connects to common databases: shared queries, charts and dashboards built from the results.",
+   "usage": [
+    "Write and share SQL queries as a team",
+    "Turn a query result into a chart",
+    "Explore a project database"
+   ],
+   "offre": "Students (GitHub Student Pack): Premium subscription free while you study."
   },
   "ported2browser-com": {
    "_src": "6d2aaebc5a",
@@ -10176,6 +10413,17 @@
     "Deploy your own model behind an API"
    ]
   },
+  "requestly": {
+   "_src": "ad29946ba9",
+   "accroche": "Open source tool to intercept, modify and mock HTTP requests during development",
+   "description": "Open source extension and desktop app that intercept, modify and mock HTTP requests and responses, with an API client to build and test your APIs.",
+   "usage": [
+    "Mock the response of an API that isn't ready yet",
+    "Redirect a production script to its local version",
+    "Test an API as with Postman"
+   ],
+   "offre": "Free version. Students (GitHub Student Pack): Professional plan free for 1 year (worth $270)."
+  },
   "requests-cache": {
    "_src": "9536fe304d",
    "accroche": "HTTP cache for Python scripts",
@@ -10467,6 +10715,17 @@
     "Automate data collection in Python"
    ]
   },
+  "scrimba": {
+   "_src": "51541120af",
+   "accroche": "Interactive courses where you edit the code right inside the video",
+   "description": "Development course platform with interactive videos: you pause and edit the teacher's code. JavaScript, CSS, React, Python and more than 40 courses.",
+   "usage": [
+    "Learn React by editing the lessons' code",
+    "Follow a complete front-end path",
+    "Get started with Python"
+   ],
+   "offre": "Limited free courses. Students (GitHub Student Pack): 1 free month of full Pro access."
+  },
   "second-brain-guide-brucky": {
    "_src": "94b90765f6",
    "accroche": "Guide to give Claude lasting memory",
@@ -10508,6 +10767,17 @@
     "Rerank RAG results with a cross-encoder",
     "Load a visual document retrieval model like ColPali"
    ]
+  },
+  "sentry": {
+   "_src": "01255649ab",
+   "accroche": "Error and performance tracking for every platform, with Seer, its debugging agent",
+   "description": "Platform that reports errors, performance traces, logs and session replays from web, mobile and server apps, in every language. Seer, its AI agent, analyzes the cause of an error and suggests a fix.",
+   "usage": [
+    "Get alerted about crashes of an app in production",
+    "Find the slow request that drags a site down",
+    "Have the agent suggest a fix from an error"
+   ],
+   "offre": "Free tier for one developer. Students (GitHub Student Pack): 50,000 errors, 100,000 transactions, 1 GB of attachments, 500 replays and Team features, for 1 year, renewable."
   },
   "setup-ia-100-gratuit-hermes-opencode": {
    "_src": "eccca4202f",
@@ -11159,6 +11429,17 @@
     "Test your agent on real system tasks"
    ]
   },
+  "termius": {
+   "_src": "1c4971abde",
+   "accroche": "SSH client on desktop and mobile, with hosts and keys synced across devices",
+   "description": "SSH, Mosh and SFTP client for Mac, Windows, Linux, iOS and Android: hosts, keys and command snippets synced and encrypted across all your devices, handy to check a VPS or an agent from your phone.",
+   "usage": [
+    "Connect to your VPS from your phone",
+    "Sync your SSH hosts across several machines",
+    "Keep an eye on an agent running on a server"
+   ],
+   "offre": "Basic free version. Students (GitHub Student Pack): all Pro and Team features free while you study."
+  },
   "terraform": {
    "_src": "9f84e14cac",
    "accroche": "Cloud infrastructure described in declarative, versioned code",
@@ -11405,6 +11686,17 @@
     "Animate the transition between two screens",
     "Copy a transition for a React component"
    ]
+  },
+  "travis-ci": {
+   "_src": "4dd4c3a363",
+   "accroche": "Continuous integration for open source and private projects",
+   "description": "Continuous integration service that runs builds and tests on every push, across many languages and systems.",
+   "usage": [
+    "Run the tests on every push",
+    "Test a project on several language versions",
+    "Automate a deployment after the tests"
+   ],
+   "offre": "Students (GitHub Student Pack): free private builds while you study."
   },
   "travisvn-awesome-claude-skills": {
    "_src": "80063b1c2b",
@@ -12382,6 +12674,17 @@
     "Use GLM 5.3 Flash in Cursor with the same key",
     "Enjoy free usage every day"
    ]
+  },
+  "zyte": {
+   "_src": "5117d0f6d8",
+   "accroche": "Web scraping platform: extraction API and Scrapy Cloud to run your crawlers at scale",
+   "description": "Company behind Scrapy: an extraction API that handles blocking and JavaScript rendering, and Scrapy Cloud to deploy, schedule and monitor your crawlers.",
+   "usage": [
+    "Run a Scrapy crawler without a server",
+    "Fetch protected pages to feed an agent or a RAG",
+    "Schedule a recurring data collection"
+   ],
+   "offre": "Students (GitHub Student Pack): 1 Scrapy Cloud unit free forever, unlimited members, projects and requests, 120-day retention."
   }
  }
 }

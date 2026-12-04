@@ -1065,11 +1065,12 @@
   "theme": "Agents de code (IDE et terminal)",
   "url": "https://github.com/features/copilot",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "",
   "description": "Assistant de code de GitHub qui propose des complétions pendant la frappe, un chat et un mode agent dans VS Code et les autres IDE. L'offre gratuite est plafonnée chaque mois ; les formules Pro et Pro+ sont payantes.",
-  "offre": "Copilot Student : activations en pause depuis le 20 avr. 2026.",
+  "offre": "Copilot Free pour tous. Étudiants vérifiés (GitHub Student Pack) : Copilot Student avec complétions illimitées, une enveloppe de crédits IA GitHub, et chat et agent limités, modèle choisi automatiquement. Les activations Copilot Student avaient été suspendues le 20 avr. 2026 ; le pack l'affiche de nouveau comme disponible le 4 déc. 2026.",
   "licence": "",
   "tags": [
    "github"
@@ -2437,7 +2438,7 @@
   ],
   "statut": "À tester",
   "description": "Offre Azure pour étudiants, sans carte bancaire : 100 $ de crédit et 750 heures par mois sur certaines tailles de VM. Elle permet d'héberger un petit serveur, de choisir une taille de VM couverte et de découvrir les services Azure.",
-  "offre": "100 $ de crédit à utiliser en 12 mois, renouvelable chaque année d'études, sans carte bancaire, avec une adresse universitaire (étudiants à temps plein, 18 ans et plus). Une mauvaise taille de VM ou de disque consomme vite le crédit.",
+  "offre": "100 $ de crédit à utiliser en 12 mois, renouvelable chaque année d'études, sans carte bancaire, avec une adresse universitaire (étudiants à temps plein, 18 ans et plus) ; aussi dans le GitHub Student Pack, avec plus de 25 services gratuits. Les 13-17 ans ont une version sans crédit (App Services, Functions, Azure DevOps…). Une mauvaise taille de VM ou de disque consomme vite le crédit.",
   "licence": "",
   "tags": [
    "vps",
@@ -2818,7 +2819,7 @@
   ],
   "statut": "Noté",
   "description": "Environnement de développement dans le cloud, ouvert depuis un dépôt GitHub. On peut coder depuis un navigateur sans rien installer, tester une branche dans un environnement propre. Les heures incluses avec GitHub Pro sont limitées et l'environnement s'éteint après inactivité.",
-  "offre": "Comptes personnels gratuits : 120 heures-cœur et 15 Go par mois ; GitHub Pro : 180 heures-cœur et 20 Go. Les organisations n'ont pas de quota gratuit. S'éteint après inactivité.",
+  "offre": "Comptes personnels gratuits : 120 heures-cœur et 15 Go par mois ; GitHub Pro : 180 heures-cœur et 20 Go. Étudiants : accès de niveau Pro via le GitHub Student Pack. Les organisations n'ont pas de quota gratuit. S'éteint après inactivité.",
   "licence": "",
   "tags": [
    "dev",
@@ -2845,7 +2846,7 @@
   ],
   "statut": "",
   "description": "Hébergement gratuit de sites statiques directement depuis un dépôt GitHub. Il permet de publier un portfolio ou une documentation de projet, de mettre un site en ligne à chaque push et de relier son propre nom de domaine.",
-  "offre": "",
+  "offre": "Gratuit : un site par compte et par organisation, et des sites de projet illimités (offre aussi listée dans le GitHub Student Pack).",
   "licence": "",
   "tags": [
    "web"
@@ -3263,7 +3264,7 @@
   ],
   "statut": "",
   "description": "Pack d'offres gratuites pour étudiants qui regroupe GitHub Pro, des IDE JetBrains, Heroku, Azure, GitKraken pendant six mois, DataCamp pendant trois mois et un nom de domaine. Chaque offre a sa propre durée, à activer au moment du besoin.",
-  "offre": "Les durées courent dès l'activation : réclamer au moment du besoin.",
+  "offre": "83 offres, chacune avec sa propre durée qui court dès l'activation : à réclamer au moment du besoin. IA et code : GitHub Copilot Student, Camber (40 h de calcul par mois), Deepnote (plan Team), JetBrains (licence renouvelable chaque année), GitHub Pro, Codespaces (niveau Pro), GitKraken et GitLens (6 mois puis jusqu'à -80 %), Tower (6 mois puis -70 %), Visual Studio Dev Essentials, Visual Studio Code, GitHub Desktop, Xojo, Bootstrap Studio, Vaadin, WorkingCopy, Termius, PopSQL, SQLGate (1 an), DeepScan (6 mois), CodeScene, Codecov, Travis CI. Cloud et services : Microsoft Azure (100 $ de crédit et plus de 25 services pour les 18 ans et plus, version séparée pour les 13-17 ans), Heroku (13 $/mois pendant 24 mois), MongoDB Atlas (50 $), Appwrite (6 mois), LocalStack, Clerk (Pro), Doppler (Team), Stripe (25 $), Zyte (1 unité Scrapy Cloud), ConfigCat, DevCycle (1 an), Pageclip, Imgbot, Blockchair (100 000 requêtes), CARTO, GitHub Pages. Surveillance, tests et sécurité : Sentry (1 an renouvelable), New Relic, Datadog (2 ans, 10 serveurs), Honeybadger (1 an), Blackfire, BrowserStack (1 an), LambdaTest (1 an), Requestly (1 an), Polypane (1 an), SimpleAnalytics (1 an), Appfigures (1 an), AstraSecurity (6 mois), 1Password (2 ans), Testmail. Domaines : Name.com, Namecheap (.me et certificat SSL, 1 an), .TECH (1 an). Cours : DataCamp (3 mois), Educative (6 mois), Frontend Masters (6 mois), Boot.dev (3 mois), Scrimba (1 mois), Codédex (1 mois), GoRails (12 mois), SymfonyCasts (3 mois), InterviewCake (1 semaine), AlgoExpert, GitHub Campus Experts. Productivité et design : Microsoft 365, Notion (plan Education avec plus de réponses IA), Notion Template Collection, Icons8 (3 mois), IconScout (1 an), Visme (3 mois), PomoDone (2 ans), HazeOver, Dashlane (6 mois), Themeisle (1 an), ToDiagram, POEditor (1 an), Octicons, Arduino (6 mois), Adafruit (1 an). Relevé le 4 déc. 2026.",
   "licence": "",
   "tags": [
    "étudiant"
@@ -3271,14 +3272,20 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "github-student-developer-pack",
-  "accroche": "Pack d'offres gratuites pour étudiants : GitHub Pro, IDE, hébergement, cours et domaine",
+  "accroche": "Pack de 83 offres gratuites pour étudiants : Copilot, IDE, cloud, surveillance, cours, domaines",
   "usage": [
    "Obtenir un nom de domaine gratuit pour un projet",
    "Activer chaque offre seulement au moment du besoin",
    "Utiliser les IDE JetBrains gratuitement pendant ses études"
   ],
   "coeur": true,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Liste des offres",
+    "url": "https://education.github.com/pack#offers"
+   }
+  ]
  },
  {
   "nom": "JetBrains (licence étudiante)",
@@ -7549,11 +7556,12 @@
   "url": "https://www.mongodb.com",
   "tarif": [
    "Gratuit",
-   "Open source"
+   "Open source",
+   "Étudiant"
   ],
   "statut": "",
   "description": "Base de données qui stocke des documents au format proche du JSON, sans tables fixes. Elle convient aux données au schéma souple et au prototypage d'une appli dont la structure des données évolue. Gratuite, open source.",
-  "offre": "",
+  "offre": "Communauté gratuite et open source ; Atlas a un palier gratuit. Étudiants (GitHub Student Pack) : 50 $ de crédits Atlas et une certification MongoDB University offerte (valeur 150 $).",
   "licence": "",
   "tags": [
    "data"
@@ -9080,7 +9088,7 @@
   ],
   "statut": "",
   "description": "Suite de Microsoft pour rédiger, calculer, présenter et travailler en équipe, avec Word, Excel, PowerPoint, Teams et OneDrive. Elle permet de rédiger et partager des documents, d'analyser des données dans Excel et d'organiser des réunions sur Teams. Offre étudiante.",
-  "offre": "",
+  "offre": "Étudiants : accès gratuit ou réduit aux applis avec Copilot intégré, 1 To de stockage cloud et sécurité avancée (offre aussi listée dans le GitHub Student Pack).",
   "licence": "",
   "tags": [
    "mac"
@@ -9715,11 +9723,12 @@
   "theme": "Extensions VS Code",
   "url": "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens",
   "tarif": [
-   "Gratuit"
+   "Gratuit",
+   "Étudiant"
   ],
   "statut": "",
   "description": "Extension qui affiche l'historique Git de chaque ligne directement dans VS Code. Elle permet de voir qui a modifié une ligne et quand, de parcourir l'historique d'un fichier et de comparer des branches ou des commits. Gratuite.",
-  "offre": "",
+  "offre": "Extension gratuite ; fonctions Pro payantes. Étudiants (GitHub Student Pack) : plan GitKraken Student gratuit 6 mois, puis jusqu'à -80 % sur Pro pendant les études.",
   "licence": "",
   "tags": [
    "vscode"
@@ -31283,6 +31292,821 @@
    }
   ],
   "slug": "wiro",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Camber",
+  "theme": "Agents de code (IDE et terminal)",
+  "url": "https://www.cambercloud.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Agent de code pour la data et la science : il écrit, lance et met à l'échelle des analyses sur vos propres données",
+  "description": "Agent pensé pour l'analyse de données et le travail scientifique : on branche Postgres, Trino ou S3, et il écrit, débogue et exécute de vraies analyses, puis produit tableaux de bord, rapports et figures. Il se pilote depuis le navigateur, ou depuis Cursor et Claude Code par son serveur MCP, et les longs calculs continuent dans le cloud après la fermeture du portable.",
+  "usage": [
+   "Faire analyser un jeu de données de cours ou de mémoire par un agent",
+   "Lancer un long calcul dans le cloud depuis Claude Code",
+   "Produire des figures et un rapport à partir d'une base Postgres"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : plan Student gratuit pendant toute la durée des études, avec 40 heures de calcul, 50 Go de stockage et 50 messages d'agent par mois.",
+  "tags": [
+   "agent",
+   "data",
+   "étudiant",
+   "mcp"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "integrations": [
+   "mcp"
+  ],
+  "slug": "camber",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Deepnote",
+  "theme": "Data, bases et backend",
+  "url": "https://deepnote.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Notebook de données collaboratif, compatible Jupyter, qui tourne dans le cloud et se partage par un lien",
+  "description": "Notebook de données dans le navigateur, compatible Jupyter, pensé pour travailler à plusieurs : édition en temps réel, partage par lien, connexions aux entrepôts de données (Snowflake, BigQuery, Redshift, SQL Server…) et assistant IA pour écrire et corriger le code.",
+  "usage": [
+   "Travailler à plusieurs sur un notebook de projet",
+   "Interroger une base SQL et visualiser les résultats",
+   "Partager une analyse par un simple lien"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : plan Team gratuit pendant les études (membres et projets illimités, machines jusqu'à 5 Go de RAM et 2 vCPU, intégrations premium, historique de 30 jours).",
+  "tags": [
+   "notebook",
+   "data",
+   "python",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "deepnote",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Sentry",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://sentry.io",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Suivi des erreurs et des performances pour toutes les plateformes, avec Seer, son agent de débogage",
+  "description": "Plateforme qui remonte les erreurs, les traces de performance, les journaux et les rediffusions de session des applis web, mobiles et serveur, dans tous les langages. Seer, son agent IA, analyse la cause d'une erreur et propose un correctif.",
+  "usage": [
+   "Être alerté des plantages d'une appli en production",
+   "Retrouver la requête lente qui ralentit un site",
+   "Faire proposer un correctif par l'agent à partir d'une erreur"
+  ],
+  "offre": "Palier gratuit pour un développeur. Étudiants (GitHub Student Pack) : 50 000 erreurs, 100 000 transactions, 1 Go de pièces jointes, 500 rediffusions et fonctions Team, pendant 1 an renouvelable.",
+  "tags": [
+   "devops",
+   "dev",
+   "étudiant",
+   "agent"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "sentry",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "New Relic",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://newrelic.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Plateforme d'observabilité : métriques, traces, journaux et alertes pour comprendre ce que fait son logiciel",
+  "description": "Plateforme d'observabilité qui collecte métriques, traces, journaux et erreurs des applis et de l'infrastructure, avec tableaux de bord, alertes et un assistant IA pour interroger les données.",
+  "usage": [
+   "Surveiller les performances d'une appli de projet",
+   "Corréler journaux et traces lors d'une panne",
+   "Apprendre l'observabilité sur un outil professionnel"
+  ],
+  "offre": "Palier gratuit permanent. Étudiants (GitHub Student Pack) : New Relic gratuit pendant les études (valeur annoncée de 300 $ par mois).",
+  "tags": [
+   "devops",
+   "observabilité",
+   "étudiant",
+   "dev"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "new-relic",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Datadog",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://www.datadoghq.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Surveillance d'infrastructure et d'applications dans le cloud : serveurs, conteneurs, journaux, traces",
+  "description": "Service de surveillance qui collecte métriques, journaux et traces des serveurs, conteneurs, bases de données et applis, avec tableaux de bord, alertes et des centaines d'intégrations.",
+  "usage": [
+   "Surveiller les serveurs et conteneurs d'un projet",
+   "Créer des alertes sur les métriques d'une appli",
+   "S'exercer sur un outil très utilisé en entreprise"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : compte Pro avec 10 serveurs, gratuit pendant 2 ans.",
+  "tags": [
+   "devops",
+   "observabilité",
+   "cloud",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "datadog",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "LocalStack",
+  "theme": "Conteneurs et déploiement",
+  "url": "https://www.localstack.cloud",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Émulateur des services AWS sur son ordinateur, pour développer et tester sans toucher au vrai cloud",
+  "description": "Émule en local les services AWS (S3, Lambda, DynamoDB, SQS…) pour construire et tester des applis cloud sans compte AWS ni facture, y compris dans la CI.",
+  "usage": [
+   "Tester une appli AWS sans risquer de facture",
+   "Faire tourner des tests d'intégration cloud dans la CI",
+   "Apprendre AWS sans carte bancaire"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : licence gratuite de l'émulateur le plus complet, dans un environnement cloud prêt à l'emploi.",
+  "tags": [
+   "aws",
+   "devops",
+   "tests",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "localstack",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Appwrite",
+  "theme": "Data, bases et backend",
+  "url": "https://appwrite.io",
+  "tarif": [
+   "Freemium",
+   "Open source",
+   "Étudiant"
+  ],
+  "accroche": "Backend open source pour applis web, mobiles et IA : bases, auth, stockage, fonctions et hébergement",
+  "description": "Plateforme open source qui fournit le backend d'une appli (base de données, authentification, stockage, fonctions, messagerie) et l'hébergement de son frontend, statique ou rendu côté serveur. Auto-hébergeable ou en cloud.",
+  "usage": [
+   "Donner un backend complet à une appli de projet",
+   "Héberger front et back au même endroit",
+   "Remplacer Firebase par une solution open source"
+  ],
+  "offre": "Cloud gratuit limité. Étudiants (GitHub Student Pack) : plan Education (2 projets aux limites de Pro, valeur 40 $ par mois) pendant 6 mois.",
+  "tags": [
+   "backend",
+   "data",
+   "open source",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "appwrite",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Clerk",
+  "theme": "Data, bases et backend",
+  "url": "https://clerk.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Authentification, gestion des utilisateurs et facturation prêtes à l'emploi, avec composants et API",
+  "description": "Service d'authentification et de gestion des utilisateurs (connexion, organisations, B2B) avec facturation intégrée, composants prêts à l'emploi et API pour React, Next.js et d'autres frameworks.",
+  "usage": [
+   "Ajouter une connexion sécurisée à une appli en quelques minutes",
+   "Gérer équipes et organisations dans un SaaS",
+   "Brancher la facturation d'abonnements"
+  ],
+  "offre": "Palier gratuit. Étudiants (GitHub Student Pack) : plan Pro gratuit pendant les études.",
+  "tags": [
+   "backend",
+   "web",
+   "react",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "clerk",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Doppler",
+  "theme": "Réseau, tunnels et sécurité",
+  "url": "https://www.doppler.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Gestion centralisée des secrets et variables d'environnement, du poste de dev à la production",
+  "description": "Coffre de secrets qui remplace les fichiers .env : les clés API et variables sont stockées au même endroit et injectées dans le développement local, la CI et la production, avec historique et droits d'accès.",
+  "usage": [
+   "Arrêter de partager des fichiers .env en équipe",
+   "Injecter les clés API d'un agent sans les écrire en clair",
+   "Synchroniser les secrets entre local, CI et production"
+  ],
+  "offre": "Palier gratuit. Étudiants (GitHub Student Pack) : abonnement Team gratuit pendant les études.",
+  "tags": [
+   "sécurité",
+   "devops",
+   "étudiant",
+   "cli"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "doppler",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Codecov",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://about.codecov.io",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Mesure de la couverture de code par les tests, commentée directement dans les pull requests",
+  "description": "Service qui mesure la part du code couverte par les tests et l'affiche dans chaque pull request, avec des seuils pour bloquer une baisse de couverture.",
+  "usage": [
+   "Voir quelles lignes ne sont pas testées dans une PR",
+   "Empêcher la couverture de baisser",
+   "Vérifier les tests écrits par un agent de code"
+  ],
+  "offre": "Gratuit pour l'open source. Étudiants (GitHub Student Pack) : gratuit sur les dépôts publics et privés.",
+  "tags": [
+   "tests",
+   "github",
+   "dev",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "codecov",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "1Password",
+  "theme": "Réseau, tunnels et sécurité",
+  "url": "https://1password.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Gestionnaire de mots de passe avec outils pour développeurs : clés SSH, secrets en CLI, signature Git",
+  "description": "Gestionnaire de mots de passe et de secrets. Ses outils pour développeurs gèrent les clés SSH, signent les commits Git, injectent des secrets par la CLI dans les scripts et les agents, sans les écrire en clair.",
+  "usage": [
+   "Ranger mots de passe et clés API au même endroit",
+   "Gérer ses clés SSH et signer ses commits",
+   "Donner des secrets à un script sans fichier en clair"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : gratuit pendant 2 ans, outils pour développeurs compris.",
+  "tags": [
+   "sécurité",
+   "cli",
+   "ssh",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "1password",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Termius",
+  "theme": "Terminal et shell",
+  "url": "https://termius.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Client SSH sur ordinateur et mobile, avec hôtes et clés synchronisés entre appareils",
+  "description": "Client SSH, Mosh et SFTP pour Mac, Windows, Linux, iOS et Android : hôtes, clés et extraits de commandes synchronisés et chiffrés entre tous ses appareils, pratique pour suivre un VPS ou un agent depuis son téléphone.",
+  "usage": [
+   "Se connecter à son VPS depuis son téléphone",
+   "Synchroniser ses hôtes SSH entre plusieurs machines",
+   "Garder un œil sur un agent qui tourne sur un serveur"
+  ],
+  "offre": "Version gratuite de base. Étudiants (GitHub Student Pack) : toutes les fonctions Pro et Team gratuites pendant les études.",
+  "tags": [
+   "ssh",
+   "terminal",
+   "mobile",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "termius",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "BrowserStack",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://www.browserstack.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Tests sur plus de 2 000 navigateurs et vrais appareils iOS et Android dans le cloud",
+  "description": "Cloud de test qui donne accès à de vrais navigateurs et à de vrais téléphones iOS et Android, pour des tests manuels ou automatisés (Selenium, Playwright, Appium).",
+  "usage": [
+   "Vérifier un site sur Safari iOS sans iPhone",
+   "Lancer des tests automatisés sur de vrais appareils",
+   "Reproduire un bug propre à un navigateur"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : plan Automate Mobile gratuit 1 an (1 utilisateur, 1 test en parallèle).",
+  "tags": [
+   "tests",
+   "mobile",
+   "navigateur",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "browserstack",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "LambdaTest (TestMu AI)",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://www.lambdatest.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Tests manuels et automatisés sur plus de 2 000 navigateurs et systèmes, devenu TestMu AI",
+  "description": "Plateforme de test multi-navigateurs dans le cloud, en direct ou automatisé, sur plus de 2 000 combinaisons de navigateurs et de systèmes. Le site redirige désormais vers TestMu AI.",
+  "usage": [
+   "Tester un site sur de vieux navigateurs",
+   "Automatiser des tests d'interface dans la CI",
+   "Comparer le rendu d'une page sur plusieurs systèmes"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : plan Live gratuit pendant 1 an.",
+  "tags": [
+   "tests",
+   "navigateur",
+   "web",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "lambdatest-testmu-ai",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Requestly",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://requestly.com",
+  "tarif": [
+   "Freemium",
+   "Open source",
+   "Étudiant"
+  ],
+  "accroche": "Outil open source pour intercepter, modifier et simuler les requêtes HTTP pendant le développement",
+  "description": "Extension et appli de bureau open source qui interceptent, modifient et simulent les requêtes et réponses HTTP, avec un client d'API pour construire et tester ses API.",
+  "usage": [
+   "Simuler la réponse d'une API pas encore prête",
+   "Rediriger un script de production vers sa version locale",
+   "Tester une API comme avec Postman"
+  ],
+  "offre": "Version gratuite. Étudiants (GitHub Student Pack) : plan Professional gratuit pendant 1 an (valeur 270 $).",
+  "tags": [
+   "api",
+   "web",
+   "tests",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "requestly",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Zyte",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://www.zyte.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Plateforme de scraping web : API d'extraction et Scrapy Cloud pour faire tourner ses robots à grande échelle",
+  "description": "Entreprise derrière Scrapy : API d'extraction qui gère blocages et rendu JavaScript, et Scrapy Cloud pour déployer, planifier et surveiller ses robots d'exploration.",
+  "usage": [
+   "Faire tourner un robot Scrapy sans serveur",
+   "Récupérer des pages protégées pour alimenter un agent ou un RAG",
+   "Planifier une collecte de données régulière"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : 1 unité Scrapy Cloud gratuite pour toujours, membres, projets et requêtes illimités, rétention de 120 jours.",
+  "tags": [
+   "scraping",
+   "web",
+   "data",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "zyte",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Travis CI",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://www.travis-ci.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Intégration continue pour projets open source et privés",
+  "description": "Service d'intégration continue qui lance les builds et les tests à chaque push, sur de nombreux langages et systèmes.",
+  "usage": [
+   "Lancer les tests à chaque push",
+   "Tester un projet sur plusieurs versions de langage",
+   "Automatiser un déploiement après les tests"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : builds privés gratuits pendant les études.",
+  "tags": [
+   "tests",
+   "devops",
+   "github",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "travis-ci",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "CodeScene",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://codescene.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Analyse de la santé du code et de la dette technique, avec revues automatiques des pull requests",
+  "description": "Outil qui note la santé du code, repère la dette technique et les zones à risque, et fait des revues automatiques dans les pull requests avec des barrières de qualité. Plus de 25 langages.",
+  "usage": [
+   "Repérer les fichiers les plus risqués d'un projet",
+   "Bloquer une PR qui dégrade la qualité",
+   "Vérifier la qualité du code produit par un agent"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : compte Student gratuit pour analyser des dépôts GitHub privés.",
+  "tags": [
+   "review",
+   "dev",
+   "pull requests",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "codescene",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Honeybadger",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://www.honeybadger.io",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Surveillance des exceptions, de la disponibilité et des tâches planifiées pour applis web",
+  "description": "Service qui suit les exceptions, vérifie la disponibilité d'un site et surveille les tâches cron, avec alertes et tableau de bord.",
+  "usage": [
+   "Être prévenu quand son site tombe",
+   "Suivre les erreurs d'une appli web",
+   "Vérifier qu'une tâche planifiée a bien tourné"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : compte Small gratuit pendant 1 an.",
+  "tags": [
+   "devops",
+   "observabilité",
+   "web",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "honeybadger",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "PopSQL",
+  "theme": "Data, bases et backend",
+  "url": "https://popsql.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Éditeur SQL collaboratif : écrire des requêtes, visualiser les données et partager les résultats",
+  "description": "Éditeur SQL moderne et collaboratif qui se connecte aux bases courantes : requêtes partagées, graphiques et tableaux de bord construits à partir des résultats.",
+  "usage": [
+   "Écrire et partager des requêtes SQL en équipe",
+   "Transformer un résultat de requête en graphique",
+   "Explorer une base de données de projet"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : abonnement Premium gratuit pendant les études.",
+  "tags": [
+   "sql",
+   "data",
+   "étudiant",
+   "outils"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "popsql",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Polypane",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://polypane.app",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Navigateur pour développeurs qui affiche une page sur plusieurs tailles d'écran à la fois",
+  "description": "Navigateur de développement qui montre une page dans plusieurs tailles d'écran synchronisées, avec contrôles d'accessibilité, débogage CSS et émulation.",
+  "usage": [
+   "Vérifier le responsive d'un site d'un coup d'œil",
+   "Contrôler l'accessibilité d'une page",
+   "Comparer mobile, tablette et bureau en même temps"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : plan individuel gratuit pendant 1 an.",
+  "tags": [
+   "navigateur",
+   "web",
+   "accessibilité",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "polypane",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Educative",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://www.educative.io",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Cours de programmation interactifs avec code exécutable dans le navigateur et labos pratiques",
+  "description": "Plateforme de cours de programmation en texte interactif : on code dans le navigateur, avec labos et tutoriels guidés (développement web, Python, Java, machine learning, entretiens techniques).",
+  "usage": [
+   "Apprendre un langage en codant directement dans le navigateur",
+   "Préparer des entretiens techniques",
+   "Découvrir le machine learning par la pratique"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : 6 mois gratuits sur plus de 70 cours, puis -30 % sur un abonnement.",
+  "tags": [
+   "cours",
+   "python",
+   "ml",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "educative",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Boot.dev",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://www.boot.dev",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Apprentissage du backend et du DevOps façon jeu : Python, Go, TypeScript, SQL",
+  "description": "Parcours interactif et ludique pour devenir développeur backend ou DevOps : Python, Go, TypeScript, SQL, Docker, analyse de données, avec projets et progression gamifiée.",
+  "usage": [
+   "Apprendre le backend avec des exercices guidés",
+   "S'initier à Go ou à Docker",
+   "Construire des projets pour son portfolio"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : 3 mois gratuits de l'abonnement complet.",
+  "tags": [
+   "cours",
+   "backend",
+   "python",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "boot-dev",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Frontend Masters",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://frontendmasters.com",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "accroche": "Cours vidéo approfondis sur JavaScript, Node.js et l'ingénierie front-end",
+  "description": "Ateliers vidéo longs donnés par des développeurs reconnus : JavaScript, TypeScript, React, Node.js, CSS, algorithmes.",
+  "usage": [
+   "Approfondir JavaScript ou React",
+   "Suivre un atelier complet sur Node.js",
+   "Préparer un entretien sur les algorithmes"
+  ],
+  "offre": "Étudiants (GitHub Student Pack) : 6 mois gratuits sur tous les cours et ateliers.",
+  "tags": [
+   "cours",
+   "javascript",
+   "frontend",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "frontend-masters",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Scrimba",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://scrimba.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Cours interactifs où l'on modifie le code directement dans la vidéo",
+  "description": "Plateforme de cours de développement dont les vidéos sont interactives : on met en pause et on édite le code du professeur. JavaScript, CSS, React, Python et plus de 40 cours.",
+  "usage": [
+   "Apprendre React en modifiant le code des leçons",
+   "Suivre un parcours front-end complet",
+   "S'initier à Python"
+  ],
+  "offre": "Cours gratuits limités. Étudiants (GitHub Student Pack) : 1 mois gratuit de l'accès Pro complet.",
+  "tags": [
+   "cours",
+   "javascript",
+   "react",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "scrimba",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Icons8",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://icons8.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Icônes, illustrations, photos et musique pour ses projets, avec outils de génération",
+  "description": "Bibliothèque de ressources graphiques : icônes dans de nombreux styles, illustrations d'interface, photos et musique libres, plus des outils (agrandissement, détourage, génération de visages).",
+  "usage": [
+   "Trouver un jeu d'icônes cohérent pour une appli",
+   "Illustrer une page d'accueil",
+   "Ajouter une musique libre à une vidéo de projet"
+  ],
+  "offre": "Gratuit avec lien d'attribution. Étudiants (GitHub Student Pack) : abonnement gratuit de 3 mois (icônes, photos, illustrations, musique).",
+  "tags": [
+   "icônes",
+   "design",
+   "image",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "icons8",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Notion",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://www.notion.com",
+  "tarif": [
+   "Freemium",
+   "Étudiant"
+  ],
+  "accroche": "Espace de notes, documents, bases et projets, avec Notion AI pour écrire, chercher et résumer",
+  "description": "Outil tout-en-un pour prendre des notes, écrire des documents, organiser des bases de données et suivre des projets, seul ou en équipe. Notion AI écrit, résume et cherche dans l'espace et les outils connectés.",
+  "usage": [
+   "Organiser ses cours et projets dans un seul espace",
+   "Résumer ses notes avec Notion AI",
+   "Suivre un projet de groupe avec une base partagée"
+  ],
+  "offre": "Plan gratuit. Étudiants : plan Education (Plus avec plus de partage et un historique plus long) ; via le GitHub Student Pack, avec des réponses IA en plus.",
+  "tags": [
+   "notes",
+   "productivité",
+   "ia",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "slug": "notion",
   "coeur": false,
   "lot": 17
  }
