@@ -16,11 +16,14 @@ magnific
 meshy
 meta-ai
 midjourney
+omlx-ai-benchmarks
 perplexity
 perplexity-pro-edu
 ported2browser-com
+prompt-context-harness-loop-graph-les-5-niveaux-livsun
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
+scaleway
 skill-issue-in
 snowflake
 t3-chat
