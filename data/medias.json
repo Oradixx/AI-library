@@ -489,7 +489,7 @@
  "render": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=f30a081519ad",
+  "logo": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=b643ce96245f",
   "image": "https://cdn.sanity.io/images/hvk0tap5/production/5a3d09340caee8e7a85e7daa6eef416b4197581e-1200x630.png?fit=max&auto=format"
  },
  "heroku": {
@@ -1200,8 +1200,7 @@
  },
  "pipedream-connect": {
   "verifie": "2026-12-04",
-  "status": 200,
-  "logo": "https://pipedream.com/assets/favicon.svg"
+  "status": 503
  },
  "tinyfish": {
   "verifie": "2026-12-04",
@@ -1249,7 +1248,7 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/d8ee12a7bcd49182604b03c8ac25f47c6a99aa5d01668b7d62903dc9d35d3967/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/f747c5267c820c47d8925b27e6f36f32d266f111035ee58edca0d9dd3b90599b/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-04",
@@ -1707,8 +1706,8 @@
  "capcut": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/common/images/lv_web-2.ico",
-  "image": "https://p16-seeyou-useast5.capcutcdn-us.com/tos-useast5-i-2zwwjm3azk-tx/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
+  "logo": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx2/common/images/lv_web-2.ico",
+  "image": "https://p16-seeyou-useast8.capcutcdn-us.com/tos-useast8-i-2zwwjm3azk-tx2/af60401275b14f6684c2af1f7564d717~tplv-2zwwjm3azk-image.image"
  },
  "amphetamine": {
   "verifie": "2026-12-04",
@@ -3182,7 +3181,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/498c2d54a9b9657fea219e240b57c8d07b971f06/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/da449daac479c7578f70b27edd8c8fa677efbc59/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -3528,7 +3527,7 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://delta.dev/favicon.svg",
-  "image": "https://delta.dev/index.png?v=1796400978548"
+  "image": "https://delta.dev/index.png?v=1796416270950"
  },
  "halo-competition-white-circle": {
   "verifie": "2026-12-04",
@@ -3948,7 +3947,7 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://nano-gpt.com/favicon/apple-touch-icon.png",
-  "image": "https://nano-gpt.com/og/home.png?v=683576d8"
+  "image": "https://nano-gpt.com/og/home.png?v=0624d0fe"
  },
  "uncensoredllm-ai": {
   "verifie": "2026-12-04",
@@ -4436,7 +4435,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/d34e1f1d81cbacc19b3a65a3aee59ce613b279e2/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/9107b7d7cae1d499f6f3542c45b4a9e7bda95491/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-04",
@@ -5462,5 +5461,167 @@
   "status": 200,
   "logo": "https://wiro.ai/images/favicon/apple-icon-57x57.png?v=2",
   "image": "https://wiro.ai/images/og/default.jpg"
+ },
+ "camber": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://cdn.prod.website-files.com/681a24354efe21a04772abd0/681e0666aa256345942fc654_webclip.png",
+  "image": "https://cdn.prod.website-files.com/681a24354efe21a04772abd0/6afb166d5206443df6314751_camber-og-home-v2.jpg"
+ },
+ "deepnote": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://deepnote.com/favicon.ico",
+  "image": "https://deepnote.com/_next/static/media/og-image.a724d03f.png"
+ },
+ "sentry": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://sentry.io/apple-touch-icon.png",
+  "image": "https://sentry.io/_astro/home-hero-meta.DJDejDMD.webp"
+ },
+ "new-relic": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://newrelic.com/themes/custom/erno/assets/images/metadata/apple-touch-icon.png",
+  "image": "https://newrelic.com/themes/custom/erno/assets/images/metadata/NROG_Image.png"
+ },
+ "datadog": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.datadoghq.com/favicon.ico",
+  "image": "https://corp.dd-static.net/img/og/og-image-10-25.png?fit=crop&w=1200&h=630"
+ },
+ "localstack": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://cdn.prod.website-files.com/6539036f80ddc9e9a467134e/65546e57bea3f7f2bac0db0a_webclip.png",
+  "image": "https://cdn.prod.website-files.com/6539036f80ddc9e9a467134e/6a284f476bb91014202e1aa2_og_image.webp"
+ },
+ "appwrite": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://appwrite.io/apple-touch-icon.png",
+  "image": "https://appwrite.io/images/og/home.png?v=20261118"
+ },
+ "clerk": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://clerk.com/v2/favicon.ico",
+  "image": "https://clerk.com/opengraph-image.jpg?opengraph-image.17r31whircaqh.jpg"
+ },
+ "doppler": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://cdn.sanity.io/images/q3zajrd2/production/01ad0eb786c8260c4daa709fe8a6f57fb063655e-101x100.svg?fit=max&auto=format",
+  "image": "https://cdn.sanity.io/images/q3zajrd2/production/d19dd120622b42ec12c9dd5e4f1cd00b92c698e3-2400x1260.png?rect=80,0,2240,1260&w=1600&h=900&fit=max&auto=format"
+ },
+ "codecov": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://about.codecov.io/wp-content/themes/codecov/assets/brand/icons/favicons/apple-icon-57x57.png",
+  "image": "https://about.codecov.io/wp-content/uploads/2022/04/0433_SocialCard_LinkedIn-100-1.jpg"
+ },
+ "1password": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://1password.com/favicon/apple-touch-icon-v2.png",
+  "image": "https://images.ctfassets.net/2h488pz7kgfv/4JAm44Htcrinu0sTomaEGi/1f7be85af3138e1d38bb31fe5ad6425b/open-graph-1password-business.jpg"
+ },
+ "termius": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://framerusercontent.com/images/RaVfXKUnfCfHvsZac7elxD7jVtc.png",
+  "image": "https://framerusercontent.com/images/nBgMIuyUHYa8mVaHSznHAAxc9Pk.jpg"
+ },
+ "browserstack": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://bstackprod.kinsta.cloud/wp-content/themes/browserstack/img/brand-v2/apple-touch-icon.png",
+  "image": "https://bstackprod.kinsta.cloud/wp-content/themes/browserstack/img/brand-v2/share-image.png"
+ },
+ "lambdatest-testmu-ai": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.testmuai.com/apple-touch-icon.png",
+  "image": "https://assets.testmuai.com/resources/images/testmu-ai/meta/HomePageOg-v2.png"
+ },
+ "requestly": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://requestly.com/img/brand/requestly-icon.svg",
+  "image": "https://requestly.com/img/meta-og.png"
+ },
+ "zyte": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.zyte.com/apple-touch-icon.png?v=2",
+  "image": "https://www.zyte.com/social/default-og-zyte-image.png"
+ },
+ "travis-ci": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.travis-ci.com/wp-content/uploads/2025/05/cropped-Favicon-180x180.png",
+  "image": "https://www.travis-ci.com/wp-content/uploads/2025/05/cropped-Favicon.png"
+ },
+ "codescene": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://codescene.com/favicon.ico",
+  "image": "https://codescene.com/hubfs/Featured%20image%20-%20Product.png"
+ },
+ "honeybadger": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.honeybadger.io/apple-touch-icon.png",
+  "image": "https://www.honeybadger.io/og/honeybadger.png"
+ },
+ "popsql": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://popsql.com/static/favicon/apple-touch-icon.png",
+  "image": "https://images.ctfassets.net/iv1sg9nibjwl/L9cy5FXJHXiAvZABkKvwa/5308dd58add6c033ac404c556010f445/homepage_og.jpg"
+ },
+ "polypane": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://polypane.app/icons/icon-48x48.png?v=5df5528946772487a6ab462ff2125f26",
+  "image": "https://polypane.app/static/e4308456df9a4993bf251982bab22896/banner.jpg"
+ },
+ "educative": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.educative.io/static/favicons/faviconV2.png",
+  "image": "https://www.educative.io/static/imgs/meta/educative-home.jpg"
+ },
+ "boot-dev": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.boot.dev/apple-touch-icon.png",
+  "image": "https://www.boot.dev/_nuxt/bootsballanbackground.8TRvC7a3.webp"
+ },
+ "frontend-masters": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://master.dev:443/favicon.ico",
+  "image": "https://cdn.master.dev/assets/fm-md/med/home/md-opengraph-v1.jpg"
+ },
+ "scrimba": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://scrimba.com/static/brand/favicon-256x256.png",
+  "image": "https://scrimba.com/static/brand/scrimba_opengraph.jpg"
+ },
+ "icons8": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://maxst.icons8.com/vue-static/landings/primary-landings/favs/apple-touch-icon.png",
+  "image": "https://icons8.com/vue-static/landings/primary-landings/preview_icons8_home.png"
+ },
+ "notion": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://www.notion.com/front-static/logo-ios.png",
+  "image": "https://www.notion.com/front-static/meta/homepage-dollywood.jpg"
  }
 }

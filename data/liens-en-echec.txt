@@ -20,6 +20,7 @@ meta-ai
 midjourney
 perplexity
 perplexity-pro-edu
+pipedream-connect
 ported2browser-com
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
