@@ -2042,9 +2042,8 @@
  },
  "ban-anthropic-des-jetons-d-abonnement-tiers": {
   "verifie": "2026-12-04",
-  "status": 200,
-  "logo": "https://cybersecuritynews.com/wp-content/uploads/2025/12/cropped-CSN-Favico-180x180.webp",
-  "image": "http://cybersecuritynews.com/wp-content/uploads/2026/04/Claude-Ends-OpenClaw-Subscriptions.webp"
+  "status": 202,
+  "logo": "data:;"
  },
  "bans-google-antigravity-via-outils-tiers": {
   "verifie": "2026-12-04",
@@ -3455,7 +3454,8 @@
  "backdoor-ai": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico"
+  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico",
+  "image": "https://backdoorai.app/match/market/us/opengraph-image-1j715r?565e4959bc555ddf"
  },
  "bun": {
   "verifie": "2026-12-04",
@@ -4434,7 +4434,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/c6f608bb2913ef1d7f007598901dfb6efe8d6187/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/219db09af2bf557c7f9d4fcc81d5eb15eabc9350/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-04",
@@ -4520,9 +4520,7 @@
  },
  "scaleway": {
   "verifie": "2026-12-04",
-  "status": 200,
-  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
-  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
+  "status": 403
  },
  "runpod": {
   "verifie": "2026-12-04",
@@ -5247,5 +5245,10 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://www.ovhcloud.com/favicon.ico"
+ },
+ "ovhcloud-startup-program": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://startup.ovhcloud.com/apple-touch-icon.png"
  }
 }
