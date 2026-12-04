@@ -1249,7 +1249,7 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/ed08599ac2e31103f8d6d36c6dee5423ac440d88a5c9bc16e70ca28513f4fa3a/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/d8ee12a7bcd49182604b03c8ac25f47c6a99aa5d01668b7d62903dc9d35d3967/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-04",
@@ -3182,7 +3182,7 @@
  "mistral-ai-scientist-internship-2027": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://cdn.ashbyprd.com/cdn_assets/f830b3b8f2ca2419a5d41624360a70c632570154/apple-touch-icon.png",
+  "logo": "https://cdn.ashbyprd.com/cdn_assets/498c2d54a9b9657fea219e240b57c8d07b971f06/apple-touch-icon.png",
   "image": "https://app.ashbyhq.com/api/images/org-theme-social/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/522bcfa6-d049-4c96-9bdd-106a6700a731.png"
  },
  "muse-spark-open-kernel-challenge": {
@@ -3948,7 +3948,7 @@
   "verifie": "2026-12-04",
   "status": 200,
   "logo": "https://nano-gpt.com/favicon/apple-touch-icon.png",
-  "image": "https://nano-gpt.com/og/home.png?v=2dbf5f87"
+  "image": "https://nano-gpt.com/og/home.png?v=683576d8"
  },
  "uncensoredllm-ai": {
   "verifie": "2026-12-04",
@@ -4436,7 +4436,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-04",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/170938a7f912bab4a79d58cbfaf2013f8f346cfb/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/d34e1f1d81cbacc19b3a65a3aee59ce613b279e2/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-04",
@@ -4522,7 +4522,9 @@
  },
  "scaleway": {
   "verifie": "2026-12-04",
-  "status": 403
+  "status": 200,
+  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
+  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
  },
  "runpod": {
   "verifie": "2026-12-04",
@@ -5454,5 +5456,11 @@
   "status": 200,
   "logo": "https://www.kimi.ai/favicon.ico?favicon.36c2dc54.ico",
   "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/2001b388cf74b0feceeb9cd93fefef5d.webp"
+ },
+ "wiro": {
+  "verifie": "2026-12-04",
+  "status": 200,
+  "logo": "https://wiro.ai/images/favicon/apple-icon-57x57.png?v=2",
+  "image": "https://wiro.ai/images/og/default.jpg"
  }
 }
