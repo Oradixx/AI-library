@@ -747,7 +747,7 @@
    ]
   },
   "amd-developer-cloud": {
-   "_src": "b8f7458a1d",
+   "_src": "23e1819f57",
    "accroche": "AMD Instinct GPUs in the cloud, with $100 in credit for members of AMD's free developer program",
    "description": "Online access to AMD Instinct GPUs (MI300X and later) with ROCm preinstalled and Python notebooks in the browser. Joining the AMD AI Developer Program is free and gives starting credit, training and ROCm certification; beyond that, you rent the same GPUs pay-as-you-go at DigitalOcean or Vultr.",
    "usage": [
@@ -755,7 +755,7 @@
     "Check that a project runs on ROCm",
     "Compare AMD and NVIDIA on your own workload"
    ],
-   "offre": "AMD AI Developer Program members (free): one starting credit of your choice, either $100 on AMD Developer Cloud (about 50 hours), $50 at Fireworks AI, or Token Lab points; terms on AMD's page.",
+   "offre": "AMD AI Developer Program members (free): $100 of credit on AMD Developer Cloud (about 50 hours) or instant API access through Token Lab; terms on AMD's page.",
    "liens": [
     "AMD AI Developer Program"
    ]
@@ -6242,10 +6242,10 @@
    ]
   },
   "kilo-code": {
-   "_src": "61cc1b396d",
+   "_src": "09ce2da4b8",
    "accroche": "Open-source code agent as VS Code, JetBrains extension and CLI, with your model of choice",
    "description": "Open-source code agent available as VS Code and JetBrains extension and CLI. It modifies code and runs commands from an instruction, with the chosen model provider. The Kilo-Org/kilocode repository is MIT licensed.",
-   "offre": "Extension and CLI are free; you pay for model usage at the provider's rates. Paid plans (Teams, Kilo Pass): rates vary by source, check kilocode.ai/pricing. According to a third-party guide, the \"Auto Free\" tier may route to providers that log prompts: not for confidential code.",
+   "offre": "Free extension and CLI; you pay model usage at the provider's price. Paid plans (Teams, Kilo Pass) to check on kilocode.ai/pricing. Open source projects: 15 to 25 Enterprise seats, up to $200 of credits per month and code reviews, on application.",
    "usage": [
     "Fix a bug in an existing repository from VS Code",
     "Run a code agent in the terminal",
@@ -6336,13 +6336,13 @@
    ]
   },
   "koyeb": {
-   "_src": "657c5f3804",
-   "accroche": "Application hosting with a small free instance in Frankfurt",
-   "description": "Application hosting platform with a small free instance of 512 MB and 0.1 vCPU located in Frankfurt. Suitable for a small API, a lightweight site, or a service deployed from a GitHub repository.",
-   "offre": "Free instance (0.25 vCPU, 1 GB); too small for Hermes. GPUs from $0.50/hour. Early-stage startups: up to $30,000 in credits. Koyeb is joining Mistral AI.",
+   "_src": "c89043b772",
+   "accroche": "Serverless app and GPU hosting, billed per second, in Europe and the US",
+   "description": "Serverless app and GPU hosting platform (from RTX 4000 to B200), deployed from a GitHub repository or a container, with autoscaling and scale-to-zero. Regions in Frankfurt, Washington and Singapore. The old small free instance no longer appears on the pricing page.",
+   "offre": "The pricing page no longer shows a free web instance: plans from $29/month plus compute ($10 of compute included). Free Postgres database (0.25 vCPU, 1 GB, 5 h of activity). GPUs from $0.50/hour. Early-stage startups: up to $30,000 in credits. Koyeb is joining Mistral AI.",
    "usage": [
-    "Host a small API or a lightweight site",
-    "Deploy a service in Europe from a GitHub repository"
+    "Host an API or a site from a GitHub repository",
+    "Serve a model on a GPU billed per second"
    ]
   },
   "kreuzberg-dev-kreuzberg": {
@@ -6591,10 +6591,10 @@
    ]
   },
   "lightning-ai": {
-   "_src": "ffa840514f",
+   "_src": "79b1157a81",
    "accroche": "Online development studios with GPU and free monthly credits",
    "description": "Online development studios with GPU accompanied by free monthly credits. They allow training or testing a model on GPU and keeping a CPU Studio for daily development. Free plan.",
-   "offre": "15 credits/month (~22 h of T4) + 1 CPU Studio.",
+   "offre": "Free (students and hobbyists): up to 50 free GPU hours, up to 30 credits to start, 1 free Studio that restarts every 4 hours; phone number required, no card. Then billed per second (T4 at $0.55/hour). Pro at $20/month billed yearly.",
    "usage": [
     "Train or test a model on GPU online",
     "Keep a CPU Studio for daily development"
@@ -7373,7 +7373,7 @@
    ]
   },
   "microsoft-azure": {
-   "_src": "71d19999a9",
+   "_src": "07b37bbf50",
    "accroche": "Microsoft's cloud with $200 in credit for 30 days and more than 65 services free every month",
    "description": "Microsoft's cloud: virtual machines, containers, databases, GPUs, AI services (Azure OpenAI, AI Foundry, AI Search). The free account gives credit to spend on the whole catalog for 30 days, then keeps monthly free amounts on more than 65 services. Students have a separate offer with no credit card.",
    "usage": [
@@ -7381,7 +7381,7 @@
     "Host a small service within the free amounts",
     "Compare Azure with other clouds before a project"
    ],
-   "offre": "New customers: $200 in credit to use within 30 days, plus more than 65 always-free services within their limits; card required (temporary $1 authorization), nothing is charged unless you move to pay-as-you-go. Startups: up to $150,000 in credits with Microsoft for Startups ($5,000 once the company is verified). Students: see Azure for Students.",
+   "offre": "New customers: $200 in credit to use within 30 days, plus more than 65 always-free services within their limits; card required (temporary $1 authorization), nothing is charged unless you move to pay-as-you-go. Startups: $1,000 right away then up to $5,000 after verification (Azure for Startups), and up to $150,000 over time with Microsoft for Startups. Students: see Azure for Students.",
    "liens": [
     "Microsoft for Startups"
    ]
@@ -10920,10 +10920,10 @@
    ]
   },
   "supermemory": {
-   "_src": "b0ba9e42c8",
+   "_src": "3920c19889",
    "accroche": "Memory service that serves as a second brain for agents",
    "description": "Memory service that serves as a second brain for agents: store notes and documents so an agent can find them. Gives an agent access to its past knowledge. Freemium.",
-   "offre": "",
+   "offre": "Free with $5 of credits per month; Pro at $19/month ($20 of usage included), Max at $100/month, Scale at $399/month. Startups and academic research teams: Scale free for three months.",
    "usage": [
     "Store notes and documents for an agent to find",
     "Give an agent access to its past knowledge"
@@ -11280,10 +11280,10 @@
    "nom": "Tinybird skills"
   },
   "tinyfish": {
-   "_src": "2c6d66a08b",
+   "_src": "51903e4cef",
    "accroche": "Service of agents that navigate and act on websites",
    "description": "Service of agents that navigate and act on websites. Allows entrusting repetitive tasks on sites to an agent or automatically collecting information from multiple sites. Freemium.",
-   "offre": "",
+   "offre": "Students at any school in any country: $35 of automatic credit with a recognized university address, plus bounties (gift cards) for approved builds.",
    "usage": [
     "Entrust repetitive tasks on websites to an agent",
     "Collect information from multiple sites automatically"
@@ -11749,10 +11749,10 @@
    ]
   },
   "v0-vercel": {
-   "_src": "9376ae540c",
+   "_src": "62e299061a",
    "accroche": "Generates React web interfaces from a description with code to integrate",
    "description": "v0 by Vercel creates web interfaces from text or image and produces code ready to integrate into a project. The free plan includes credits on signup and daily credits; the Plus offer is paid per user.",
-   "offre": "Free: $5 in credits at sign-up and $2 of daily credits per user; Plus at $30/user/month with $30 of monthly credits included (official page). Students at a listed school (mostly US): one year of v0 free.",
+   "offre": "Free: $5 of one-time credits at sign-up, 7 messages per day, deploy to Vercel. Plus at $30/user/month with $30 of monthly credits and $2 of free credits each day you log in. Students at a listed school (mostly US): one year of v0 free.",
    "usage": [
     "Prototype a homepage from a description",
     "Turn a mockup into React components to integrate into a project",
@@ -12065,6 +12065,20 @@
     "Connect a personal server to a laptop",
     "Create a tunnel to a home network",
     "Add a simple VPN to a VPS"
+   ]
+  },
+  "wiro": {
+   "_src": "9c22aa5f32",
+   "accroche": "Over 1,000 image, video, audio, 3D and text models through a single API, with up to $200 free for students",
+   "description": "Platform that gathers over 1,000 models (FLUX, Nano Banana, Seedance, Sora 2, Veo 3.1, language models…) behind one API and a browser Studio. The OpenAI-compatible endpoint (llm.wiro.ai/v1) works with existing SDKs, Cursor or VS Code, and an MCP server lets you run the models from your editor. Each run is logged with its exact cost.",
+   "usage": [
+    "Generate images, videos or voices for a course project with the student credit",
+    "Compare a dozen models on the same task",
+    "Connect your editor to many models with a single key"
+   ],
+   "offre": "Pay-as-you-go, priced per model. Students enrolled in higher education: up to $200 in credits valid for 12 months, on application with a school address.",
+   "liens": [
+    "Student offer"
    ]
   },
   "wonder-studios": {

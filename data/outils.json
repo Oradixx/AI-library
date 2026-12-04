@@ -2543,12 +2543,12 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://www.koyeb.com",
   "tarif": [
-   "Gratuit",
+   "Payant",
    "Crédits"
   ],
   "statut": "Noté",
-  "description": "Plateforme d'hébergement d'applications avec une petite instance gratuite, de 512 Mo et 0,1 vCPU, située à Francfort. Elle convient à une petite API, à un site léger ou à un service déployé depuis un dépôt GitHub.",
-  "offre": "Instance gratuite (0,25 vCPU, 1 Go) ; trop petite pour Hermes. GPU dès 0,50 $/heure. Startups en démarrage : jusqu'à 30 000 $ de crédits. Koyeb rejoint Mistral AI.",
+  "description": "Plateforme d'hébergement d'applications et de GPU sans serveur (de la RTX 4000 au B200), déployés depuis un dépôt GitHub ou un conteneur, avec mise à l'échelle automatique et mise en veille. Régions à Francfort, Washington et Singapour. L'ancienne petite instance gratuite n'apparaît plus sur la page des tarifs.",
+  "offre": "La page des tarifs n'affiche plus d'instance web gratuite : formules dès 29 $/mois plus le calcul (10 $ de calcul inclus). Base Postgres gratuite (0,25 vCPU, 1 Go, 5 h d'activité). GPU dès 0,50 $/heure. Startups en démarrage : jusqu'à 30 000 $ de crédits. Koyeb rejoint Mistral AI.",
   "licence": "",
   "tags": [
    "paas"
@@ -2556,10 +2556,10 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "koyeb",
-  "accroche": "Hébergement d'applications avec une petite instance gratuite à Francfort",
+  "accroche": "Hébergement d'applications et GPU sans serveur, à la seconde, en Europe et aux États-Unis",
   "usage": [
-   "Héberger une petite API ou un site léger",
-   "Déployer un service en Europe depuis un dépôt GitHub"
+   "Héberger une API ou un site depuis un dépôt GitHub",
+   "Servir un modèle sur GPU facturé à la seconde"
   ],
   "coeur": false,
   "lot": 1
@@ -2970,11 +2970,12 @@
   "theme": "GPU et calcul cloud",
   "url": "https://lightning.ai",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Studios de développement en ligne avec GPU, accompagnés de crédits mensuels offerts. Ils permettent d'entraîner ou de tester un modèle sur GPU et de garder un Studio CPU pour le développement courant. Formule gratuite.",
-  "offre": "15 crédits/mois (~22 h de T4) + 1 Studio CPU.",
+  "offre": "Gratuit (étudiants et amateurs) : jusqu'à 50 heures de GPU offertes, jusqu'à 30 crédits au départ, 1 Studio gratuit qui redémarre toutes les 4 heures ; téléphone demandé, pas de carte. Ensuite paiement à la seconde (T4 à 0,55 $/heure). Pro à 20 $/mois en annuel.",
   "licence": "",
   "tags": [
    "gpu"
@@ -5305,7 +5306,7 @@
   ],
   "statut": "Noté",
   "description": "Service de mémoire qui sert de second cerveau aux agents : on y stocke notes et documents pour qu'un agent puisse les retrouver. Il donne à un agent l'accès à ses connaissances passées. Formule freemium.",
-  "offre": "",
+  "offre": "Gratuit avec 5 $ de crédits par mois ; Pro à 19 $/mois (20 $ d'usage inclus), Max à 100 $/mois, Scale à 399 $/mois. Startups et équipes de recherche universitaires : Scale gratuit pendant trois mois.",
   "licence": "",
   "tags": [
    "mémoire"
@@ -6440,11 +6441,12 @@
   "theme": "Navigation web et pilotage d'écran",
   "url": "https://www.tinyfish.ai",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Service d'agents qui naviguent et agissent sur des sites web. Il permet de confier à un agent une tâche répétitive sur des sites, ou de collecter automatiquement des informations sur plusieurs sites. Formule freemium.",
-  "offre": "",
+  "offre": "Étudiants de toute école et tout pays : 35 $ de crédit automatique avec une adresse universitaire reconnue, plus des primes (cartes cadeaux) pour les projets validés.",
   "licence": "",
   "tags": [
    "outils"
@@ -24316,7 +24318,7 @@
   ],
   "statut": "Noté",
   "description": "Agent de code open source disponible en extension VS Code et JetBrains et en CLI. Il modifie le code et lance des commandes à partir d'une consigne, avec le fournisseur de modèle choisi. Le dépôt Kilo-Org/kilocode est sous licence MIT.",
-  "offre": "Extension et CLI gratuites ; on paie l'usage du modèle au tarif du fournisseur. Formules payantes (Teams, Kilo Pass) : tarifs variables selon les sources, à vérifier sur kilocode.ai/pricing. Selon un guide tiers, le palier « Auto Free » peut router vers des fournisseurs qui journalisent les prompts : pas de code confidentiel.",
+  "offre": "Extension et CLI gratuites ; on paie l'usage du modèle au tarif du fournisseur. Formules payantes (Teams, Kilo Pass) à vérifier sur kilocode.ai/pricing. Projets open source : de 15 à 25 sièges Enterprise, jusqu'à 200 $ de crédits par mois et revues de code, sur candidature.",
   "licence": "MIT",
   "tags": [
    "agent-de-code",
@@ -25700,7 +25702,7 @@
   ],
   "statut": "Noté",
   "description": "v0, de Vercel, crée des interfaces web à partir d'un texte ou d'une image et produit du code prêt à intégrer dans un projet. Le plan gratuit inclut des crédits à l'inscription et des crédits quotidiens ; l'offre Plus est payante par utilisateur.",
-  "offre": "Gratuit : 5 $ de crédits à l'inscription et 2 $ de crédits quotidiens par utilisateur ; Plus à 30 $/utilisateur/mois avec 30 $ de crédits mensuels inclus (page officielle). Étudiants d'une école de la liste (surtout américaines) : un an de v0 offert.",
+  "offre": "Gratuit : 5 $ de crédits uniques à l'inscription, 7 messages par jour, déploiement sur Vercel. Plus à 30 $/utilisateur/mois avec 30 $ de crédits mensuels et 2 $ de crédits offerts chaque jour de connexion. Étudiants d'une école de la liste (surtout américaines) : un an de v0 offert.",
   "licence": "",
   "tags": [
    "génération ui",
@@ -30716,7 +30718,7 @@
    "Héberger un petit service dans les montants gratuits",
    "Comparer Azure aux autres clouds avant un projet"
   ],
-  "offre": "Nouveaux clients : 200 $ de crédit à utiliser en 30 jours, plus de 65 services toujours gratuits dans leurs limites ; carte demandée (autorisation temporaire de 1 $), rien n'est facturé sans passage au paiement à l'usage. Startups : jusqu'à 150 000 $ de crédits avec Microsoft for Startups (5 000 $ dès la vérification de l'entreprise). Étudiants : voir Azure for Students.",
+  "offre": "Nouveaux clients : 200 $ de crédit à utiliser en 30 jours, plus de 65 services toujours gratuits dans leurs limites ; carte demandée (autorisation temporaire de 1 $), rien n'est facturé sans passage au paiement à l'usage. Startups : 1 000 $ immédiatement puis jusqu'à 5 000 $ après vérification (Azure for Startups), et jusqu'à 150 000 $ au fil du programme Microsoft for Startups. Étudiants : voir Azure for Students.",
   "tags": [
    "cloud",
    "microsoft",
@@ -30828,7 +30830,7 @@
    "Vérifier qu'un projet tourne sous ROCm",
    "Comparer AMD et NVIDIA sur sa propre charge"
   ],
-  "offre": "Membres de l'AMD AI Developer Program (gratuit) : un crédit de départ au choix, soit 100 $ sur AMD Developer Cloud (environ 50 heures), soit 50 $ chez Fireworks AI, soit des points Token Lab ; conditions sur la page AMD.",
+  "offre": "Membres de l'AMD AI Developer Program (gratuit) : 100 $ de crédit sur AMD Developer Cloud (environ 50 heures) ou un accès API immédiat par Token Lab ; conditions sur la page AMD.",
   "tags": [
    "gpu",
    "crédits",
@@ -31242,6 +31244,45 @@
   "licence": "",
   "statut": "Noté",
   "slug": "kimi-for-science",
+  "coeur": false,
+  "lot": 17
+ },
+ {
+  "nom": "Wiro",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://wiro.ai",
+  "tarif": [
+   "Payant",
+   "Étudiant"
+  ],
+  "integrations": [
+   "mcp"
+  ],
+  "accroche": "Plus de 1 000 modèles d'image, vidéo, audio, 3D et texte par une seule API, avec jusqu'à 200 $ offerts aux étudiants",
+  "description": "Plateforme qui regroupe plus de 1 000 modèles (FLUX, Nano Banana, Seedance, Sora 2, Veo 3.1, modèles de langage…) derrière une API et un Studio dans le navigateur. Le point d'accès compatible OpenAI (llm.wiro.ai/v1) fonctionne avec les SDK existants, Cursor ou VS Code, et un serveur MCP permet de lancer les modèles depuis son éditeur. Chaque exécution est journalisée avec son coût exact.",
+  "usage": [
+   "Générer images, vidéos ou voix pour un projet de cours avec le crédit étudiant",
+   "Comparer une dizaine de modèles sur la même tâche",
+   "Brancher son éditeur sur de nombreux modèles par une seule clé"
+  ],
+  "offre": "Paiement à l'usage, prix par modèle. Étudiants inscrits dans le supérieur : jusqu'à 200 $ de crédits valables 12 mois, sur candidature avec une adresse scolaire.",
+  "tags": [
+   "api",
+   "image",
+   "vidéo",
+   "étudiant"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "statut": "Noté",
+  "liens": [
+   {
+    "label": "Offre étudiante",
+    "url": "https://wiro.ai/student"
+   }
+  ],
+  "slug": "wiro",
   "coeur": false,
   "lot": 17
  }

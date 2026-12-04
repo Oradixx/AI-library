@@ -1,4 +1,4 @@
-# AI library : index complet (1100 outils)
+# AI library : index complet (1101 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -186,7 +186,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Scrapling — Outil de scraping web que Claude peut utiliser pour lire des pages. Gratuit, Open source. [Agent : Skill, Serveur MCP] https://github.com/D4Vinci/Scrapling (scrapling)
 - Stagehand — Framework de Browserbase pour piloter un navigateur en mêlant code et langage naturel. Gratuit, Open source. https://www.stagehand.dev (stagehand)
 - Strawberry 1.0 — Navigateur web avec IA intégrée, pensé pour le travail en équipe. Payant. (strawberry-1-0)
-- TinyFish — Service d'agents qui naviguent et agissent sur des sites web. Freemium. https://www.tinyfish.ai (tinyfish)
+- TinyFish — Service d'agents qui naviguent et agissent sur des sites web. Freemium, Étudiant. https://www.tinyfish.ai (tinyfish)
 
 ### Connecteurs, MCP et intégrations
 
@@ -503,6 +503,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - SambaNova — Service d'inférence rapide, avec un quota quotidien par modèle. Gratuit. https://cloud.sambanova.ai (sambanova)
 - SiliconFlow — API pas chère pour DeepSeek, Qwen et 200 autres modèles. Payant. https://www.siliconflow.com (siliconflow)
 - Together AI — API pour modèles open source, facturée au million de jetons, avec fine-tuning. Payant, Crédits. https://www.together.ai (together-ai)
+- Wiro — Plus de 1 000 modèles d'image, vidéo, audio, 3D et texte par une seule API, avec jusqu'à 200 $ offerts aux étudiants. Payant, Étudiant. [Agent : Serveur MCP] https://wiro.ai (wiro)
 
 ### Accès API gratuits et quotas
 
@@ -592,7 +593,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Hugging Face Spaces — Hébergement de démos d'IA et de sites statiques sur Hugging Face. Freemium. https://huggingface.co/spaces (hugging-face-spaces)
 - InstaBox — Machine cloud gratuite pour des sessions de travail limitées dans le temps. Freemium. [Agent : Skill, Serveur MCP] https://instabox.sh (instabox)
 - Kimsufi — Serveurs dédiés d'entrée de gamme d'OVHcloud, dès 16,99 € HT par mois. Payant. Déclinaison de OVHcloud. https://www.kimsufi.com/fr/ (kimsufi)
-- Koyeb — Hébergement d'applications avec une petite instance gratuite à Francfort. Gratuit, Crédits. https://www.koyeb.com (koyeb)
+- Koyeb — Hébergement d'applications et GPU sans serveur, à la seconde, en Europe et aux États-Unis. Payant, Crédits. https://www.koyeb.com (koyeb)
 - Microsoft Azure — Cloud de Microsoft avec 200 $ de crédit pendant 30 jours et plus de 65 services gratuits chaque mois. Crédits, Payant. https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account (microsoft-azure)
 - Netlify — Hébergement de sites statiques et de fonctions, déployés depuis Git. Freemium. [Agent : Serveur MCP] https://www.netlify.com (netlify)
 - Northflank — Plateforme d'hébergement avec services toujours actifs, base de données et cron, sans carte. Gratuit. https://northflank.com (northflank)
@@ -615,7 +616,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Google Colab — Notebooks Python en ligne de Google, avec accès possible à un GPU T4. Gratuit. https://colab.research.google.com (google-colab)
 - Kaggle — Notebooks gratuits avec GPU, jeux de données et compétitions de data science. Gratuit. https://www.kaggle.com (kaggle)
 - Lambda Cloud — Instances GPU à la demande pour entraîner et servir des modèles. Payant, Crédits. https://lambda.ai (lambda-cloud)
-- Lightning AI — Studios de développement en ligne avec GPU et crédits mensuels offerts. Freemium. https://lightning.ai (lightning-ai)
+- Lightning AI — Studios de développement en ligne avec GPU et crédits mensuels offerts. Freemium, Crédits. https://lightning.ai (lightning-ai)
 - Modal — Calcul GPU sans serveur et bacs à sable, lancés depuis du code Python. Crédits. https://modal.com (modal)
 - Nebius — Cloud IA européen (GPU, Token Factory) avec 25 $ de GPU et 25 $ d'inférence offerts par son programme gratuit. Crédits, Payant. https://nebius.com (nebius)
 - nvdriver (QuixiAI) — Pilote NVIDIA open source en Rust qui débloque P2P et performances sur Linux. Gratuit, Open source. https://github.com/QuixiAI/nvdriver (nvdriver)
