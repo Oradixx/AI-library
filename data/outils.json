@@ -1175,12 +1175,12 @@
   "theme": "Agents de code (IDE et terminal)",
   "url": "https://mistral.ai",
   "tarif": [
-   "Étudiant",
-   "Payant"
+   "Freemium",
+   "Étudiant"
   ],
   "statut": "Noté",
   "description": "Mistral Vibe (ex-Le Chat) : chat IA et agent de code de Mistral, en appli de bureau et en CLI. Produit, modèle et inférence européens.",
-  "offre": "Plan éducation à 5,99 $/mois. Le mois de Vibe Pro offert avec le code MISTRALVIBE n'est plus disponible (signalé le 4 déc. 2026).",
+  "offre": "Plan Free : chat, recherches et sessions de code limitées, avec environ 8,50 € de crédit d'usage par mois affiché dans le compte (relevé le 4 déc. 2026). Plan éducation à 5,99 $/mois. Le mois de Vibe Pro offert avec le code MISTRALVIBE n'est plus disponible.",
   "licence": "",
   "tags": [
    "mistral",
@@ -1192,7 +1192,7 @@
   "slug": "mistral-vibe",
   "accroche": "Agent de code de Mistral pour écrire et corriger du code",
   "usage": [
-   "Coder avec un modèle européen de Mistral",
+   "Coder avec un modèle européen de Mistral, gratuitement dans la limite du crédit mensuel",
    "Profiter du plan éducation pour un usage étudiant"
   ],
   "coeur": false,
