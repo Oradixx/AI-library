@@ -239,7 +239,8 @@
   "multi-modèles": "multi-model",
   "pas cher": "cheap",
   "bureau": "desktop",
-  "quotas": "quotas"
+  "quotas": "quotas",
+  "serveur dédié": "dedicated server"
  },
  "outils": {
   "26-routeurs-llm-injectent-des-outils-malveillants": {
@@ -6037,6 +6038,17 @@
     "Integrate Kimi K3 into a model cascade"
    ]
   },
+  "kimsufi": {
+   "_src": "a954494ab0",
+   "accroche": "OVHcloud's entry-level dedicated servers, from €16.99 excl. VAT a month",
+   "description": "OVHcloud brand for cheap dedicated servers aimed at simple projects: a whole physical machine, with no neighbors, older processors but plenty of RAM for the price (for example 32 GB). The SYS and Rise ranges step up in power for professional use.",
+   "usage": [
+    "Run several agents and services on a dedicated machine with 32 GB of RAM",
+    "Host a game server, a remote NAS or a VPN",
+    "Get a whole machine rather than a shared VPS"
+   ],
+   "offre": "KS servers from €16.99 excl. VAT/month (Gravelines); KS-A (i7, 32 GB, 480 GB) at €54.99 excl. VAT; SYS range from €39.99 excl. VAT, Rise from €56.99 excl. VAT."
+  },
   "kiro": {
    "_src": "dbe6e022a8",
    "accroche": "AWS IDE and CLI for coding with agents from specifications",
@@ -8590,14 +8602,70 @@
    ]
   },
   "ovh-vps": {
-   "_src": "5704c529ca",
-   "accroche": "Virtual private server running Debian at OVHcloud, French host",
-   "description": "Virtual private server running Debian at OVHcloud, a French host. Allows hosting your services with a French provider and managing a complete Debian server. Paid offer.",
-   "offre": "",
+   "_src": "bc3a747711",
+   "accroche": "OVHcloud virtual private servers, from €3.81 excl. VAT a month with unlimited traffic",
+   "description": "OVHcloud's VPS range, from the French hosting provider: Linux (Debian, Ubuntu…) or Windows virtual machines, with unlimited traffic, daily backup included and NVMe SSDs. From VPS-1 (2 vCores, 4 GB RAM, 40 GB) to VPS-4 (8 vCores, 24 GB, 200 GB). It lets you run a full server with a European provider.",
+   "offre": "VPS-1 from €3.81 excl. VAT/month (€4.57 incl. VAT), VPS-2 from €7.21 excl. VAT, VPS-3 from €10.40 excl. VAT, VPS-4 from €19.96 excl. VAT. Daily backup included; snapshots from €0.30 excl. VAT/month.",
    "usage": [
-    "Host services with a French provider",
-    "Manage a complete Debian server"
+    "Host an always-on agent like Hermes on 4 GB of RAM for under €5 a month",
+    "Host your services with a French provider",
+    "Run a full Linux server"
    ]
+  },
+  "ovhcloud": {
+   "_src": "6a666cbe21",
+   "accroche": "French cloud: VPS, dedicated servers, GPUs and AI APIs, with €200 in credit on the first Public Cloud project",
+   "description": "Leading European hosting provider, with its own data centers (Roubaix, Gravelines, Strasbourg…): VPS, dedicated servers (Kimsufi, SYS, Rise), Public Cloud (instances, Kubernetes, storage, managed databases), NVIDIA GPUs, AI services (AI Endpoints, AI Notebooks, AI Training, AI Deploy), web hosting and domain names. Services certified ISO 27001, SOC 2 and HDS. An MCP server lets you manage your account from an AI agent.",
+   "usage": [
+    "Try GPUs, AI Notebooks or AI Endpoints with the first Public Cloud project credit",
+    "Host an agent or a service with a European provider",
+    "Keep your data in Europe for a sensitive project"
+   ],
+   "offre": "€200 in free credit when you create your first Public Cloud project (once per account, valid for 1 month after activation, Public Cloud services only). Everything else is paid: VPS from €3.81 excl. VAT/month, Kimsufi servers from €16.99 excl. VAT/month, GPUs from €0.75 excl. VAT/hour."
+  },
+  "ovhcloud-ai-endpoints": {
+   "_src": "32f7681080",
+   "accroche": "OVHcloud's OpenAI-compatible API for 33 open models hosted in Europe, with no data retention",
+   "description": "OVHcloud's inference service: an OpenAI-compatible API for 33 open-weight models (text, code, vision, embeddings, voice, moderation), hosted and operated in the European Union. Data is not used for training and only billing information is kept. A catalog with a playground lets you try models without signing up. Certified ISO 27001, SOC 2 Type II and HDS.",
+   "usage": [
+    "Call Qwen3.6 or Mistral Small from an agent with data that stays in Europe",
+    "Try a model for free in the playground before integrating it",
+    "Add text-to-speech or moderation without paying"
+   ],
+   "offre": "Free playground with no sign-up. A few free models (Olala, Qwen3Guard, Riva text-to-speech). Others per million tokens, for example qwen3.6-35b-a3b at €0.17 input and €1.15 output, Mistral-Small-3.2 at €0.09 and €0.28. Usable with the €200 credit of the first Public Cloud project."
+  },
+  "ovhcloud-ai-notebooks": {
+   "_src": "fd27e1b90f",
+   "accroche": "Managed Jupyter or VS Code notebooks on GPU at OVHcloud, started in seconds",
+   "description": "OVHcloud's fully managed notebooks: Jupyter or VS Code preconfigured for the main machine learning frameworks, on CPU or GPU, billed by use. The same range includes AI Training (training runs launched as jobs) and AI Deploy (serving a model), plus quantum notebooks.",
+   "usage": [
+    "Follow a machine learning course on a GPU notebook without installing anything",
+    "Run a training as a job with AI Training",
+    "Serve a model with AI Deploy"
+   ],
+   "offre": "Billed by use according to the resource (CPU or GPU). Usable with the €200 credit of the first Public Cloud project."
+  },
+  "ovhcloud-cloud-gpu": {
+   "_src": "5c999e7a94",
+   "accroche": "Hourly NVIDIA GPU instances at OVHcloud, from the L4 to the H200, hosted in Europe",
+   "description": "GPU instances from OVHcloud's Public Cloud, billed by the hour: NVIDIA L4, L40S, H100, H200 and 8-GPU servers, for inference, training, rendering or remote desktop. Hosted in OVHcloud's data centers, certified ISO 27001 and HDS. Limited stock on the largest models.",
+   "usage": [
+    "Fine-tune on an H100 in Europe",
+    "Serve an open model on a cheap L4",
+    "Try a GPU with the €200 credit of the first Public Cloud project"
+   ],
+   "offre": "L4 from €0.75 excl. VAT/hour, L40S from €1.40, H100 from €2.80, H200 from €42 excl. VAT/hour for 8 GPUs. €200 credit on the first Public Cloud project."
+  },
+  "ovhcloud-hebergement-web": {
+   "_src": "0a9fd24838",
+   "accroche": "OVHcloud shared web hosting, free for one page with a domain name, with the domain free the 1st year",
+   "description": "OVHcloud shared web hosting with one-click WordPress or Joomla!, Git, SSL certificates, backups and unlimited traffic. A minimal free hosting (one page, 100 MB, one email address) comes with every domain name bought at OVHcloud, and the paid plans include the domain name free the first year.",
+   "usage": [
+    "Put a showcase site or portfolio online with your own domain name",
+    "Install WordPress in one click",
+    "Get an email address with your name"
+   ],
+   "offre": "Free (1 page, 100 MB, 1 email) with a domain name bought at OVHcloud. Starter €1.59 excl. VAT/month (€22.90 incl. VAT the 1st year, then €37.30 incl. VAT/year), Perso €2.99 excl. VAT/month, with the domain free the 1st year."
   },
   "owasp-www-project-agentic-skills-top-10": {
    "_src": "ca63f4b8cb",

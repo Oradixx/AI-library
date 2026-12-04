@@ -2705,25 +2705,25 @@
    "Payant"
   ],
   "statut": "",
-  "description": "Serveur privé virtuel sous Debian chez OVHcloud, hébergeur français. Il permet d'héberger ses services chez un fournisseur français et d'administrer un serveur Debian complet. Offre payante.",
-  "offre": "",
+  "description": "Gamme VPS d'OVHcloud, hébergeur français : machines virtuelles sous Linux (Debian, Ubuntu…) ou Windows, avec trafic illimité, sauvegarde quotidienne incluse et SSD NVMe. De VPS-1 (2 vCores, 4 Go de RAM, 40 Go) à VPS-4 (8 vCores, 24 Go, 200 Go). Il permet d'administrer un serveur complet chez un fournisseur européen.",
+  "offre": "VPS-1 dès 3,81 € HT/mois (4,57 € TTC), VPS-2 dès 7,21 € HT, VPS-3 dès 10,40 € HT, VPS-4 dès 19,96 € HT. Sauvegarde quotidienne incluse ; snapshots dès 0,30 € HT/mois.",
   "licence": "",
   "tags": [
-   "vps"
+   "vps",
+   "europe"
   ],
   "source": "Documents et fil",
   "post": "",
   "slug": "ovh-vps",
-  "accroche": "Serveur privé virtuel sous Debian chez OVHcloud, hébergeur français",
+  "accroche": "Serveurs privés virtuels d'OVHcloud, dès 3,81 € HT par mois avec trafic illimité",
   "usage": [
+   "Héberger un agent permanent comme Hermes sur 4 Go de RAM pour moins de 5 € par mois",
    "Héberger ses services chez un fournisseur français",
-   "Administrer un serveur Debian complet"
+   "Administrer un serveur Linux complet"
   ],
   "coeur": false,
   "lot": 1,
-  "integrations": [
-   "mcp"
-  ]
+  "famille": "ovhcloud"
  },
  {
   "nom": "Fly.io",
@@ -29788,6 +29788,185 @@
   "source": "Inventaire personnel",
   "post": "",
   "slug": "yt-dlp",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OVHcloud",
+  "slug": "ovhcloud",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.ovhcloud.com/fr/public-cloud/",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "accroche": "Cloud français : VPS, serveurs dédiés, GPU et API d'IA, avec 200 € de crédit sur le premier projet Public Cloud",
+  "description": "Premier hébergeur européen, avec ses propres centres de données (Roubaix, Gravelines, Strasbourg…) : VPS, serveurs dédiés (Kimsufi, SYS, Rise), Public Cloud (instances, Kubernetes, stockage, bases gérées), GPU NVIDIA, services d'IA (AI Endpoints, AI Notebooks, AI Training, AI Deploy), hébergement web et noms de domaine. Services certifiés ISO 27001, SOC 2 et HDS. Un serveur MCP permet de piloter son compte depuis un agent IA.",
+  "usage": [
+   "Tester GPU, AI Notebooks ou AI Endpoints avec le crédit du premier projet Public Cloud",
+   "Héberger un agent ou un service chez un fournisseur européen",
+   "Garder ses données en Europe pour un projet sensible"
+  ],
+  "offre": "200 € de crédit offert à la création du premier projet Public Cloud (une fois par compte, valable 1 mois après activation, services Public Cloud seulement). Le reste est payant : VPS dès 3,81 € HT/mois, serveurs Kimsufi dès 16,99 € HT/mois, GPU dès 0,75 € HT/heure.",
+  "licence": "",
+  "tags": [
+   "cloud",
+   "europe",
+   "crédits",
+   "gpu"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "integrations": [
+   "mcp"
+  ],
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OVHcloud AI Endpoints",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://endpoints.ai.cloud.ovh.net/",
+  "tarif": [
+   "Gratuit",
+   "Payant"
+  ],
+  "famille": "ovhcloud",
+  "accroche": "API compatible OpenAI d'OVHcloud pour 33 modèles ouverts hébergés en Europe, sans conservation des données",
+  "description": "Service d'inférence d'OVHcloud : une API compatible OpenAI pour 33 modèles à poids ouverts (texte, code, vision, embeddings, voix, modération), hébergés et opérés dans l'Union européenne. Les données ne servent pas à l'entraînement et seules les informations de facturation sont conservées. Un catalogue avec bac à sable permet d'essayer les modèles sans inscription. Certifié ISO 27001, SOC 2 Type II et HDS.",
+  "usage": [
+   "Appeler Qwen3.6 ou Mistral Small depuis un agent avec des données qui restent en Europe",
+   "Tester gratuitement un modèle dans le bac à sable avant de l'intégrer",
+   "Ajouter de la synthèse vocale ou de la modération sans payer"
+  ],
+  "offre": "Bac à sable gratuit sans inscription. Quelques modèles gratuits (Olala, Qwen3Guard, synthèse vocale Riva). Les autres au million de tokens, par exemple qwen3.6-35b-a3b à 0,17 € en entrée et 1,15 € en sortie, Mistral-Small-3.2 à 0,09 € et 0,28 €. Utilisable avec le crédit de 200 € du premier projet Public Cloud.",
+  "licence": "",
+  "tags": [
+   "api",
+   "inférence",
+   "europe",
+   "gratuit"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ovhcloud-ai-endpoints",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OVHcloud Cloud GPU",
+  "theme": "GPU et calcul cloud",
+  "url": "https://www.ovhcloud.com/fr/public-cloud/gpu/",
+  "tarif": [
+   "Payant"
+  ],
+  "famille": "ovhcloud",
+  "accroche": "Instances GPU NVIDIA à l'heure chez OVHcloud, de la L4 à la H200, hébergées en Europe",
+  "description": "Instances GPU du Public Cloud d'OVHcloud, facturées à l'heure : NVIDIA L4, L40S, H100, H200 et serveurs à 8 GPU, pour l'inférence, l'entraînement, le rendu ou le bureau à distance. Hébergées dans les centres de données d'OVHcloud, certifiées ISO 27001 et HDS. Stock limité sur les plus gros modèles.",
+  "usage": [
+   "Faire un fine-tuning sur une H100 en Europe",
+   "Servir un modèle ouvert sur une L4 bon marché",
+   "Tester un GPU avec le crédit de 200 € du premier projet Public Cloud"
+  ],
+  "offre": "L4 dès 0,75 € HT/heure, L40S dès 1,40 €, H100 dès 2,80 €, H200 dès 42 € HT/heure pour 8 GPU. Crédit de 200 € sur le premier projet Public Cloud.",
+  "licence": "",
+  "tags": [
+   "gpu",
+   "cloud",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ovhcloud-cloud-gpu",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OVHcloud AI Notebooks",
+  "theme": "GPU et calcul cloud",
+  "url": "https://www.ovhcloud.com/fr/public-cloud/ai-notebooks/",
+  "tarif": [
+   "Payant"
+  ],
+  "famille": "ovhcloud",
+  "accroche": "Notebooks Jupyter ou VS Code gérés sur GPU chez OVHcloud, lancés en quelques secondes",
+  "description": "Notebooks entièrement gérés d'OVHcloud : Jupyter ou VS Code préconfigurés pour les principaux frameworks de machine learning, sur CPU ou GPU, facturés à l'usage. La même gamme compte AI Training (entraînements lancés comme des tâches) et AI Deploy (mise en service d'un modèle), ainsi que des notebooks quantiques.",
+  "usage": [
+   "Suivre un cours de machine learning sur un notebook GPU sans rien installer",
+   "Lancer un entraînement en tâche avec AI Training",
+   "Mettre un modèle en service avec AI Deploy"
+  ],
+  "offre": "Facturé à l'usage selon la ressource (CPU ou GPU). Utilisable avec le crédit de 200 € du premier projet Public Cloud.",
+  "licence": "",
+  "tags": [
+   "notebook",
+   "gpu",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ovhcloud-ai-notebooks",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "Kimsufi",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://www.kimsufi.com/fr/",
+  "tarif": [
+   "Payant"
+  ],
+  "famille": "ovhcloud",
+  "accroche": "Serveurs dédiés d'entrée de gamme d'OVHcloud, dès 16,99 € HT par mois",
+  "description": "Marque d'OVHcloud pour des serveurs dédiés bon marché destinés aux projets simples : une machine physique entière, sans voisin, avec des processeurs anciens mais beaucoup de RAM pour le prix (par exemple 32 Go). Les gammes SYS et Rise montent en puissance pour des usages professionnels.",
+  "usage": [
+   "Faire tourner plusieurs agents et services sur une machine dédiée avec 32 Go de RAM",
+   "Héberger un serveur de jeu, un NAS distant ou un VPN",
+   "Avoir une machine entière plutôt qu'un VPS partagé"
+  ],
+  "offre": "Serveurs KS dès 16,99 € HT/mois (Gravelines) ; KS-A (i7, 32 Go, 480 Go) à 54,99 € HT ; gamme SYS dès 39,99 € HT, Rise dès 56,99 € HT.",
+  "licence": "",
+  "tags": [
+   "serveur dédié",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "kimsufi",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 16
+ },
+ {
+  "nom": "OVHcloud Hébergement web",
+  "theme": "Sites, docs et publication web",
+  "url": "https://www.ovhcloud.com/fr/web-hosting/",
+  "tarif": [
+   "Gratuit",
+   "Payant"
+  ],
+  "famille": "ovhcloud",
+  "accroche": "Hébergement web mutualisé d'OVHcloud, gratuit pour une page avec un nom de domaine, avec domaine offert la 1re année",
+  "description": "Hébergement web mutualisé d'OVHcloud avec WordPress ou Joomla! en un clic, Git, certificats SSL, sauvegardes et trafic illimité. Un hébergement gratuit minimal (une page, 100 Mo, une adresse e-mail) est inclus avec chaque nom de domaine acheté chez OVHcloud, et les formules payantes offrent le nom de domaine la première année.",
+  "usage": [
+   "Mettre en ligne un site vitrine ou un portfolio avec son propre nom de domaine",
+   "Installer WordPress en un clic",
+   "Avoir une adresse e-mail à son nom"
+  ],
+  "offre": "Gratuit (1 page, 100 Mo, 1 e-mail) avec un nom de domaine acheté chez OVHcloud. Starter 1,59 € HT/mois (22,90 € TTC la 1re année, puis 37,30 € TTC/an), Perso 2,99 € HT/mois, avec domaine offert la 1re année.",
+  "licence": "",
+  "tags": [
+   "web",
+   "europe"
+  ],
+  "source": "Ajout éditorial",
+  "post": "",
+  "slug": "ovhcloud-hebergement-web",
   "statut": "Noté",
   "coeur": false,
   "lot": 16
