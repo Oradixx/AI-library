@@ -13222,30 +13222,33 @@
   ]
  },
  {
-  "nom": "Google Foresight",
-  "theme": "Moteurs d'inférence et bancs locaux",
+  "nom": "Google AI Edge Foresight",
+  "theme": "Utilitaires de poste et bureau",
   "url": "https://developers.google.com/edge/foresight",
   "tarif": [
-   "Gratuit",
-   "Open source"
+   "Gratuit"
   ],
   "statut": "Noté",
-  "description": "Outil de Google pour faire tourner l'IA directement sur l'appareil, sans serveur. Il permet d'exécuter un modèle d'IA sur l'appareil et de garder les données des utilisateurs sur leur appareil. Gratuit.",
-  "offre": "",
+  "description": "Appli macOS qui écoute la réunion en arrière-plan (visio ou en personne) : on note quelques mots-clés et Foresight en fait des notes propres à partir de la transcription. On lui donne ses dossiers de projet, Google Drive et son agenda ; il comprend documents, schémas et liens, répond aux questions par chat et peut répondre en direct pendant la réunion. Transcription, audio et fichiers restent sur le Mac ; propulsé par EmbeddingGemma 2.",
+  "offre": "Gratuit, sur macOS.",
   "licence": "",
   "tags": [
-   "inférence"
+   "réunion",
+   "notes",
+   "mac",
+   "on-device"
   ],
   "source": "Signets X",
   "post": "https://x.com/vijayshekhar/status/2108950810558386616",
   "slug": "google-foresight",
-  "accroche": "Outil Google pour faire tourner l'IA directement sur l'appareil",
+  "accroche": "Prise de notes de réunion locale sur Mac, qui enrichit vos notes rapides avec la transcription et vos fichiers",
   "usage": [
-   "Exécuter un modèle d'IA sur l'appareil, sans serveur",
-   "Garder les données des utilisateurs sur leur appareil"
+   "Prendre des notes de réunion sans quitter la discussion",
+   "Retrouver une information de ses dossiers pendant un appel"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "famille": "google-ai-edge"
  },
  {
   "nom": "inference-optimisation-skill",
@@ -32682,5 +32685,424 @@
   "slug": "juice-1",
   "coeur": false,
   "lot": 18
+ },
+ {
+  "nom": "Google AI Edge",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://developers.google.com/edge",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "La pile de Google pour faire tourner l'IA sur téléphone, navigateur, ordinateur et objets connectés",
+  "description": "Ensemble d'outils de Google pour l'IA sur l'appareil, sans serveur : MediaPipe pour ajouter des fonctions toutes faites (vision, texte, audio, recherche, décision), LiteRT pour exécuter ses propres modèles sur processeur, carte graphique ou NPU, LiteRT-LM pour les grands modèles de langage comme Gemma, plus des outils pour convertir, quantifier, visualiser et mesurer les modèles. Google y ajoute des applis grand public qui font tourner Gemma en local : AI Edge Gallery, Eloquent et Foresight. AI Edge Portal, le service de mesure sur des centaines de téléphones Android, n'accepte plus de nouveaux utilisateurs. Le moteur GPU ML Drift et un plugin Flutter pour LiteRT sont aussi publiés sur GitHub.",
+  "usage": [
+   "Choisir le bon outil Google pour mettre un modèle dans une appli mobile ou web",
+   "Faire tourner un LLM ou une fonction d'IA hors ligne, sans serveur"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "on-device",
+   "google",
+   "mobile",
+   "inférence"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/google-ai-edge"
+   },
+   {
+    "label": "Modèles sur Hugging Face",
+    "url": "https://huggingface.co/litert-community"
+   }
+  ],
+  "slug": "google-ai-edge",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "LiteRT",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://developers.google.com/edge/litert",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Successeur de TensorFlow Lite pour exécuter ses modèles sur mobile, web, ordinateur et objets connectés",
+  "description": "Moteur d'exécution de Google pour l'IA sur l'appareil, successeur de TensorFlow Lite. Il convertit et quantifie des modèles PyTorch, TensorFlow, JAX ou Keras au format .tflite et les exécute avec accélération processeur, carte graphique ou NPU sur Android, iOS, web, ordinateur, microcontrôleurs et robots. Google le présente avec des exemples prêts : LLM Gemma en local, segmentation d'image en direct, transcription (Whisper, Moonshine, Parakeet), synthèse vocale hors ligne et vision-langage sur NPU Qualcomm.",
+  "usage": [
+   "Mettre un modèle maison dans une appli Android ou iOS",
+   "Migrer une appli TensorFlow Lite",
+   "Exploiter le NPU d'un téléphone"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "inférence",
+   "mobile",
+   "npu",
+   "tflite"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/google-ai-edge/LiteRT"
+   },
+   {
+    "label": "Exemples",
+    "url": "https://github.com/google-ai-edge/litert-samples"
+   }
+  ],
+  "slug": "litert",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "LiteRT-LM",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://developers.google.com/edge/litert-lm",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Fait tourner des LLM comme Gemma sur Android, iOS, web et ordinateur, avec accélération GPU et NPU",
+  "description": "Couche de Google au-dessus de LiteRT pour exécuter des grands modèles de langage sur l'appareil : Android, iOS, web et ordinateur, avec accélération GPU et NPU, images et audio en entrée. Elle sert aussi dans Chrome, les Chromebook Plus et la Pixel Watch. La version 0.20.1 ajoute MedGemma 2 E4B ; des modèles prêts au format .litertlm, dont Qwen4-35B-A3B, sont publiés sur Hugging Face par litert-community. API en C++, Kotlin, Swift et Python, avec une CLI.",
+  "usage": [
+   "Embarquer Gemma dans une appli mobile hors ligne",
+   "Faire tourner un LLM local depuis Python ou la ligne de commande"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "llm",
+   "on-device",
+   "gemma",
+   "mobile"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/google-ai-edge/LiteRT-LM"
+   },
+   {
+    "label": "Modèles sur Hugging Face",
+    "url": "https://huggingface.co/litert-community"
+   }
+  ],
+  "slug": "litert-lm",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "LiteRT Torch",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/google-ai-edge/litert-torch",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Convertit des modèles PyTorch pour les faire tourner sur l'appareil avec LiteRT",
+  "description": "Bibliothèque de Google (anciennement AI Edge Torch) qui convertit des modèles PyTorch au format LiteRT, y compris des modèles génératifs, pour les exécuter sur mobile, web ou ordinateur.",
+  "usage": [
+   "Passer un modèle PyTorch sur Android ou iOS"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "conversion",
+   "pytorch",
+   "on-device"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "slug": "litert-torch",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "LiteRT Quantizer",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://developers.google.com/edge/litert/quantization/model_optimization",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Quantifie après entraînement les modèles LiteRT pour qu'ils soient plus petits et plus rapides",
+  "description": "Outil de quantification après entraînement de Google (anciennement AI Edge Quantizer) pour LiteRT et LiteRT-LM : il transforme des modèles exportés de PyTorch, JAX, TensorFlow ou Keras en formats entiers optimisés pour processeur, carte graphique et NPU. Propose des algorithmes avancés comme GPTQ, OCTAV et les transformées de Hadamard.",
+  "usage": [
+   "Réduire la taille d'un modèle pour une appli mobile",
+   "Comparer plusieurs réglages de quantification"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "quantification",
+   "on-device",
+   "optimisation"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "slug": "litert-quantizer",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "LiteRT CLI",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/google-ai-edge/LiteRT-CLI",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Une seule commande pour convertir, quantifier, compiler, lancer et mesurer des modèles LiteRT",
+  "description": "Outil en ligne de commande de Google, en aperçu, qui regroupe le travail sur LiteRT : convertir, quantifier, compiler, gérer, exécuter, mesurer et visualiser des modèles sur processeur, carte graphique ou NPU, sur ordinateur, mobile ou cloud. Il s'appuie sur LiteRT, LiteRT-LM et LiteRT Torch, et peut être piloté par un agent de code. Google prévient que la prise en charge est encore limitée.",
+  "usage": [
+   "Tester rapidement un modèle sur plusieurs matériels",
+   "Laisser un agent de code convertir et mesurer un modèle"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "cli",
+   "on-device",
+   "benchmark"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "slug": "litert-cli",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "MediaPipe Tasks",
+  "theme": "Dev web, mobile et UI",
+  "url": "https://developers.google.com/edge/mediapipe/solutions",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "22 fonctions d'IA prêtes à brancher dans une appli : mains, visage, objets, texte, audio, recherche, décision",
+  "description": "Bibliothèque de Google qui ajoute des fonctions d'IA sur l'appareil avec la même API sur web, Android, iOS, Python et Flutter, avec accélération processeur ou carte graphique. 22 tâches en 5 familles : vision (visage, mains, gestes, pose, objets, segmentation…), texte (langue, classement, résumé et correction avec de petits modèles Gemma), audio (classement des sons, transcription, synthèse vocale), recherche (embeddings multimodaux et recherche sémantique pour un RAG local) et décision. Démos dans le navigateur et exemples complets.",
+  "usage": [
+   "Détecter mains, visage ou pose dans une appli caméra",
+   "Ajouter un résumé ou une correction de texte hors ligne",
+   "Construire un RAG entièrement sur l'appareil"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "vision",
+   "mobile",
+   "on-device",
+   "rag"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/google-ai-edge/mediapipe"
+   },
+   {
+    "label": "Démos web",
+    "url": "https://developers.google.com/edge/mediapipe/demos"
+   },
+   {
+    "label": "Exemples",
+    "url": "https://github.com/google-ai-edge/mediapipe-samples"
+   }
+  ],
+  "slug": "mediapipe-tasks",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "MediaPipe Decision Maker",
+  "theme": "Modèles de décision et classement",
+  "url": "https://developers.google.com/edge/mediapipe/solutions/decision/decision_maker",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Moteur de décision de Google qui note des choix, des règles oui/non et des grilles en un seul passage, sur l'appareil",
+  "description": "Tâche MediaPipe qui répond à des questions de décision structurées (choix entre catégories, condition vraie ou fausse, note sur une grille) sans générer de texte : un seul passage du modèle rend des probabilités calibrées, l'option gagnante et un score attendu. Elle tourne avec de petits modèles sur l'appareil : EmbeddingGemma 1 et 2, des cross-encodeurs comme Laya et GLiNER2.5-Decide, ou Gemma 4. Accepte texte, images et audio selon le modèle, lit directement les schémas JSON TypeSafe Jev et json_schema d'OpenAI, et permet d'entraîner une petite tête de classement à partir d'exemples. Disponible sur web, Android, iOS, Python et Flutter.",
+  "usage": [
+   "Trier des tickets de support sur le téléphone sans appel serveur",
+   "Évaluer une réponse avec une grille de notation",
+   "Remplacer une sortie JSON fragile d'un LLM par une décision calibrée"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "décision",
+   "on-device",
+   "classification",
+   "gemma"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "liens": [
+   {
+    "label": "Démos web",
+    "url": "https://developers.google.com/edge/mediapipe/demos"
+   }
+  ],
+  "slug": "mediapipe-decision-maker",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "Model Explorer",
+  "theme": "Entraînement et fine-tuning",
+  "url": "https://developers.google.com/edge/model-explorer",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Visualise et débogue l'architecture d'un modèle, même très grand, couche par couche",
+  "description": "Outil de Google pour explorer le graphe d'un modèle d'apprentissage automatique : on déplie les couches comme des dossiers, on compare deux versions côte à côte pour repérer un problème de conversion, on trie les opérations par erreur de quantification ou par latence et on voit lesquelles tournent sur carte graphique. Le rendu par carte graphique tient des modèles de milliers de nœuds. S'utilise en local ou dans Colab.",
+  "usage": [
+   "Trouver la couche qui casse après une conversion ou une quantification",
+   "Comprendre la structure d'un modèle avant de l'optimiser"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "visualisation",
+   "débogage",
+   "modèle"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/google-ai-edge/model-explorer"
+   }
+  ],
+  "slug": "model-explorer",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "Google Tensor SDK",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://developers.google.com/edge/tensor-sdk",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Kit pour optimiser et lancer des modèles sur la puce TPU des téléphones Pixel",
+  "description": "Kit de Google, en bêta sur inscription, pour compiler des modèles avec le compilateur LiteRT, les livrer par Google Play et les exécuter sur l'unité TPU de la puce Google Tensor des Pixel. Plus de 120 modèles prêts pour Pixel (vision, texte, audio) sont proposés dans le Model Garden.",
+  "usage": [
+   "Exploiter la puce d'un Pixel pour une appli Android"
+  ],
+  "offre": "Bêta sur inscription.",
+  "tags": [
+   "pixel",
+   "npu",
+   "android"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "slug": "google-tensor-sdk",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "Google AI Edge Gallery",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/google-ai-edge/gallery",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Appli de Google pour essayer des LLM ouverts sur son téléphone ou son Mac, hors ligne",
+  "description": "Appli Android, iOS et macOS qui fait tourner des modèles ouverts comme Gemma sur l'appareil, sans connexion. Elle propose un chat avec dictée et lecture à voix haute, des skills d'agent (Wikipédia, cartes, fiches de synthèse, chargeables depuis une adresse), l'analyse d'image, la recherche dans ses photos par phrase avec EmbeddingGemma 2, la recherche d'un moment précis dans une vidéo et un professeur de langue qui part de ce que voit la caméra.",
+  "usage": [
+   "Tester un LLM local sur son téléphone",
+   "Chercher dans ses photos sans envoyer d'image dans le cloud"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "appli",
+   "on-device",
+   "gemma",
+   "mobile"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "liens": [
+   {
+    "label": "Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery"
+   },
+   {
+    "label": "App Store",
+    "url": "https://apps.apple.com/us/app/google-ai-edge-gallery/id6749645337"
+   }
+  ],
+  "slug": "google-ai-edge-gallery",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "Google AI Edge Eloquent",
+  "theme": "Documents, OCR et voix",
+  "url": "https://developers.google.com/edge/eloquent",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Dictée vocale de Google qui nettoie ce qu'on dit, sans abonnement, sur iPhone et Mac",
+  "description": "Appli de dictée pour iOS et macOS : on parle naturellement et Eloquent retire les hésitations, applique les corrections faites en parlant et rend un texte propre, dans le style voulu, avec son propre vocabulaire. Fait partie des applis Google AI Edge qui font tourner des modèles Gemma sur l'appareil.",
+  "usage": [
+   "Dicter des messages ou des notes sans les « euh » ni les reprises",
+   "Ajouter ses noms propres et son jargon au vocabulaire"
+  ],
+  "offre": "Gratuit, sans abonnement.",
+  "tags": [
+   "dictée",
+   "voix",
+   "mac",
+   "on-device"
+  ],
+  "source": "Ajout éditorial",
+  "licence": "",
+  "statut": "À tester",
+  "famille": "google-ai-edge",
+  "slug": "google-ai-edge-eloquent",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
  }
 ]

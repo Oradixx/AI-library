@@ -258,7 +258,23 @@
   "proactif": "proactive",
   "france": "france",
   "cao": "cad",
-  "hooks": "hooks"
+  "hooks": "hooks",
+  "on-device": "on-device",
+  "google": "google",
+  "réunion": "meeting",
+  "npu": "npu",
+  "tflite": "tflite",
+  "gemma": "gemma",
+  "conversion": "conversion",
+  "pytorch": "pytorch",
+  "optimisation": "optimization",
+  "vision": "vision",
+  "visualisation": "visualization",
+  "débogage": "debugging",
+  "pixel": "pixel",
+  "android": "android",
+  "appli": "app",
+  "dictée": "dictation"
  },
  "outils": {
   "1password": {
@@ -4856,6 +4872,44 @@
     "Prepare an agent before production"
    ]
   },
+  "google-ai-edge": {
+   "_src": "aa74a20446",
+   "accroche": "Google's stack for running AI on phones, browsers, computers and connected devices",
+   "description": "Set of Google tools for on-device AI, with no server: MediaPipe to add ready-made features (vision, text, audio, retrieval, decision), LiteRT to run your own models on CPU, GPU or NPU, LiteRT-LM for large language models such as Gemma, plus tools to convert, quantize, visualize and benchmark models. Google adds consumer apps that run Gemma locally: AI Edge Gallery, Eloquent and Foresight. AI Edge Portal, the benchmarking service on hundreds of Android phones, no longer accepts new users. The ML Drift GPU engine and a Flutter plugin for LiteRT are also published on GitHub.",
+   "usage": [
+    "Pick the right Google tool to put a model in a mobile or web app",
+    "Run an LLM or an AI feature offline, with no server"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "GitHub repo",
+    "Models on Hugging Face"
+   ]
+  },
+  "google-ai-edge-eloquent": {
+   "_src": "9e0ba0ce3b",
+   "accroche": "Google voice dictation that cleans up what you say, no subscription, on iPhone and Mac",
+   "description": "Dictation app for iOS and macOS: you speak naturally and Eloquent removes hesitations, applies the corrections you make while speaking and returns clean text, in the style you want, with your own vocabulary. Part of the Google AI Edge apps that run Gemma models on the device.",
+   "usage": [
+    "Dictate messages or notes without the \"um\"s and restarts",
+    "Add your names and jargon to the vocabulary"
+   ],
+   "offre": "Free, no subscription."
+  },
+  "google-ai-edge-gallery": {
+   "_src": "c1163abb6f",
+   "accroche": "Google app to try open LLMs on your phone or Mac, offline",
+   "description": "Android, iOS and macOS app that runs open models such as Gemma on the device, with no connection. It offers chat with dictation and read-aloud, agent skills (Wikipedia, maps, summary cards, loadable from a URL), image analysis, photo search by sentence with EmbeddingGemma 2, finding a precise moment in a video and a language teacher that starts from what the camera sees.",
+   "usage": [
+    "Try a local LLM on your phone",
+    "Search your photos without sending images to the cloud"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "Google Play",
+    "App Store"
+   ]
+  },
   "google-ai-plus": {
    "_src": "100813cff7",
    "accroche": "Google subscription combining the Gemini app, storage, and search tools",
@@ -4968,14 +5022,14 @@
    ]
   },
   "google-foresight": {
-   "_src": "46347ec46a",
-   "accroche": "Google tool for running AI directly on-device",
-   "description": "Google tool for running AI directly on the device, without a server. It allows executing an AI model on-device and keeping user data on their device. Free.",
-   "offre": "",
+   "_src": "2b9e1b4b33",
+   "accroche": "Local meeting notes on Mac that enrich your quick notes with the transcript and your files",
+   "description": "macOS app that listens to the meeting in the background (video call or in person): you jot a few keywords and Foresight turns them into clean notes from the transcript. You give it your project folders, Google Drive and calendar; it understands documents, diagrams and links, answers questions by chat and can answer live during the meeting. Transcript, audio and files stay on the Mac; powered by EmbeddingGemma 2.",
    "usage": [
-    "Execute an AI model on-device without a server",
-    "Keep user data on their device"
-   ]
+    "Take meeting notes without leaving the conversation",
+    "Find information from your folders during a call"
+   ],
+   "offre": "Free, on macOS."
   },
   "google-gemini": {
    "_src": "5f744cca80",
@@ -5009,6 +5063,15 @@
     "Ask questions about your code in a chat",
     "Generate code from a comment"
    ]
+  },
+  "google-tensor-sdk": {
+   "_src": "5fb8afb2a1",
+   "accroche": "Kit to optimize and run models on the TPU chip of Pixel phones",
+   "description": "Google kit, in beta on sign-up, to compile models with the LiteRT compiler, ship them through Google Play and run them on the TPU unit of the Google Tensor chip in Pixel phones. More than 120 models ready for Pixel (vision, text, audio) are offered in the Model Garden.",
+   "usage": [
+    "Use a Pixel's chip for an Android app"
+   ],
+   "offre": "Beta on sign-up."
   },
   "google-vertex-ai": {
    "_src": "07b84d4e7c",
@@ -6934,6 +6997,64 @@
     "Centralize API keys behind a single access point"
    ]
   },
+  "litert": {
+   "_src": "3815851a2d",
+   "accroche": "TensorFlow Lite's successor for running your models on mobile, web, desktop and connected devices",
+   "description": "Google's runtime for on-device AI, successor to TensorFlow Lite. It converts and quantizes PyTorch, TensorFlow, JAX or Keras models to the .tflite format and runs them with CPU, GPU or NPU acceleration on Android, iOS, web, desktop, microcontrollers and robots. Google shows it with ready samples: local Gemma LLM, live image segmentation, transcription (Whisper, Moonshine, Parakeet), offline text-to-speech and vision-language on Qualcomm NPUs.",
+   "usage": [
+    "Put a custom model in an Android or iOS app",
+    "Migrate a TensorFlow Lite app",
+    "Use a phone's NPU"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "GitHub repo",
+    "Samples"
+   ]
+  },
+  "litert-cli": {
+   "_src": "de77c360d9",
+   "accroche": "One command to convert, quantize, compile, run and benchmark LiteRT models",
+   "description": "Google command-line tool, in preview, that brings LiteRT work together: convert, quantize, compile, manage, run, benchmark and visualize models on CPU, GPU or NPU, on desktop, mobile or cloud. It builds on LiteRT, LiteRT-LM and LiteRT Torch, and can be driven by a coding agent. Google warns that support is still limited.",
+   "usage": [
+    "Quickly test a model on several kinds of hardware",
+    "Let a coding agent convert and benchmark a model"
+   ],
+   "offre": "Free and open source (Apache 2.0)."
+  },
+  "litert-lm": {
+   "_src": "306e94c8ca",
+   "accroche": "Runs LLMs such as Gemma on Android, iOS, web and desktop, with GPU and NPU acceleration",
+   "description": "Google's layer on top of LiteRT to run large language models on the device: Android, iOS, web and desktop, with GPU and NPU acceleration, image and audio input. It is also used in Chrome, Chromebook Plus and Pixel Watch. Version 0.20.1 adds MedGemma 2 E4B; ready models in the .litertlm format, including Qwen4-35B-A3B, are published on Hugging Face by litert-community. APIs in C++, Kotlin, Swift and Python, with a CLI.",
+   "usage": [
+    "Embed Gemma in an offline mobile app",
+    "Run a local LLM from Python or the command line"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "GitHub repo",
+    "Models on Hugging Face"
+   ]
+  },
+  "litert-quantizer": {
+   "_src": "8af5690bf9",
+   "accroche": "Post-training quantization for LiteRT models, so they are smaller and faster",
+   "description": "Google's post-training quantization tool (formerly AI Edge Quantizer) for LiteRT and LiteRT-LM: it turns models exported from PyTorch, JAX, TensorFlow or Keras into integer formats optimized for CPU, GPU and NPU. Offers advanced algorithms such as GPTQ, OCTAV and Hadamard transforms.",
+   "usage": [
+    "Shrink a model for a mobile app",
+    "Compare several quantization settings"
+   ],
+   "offre": "Free and open source (Apache 2.0)."
+  },
+  "litert-torch": {
+   "_src": "0c78a9fc36",
+   "accroche": "Converts PyTorch models to run them on the device with LiteRT",
+   "description": "Google library (formerly AI Edge Torch) that converts PyTorch models to the LiteRT format, including generative models, to run them on mobile, web or desktop.",
+   "usage": [
+    "Move a PyTorch model to Android or iOS"
+   ],
+   "offre": "Free and open source (Apache 2.0)."
+  },
   "livebench": {
    "_src": "339c892072",
    "accroche": "Benchmark updated monthly with verifiable answers and no LLM judge",
@@ -7477,6 +7598,36 @@
     "MCP 2026-07-28 in Claude"
    ]
   },
+  "mediapipe-decision-maker": {
+   "_src": "f767f5fdb1",
+   "accroche": "Google's decision engine that scores choices, yes/no rules and rubrics in a single pass, on the device",
+   "description": "MediaPipe task that answers structured decision questions (choice between categories, true or false condition, rubric score) without generating text: a single model pass returns calibrated probabilities, the winning option and an expected score. It runs with small on-device models: EmbeddingGemma 1 and 2, cross-encoders such as Laya and GLiNER2.5-Decide, or Gemma 4. Accepts text, images and audio depending on the model, reads TypeSafe Jev JSON and OpenAI json_schema directly, and lets you train a small classification head from examples. Available on web, Android, iOS, Python and Flutter.",
+   "usage": [
+    "Triage support tickets on the phone with no server call",
+    "Grade an answer with a rubric",
+    "Replace an LLM's fragile JSON output with a calibrated decision"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "Web demos"
+   ]
+  },
+  "mediapipe-tasks": {
+   "_src": "6df16fc1a3",
+   "accroche": "22 AI features ready to plug into an app: hands, face, objects, text, audio, retrieval, decision",
+   "description": "Google library that adds on-device AI features with the same API on web, Android, iOS, Python and Flutter, with CPU or GPU acceleration. 22 tasks in 5 families: vision (face, hands, gestures, pose, objects, segmentation…), text (language, classification, summarization and proofreading with small Gemma models), audio (sound classification, transcription, text-to-speech), retrieval (multimodal embeddings and semantic search for local RAG) and decision. Browser demos and full samples.",
+   "usage": [
+    "Detect hands, face or pose in a camera app",
+    "Add offline text summarization or proofreading",
+    "Build a RAG entirely on the device"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "GitHub repo",
+    "Web demos",
+    "Samples"
+   ]
+  },
   "melon": {
    "_src": "8e50c1c07d",
    "accroche": "Mac browser where each project gets its own space: tabs, Claude and Codex agents, terminals, code and notes",
@@ -7961,6 +8112,19 @@
    "usage": [
     "Run untrusted code without managing servers",
     "Create sandboxes on the fly from a Python script"
+   ]
+  },
+  "model-explorer": {
+   "_src": "a0c3d28b75",
+   "accroche": "Visualizes and debugs a model's architecture, even a very large one, layer by layer",
+   "description": "Google tool to explore a machine learning model's graph: you expand layers like folders, compare two versions side by side to spot a conversion problem, sort operations by quantization error or latency and see which ones run on the GPU. GPU rendering handles models with thousands of nodes. Use it locally or in Colab.",
+   "usage": [
+    "Find the layer that breaks after a conversion or quantization",
+    "Understand a model's structure before optimizing it"
+   ],
+   "offre": "Free and open source (Apache 2.0).",
+   "liens": [
+    "GitHub repo"
    ]
   },
   "modele-1-7b-dans-pi": {
