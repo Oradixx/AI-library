@@ -22416,15 +22416,16 @@
   "lot": 10
  },
  {
-  "nom": "Reason Machines",
+  "nom": "Reason",
   "theme": "Agents cloud et équipes autonomes",
-  "url": "https://reasonmachines.com",
+  "url": "https://reason.bot",
   "tarif": [
+   "Essai",
    "Payant"
   ],
   "statut": "Noté",
-  "description": "Startup Y Combinator dont l'agent Reason code en local ou sur des machines cloud, lance les tests et ouvre des pull requests, avec une couche Reason Network pour coordonner plusieurs agents.",
-  "offre": "Prix non affichés sur le site. Web, appli de bureau, Slack, API et terminal.",
+  "description": "Startup Y Combinator, anciennement Reason Machines (renommée Reason le 4 décembre 2026). On confie à Reason une tâche de plusieurs heures ou jours : il travaille dans vos outils, retient le travail précédent, peut démarrer sur mention ou à heure fixe et rend le travail fini, par exemple une pull request avec la correction et les tests. Appli macOS, Slack, API, et une couche Reason Network pour coordonner plusieurs agents.",
+  "offre": "Essai gratuit (3 jours de Pro pour les nouveaux clients éligibles), Pro à 40 $ par siège et par mois, Max à 200 $.",
   "licence": "",
   "tags": [
    "agent",
@@ -22434,7 +22435,7 @@
   "source": "Signets X",
   "post": "https://x.com/mattgapp/status/2126899169080361141",
   "coeur": false,
-  "accroche": "Un agent de code local ou cloud, avec un réseau pour coordonner plusieurs agents",
+  "accroche": "Coéquipier IA à qui confier des tâches de plusieurs heures, du ticket à la pull request",
   "usage": [
    "Faire coder et tester un agent sur une machine cloud",
    "Coordonner des agents différents sur un même projet"
@@ -22713,7 +22714,7 @@
  {
   "nom": "Factory (Droids)",
   "theme": "Agents cloud et équipes autonomes",
-  "url": "https://factory.ai",
+  "url": "https://factory.com",
   "tarif": [
    "Freemium"
   ],
@@ -32118,5 +32119,568 @@
   "slug": "notion",
   "coeur": false,
   "lot": 17
+ },
+ {
+  "nom": "T3 Code : usine logicielle multi-modèles (guide 0xCodez)",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Cours complet pour faire travailler plusieurs modèles en équipe dans T3 Code",
+  "description": "Article de 0xCodez inspiré de la configuration de Theo, le créateur de T3 Code. Il explique en 6 étapes comment installer T3 Code et plusieurs agents, régler les valeurs par défaut et les worktrees, donner un rôle à chaque modèle (un chef qui découpe le travail, des modèles qui codent en parallèle, un relecteur d'une autre famille), déléguer, faire relire puis livrer une pull request par tranche. Un second post résume la méthode en 7 étapes : un brief de 3 lignes (but, critère de fin, chemins interdits), un seul chef d'orchestre, des équipes par tranche, un modèle réservé au bug difficile, une relecture croisée, une PR par tranche et une boîte de réception à trier. Les rôles sont l'avis de l'auteur, pas une règle officielle.",
+  "usage": [
+   "Organiser une équipe d'agents de plusieurs labos dans T3 Code",
+   "Écrire un brief court qui sert de base aux relectures",
+   "Faire relire le code d'un modèle par un modèle d'une autre famille"
+  ],
+  "offre": "Gratuit à lire sur X.",
+  "tags": [
+   "t3",
+   "orchestration",
+   "multi-agents",
+   "guide"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/0xCodez/status/2124586834072330269",
+  "licence": "",
+  "statut": "À tester",
+  "famille": "t3-code",
+  "liens": [
+   {
+    "label": "Résumé en 7 étapes",
+    "url": "https://x.com/0xCodez/status/2128993863964467515"
+   }
+  ],
+  "slug": "t3-code-usine-logicielle-multi-modeles-guide-0xcodez",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Tinsel Alpha",
+  "theme": "Accès API gratuits et quotas",
+  "url": "https://opencode.ai/zen",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Petit modèle de code gratuit quelques jours sur OpenCode Zen, 1 M de contexte",
+  "description": "Modèle annoncé par OpenCode le 5 décembre 2026 : petit modèle pour les tâches de code et d'outils en grand volume, multimodal, avec 1 million de tokens de contexte. OpenCode précise qu'il n'y a pas d'entraînement sur les données et qu'il n'est disponible que dans certaines régions. Le fournisseur n'est pas nommé ; des réponses au post l'attribuent à Muse Spark 1.4, sans confirmation.",
+  "usage": [
+   "Tester un modèle rapide pour des tâches de code répétitives",
+   "Faire tourner un agent sur un long contexte sans payer pendant l'essai"
+  ],
+  "offre": "Gratuit « pendant quelques jours » à partir du 5 déc. 2026, dans OpenCode et OpenCode Zen, dans certaines régions seulement.",
+  "tags": [
+   "modèle",
+   "code",
+   "gratuit",
+   "contexte long"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/opencode/status/2129061559817076877",
+  "licence": "",
+  "statut": "À tester",
+  "famille": "opencode",
+  "slug": "tinsel-alpha",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "run nsfw ai",
+  "theme": "Modèles sans censure (abliterated)",
+  "url": "https://run-nsfw-ai.pages.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Choisit un modèle de texte sans censure et sa quantification selon la mémoire de la carte graphique",
+  "description": "Site 18+ du même auteur que l'annuaire uncensored-nsfw-ai : on indique sa mémoire vidéo (de 8 à 24 Go, Mac Apple Silicon ou processeur seul) et l'appli voulue (LM Studio ou Ollama), il donne le modèle, le fichier quantifié et la commande à copier. 4 modèles, dont Dolphin Mistral 24B Venice Edition et des versions abliterated de Gemma 4 12B et Qwen3.8 27B. Tout tourne hors ligne, mais l'entrée du site demande de suivre deux comptes X.",
+  "usage": [
+   "Trouver quel modèle sans censure tient dans sa carte graphique",
+   "Copier la bonne commande pour LM Studio ou Ollama"
+  ],
+  "offre": "Gratuit, sans compte ; l'accès demande de suivre deux comptes X.",
+  "tags": [
+   "uncensored",
+   "local",
+   "quantification",
+   "18+"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/alannnfx/status/2129139341360255399",
+  "licence": "",
+  "statut": "À tester",
+  "slug": "run-nsfw-ai",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Local AI (Sybil)",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://local.sybilsolutions.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Recettes testées par carte graphique pour lancer un modèle local et y brancher son agent de code",
+  "description": "Projet de 0xSero : un registre ouvert donne, pour chaque carte graphique (RTX 3060 à 5090 et d'autres), des recettes vérifiées pour faire tourner un modèle ouvert (Qwen3.8-27B, Gemma 4 12B, Qwen3.6-35B-A3B…), avec les preuves jointes. L'appli lance le modèle à partir d'une recette, le surveille et ouvre Claude Code, Codex, pi ou OpenCode branchés dessus. Fonctionne sur Omarchy, macOS et mobile. Une prime de 50 $ est offerte pour chaque recette manquante.",
+  "usage": [
+   "Savoir quel modèle tourne bien sur sa carte graphique",
+   "Brancher un agent de code sur un modèle local",
+   "Contribuer une recette pour sa machine"
+  ],
+  "offre": "Gratuit et open source (MIT). Prime de 50 $ par recette manquante.",
+  "tags": [
+   "local",
+   "gpu",
+   "inférence",
+   "registre"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/0xSero/status/2127248668579315981",
+  "licence": "MIT",
+  "statut": "À tester",
+  "liens": [
+   {
+    "label": "Registre",
+    "url": "https://github.com/sybil-solutions/local-ai-registry"
+   },
+   {
+    "label": "Appli",
+    "url": "https://github.com/sybil-solutions/local-ai-app"
+   }
+  ],
+  "slug": "local-ai-sybil",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "nanoattention",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/justrach/nanoattention",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Moteur d'inférence en Zig et Metal pour Mac, avec Qwen4-35B-A3B et décodage spéculatif DFlash2",
+  "description": "Moteur natif écrit en Zig avec des noyaux Metal pour les Mac Apple Silicon. La version 0.3.7 ajoute Qwen4-35B-A3B avec le décodage spéculatif DFlash2. L'auteur annonce jusqu'à 362 tokens/s en génération sur un M3 Ultra, jusqu'à 6,3 fois plus vite que MLX, avec une sortie identique en mode glouton ; ces chiffres viennent de ses propres mesures. Prend aussi en charge Inkling 2 Mini et la transcription Parakeet.",
+  "usage": [
+   "Faire tourner Qwen4-35B-A3B plus vite sur un Mac",
+   "Comparer un moteur Metal natif à MLX"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "inférence",
+   "mac",
+   "metal",
+   "zig"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/rachpradhan/status/2129088582690459790",
+  "licence": "MIT",
+  "statut": "À tester",
+  "slug": "nanoattention",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Looped Qwen4-35B-A3B",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Petit adaptateur qui fait repasser Qwen4-35B-A3B plusieurs fois sur ses couches pour mieux raisonner",
+  "description": "Adaptateur de 22,8 Mo posé sur Qwen4-35B-A3B gelé, qui fait boucler le modèle 3 fois sur une partie de ses couches (profondeur récurrente). L'auteur annonce +18,3 points sur LiveCodeBench v6 et +6,7 points sur AIME 2024, sans régression sur 8 suites de tests ; ce sont ses propres mesures. Fonctionne avec vLLM ; le dépôt contient aussi des versions pour Qwen3.8 et des installateurs Mac et CUDA.",
+  "usage": [
+   "Améliorer le raisonnement de Qwen4-35B-A3B sans retélécharger le modèle",
+   "Étudier la profondeur récurrente sur un modèle ouvert"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "qwen",
+   "modèle",
+   "raisonnement",
+   "adaptateur"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/jasontitus/status/2129020596189274305",
+  "licence": "MIT",
+  "statut": "À tester",
+  "famille": "qwen4-35b-a3b",
+  "liens": [
+   {
+    "label": "Code",
+    "url": "https://github.com/jasontitus/loopedqwen"
+   },
+   {
+    "label": "Article",
+    "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/"
+   }
+  ],
+  "slug": "looped-qwen4-35b-a3b",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Qwen4-35B-A3B quantifié par Mirai (12 Go)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/trymirai/Qwen4-35B-A3B-S",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Version quantifiée de Qwen4-35B-A3B qui tient dans 12 Go de mémoire vidéo",
+  "description": "Quantification de Qwen4-35B-A3B publiée par Mirai Labs, qui tient dans 12 Go de mémoire vidéo et donne de bons résultats sur les benchmarks d'agents selon l'équipe. Pour l'instant elle ne tourne que sur cartes NVIDIA avec vLLM ; une version Mac pour le moteur Uzu de Mirai est annoncée.",
+  "usage": [
+   "Faire tourner Qwen4-35B-A3B sur une carte graphique de 12 Go"
+  ],
+  "offre": "Gratuit ; licence Apache 2.0 du modèle d'origine.",
+  "tags": [
+   "qwen",
+   "quantification",
+   "gpu",
+   "local"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/norpadon/status/2128690820710842619",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "famille": "qwen4-35b-a3b",
+  "slug": "qwen4-35b-a3b-quantifie-par-mirai-12-go",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Osaurus",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://github.com/osaurus-ai/osaurus",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Harnais d'agents open source pour macOS, avec modèles locaux ou cloud, mémoire et contrôle de l'ordinateur",
+  "description": "Appli macOS écrite en Swift qui fait tourner des modèles locaux ou cloud avec une mémoire persistante, des skills, des outils, l'exécution autonome et le contrôle de l'ordinateur. L'équipe publie sa propre quantification de Qwen4-35B-A3B (JANGHT 3.0, environ 12,7 Go en mémoire unifiée, 16 Go pour commencer, 24 Go conseillés) et la montre construire un site sur un Mac sans Wi-Fi.",
+  "usage": [
+   "Faire travailler un agent sur son Mac sans cloud",
+   "Tester Qwen4-35B-A3B en local avec mémoire et outils"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "mac",
+   "local",
+   "agent",
+   "mémoire"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/OsaurusAI/status/2128913987631042669",
+  "licence": "MIT",
+  "statut": "À tester",
+  "liens": [
+   {
+    "label": "Quantification JANGHT",
+    "url": "https://huggingface.co/OsaurusAI/Qwen4-35B-A3B-JANGHT3.0"
+   }
+  ],
+  "slug": "osaurus",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "MoEShift",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/davide-troiani/moeshift",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Fork de llama.cpp qui fait tourner de gros modèles MoE sur un Mac avec peu de mémoire",
+  "description": "Fork de llama.cpp pensé pour les modèles à mélange d'experts (MoE) sur Mac Apple Silicon : il économise la mémoire pour faire tourner de gros modèles sur des machines modestes, en gardant le Mac utilisable pendant l'inférence. Prend en charge Qwen4-35B-A3B, Inkling 2 Mini et Qwen3.6, avec une formule Homebrew et des benchmarks de la communauté.",
+  "usage": [
+   "Faire tourner un gros modèle MoE sur un Mac à faible mémoire",
+   "Garder son Mac utilisable pendant qu'un modèle tourne"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "moe",
+   "mac",
+   "inférence",
+   "llama.cpp"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/iltroiani/status/2128966925824794791",
+  "licence": "MIT",
+  "statut": "À tester",
+  "slug": "moeshift",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Harness Leaderboard (Hugging Face)",
+  "theme": "Benchmarks et classements",
+  "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Classe 20 agents de code sur les mêmes tâches avec plusieurs modèles",
+  "description": "Classement de Joël Niklaus hébergé sur Hugging Face : 20 harnais d'agents de code (Claude Code, Copilot CLI, OpenCode, OpenHands, Pi, Mistral Vibe…) passent les mêmes 198 tâches (Terminal-Bench 2.1 et DeepSWE), trois essais chacun, avec plusieurs modèles. Avec Qwen4-35B-A3B, Claude Code passe en tête avec 62,1 % de tâches résolues alors que Copilot CLI et OpenCode, premiers avec les autres modèles, reculent ; Mistral Vibe finit dernier, à cause d'une température fixe de 0,2. 16 des 20 harnais restent dans la marge d'erreur du premier.",
+  "usage": [
+   "Choisir un agent de code pour le modèle qu'on utilise vraiment",
+   "Comparer les harnais à modèle égal"
+  ],
+  "offre": "Gratuit.",
+  "tags": [
+   "benchmark",
+   "agent",
+   "code",
+   "classement"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/joelniklaus/status/2129027800955072976",
+  "licence": "",
+  "statut": "À tester",
+  "slug": "harness-leaderboard-hugging-face",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Remplacer TradingView et Bloomberg pour 0 $ (fullist)",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://fck-bloomberg-tradingview.fullist.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "155 outils gratuits pour remplacer TradingView ou Bloomberg, avec un prompt à donner à son IA",
+  "description": "Liste de 155 alternatives gratuites classées par usage : graphiques, indicateurs, Pine Script, filtres d'actions, alertes, trading fictif, backtests, flux d'ordres, données de marché et outils qui marchent dans Claude. Pour chaque fonction de TradingView ou Bloomberg, on coche ce qu'on utilise et on copie un prompt pour que son assistant installe la version gratuite (Lightweight Charts, TA-Lib, PineTS, Freqtrade, vectorbt, CCXT…).",
+  "usage": [
+   "Monter un poste d'analyse de marché sans abonnement",
+   "Trouver un équivalent gratuit à une fonction de TradingView"
+  ],
+  "offre": "Gratuit.",
+  "tags": [
+   "finance",
+   "trading",
+   "open source",
+   "prompt"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/51bodila/status/2128998412800729519",
+  "licence": "",
+  "statut": "À tester",
+  "annuaire": true,
+  "slug": "remplacer-tradingview-et-bloomberg-pour-0-fullist",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "rust-anything",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://github.com/erkamyaman/rust-anything",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Réécrit une appli en Rust morceau par morceau, en vérifiant chaque étape contre l'original",
+  "description": "Outil et skill pour agents de code qui portent une application vers Rust petit à petit, en comparant à chaque étape le comportement de la nouvelle version avec l'original. Accepte TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell et Swift. Fourni en CLI, en skill, en plugin pour Claude Code et Codex et avec un serveur MCP.",
+  "usage": [
+   "Porter un service lent vers Rust sans tout réécrire d'un coup",
+   "Garder la preuve que le nouveau code se comporte comme l'ancien"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "rust",
+   "migration",
+   "agent",
+   "tests"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Wayland_Six/status/2128869198340423781",
+  "licence": "MIT",
+  "statut": "À tester",
+  "integrations": [
+   "skill",
+   "mcp",
+   "plugin"
+  ],
+  "slug": "rust-anything",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "fx (Vercel Labs)",
+  "theme": "Agents de code (IDE et terminal)",
+  "url": "https://fx.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Agent de code minuscule écrit en Zig, binaire de 7 Mo, aussi utilisable dans le navigateur",
+  "description": "Harnais d'agent de code et CLI de Vercel Labs écrit en Zig : un binaire d'environ 7 Mo, rapide à démarrer, avec une interface proche d'un shell Unix. Indépendant du modèle (local, passerelle, API directe ou abonnement), il charge les skills et les schémas MCP seulement au besoin pour garder un contexte court, et peut tourner dans le navigateur en WebAssembly grâce à libfx. Statut expérimental : l'équipe prévient que tout peut changer souvent.",
+  "usage": [
+   "Embarquer un agent de code léger dans un CI ou une sandbox",
+   "Faire tourner un agent avec un modèle local",
+   "Intégrer un agent dans sa propre appli"
+  ],
+  "offre": "Gratuit et open source (Apache 2.0).",
+  "tags": [
+   "agent",
+   "cli",
+   "zig",
+   "wasm"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/Saboo_Shubham_/status/2128933361783918864",
+  "licence": "Apache-2.0",
+  "statut": "À tester",
+  "slug": "fx-vercel-labs",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Pogon",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://pogon.build",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Usine logicielle pour Claude Code et Codex : tickets en entrée, pull requests en sortie, une file pour vos décisions",
+  "description": "Appli pour macOS, Linux et iPhone qui transforme les tickets GitHub et Linear en tâches pour Claude Code et Codex. Chaque tâche finit en pull request ; toutes les questions et demandes d'accord des agents arrivent dans une seule file, avec une touche par réponse. Les agents peuvent continuer sur des machines cloud quand l'ordinateur est fermé, et l'équipe partage la file avec des @mentions. Pogon ne facture pas les tokens : chaque agent utilise l'abonnement Claude ou ChatGPT existant.",
+  "usage": [
+   "Confier ses tickets GitHub ou Linear à des agents",
+   "Répondre à toutes les questions des agents depuis une seule file",
+   "Laisser tourner les agents dans le cloud ordinateur fermé"
+  ],
+  "offre": "Gratuit pour toujours sur une machine, avec 2 h de machine cloud pour essayer ; Pro à 180 $/an (30 h de cloud par mois, équipe sans frais par siège).",
+  "tags": [
+   "agent",
+   "orchestration",
+   "pull requests",
+   "équipe"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/andrejsshell/status/2128547859805131210",
+  "licence": "",
+  "statut": "À tester",
+  "slug": "pogon",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Twin",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://twin.so",
+  "tarif": [
+   "Gratuit"
+  ],
+  "accroche": "Assistant gratuit sur WhatsApp, conçu en France, qui agit de lui-même sur vos mails, agenda et voyages",
+  "description": "Assistant à qui l'on écrit sur WhatsApp comme à un ami, pour le perso comme pour le pro : réserver un train, chercher un appartement, préparer les repas de la semaine, faire de la veille ou de la prospection. Une nouvelle version proactive repère ce qui compte dans les applis connectées (mails, agenda, voyages, abonnements), suit les échanges et agit en demandant une simple confirmation ; elle est en bêta avec des places limitées.",
+  "usage": [
+   "Déléguer des tâches du quotidien depuis WhatsApp",
+   "Recevoir un point sur les mails qui attendent une réponse"
+  ],
+  "offre": "Gratuit sur WhatsApp ; version proactive en bêta sur inscription.",
+  "tags": [
+   "assistant",
+   "whatsapp",
+   "proactif",
+   "france"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/hugomercierooo/status/2128198974645448922",
+  "licence": "",
+  "statut": "À tester",
+  "slug": "twin",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Forma",
+  "theme": "Connecteurs, MCP et intégrations",
+  "url": "https://github.com/wrong-nebula/forma",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Réécriture minuscule de Blender sans interface en Rust, pour que les agents modélisent des pièces 3D",
+  "description": "Moteur de modélisation 3D écrit en Rust (moins de 2 Mo) qui remplace Blender sans interface pour les agents. L'agent s'y branche par MCP, en terminal ou avec le skill.md fourni, décrit la pièce dans un langage simple (boîte, chanfrein, évidement, découpe) et reçoit le modèle en GLB, STL, STEP ou 3MF, avec quatre vues rendues et des plans cotés. Sans GPU ni Blender. D'après l'auteur, c'est jusqu'à 77 fois plus rapide que Blender sans interface et le taux de réussite des agents passe de 79 % à 95 à 100 %.",
+  "usage": [
+   "Faire dessiner une pièce à imprimer en 3D par un agent",
+   "Exporter un modèle en STL ou STEP avec ses plans"
+  ],
+  "offre": "Gratuit et open source (GPL-3.0). S'installe avec npm.",
+  "tags": [
+   "3d",
+   "cao",
+   "agent",
+   "rust"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/naldzyul/status/2128454256474603905",
+  "licence": "GPL-3.0",
+  "statut": "À tester",
+  "slug": "forma",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "hookc",
+  "theme": "Coûts, cache et observation",
+  "url": "https://github.com/abhaymettu/hookc",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "accroche": "Binaire en C qui évite de lancer les hooks Python de Claude Code quand ils ne servent pas",
+  "description": "Petit binaire en C placé devant vos hooks : votre hook Python ou Node ne tourne que si l'appel d'outil peut le concerner, sinon tout se termine en moins de 2 ms. Fonctionne avec Claude Code, Codex CLI, Gemini CLI, Cursor et Antigravity. Il raccourcit aussi les sorties de build, de tests et de diff avant que le modèle les lise, en gardant chaque ligne d'échec, et repère ce qui casse la réutilisation du cache de prompt. Le post d'origine décrit un passage de 251 ms à 4 ms par appel Bash.",
+  "usage": [
+   "Accélérer chaque appel Bash d'un agent qui a des hooks lents",
+   "Réduire les sorties de tests envoyées au modèle",
+   "Trouver ce qui casse le cache de prompt"
+  ],
+  "offre": "Gratuit et open source (MIT).",
+  "tags": [
+   "hooks",
+   "claude code",
+   "performance",
+   "cache"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/dreamyskyline/status/2128539761963098374",
+  "licence": "MIT",
+  "statut": "À tester",
+  "slug": "hookc",
+  "coeur": false,
+  "lot": 18
+ },
+ {
+  "nom": "Juice-1",
+  "theme": "Maquettes et création d'interfaces par IA",
+  "url": "https://tryjuice.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Modèle de design entraîné à raisonner comme un designer, utilisable comme plugin des agents de code",
+  "description": "Modèle de Pietro Schirano présenté comme le premier modèle de goût en design : il adapte la page au but et au secteur visés. Disponible dans une appli en aperçu de recherche, par API et comme plugin pour les agents de code et les assistants (ChatGPT, Claude…). L'équipe dit qu'il bat Opus, Fable, Astra et Gemini 4 sur son propre benchmark, sans vérification indépendante.",
+  "usage": [
+   "Générer une page d'accueil ou une appli au design soigné",
+   "Donner du goût visuel à son agent de code par plugin"
+  ],
+  "offre": "Appli en aperçu de recherche et API ; tarifs non affichés au 5 déc. 2026.",
+  "tags": [
+   "design",
+   "modèle",
+   "frontend",
+   "génération"
+  ],
+  "source": "Signets X",
+  "post": "https://x.com/skirano/status/2128907172826288167",
+  "licence": "",
+  "statut": "À tester",
+  "integrations": [
+   "plugin"
+  ],
+  "slug": "juice-1",
+  "coeur": false,
+  "lot": 18
  }
 ]

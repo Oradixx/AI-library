@@ -243,7 +243,22 @@
   "serveur dédié": "dedicated server",
   "scraping": "scraping",
   "notes": "notes",
-  "productivité": "productivity"
+  "productivité": "productivity",
+  "t3": "t3",
+  "uncensored": "uncensored",
+  "quantification": "quantization",
+  "registre": "registry",
+  "zig": "zig",
+  "metal": "metal",
+  "adaptateur": "adapter",
+  "llama.cpp": "llama.cpp",
+  "trading": "trading",
+  "migration": "migration",
+  "wasm": "wasm",
+  "proactif": "proactive",
+  "france": "france",
+  "cao": "cad",
+  "hooks": "hooks"
  },
  "outils": {
   "1password": {
@@ -4228,6 +4243,16 @@
     "Integrate icons into a WordPress site"
    ]
   },
+  "forma": {
+   "_src": "486868cfec",
+   "accroche": "Tiny Rust rewrite of headless Blender, so agents can model 3D parts",
+   "description": "3D modeling engine written in Rust (under 2 MB) that replaces headless Blender for agents. The agent connects through MCP, from the terminal or with the provided skill.md, describes the part in a simple language (box, chamfer, pocket, cut) and gets the model as GLB, STL, STEP or 3MF, with four rendered views and dimensioned drawings. No GPU or Blender needed. According to the author, it is up to 77 times faster than headless Blender and the agents' success rate goes from 79% to 95 to 100%.",
+   "usage": [
+    "Have an agent design a part for 3D printing",
+    "Export a model as STL or STEP with its drawings"
+   ],
+   "offre": "Free and open source (GPL-3.0). Installs with npm."
+  },
   "foundry-memory": {
    "_src": "bd31122bc7",
    "accroche": "Agent memory integrated into the Microsoft Foundry platform",
@@ -4401,6 +4426,17 @@
     "Launch file searches from Raycast",
     "Search faster than with Finder"
    ]
+  },
+  "fx-vercel-labs": {
+   "_src": "c0654b6a8b",
+   "accroche": "Tiny coding agent written in Zig, a 7 MB binary, also usable in the browser",
+   "description": "Coding agent harness and CLI from Vercel Labs written in Zig: a binary of about 7 MB, fast to start, with an interface close to a Unix shell. Model-agnostic (local, gateway, direct API or subscription), it loads skills and MCP schemas only when needed to keep context short, and can run in the browser in WebAssembly through libfx. Experimental status: the team warns that things may change often.",
+   "usage": [
+    "Embed a lightweight coding agent in CI or a sandbox",
+    "Run an agent with a local model",
+    "Integrate an agent into your own app"
+   ],
+   "offre": "Free and open source (Apache 2.0)."
   },
   "fzf": {
    "_src": "d2b9e9df23",
@@ -5274,6 +5310,16 @@
     "Start a session on your Mac and resume it on the go"
    ]
   },
+  "harness-leaderboard-hugging-face": {
+   "_src": "aabddf2257",
+   "accroche": "Ranks 20 coding agents on the same tasks with several models",
+   "description": "Leaderboard by Joël Niklaus hosted on Hugging Face: 20 coding-agent harnesses (Claude Code, Copilot CLI, OpenCode, OpenHands, Pi, Mistral Vibe…) run the same 198 tasks (Terminal-Bench 2.1 and DeepSWE), three attempts each, with several models. With Qwen4-35B-A3B, Claude Code takes the lead with 62.1% of tasks solved while Copilot CLI and OpenCode, first with the other models, drop back; Mistral Vibe comes last, because of a fixed temperature of 0.2. 16 of the 20 harnesses stay within the margin of error of the leader.",
+   "usage": [
+    "Pick a coding agent for the model you actually use",
+    "Compare harnesses with the same model"
+   ],
+   "offre": "Free."
+  },
   "harness-learning-arxiv-2609-35738": {
    "_src": "bbcf6e4382",
    "accroche": "arXiv paper where a proposer model rewrites the harness without touching weights",
@@ -5658,6 +5704,17 @@
     "Learn to limit reviewing to three rounds",
     "Know how to separate writer and reviewer in an agent flow"
    ]
+  },
+  "hookc": {
+   "_src": "dd1579ddac",
+   "accroche": "C binary that skips Claude Code's Python hooks when they aren't needed",
+   "description": "Small C binary placed in front of your hooks: your Python or Node hook only runs when the tool call could concern it, otherwise everything exits in under 2 ms. Works with Claude Code, Codex CLI, Gemini CLI, Cursor and Antigravity. It also shortens build, test and diff output before the model reads it, keeping every failure line, and finds what breaks prompt-cache reuse. The original post describes going from 251 ms to 4 ms per Bash call.",
+   "usage": [
+    "Speed up every Bash call of an agent with slow hooks",
+    "Cut down test output sent to the model",
+    "Find what breaks the prompt cache"
+   ],
+   "offre": "Free and open source (MIT)."
   },
   "hoplite": {
    "_src": "c8712553e3",
@@ -6296,6 +6353,16 @@
     "Discover hidden paths on a site",
     "Launch authorized fuzzing with ffuf"
    ]
+  },
+  "juice-1": {
+   "_src": "b1d5695da9",
+   "accroche": "Design model trained to reason like a designer, usable as a plugin for coding agents",
+   "description": "Model by Pietro Schirano presented as the first design taste model: it adapts the page to the intended goal and industry. Available in a research preview app, via API and as a plugin for coding agents and assistants (ChatGPT, Claude…). The team says it beats Opus, Fable, Astra and Gemini 4 on its own benchmark, with no independent verification.",
+   "usage": [
+    "Generate a landing page or an app with polished design",
+    "Give your coding agent visual taste through a plugin"
+   ],
+   "offre": "Research preview app and API; pricing not shown as of Dec 5, 2026."
   },
   "k-dense-ai-scientific-agent-skills": {
    "_src": "c65304d175",
@@ -7038,6 +7105,21 @@
     "Compare two models for free in a duel"
    ]
   },
+  "local-ai-sybil": {
+   "_src": "eb6ce20456",
+   "accroche": "Tested recipes per GPU to run a local model and plug your coding agent into it",
+   "description": "Project by 0xSero: an open registry gives, for each GPU (RTX 3060 to 5090 and others), verified recipes to run an open model (Qwen3.8-27B, Gemma 4 12B, Qwen3.6-35B-A3B…), with the evidence attached. The app starts the model from a recipe, monitors it and opens Claude Code, Codex, pi or OpenCode connected to it. Works on Omarchy, macOS and mobile. A $50 bounty is offered for each missing recipe.",
+   "usage": [
+    "Know which model runs well on your GPU",
+    "Plug a coding agent into a local model",
+    "Contribute a recipe for your machine"
+   ],
+   "offre": "Free and open source (MIT). $50 bounty per missing recipe.",
+   "liens": [
+    "Registry",
+    "App"
+   ]
+  },
   "local-code-draw-things": {
    "_src": "c67e1bc5d0",
    "accroche": "Code agent running entirely on iPhone with Inkling 2 Mini",
@@ -7089,6 +7171,20 @@
     "Snap a window to half the screen",
     "Place a window with a mouse gesture",
     "Move a window to another screen"
+   ]
+  },
+  "looped-qwen4-35b-a3b": {
+   "_src": "d3505c999a",
+   "accroche": "Small adapter that makes Qwen4-35B-A3B run several passes over its layers to reason better",
+   "description": "A 22.8 MB adapter on top of a frozen Qwen4-35B-A3B that loops the model 3 times over part of its layers (recurrent depth). The author claims +18.3 points on LiveCodeBench v6 and +6.7 points on AIME 2024, with no regression across 8 test suites; these are their own measurements. Works with vLLM; the repo also contains versions for Qwen3.8 and Mac and CUDA installers.",
+   "usage": [
+    "Improve Qwen4-35B-A3B's reasoning without downloading the model again",
+    "Study recurrent depth on an open model"
+   ],
+   "offre": "Free and open source (MIT).",
+   "liens": [
+    "Code",
+    "Article"
    ]
   },
   "lora-inkling-tweets-tinker": {
@@ -7889,6 +7985,16 @@
     "Compare their behavior with original models"
    ]
   },
+  "moeshift": {
+   "_src": "1c978b65cc",
+   "accroche": "llama.cpp fork that runs large MoE models on a Mac with little memory",
+   "description": "llama.cpp fork built for mixture-of-experts (MoE) models on Apple Silicon Macs: it saves memory to run large models on modest machines, while keeping the Mac usable during inference. Supports Qwen4-35B-A3B, Inkling 2 Mini and Qwen3.6, with a Homebrew formula and community benchmarks.",
+   "usage": [
+    "Run a large MoE model on a low-memory Mac",
+    "Keep your Mac usable while a model runs"
+   ],
+   "offre": "Free and open source (MIT)."
+  },
   "mole": {
    "_src": "daa7d023b2",
    "accroche": "Clean up your Mac or PC, from the command line or an app",
@@ -8123,6 +8229,16 @@
     "Synchronize data from an external API into your app",
     "Avoid coding token refresh yourself"
    ]
+  },
+  "nanoattention": {
+   "_src": "85406d394a",
+   "accroche": "Inference engine in Zig and Metal for Mac, with Qwen4-35B-A3B and DFlash2 speculative decoding",
+   "description": "Native engine written in Zig with Metal kernels for Apple Silicon Macs. Version 0.3.7 adds Qwen4-35B-A3B with DFlash2 speculative decoding. The author claims up to 362 tokens/s decode on an M3 Ultra, up to 6.3 times faster than MLX, with identical greedy output; these figures come from their own measurements. Also supports Inkling 2 Mini and Parakeet transcription.",
+   "usage": [
+    "Run Qwen4-35B-A3B faster on a Mac",
+    "Compare a native Metal engine with MLX"
+   ],
+   "offre": "Free and open source (MIT)."
   },
   "nanobot": {
    "_src": "409521d5f1",
@@ -9129,6 +9245,19 @@
     "Add voice transcription to an app via API"
    ]
   },
+  "osaurus": {
+   "_src": "27a98b09e2",
+   "accroche": "Open-source agent harness for macOS, with local or cloud models, memory and computer control",
+   "description": "macOS app written in Swift that runs local or cloud models with persistent memory, skills, tools, autonomous execution and computer control. The team publishes its own quantization of Qwen4-35B-A3B (JANGHT 3.0, about 12.7 GB in unified memory, 16 GB to start, 24 GB recommended) and shows it building a website on a Mac with Wi-Fi off.",
+   "usage": [
+    "Have an agent work on your Mac with no cloud",
+    "Try Qwen4-35B-A3B locally with memory and tools"
+   ],
+   "offre": "Free and open source (MIT).",
+   "liens": [
+    "JANGHT quantization"
+   ]
+  },
   "osworld": {
    "_src": "2e86afb799",
    "accroche": "Measures agents that control a real computer",
@@ -9599,6 +9728,17 @@
     "Try image or video models without separate subscriptions",
     "Create a bot from a prompt"
    ]
+  },
+  "pogon": {
+   "_src": "cd9e79a703",
+   "accroche": "Software factory for Claude Code and Codex: issues in, pull requests out, one queue for your decisions",
+   "description": "App for macOS, Linux and iPhone that turns GitHub and Linear issues into tasks for Claude Code and Codex. Each task ends in a pull request; all the agents' questions and approval requests land in a single queue, with one key per answer. Agents can keep going on cloud machines when the computer is closed, and the team shares the queue with @mentions. Pogon does not charge for tokens: each agent uses the existing Claude or ChatGPT subscription.",
+   "usage": [
+    "Hand your GitHub or Linear issues to agents",
+    "Answer all agent questions from a single queue",
+    "Keep agents running in the cloud with the laptop closed"
+   ],
+   "offre": "Free forever on one machine, with 2 cloud machine hours to try; Pro at $180/year (30 cloud hours per month, team with no seat fees)."
   },
   "polypane": {
    "_src": "401dba0d47",
@@ -10150,6 +10290,15 @@
     "LayerFit 4-bit MLX"
    ]
   },
+  "qwen4-35b-a3b-quantifie-par-mirai-12-go": {
+   "_src": "d38d7c7abe",
+   "accroche": "Quantized version of Qwen4-35B-A3B that fits in 12 GB of video memory",
+   "description": "Quantization of Qwen4-35B-A3B released by Mirai Labs, which fits in 12 GB of video memory and does well on agent benchmarks according to the team. For now it only runs on NVIDIA cards with vLLM; a Mac version for Mirai's Uzu engine is announced.",
+   "usage": [
+    "Run Qwen4-35B-A3B on a 12 GB GPU"
+   ],
+   "offre": "Free; Apache 2.0 license from the original model."
+  },
   "qwen4-35b-a3b-sans-refus-abliterated": {
    "_src": "a41e9ea3a4",
    "nom": "Qwen4-35B-A3B without refusals (abliterated)",
@@ -10250,10 +10399,10 @@
    ]
   },
   "reason-machines": {
-   "_src": "9b7c98c66f",
-   "accroche": "A local or cloud code agent, with a network to coordinate multiple agents",
-   "description": "Y Combinator startup whose Reason agent codes locally or on cloud machines, runs tests and opens pull requests, with a Reason Network layer to coordinate multiple agents.",
-   "offre": "Prices not listed on the site. Web, desktop app, Slack, API and terminal.",
+   "_src": "9e1b2bfc2e",
+   "accroche": "AI teammate you hand multi-hour tasks to, from issue to pull request",
+   "description": "Y Combinator startup, formerly Reason Machines (renamed Reason on December 4, 2026). You hand Reason a task that takes hours or days: it works in your tools, remembers earlier work, can start when mentioned or on a schedule and brings back the finished work, for example a pull request with the fix and the tests. macOS app, Slack, API, and a Reason Network layer to coordinate multiple agents.",
+   "offre": "Free trial (3 days of Pro for eligible new customers), Pro at $40 per seat per month, Max at $200.",
    "usage": [
     "Have an agent code and test on a cloud machine",
     "Coordinate different agents on the same project"
@@ -10371,6 +10520,16 @@
     "Generate a video from React components",
     "Automate rendering of customized videos"
    ]
+  },
+  "remplacer-tradingview-et-bloomberg-pour-0-fullist": {
+   "_src": "045a849af6",
+   "accroche": "155 free tools to replace TradingView or Bloomberg, with a prompt to give your AI",
+   "description": "List of 155 free alternatives sorted by use: charts, indicators, Pine Script, stock screeners, alerts, paper trading, backtesting, order flow, market data and tools that work inside Claude. For each TradingView or Bloomberg feature, you tick what you use and copy a prompt so your assistant sets up the free version (Lightweight Charts, TA-Lib, PineTS, Freqtrade, vectorbt, CCXT…).",
+   "usage": [
+    "Set up a market analysis desk without a subscription",
+    "Find a free equivalent of a TradingView feature"
+   ],
+   "offre": "Free."
   },
   "render": {
    "_src": "2e23798a6e",
@@ -10568,6 +10727,16 @@
     "Build an interface faster with an agent"
    ]
   },
+  "run-nsfw-ai": {
+   "_src": "1291cd216c",
+   "accroche": "Picks an uncensored text model and its quantization based on GPU memory",
+   "description": "18+ site by the same author as the uncensored-nsfw-ai directory: you enter your video memory (8 to 24 GB, Apple Silicon Mac or CPU only) and the app you want (LM Studio or Ollama), and it gives the model, the quantized file and the command to copy. 4 models, including Dolphin Mistral 24B Venice Edition and abliterated versions of Gemma 4 12B and Qwen3.8 27B. Everything runs offline, but entering the site asks you to follow two X accounts.",
+   "usage": [
+    "Find which uncensored model fits your GPU",
+    "Copy the right command for LM Studio or Ollama"
+   ],
+   "offre": "Free, no account; access asks you to follow two X accounts."
+  },
   "runcrate": {
    "_src": "69c2604fcf",
    "accroche": "Per-second GPUs and 116 models through an OpenAI-compatible API, driven by your agent, with free open models",
@@ -10626,6 +10795,16 @@
     "Rewrite a performance or memory safety critical module",
     "Compile a native Python or Node.js extension with PyO3 or napi-rs"
    ]
+  },
+  "rust-anything": {
+   "_src": "38d76ecf67",
+   "accroche": "Rewrites an app in Rust piece by piece, checking each step against the original",
+   "description": "Tool and skill for coding agents that port an application to Rust bit by bit, comparing the new version's behavior with the original at every step. Accepts TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. Provided as a CLI, a skill, a plugin for Claude Code and Codex and with an MCP server.",
+   "usage": [
+    "Port a slow service to Rust without rewriting everything at once",
+    "Keep proof that the new code behaves like the old one"
+   ],
+   "offre": "Free and open source (MIT)."
   },
   "safe-exam-browser": {
    "_src": "7c74a1a554",
@@ -11278,6 +11457,20 @@
     "Understanding T3 Code (Flavio Copes)"
    ]
   },
+  "t3-code-usine-logicielle-multi-modeles-guide-0xcodez": {
+   "_src": "068250d3d8",
+   "accroche": "Full course on making several models work as a team in T3 Code",
+   "description": "Article by 0xCodez inspired by the setup of Theo, the creator of T3 Code. It explains in 6 steps how to install T3 Code and several agents, set defaults and worktrees, give each model a role (a lead that splits the work, models that code in parallel, a reviewer from another family), delegate, get reviews and then ship one pull request per slice. A second post sums up the method in 7 steps: a 3-line brief (goal, definition of done, forbidden paths), a single conductor, teams per slice, one model kept for the hard bug, cross-review, one PR per slice and an inbox to settle. The roles are the author's opinion, not an official rule.",
+   "usage": [
+    "Organize a team of agents from several labs in T3 Code",
+    "Write a short brief that reviews are judged against",
+    "Have one model's code reviewed by a model from another family"
+   ],
+   "offre": "Free to read on X.",
+   "liens": [
+    "7-step summary"
+   ]
+  },
   "t3boat": {
    "_src": "761d3cf3f5",
    "accroche": "One-click creation of a boat.dev cloud machine linked to T3 Code",
@@ -11549,6 +11742,16 @@
     "Install the daemon on a server to work remotely"
    ]
   },
+  "tinsel-alpha": {
+   "_src": "a47fdfaa96",
+   "accroche": "Small coding model, free for a few days on OpenCode Zen, 1M context",
+   "description": "Model announced by OpenCode on December 5, 2026: a small model for high-volume coding and tool-use tasks, multimodal, with 1 million tokens of context. OpenCode says there is no training on data and that it is only available in some regions. The provider is not named; replies to the post attribute it to Muse Spark 1.4, without confirmation.",
+   "usage": [
+    "Try a fast model for repetitive coding tasks",
+    "Run an agent on a long context without paying during the trial"
+   ],
+   "offre": "Free \"for the next few days\" from Dec 5, 2026, in OpenCode and OpenCode Zen, in some regions only."
+  },
   "tinybirdco": {
    "_src": "12a18d586d",
    "accroche": "Skills for using Tinybird CLI and SDK",
@@ -11783,6 +11986,16 @@
     "Run a compact model on your machine",
     "Compare its results with frontier models on your tasks"
    ]
+  },
+  "twin": {
+   "_src": "a891be3c7c",
+   "accroche": "Free assistant on WhatsApp, made in France, that acts on its own on your email, calendar and travel",
+   "description": "Assistant you write to on WhatsApp like a friend, for personal and work tasks: book a train, look for a flat, plan the week's meals, keep watch on a topic or do prospecting. A new proactive version spots what matters in connected apps (email, calendar, travel, subscriptions), follows threads and acts after asking for a simple confirmation; it is in beta with limited spots.",
+   "usage": [
+    "Delegate daily tasks from WhatsApp",
+    "Get a summary of the emails waiting for a reply"
+   ],
+   "offre": "Free on WhatsApp; proactive version in beta on sign-up."
   },
   "twostraws-swiftui-agent-skill": {
    "_src": "89dd6d3234",
