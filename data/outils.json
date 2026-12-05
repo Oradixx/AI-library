@@ -28676,13 +28676,13 @@
  {
   "nom": "Ling 3.1 Flash Uncensored (Lyber)",
   "theme": "Modèles sans censure (abliterated)",
-  "url": "https://lyber.ai/models/ling-3-1-flash/",
+  "url": "https://www.lyber.ai/models/ling-3-1-flash/",
   "tarif": [
    "Payant"
   ],
   "statut": "Noté",
   "description": "Version sans censure de Ling 3.1 Flash proposée par Lyber, avec un contexte d'un million de tokens. Annoncée à 86,73 % sur CyberGym, devant Mythos 5 (83,8 %).",
-  "offre": "0,29 $ par million de tokens en entrée et 0,99 $ en sortie. Sans conservation des données (ZDR) sur les routes hébergées éligibles.",
+  "offre": "0,29 $ par million de tokens en entrée, 0,029 $ en entrée mise en cache et 0,99 $ en sortie (relevé le 5 déc. 2026). Sans conservation des données (ZDR) selon la politique publiée, avec des exceptions pour le cache.",
   "licence": "",
   "tags": [
    "non censuré",

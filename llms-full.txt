@@ -423,7 +423,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Heabsy — Inférence compatible OpenAI et Anthropic, avec un modèle peu censuré pour la cybersécurité. Payant. https://heabsy.com (heabsy)
 - Heretic — Outil qui réduit automatiquement les refus d'un LLM par abliteration. Gratuit, Open source. https://github.com/p-e-w/heretic (heretic-abliteration)
 - Inkling 2 Mini Uncensored (GGUF) — Inkling 2 Mini sans refus, prêt pour llama.cpp et Atomic Chat. Gratuit, Open source. https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF (inkling-2-mini-uncensored-gguf)
-- Ling 3.1 Flash Uncensored (Lyber) — Modèle sans censure à 1 million de tokens, pensé pour la cybersécurité. Payant. https://lyber.ai/models/ling-3-1-flash/ (ling-3-1-flash-uncensored)
+- Ling 3.1 Flash Uncensored (Lyber) — Modèle sans censure à 1 million de tokens, pensé pour la cybersécurité. Payant. https://www.lyber.ai/models/ling-3-1-flash/ (ling-3-1-flash-uncensored)
 - Modèles abliterated / uncensored (spark-x2.6-4b, Gemma 4, DeepSeek, GLM, Qwen) — Signets de modèles ouverts modifiés pour ne plus refuser de répondre. Gratuit, Open source. (modeles-abliterated-uncensored-spark-x2-6-4b-gemma-4-deepsee)
 - NODECODE Cyber v1 (DeepSeek abliterated) — Version de DeepSeek sans filtre, orientée cybersécurité. tarif non précisé. (nodecode-cyber-v1-deepseek-abliterated)
 - Qwen4-35B-A3B sans refus (abliterated) — Versions sans refus de Qwen4-35B-A3B : GGUF d'Atomic Chat pour 16 Go de RAM et MLX d'OrcaRouter pour Mac. Gratuit, Open source. Déclinaison de Qwen4-35B-A3B. https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (qwen4-35b-a3b-sans-refus-abliterated)

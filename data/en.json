@@ -6894,10 +6894,10 @@
    ]
   },
   "ling-3-1-flash-uncensored": {
-   "_src": "c7b7c0aed1",
+   "_src": "7456ddaa08",
    "accroche": "Uncensored model with 1 million tokens, built for cybersecurity",
    "description": "Uncensored version of Ling 3.1 Flash offered by Lyber, with a one-million-token context. Announced at 86.73% on CyberGym, ahead of Mythos 5 (83.8%).",
-   "offre": "$0.29 per million input tokens and $0.99 per million output tokens. Zero data retention (ZDR) on eligible hosted routes.",
+   "offre": "$0.29 per million input tokens, $0.029 for cached input and $0.99 per million output tokens (checked Dec 5, 2026). Zero data retention (ZDR) under the published policy, with cache exceptions.",
    "usage": [
     "Test a model without refusals on authorized offensive security tasks"
    ]

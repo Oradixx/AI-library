@@ -8,7 +8,4 @@ réessayer depuis un autre réseau avant de les trier.
 |---|---|---|
 | (aucun : les 4 sites du 3 décembre s'ouvrent depuis le 4 décembre et ont été ajoutés au lot 17) | | |
 
-À vérifier aussi : https://lyber.ai/models/ling-3-1-flash/ (temps d'attente dépassé). La fiche
-`ling-3-1-flash-uncensored` a été rédigée d'après le post seulement.
-
 Une fois un site trié, retire sa ligne d'ici.
