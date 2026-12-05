@@ -361,8 +361,8 @@
  "nous-portal": {
   "verifie": "2026-12-05",
   "status": 200,
-  "logo": "https://web-assets.nousresearch.com/portal/1f470304334fd2c122384dd5b4761301ec82c35c/logo-favicon.png",
-  "image": "https://web-assets.nousresearch.com/portal/1f470304334fd2c122384dd5b4761301ec82c35c/hermes-og-image-blue.png"
+  "logo": "https://web-assets.nousresearch.com/portal/73efb809ce268c19121660d5f3c6301c32653e9d/logo-favicon.png",
+  "image": "https://web-assets.nousresearch.com/portal/73efb809ce268c19121660d5f3c6301c32653e9d/hermes-og-image-blue.png"
  },
  "github-models": {
   "verifie": "2026-12-05",
@@ -507,7 +507,7 @@
  "instabox": {
   "verifie": "2026-12-05",
   "status": 200,
-  "logo": "https://instabox.sh/assets/6e8206c9967b0856/favicon.svg"
+  "logo": "https://instabox.sh/assets/302521b14f05444d/favicon.svg"
  },
  "hetzner-cloud": {
   "verifie": "2026-12-05",
@@ -1248,7 +1248,7 @@
   "verifie": "2026-12-05",
   "status": 200,
   "logo": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/2d1ad875c8bc9c2a0042555392e05fae34470f4bb7c0bf6d92b43130a8d6cbfc/NationalSecurityAgency/ghidra"
+  "image": "https://opengraph.githubassets.com/64e1edbae6140b7f2cb64a8ab200d409cd080cae25cf9c88821c95e04323e167/NationalSecurityAgency/ghidra"
  },
  "phone-harness-plugin-hermes": {
   "verifie": "2026-12-05",
@@ -3454,7 +3454,8 @@
  "backdoor-ai": {
   "verifie": "2026-12-05",
   "status": 200,
-  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico"
+  "logo": "https://backdoorai.app/favicon.ico?favicon.307he_b7l_-0f.ico",
+  "image": "https://backdoorai.app/match/market/us/opengraph-image-1j715r?565e4959bc555ddf"
  },
  "bun": {
   "verifie": "2026-12-05",
@@ -3531,7 +3532,7 @@
  "halo-competition-white-circle": {
   "verifie": "2026-12-05",
   "status": 200,
-  "logo": "https://whitecircle.com/apple-icon.png?apple-icon.0liunjhmwhukx.png?dpl=prod-202612032022-0a7de99252e6",
+  "logo": "https://whitecircle.com/apple-icon.png?apple-icon.0liunjhmwhukx.png?dpl=prod-202612051811-0ae17ba0d67e",
   "image": "https://whitecircle.com/halo/competition/opengraph-image?7dc37dc5d4a18cc1"
  },
  "zed": {
@@ -4434,7 +4435,7 @@
  "adobe-firefly": {
   "verifie": "2026-12-05",
   "status": 200,
-  "logo": "https://firefly.adobe.com/releases/a05c0f72a9a6cbf0d5acaeaa97ae5a89d1789700/assets/fi_touch_icon_16-Dlzyk32p.png"
+  "logo": "https://firefly.adobe.com/releases/ef680f62913e0991ae47ba0ffefb94104a2ef067/assets/fi_touch_icon_16-Dlzyk32p.png"
  },
  "v0-vercel": {
   "verifie": "2026-12-05",
@@ -4520,9 +4521,7 @@
  },
  "scaleway": {
   "verifie": "2026-12-05",
-  "status": 200,
-  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
-  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
+  "status": 403
  },
  "runpod": {
   "verifie": "2026-12-05",
@@ -5723,5 +5722,75 @@
   "status": 200,
   "logo": "https://tryjuice.ai/brand/juice-mark.svg",
   "image": "https://tryjuice.ai/brand/juice-preview-half.jpg"
+ },
+ "google-ai-edge": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/static/site-assets/images/home/developers-landing-social-media.png"
+ },
+ "litert": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/edge/litert/images/landing/LiteRT_Blog1.jpg"
+ },
+ "litert-lm": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/edge/litert-lm/images/litert-lm-chrome-wearables.png"
+ },
+ "litert-torch": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://github.com/google-ai-edge.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/google-ai-edge/litert-torch"
+ },
+ "litert-quantizer": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/static/edge/images/share.png"
+ },
+ "litert-cli": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://github.com/google-ai-edge.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/google-ai-edge/LiteRT-CLI"
+ },
+ "mediapipe-tasks": {
+  "verifie": "2026-12-05",
+  "status": 200
+ },
+ "mediapipe-decision-maker": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/static/edge/images/share.png"
+ },
+ "model-explorer": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/static/edge/images/share.png"
+ },
+ "google-tensor-sdk": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/edge/litert/images/landing/LiteRT_Blog1.jpg"
+ },
+ "google-ai-edge-gallery": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://github.com/google-ai-edge.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/google-ai-edge/gallery"
+ },
+ "google-ai-edge-eloquent": {
+  "verifie": "2026-12-05",
+  "status": 200,
+  "logo": "https://www.gstatic.com/devrel-devsite/prod/v120d3c4e276f271b79aaf2dcc89d85cd9db6e92c926faacb6ab914495e98c4d6/developers/images/touchicon-180-new.png",
+  "image": "https://developers.google.com/static/edge/images/share.png"
  }
 }
