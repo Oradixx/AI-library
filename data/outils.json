@@ -1828,7 +1828,8 @@
   "theme": "Plateformes d'inférence et agrégateurs",
   "url": "https://cloud.cerebras.ai",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Service d'inférence rapide qui propose un quota gratuit par jour. Il permet de tester un modèle rapide sur des tâches courtes, ou de l'ajouter comme secours dans une chaîne de modèles. Une carte bancaire ouvre un crédit supplémentaire.",
@@ -2434,7 +2435,8 @@
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://azure.microsoft.com/free/students/",
   "tarif": [
-   "Étudiant"
+   "Étudiant",
+   "Crédits"
   ],
   "statut": "À tester",
   "description": "Offre Azure pour étudiants, sans carte bancaire : 100 $ de crédit et 750 heures par mois sur certaines tailles de VM. Elle permet d'héberger un petit serveur, de choisir une taille de VM couverte et de découvrir les services Azure.",
@@ -5309,7 +5311,8 @@
   "theme": "Mémoire d'agent",
   "url": "https://supermemory.ai",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Service de mémoire qui sert de second cerveau aux agents : on y stocke notes et documents pour qu'un agent puisse les retrouver. Il donne à un agent l'accès à ses connaissances passées. Formule freemium.",
@@ -5714,7 +5717,8 @@
   "url": "https://exa.ai",
   "tarif": [
    "Freemium",
-   "Étudiant"
+   "Étudiant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Moteur de recherche web qui fonctionne par le sens plutôt que par mots-clés, conçu pour les LLM. Il permet de trouver des pages proches d'une idée, de chercher des articles similaires à une page donnée et de fournir des sources web à un agent de recherche. Formule freemium.",
@@ -6449,7 +6453,8 @@
   "url": "https://www.tinyfish.ai",
   "tarif": [
    "Freemium",
-   "Étudiant"
+   "Étudiant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Service d'agents qui naviguent et agissent sur des sites web. Il permet de confier à un agent une tâche répétitive sur des sites, ou de collecter automatiquement des informations sur plusieurs sites. Formule freemium.",
@@ -7557,7 +7562,8 @@
   "tarif": [
    "Gratuit",
    "Open source",
-   "Étudiant"
+   "Étudiant",
+   "Crédits"
   ],
   "statut": "",
   "description": "Base de données qui stocke des documents au format proche du JSON, sans tables fixes. Elle convient aux données au schéma souple et au prototypage d'une appli dont la structure des données évolue. Gratuite, open source.",
@@ -25707,7 +25713,8 @@
   "url": "https://v0.app",
   "tarif": [
    "Freemium",
-   "Étudiant"
+   "Étudiant",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "v0, de Vercel, crée des interfaces web à partir d'un texte ou d'une image et produit du code prêt à intégrer dans un projet. Le plan gratuit inclut des crédits à l'inscription et des crédits quotidiens ; l'offre Plus est payante par utilisateur.",
@@ -26238,7 +26245,8 @@
   "theme": "Réseau, tunnels et sécurité",
   "url": "https://ngrok.com",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "Noté",
   "description": "Service qui crée un tunnel sécurisé pour exposer un port local sur une adresse publique, utile pour tester un webhook ou montrer une application en développement. Le plan Free inclut 5 $ de crédit unique et des limites de points de terminaison et de trafic.",
@@ -28004,7 +28012,8 @@
   "theme": "Image, vidéo et motion par IA",
   "url": "https://www.tapnow.ai/",
   "tarif": [
-   "Freemium"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "",
   "description": "Outil de création d'images et de vidéos par IA pensé pour être simple à prendre en main, avec TapTV pour publier ses œuvres. Offre gratuite limitée, formules payantes.",

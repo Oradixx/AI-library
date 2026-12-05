@@ -169,7 +169,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - MemPalace — Mémoire d'agent organisée selon la méthode du palais de mémoire. Freemium. [Agent : Skill, Serveur MCP] https://github.com/MemPalace/mempalace (mempalace)
 - memU — Mémoire légère pour donner de la continuité à un agent. Freemium. [Agent : Skill] https://github.com/NevaMind-AI/memU (memu)
 - OpenViking — Outil qui conserve l'état d'un agent entre deux exécutions. Freemium. [Agent : Serveur MCP, Plugin] https://github.com/volcengine/OpenViking (openviking)
-- Supermemory — Service de mémoire qui sert de second cerveau aux agents. Freemium. https://supermemory.ai (supermemory)
+- Supermemory — Service de mémoire qui sert de second cerveau aux agents. Freemium, Crédits. https://supermemory.ai (supermemory)
 - TencentDB Agent Memory — Service de mémoire d'agent géré par Tencent Cloud. Freemium. (tencentdb-agent-memory)
 - Zep — Service de mémoire long terme pour agents, avec résumés et extraction d'entités. Freemium. [Agent : Skill] https://www.getzep.com (zep)
 
@@ -187,7 +187,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Scrapling — Outil de scraping web que Claude peut utiliser pour lire des pages. Gratuit, Open source. [Agent : Skill, Serveur MCP] https://github.com/D4Vinci/Scrapling (scrapling)
 - Stagehand — Framework de Browserbase pour piloter un navigateur en mêlant code et langage naturel. Gratuit, Open source. https://www.stagehand.dev (stagehand)
 - Strawberry 1.0 — Navigateur web avec IA intégrée, pensé pour le travail en équipe. Payant. (strawberry-1-0)
-- TinyFish — Service d'agents qui naviguent et agissent sur des sites web. Freemium, Étudiant. https://www.tinyfish.ai (tinyfish)
+- TinyFish — Service d'agents qui naviguent et agissent sur des sites web. Freemium, Étudiant, Crédits. https://www.tinyfish.ai (tinyfish)
 - Zyte — Plateforme de scraping web : API d'extraction et Scrapy Cloud pour faire tourner ses robots à grande échelle. Freemium, Étudiant. https://www.zyte.com (zyte)
 
 ### Connecteurs, MCP et intégrations
@@ -485,7 +485,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Bel-0 (Belfort Labs) — Premier LLM chiffré de bout en bout : le serveur ne voit jamais ni la question ni la réponse. Gratuit. https://bel.belfortlabs.com (bel-0-belfort)
 - Berget AI — Inférence suédoise de modèles ouverts, avec 5 € de crédit offert à l'inscription. Crédits, Payant. https://berget.ai (berget-ai)
-- Cerebras — Service d'inférence rapide avec un quota gratuit par jour. Freemium. https://cloud.cerebras.ai (cerebras)
+- Cerebras — Service d'inférence rapide avec un quota gratuit par jour. Freemium, Crédits. https://cloud.cerebras.ai (cerebras)
 - Chutes — Modèles ouverts pas chers par API, dont beaucoup sur GPU confidentiels. Payant. https://chutes.ai (chutes)
 - DeepInfra — API à l'usage pour modèles ouverts, compatible OpenAI. Payant, Crédits. https://deepinfra.com (deepinfra)
 - fal — API unifiée pour les modèles d'image, de vidéo et d'audio, avec GPU à la demande. Payant. [Agent : Serveur MCP] https://fal.ai/ (fal)
@@ -578,7 +578,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Akamai Cloud (Linode) — Ancien Linode : VPS, Kubernetes et GPU avec 100 $ de crédit pour les nouveaux comptes. Crédits, Payant. https://www.akamai.com/lp/free-credit-100 (akamai-cloud-linode)
 - AWS (Free plan, Lightsail, S3) — Crédits AWS pour les nouveaux clients, valables pendant une durée limitée. Crédits, Essai. https://aws.amazon.com/free/ (aws-free-plan-lightsail-s3)
-- Azure for Students — Crédit Azure et heures de VM gratuites pour les étudiants, sans carte bancaire. Étudiant. Déclinaison de Microsoft Azure. https://azure.microsoft.com/free/students/ (azure-for-students)
+- Azure for Students — Crédit Azure et heures de VM gratuites pour les étudiants, sans carte bancaire. Étudiant, Crédits. Déclinaison de Microsoft Azure. https://azure.microsoft.com/free/students/ (azure-for-students)
 - boat.dev — Machines cloud facturées à la minute, utilisées par t3boat et OpenBot. Payant. https://boat.dev (boat-dev)
 - Civo — Cloud Kubernetes et GPU britannique avec 250 $ de crédit le premier mois. Crédits, Payant. https://www.civo.com (civo)
 - Cloudflare (Durable Objects pour Codex) — Fait tourner des agents comme Codex sur les Durable Objects de Cloudflare. Gratuit. Déclinaison de Cloudflare Workers / Durable Objects. https://developers.cloudflare.com/durable-objects/ (cloudflare-durable-objects-pour-codex)
@@ -641,7 +641,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - NetBird — Réseau privé maillé basé sur WireGuard, gratuit jusqu'à 5 utilisateurs. Freemium, Open source. https://netbird.io (netbird)
 - nftables — Pare-feu de Linux pour décider quel trafic réseau entre ou sort. Open source. https://netfilter.org/projects/nftables/ (nftables)
 - Nginx — Serveur web et reverse proxy qui filtre l'accès par IP ou mot de passe. Open source. https://nginx.org (nginx)
-- ngrok — Tunnel qui expose un service local sur une URL publique. Freemium. https://ngrok.com (ngrok)
+- ngrok — Tunnel qui expose un service local sur une URL publique. Freemium, Crédits. https://ngrok.com (ngrok)
 - Pinggy — Tunnel par SSH qui publie un service local sans rien installer. Freemium. https://pinggy.io (pinggy)
 - Tailscale — Réseau privé entre vos appareils pour joindre un serveur sans ouvrir de port. Freemium. https://tailscale.com (tailscale)
 - WireGuard — Protocole de VPN rapide et simple pour relier des machines entre elles. Gratuit, Open source. https://www.wireguard.com (wireguard)
@@ -730,7 +730,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - FastAPI — Framework Python pour créer des API web avec documentation générée automatiquement. Gratuit, Open source. https://fastapi.tiangolo.com (fastapi)
 - Gradio — Bibliothèque Python pour créer une interface web de démonstration d'un modèle. Gratuit, Open source. https://www.gradio.app (gradio)
 - Grafana — Outil pour créer des tableaux de bord à partir de métriques et de journaux. Gratuit, Open source. https://grafana.com (grafana)
-- MongoDB — Base de données qui stocke des documents au format proche du JSON. Gratuit, Open source, Étudiant. https://www.mongodb.com (mongodb)
+- MongoDB — Base de données qui stocke des documents au format proche du JSON. Gratuit, Open source, Étudiant, Crédits. https://www.mongodb.com (mongodb)
 - MongoDB Compass — Interface graphique officielle pour explorer et interroger des bases MongoDB. Gratuit. Déclinaison de MongoDB. https://www.mongodb.com/products/compass (mongodb-compass)
 - MotherDuck — DuckDB hébergé dans le cloud pour analyser des données en SQL. Freemium. [Agent : Serveur MCP] https://motherduck.com (motherduck)
 - Neo4j — Base de données orientée graphes, interrogée avec le langage Cypher. Gratuit, Open source. https://neo4j.com (neo4j)
@@ -753,7 +753,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Brave Search API — API de recherche web avec un index indépendant de Google et Bing. Freemium. [Agent : Serveur MCP] https://brave.com/search/api/ (brave-search-api)
 - Chonkie — Découpage de documents pour le RAG. Gratuit, Open source. [Agent : Skill, Plugin] https://github.com/feyninc/chonkie (chonkie)
 - Chroma — Base vectorielle légère pour stocker et chercher des embeddings. Gratuit, Open source. https://www.trychroma.com (chroma)
-- Exa — Moteur de recherche web par le sens, conçu pour les LLM. Freemium, Étudiant. [Agent : Serveur MCP] https://exa.ai (exa)
+- Exa — Moteur de recherche web par le sens, conçu pour les LLM. Freemium, Étudiant, Crédits. [Agent : Serveur MCP] https://exa.ai (exa)
 - FAISS — Bibliothèque de Meta pour chercher rapidement des vecteurs similaires. Open source. https://github.com/facebookresearch/faiss (faiss)
 - Firecrawl — Service qui convertit un site web entier en Markdown exploitable par un LLM. Freemium. [Agent : Skill, Serveur MCP, Plugin] https://firecrawl.dev (firecrawl)
 - FlagEmbedding (BGE) — Embeddings et reranking pour garder les bons passages. Gratuit, Open source. https://github.com/FlagOpen/FlagEmbedding (flagembedding-bge)
@@ -876,7 +876,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Nimble Fox — Construit et partage des jeux Unity en ligne par prompts. Freemium. https://app.nimblefox.ai/ (nimble-fox)
 - Paper — Outil de design où des agents IA travaillent sur les maquettes. Gratuit. [Agent : Serveur MCP] https://paper.design (paper)
 - Rosebud AI — Crée un jeu jouable dans le navigateur en le décrivant. Freemium. https://rosebud.ai/ (rosebud-ai)
-- v0 (Vercel) — Génère des interfaces web React à partir d'une description, avec code à intégrer. Freemium, Étudiant. https://v0.app (v0-vercel)
+- v0 (Vercel) — Génère des interfaces web React à partir d'une description, avec code à intégrer. Freemium, Étudiant, Crédits. https://v0.app (v0-vercel)
 - Variant (Gestalt) — Générateur de designs à faire défiler, avec Gestalt, un modèle de design qui dirige des modèles de code. Freemium. https://variant.com (variant-gestalt)
 
 ### Bibliothèques de composants UI
@@ -965,7 +965,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Remotion — Crée des vidéos par programmation avec des composants React. Gratuit. [Agent : Skill, Plugin] https://www.remotion.dev (remotion)
 - Runway — Génération et retouche de vidéos par IA, fonctionnant à base de crédits. Freemium. https://runwayml.com (runway)
 - splitbrain/ndemo — Outil pour créer des vidéos de démonstration narrées. Gratuit, Open source. [Agent : Skill] https://github.com/splitbrain/ndemo (splitbrain-ndemo)
-- TapNow — Plateforme de création visuelle par IA, avec la vitrine TapTV. Freemium. https://www.tapnow.ai/ (tapnow)
+- TapNow — Plateforme de création visuelle par IA, avec la vitrine TapTV. Freemium, Crédits. https://www.tapnow.ai/ (tapnow)
 - VEED — Montage vidéo en ligne et API vidéo : avatars parlants, lip sync, détourage. Freemium. https://www.veed.io/ (veed)
 - Wonder Studios — Studio de cinéma IA et plateforme communautaire pour réalisateurs IA. Payant. https://wonderstudios.com/ (wonder-studios)
 
