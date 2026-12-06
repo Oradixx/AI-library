@@ -1182,7 +1182,7 @@
   ],
   "statut": "Noté",
   "description": "Mistral Vibe (ex-Le Chat) : chat IA et agent de code de Mistral, en appli de bureau et en CLI. Produit, modèle et inférence européens.",
-  "offre": "Plan Free : chat, recherches et sessions de code limitées, avec environ 8,50 € de crédit d'usage par mois affiché dans le compte (relevé le 4 déc. 2026). Plan éducation à 5,99 $/mois. Le mois de Vibe Pro offert avec le code MISTRALVIBE n'est plus disponible.",
+  "offre": "Plan Free : chat, recherches et sessions de code limitées, avec environ 8,50 € de crédit d'usage par mois affiché dans le compte (relevé le 4 déc. 2026). Vibe Pro à 14,99 $/mois ; plan éducation à 5,99 $/mois pendant 12 mois, réservé à qui n'a jamais utilisé Vibe ni Le Chat. Le mois de Vibe Pro offert avec le code MISTRALVIBE n'est plus disponible.",
   "licence": "",
   "tags": [
    "mistral",
@@ -2301,7 +2301,7 @@
   ],
   "statut": "Noté",
   "description": "Abonnements Google donnant accès aux modèles Gemini Pro et à Gemini 4 Argon, pour des tâches exigeantes. Ils permettent aussi d'activer l'agent Gemini Spark, inclus dès Google AI Pro.",
-  "offre": "",
+  "offre": "Google AI Pro à 19,99 $/mois : plus de quota Gemini et Antigravity. Gratuit pour les étudiants seulement aux États-Unis.",
   "licence": "",
   "tags": [
    "abonnement",
@@ -2386,7 +2386,7 @@
   ],
   "statut": "Écarté",
   "description": "Offre étudiante d'OpenAI.",
-  "offre": "Ne concerne pas la France.",
+  "offre": "L'offre gratuite était réservée aux États-Unis et a pris fin le 31 oct. 2026.",
   "licence": "",
   "tags": [
    "étudiant"
@@ -12224,7 +12224,7 @@
   ],
   "statut": "Noté",
   "description": "Offre étudiante pour obtenir Cursor Pro, qui permet de coder avec Cursor Pro grâce à son statut d'étudiant. Les conditions sont à vérifier sur la page étudiante de Cursor, car des changements dans l'offre.",
-  "offre": "1 an gratuit selon l'article (les docs signalent la fin de la remise auto le 25 juin 2026 : à vérifier).",
+  "offre": "Pro à 16–20 $/mois. L'année gratuite serait fermée aux nouveaux étudiants (remise automatique arrêtée le 25 juin 2026).",
   "licence": "",
   "tags": [
    "étudiant"
@@ -12276,7 +12276,7 @@
   ],
   "statut": "Noté",
   "description": "Perplexity Pro offert un an aux étudiants qui ont une adresse e-mail.edu. Il permet de faire des recherches sourcées pour ses cours ou ses mémoires, de chercher une information avec des sources citées et de préparer un exposé.",
-  "offre": "1 an gratuit avec un e-mail .edu.",
+  "offre": "Education Pro à environ 10 $/mois au lieu de 20 $.",
   "licence": "",
   "tags": [
    "étudiant",
@@ -21187,7 +21187,7 @@
   ],
   "statut": "Noté",
   "description": "Modèle de code de Z.ai (Zhipu) sorti le 23 novembre 2026, le premier de la maison construit sur un « loop transformer » qui repasse plusieurs fois dans ses couches. Présenté comme un pas vers le code généraliste ; 1 187 points sur Hacker News, des testeurs le jugent meilleur modèle de code ouvert.",
-  "offre": "Disponible pour tous les abonnés du GLM Coding Plan. Poids pas encore publiés : Z.ai prévoit de les ouvrir plus tard, après avoir bridé ses capacités en cybersécurité.",
+  "offre": "Disponible pour tous les abonnés du GLM Coding Plan (environ 18 $/mois). Poids pas encore publiés : Z.ai prévoit de les ouvrir plus tard, après avoir bridé ses capacités en cybersécurité.",
   "licence": "",
   "tags": [
    "modèle",
@@ -23503,7 +23503,7 @@
   ],
   "statut": "Noté",
   "description": "Assistant d'OpenAI pour discuter, rédiger, analyser des fichiers et des images, chercher sur le web et lancer des recherches approfondies. Il propose aussi la voix, la génération d'images et des projets pour garder le contexte d'un travail.",
-  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "offre": "Version gratuite limitée. ChatGPT Go à 8 €/mois (Codex seulement en accès d'essai léger) ; ChatGPT Plus à 23 €/mois, avec un vrai quota Codex. Pas de prix étudiant en France.",
   "licence": "",
   "tags": [
    "openai",
@@ -23611,7 +23611,7 @@
   ],
   "statut": "Noté",
   "description": "Assistant orienté recherche : chaque réponse s'appuie sur des pages web citées, avec un mode de recherche approfondie et le choix entre plusieurs modèles.",
-  "offre": "Version gratuite limitée, abonnements payants pour plus de quotas et les meilleurs modèles : comparer les offres sur le site.",
+  "offre": "Version gratuite limitée. Perplexity Pro à 20 $/mois ; Education Pro à environ 10 $/mois.",
   "licence": "",
   "tags": [
    "recherche",
@@ -27939,7 +27939,7 @@
   ],
   "statut": "",
   "description": "Entreprise chinoise d'IA qui développe ses propres modèles multimodaux (texte, voix Speech, musique Music, vidéo Hailuo) et des produits comme MiniMax Design et MiniMax Code. Offre gratuite limitée, formules payantes et API.",
-  "offre": "",
+  "offre": "Abonnement de code à environ 18 $/mois, ou 220 $/an.",
   "licence": "",
   "tags": [
    "vidéo",

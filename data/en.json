@@ -2044,10 +2044,10 @@
    ]
   },
   "chatgpt": {
-   "_src": "a422264d79",
+   "_src": "65c71a2b1d",
+   "offre": "Free limited version. ChatGPT Go at €8/month (Codex only as a light trial); ChatGPT Plus at €23/month, with a real Codex quota. No student price in France.",
    "accroche": "OpenAI's conversational assistant on web, desktop and mobile",
    "description": "OpenAI assistant for chatting, writing, analyzing files and images, web search and running deep searches. It also offers voice, image generation and projects to maintain work context.",
-   "offre": "Free limited version, paid subscriptions for more quotas and the best models: compare offers on the site.",
    "usage": [
     "Write or rephrase text",
     "Analyze a PDF, spreadsheet or image",
@@ -2055,15 +2055,15 @@
    ]
   },
   "chatgpt-plus-etudiant": {
-   "_src": "4fbda715f3",
-   "nom": "ChatGPT Plus student",
+   "_src": "3c8248610d",
+   "offre": "The free offer was limited to the United States and ended on Oct. 31, 2026.",
    "accroche": "OpenAI student offer for ChatGPT Plus, not available in France",
    "description": "OpenAI student offer.",
-   "offre": "Not applicable to France.",
    "usage": [
     "Check eligibility based on your country of study",
     "Compare with student offers available in France"
-   ]
+   ],
+   "nom": "ChatGPT Plus student"
   },
   "cheapllm-shop": {
    "_src": "2d3bb7d7e3",
@@ -3103,15 +3103,15 @@
    ]
   },
   "cursor-pro-etudiant": {
-   "_src": "ce8303fa47",
-   "nom": "Cursor Pro (student)",
+   "_src": "508888836d",
+   "offre": "Pro at $16–20/month. The free year is reportedly closed to new students (automatic discount ended on June 25, 2026).",
    "accroche": "Student offer to get Cursor Pro, terms to verify",
    "description": "Student offer to get Cursor Pro, enabling coding with Cursor Pro thanks to student status. Terms must be verified on Cursor student page, as the offer has changed.",
-   "offre": "1 year free according to article (docs indicate auto-discount ended June 25, 2026: verify).",
    "usage": [
     "Code with Cursor Pro using student status",
     "Verify current offer on Cursor student page"
-   ]
+   ],
+   "nom": "Cursor Pro (student)"
   },
   "cuteafd": {
    "_src": "d8f925c4e5",
@@ -4820,10 +4820,10 @@
    ]
   },
   "glm-5-4": {
-   "_src": "a32c9b0eb8",
+   "_src": "ea0273e608",
+   "offre": "Available to all GLM Coding Plan subscribers (about $18/month). Weights not yet published: Z.ai plans to open them later, after capping its cybersecurity capabilities.",
    "accroche": "Z.ai code model with looped layers, currently reserved for GLM Coding Plan",
    "description": "Z.ai (Zhipu) code model released on Nov 23, 2026, the first from the company built on a \"loop transformer\" that passes multiple times through its layers. Presented as a step toward general-purpose code; 1,187 points on Hacker News, testers consider it the best open code model.",
-   "offre": "Available to all GLM Coding Plan subscribers. Weights not yet published: Z.ai plans to open them later, after capping its cybersecurity capabilities.",
    "usage": [
     "Code with GLM-5.4 in Claude Code or OpenCode via GLM Coding Plan",
     "Compare a loop model to classical models on your tasks"
@@ -4922,10 +4922,10 @@
    ]
   },
   "google-ai-pro-ultra": {
-   "_src": "cfb3b2af9d",
+   "_src": "f1f200b334",
+   "offre": "Google AI Pro at $19.99/month: more Gemini and Antigravity quota. Free for students only in the United States.",
    "accroche": "Google subscriptions providing access to Gemini Pro and Gemini 4 Argon models",
    "description": "Google subscriptions providing access to Gemini Pro models and Gemini 4 Argon for demanding tasks. They also allow activating the Gemini Spark agent, included starting with Google AI Pro.",
-   "offre": "",
    "usage": [
     "Use Gemini Pro for demanding tasks",
     "Try Gemini 4 Argon with a paid subscription",
@@ -7978,10 +7978,10 @@
    ]
   },
   "minimax-hailuo": {
-   "_src": "216d76c7f9",
+   "_src": "fd36caa499",
+   "offre": "Coding plan at about $18/month, or $220/year.",
    "accroche": "Chinese multimodal model lab: Hailuo video, voice, music and text",
    "description": "Chinese AI company building its own multimodal models (text, Speech voice, Music, Hailuo video) and products such as MiniMax Design and MiniMax Code. Limited free tier, paid plans and API.",
-   "offre": "",
    "usage": [
     "Generate a video with Hailuo",
     "Create voice and music for a project"
@@ -8022,10 +8022,10 @@
    ]
   },
   "mistral-vibe": {
-   "_src": "b74d61b124",
+   "_src": "95ebe289a1",
+   "offre": "Free plan: limited chat, searches and coding sessions, with about €8.50 of usage credit per month shown in the account (noted on Dec 4, 2026). Vibe Pro at $14.99/month; education plan at $5.99/month for 12 months, only for people who have never used Vibe or Le Chat. The free month of Vibe Pro with code MISTRALVIBE is no longer available.",
    "accroche": "Mistral's coding agent for writing and fixing code",
    "description": "Mistral Vibe (formerly Le Chat): Mistral's AI chat and coding agent, available as a desktop app and CLI. Product, model, and inference are European.",
-   "offre": "Free plan: limited chat, searches and coding sessions, with about €8.50 of usage credit per month shown in the account (noted on Dec 4, 2026). Education plan at $5.99/month. The free month of Vibe Pro with code MISTRALVIBE is no longer available.",
    "usage": [
     "Code with a European Mistral model, for free within the monthly credit",
     "Use the education plan for student usage"
@@ -9648,10 +9648,10 @@
    ]
   },
   "perplexity": {
-   "_src": "4ad1ddc34d",
+   "_src": "5cc9271d30",
+   "offre": "Free limited version. Perplexity Pro at $20/month; Education Pro at about $10/month.",
    "accroche": "Answer engine that cites its sources",
    "description": "Research-oriented assistant: each answer is based on cited web pages, with a deep research mode and choice between multiple models.",
-   "offre": "Free limited version, paid subscriptions for more quotas and the best models: compare offers on the site.",
    "usage": [
     "Get a quick answer with its sources",
     "Prepare a documented synthesis on a topic"
@@ -9668,10 +9668,10 @@
    ]
   },
   "perplexity-pro-edu": {
-   "_src": "9f616b3095",
+   "_src": "60bb3afc45",
+   "offre": "Education Pro at about $10/month instead of $20.",
    "accroche": "Perplexity Pro offered for one year to students with a .edu email",
    "description": "Perplexity Pro offered for one year to students with a .edu email address. It allows conducting sourced research for courses or theses, searching for information with cited sources, and preparing a presentation.",
-   "offre": "1 year free with a .edu email.",
    "usage": [
     "Activate Perplexity Pro with .edu address",
     "Conduct sourced research for courses or theses",
