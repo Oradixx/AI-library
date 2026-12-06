@@ -611,6 +611,35 @@
     "Course site"
    ]
   },
+  "ai-integrator": {
+   "_src": "0fd05cd677",
+   "accroche": "Multi-model workspace and coding agent cockpit on web, desktop and iPhone",
+   "description": "Agentic development environment (ADE) and AI workspace on Mac, Windows, web and iPhone (TestFlight). It brings together 107 models in a single conversation (Claude, GPT, Gemini, Grok, DeepSeek…), 70 connectors (GitHub, Notion, Linear, Stripe, public and financial data with sourced charts), coding agent control (Claude Code, Codex, Cursor), persistent Agents and remote computer access.",
+   "offre": "Free at $0 (limited monthly usage, standard models, remote Code on 1 computer, 5 projects); Pro at $20/month (all models, 42 Code runtime models, remote screen control); Max at $100/month (5× or 10× Pro). Code TESTFLIGHT: 75% off first month during beta. Note: accounts offered in 19 countries only, unavailable in the EU, EEA and UK.",
+   "usage": [
+    "Run Claude Code, Codex and Cursor from one window with review before committing",
+    "Switch across 107 models mid-thread with 70 connectors",
+    "Control your Mac or PC and follow Code tasks remotely from iPhone"
+   ],
+   "liens": [
+    "Agents documentation",
+    "Pricing"
+   ]
+  },
+  "ai-integrator-agents": {
+   "_src": "053354a21b",
+   "accroche": "AI Integrator's persistent personal agents with instructions, connectors and scheduled routines",
+   "description": "Configurable personal agents in AI Integrator synced across web, Mac, Windows and iPhone. Each agent has a dedicated continuing conversation, instructions up to 8,000 characters, per-skill, connector, memory and file access toggles, scheduled routines and decision buttons on iPhone; it can also be invoked in a chat or Code task.",
+   "offre": "Included in all AI Integrator plans (Free $0, Pro $20/month, Max $100/month; beta 75% off first month with TESTFLIGHT). Accounts unavailable in the EU, EEA and UK.",
+   "usage": [
+    "Create a specialized agent with its own instructions, connectors and access limits",
+    "Schedule a recurring routine whose replies arrive on iPhone and desktop",
+    "Delegate a review or subtask to a named agent from AI Integrator Code"
+   ],
+   "liens": [
+    "Agents product page"
+   ]
+  },
   "ai-job-search": {
    "_src": "623db7e709",
    "accroche": "AI-powered job search tool studied for offer monitoring",
@@ -2044,10 +2073,10 @@
    ]
   },
   "chatgpt": {
-   "_src": "65c71a2b1d",
-   "offre": "Free limited version. ChatGPT Go at €8/month (Codex only as a light trial); ChatGPT Plus at €23/month, with a real Codex quota. No student price in France.",
+   "_src": "0ce5671dc1",
    "accroche": "OpenAI's conversational assistant on web, desktop and mobile",
    "description": "OpenAI assistant for chatting, writing, analyzing files and images, web search and running deep searches. It also offers voice, image generation and projects to maintain work context.",
+   "offre": "Free limited tier (limited Codex access). ChatGPT Go at ~€8/month incl. VAT in France ($8/month in the US, may include ads and limited Codex access); ChatGPT Plus at ~€23/month incl. VAT in France ($20/month excl. tax in the US, with extended Codex access). No student discount in France.",
    "usage": [
     "Write or rephrase text",
     "Analyze a PDF, spreadsheet or image",
@@ -3078,10 +3107,11 @@
    ]
   },
   "cursor": {
-   "_src": "f2fb7a3aad",
+   "_src": "0e36406397",
+   "nom": "Grok Build (formerly Cursor)",
    "accroche": "AI-powered code editor (formerly Cursor) for writing and editing code",
    "description": "Code editor with built-in AI that can edit several files from a single request, complete code as you type and answer questions about your project's code. Since December 2026, Cursor is called Grok Build (xAI): the app becomes Grok Build Desktop, with a companion terminal app; cloud agents, the IDE and model choice stay. Freemium plan.",
-   "offre": "The automatic student discount closed on June 25, 2026.",
+   "offre": "Limited Free tier; Plus at $8/month; Premium at $30/month (cloud agents and code review); Super at $100/month; Ultra at $200/month excl. tax. The automatic student discount closed on June 25, 2026.",
    "usage": [
     "Modify multiple files from a single request",
     "Complete code while typing",
@@ -3089,8 +3119,7 @@
    ],
    "liens": [
     "Announcement: Cursor becomes Grok Build"
-   ],
-   "nom": "Grok Build (formerly Cursor)"
+   ]
   },
   "cursor-cloud-agents": {
    "_src": "0e2ba92b17",
@@ -3103,15 +3132,15 @@
    ]
   },
   "cursor-pro-etudiant": {
-   "_src": "508888836d",
-   "offre": "Pro at $16–20/month. The free year is reportedly closed to new students (automatic discount ended on June 25, 2026).",
-   "accroche": "Student offer to get Cursor Pro, terms to verify",
-   "description": "Student offer to get Cursor Pro, enabling coding with Cursor Pro thanks to student status. Terms must be verified on Cursor student page, as the offer has changed.",
+   "_src": "7013fca5ce",
+   "nom": "Cursor Pro (student)",
+   "accroche": "Former Cursor Pro student offer (closed; Cursor is now called Grok Build)",
+   "description": "Former student offer that granted one free year of Cursor Pro. The automatic discount ended on June 25, 2026; Cursor is now called Grok Build (Free at $0, Plus at $8/month, Premium at $30/month; legacy Pro at $16–20/month is no longer offered to new subscribers). Only occasional campus and online event promotions remain.",
+   "offre": "Free year closed (automatic discount ended on June 25, 2026). Grok Build (formerly Cursor) starts with Free at $0, then Plus at $8/month and Premium at $30/month excl. tax (legacy Pro at $16–20/month removed from new plans).",
    "usage": [
-    "Code with Cursor Pro using student status",
-    "Verify current offer on Cursor student page"
-   ],
-   "nom": "Cursor Pro (student)"
+    "Use the Free tier of Grok Build (formerly Cursor)",
+    "Watch for promotional credits at campus or online events"
+   ]
   },
   "cuteafd": {
    "_src": "d8f925c4e5",
@@ -4732,13 +4761,13 @@
    ]
   },
   "github-copilot-via-student-pack": {
-   "_src": "24704f17b2",
+   "_src": "7361bb82dc",
    "accroche": "Free Copilot for students via GitHub Student Pack",
-   "description": "Free Copilot for students, via GitHub Student Pack. It allows coding with Copilot in the editor without paying. New activations have been reported paused since April 2026.",
-   "offre": "Free with Student Pack; new activations paused since April 2026.",
+   "description": "Free Copilot for verified students via the GitHub Student Pack (unlimited completions, an allowance of GitHub AI credits, and limited chat and agent use). New activations were paused in April 2026; the pack lists it as available again as of December 2026.",
+   "offre": "Free with the GitHub Student Pack (unlimited completions, AI credits, limited chat and agent). Paused in April 2026, then listed as available again on the pack page on Dec. 4, 2026.",
    "usage": [
-    "Code with Copilot in editor without paying",
-    "Verify activations have resumed before requesting"
+    "Code with Copilot in your editor without paying via the Student Pack",
+    "Verify your student status on education.github.com/pack before activating"
    ]
   },
   "github-mcp-server": {
@@ -4820,10 +4849,10 @@
    ]
   },
   "glm-5-4": {
-   "_src": "ea0273e608",
-   "offre": "Available to all GLM Coding Plan subscribers (about $18/month). Weights not yet published: Z.ai plans to open them later, after capping its cybersecurity capabilities.",
+   "_src": "7cc08f2050",
    "accroche": "Z.ai code model with looped layers, currently reserved for GLM Coding Plan",
    "description": "Z.ai (Zhipu) code model released on Nov 23, 2026, the first from the company built on a \"loop transformer\" that passes multiple times through its layers. Presented as a step toward general-purpose code; 1,187 points on Hacker News, testers consider it the best open code model.",
+   "offre": "Available to all GLM Coding Plan subscribers (Lite from $18/month, or ~$12.60/month billed annually at $151.20/year; Pro at $80/month; Max at $168/month). Weights not yet published: Z.ai plans to open them later, after capping its cybersecurity capabilities.",
    "usage": [
     "Code with GLM-5.4 in Claude Code or OpenCode via GLM Coding Plan",
     "Compare a loop model to classical models on your tasks"
@@ -4922,10 +4951,10 @@
    ]
   },
   "google-ai-pro-ultra": {
-   "_src": "f1f200b334",
-   "offre": "Google AI Pro at $19.99/month: more Gemini and Antigravity quota. Free for students only in the United States.",
+   "_src": "055dfe9a95",
    "accroche": "Google subscriptions providing access to Gemini Pro and Gemini 4 Argon models",
    "description": "Google subscriptions providing access to Gemini Pro models and Gemini 4 Argon for demanding tasks. They also allow activating the Gemini Spark agent, included starting with Google AI Pro.",
+   "offre": "Google AI Pro at €21.99/month in France ($19.99/month in the US, 5 TB and higher Gemini and Antigravity quotas); Google AI Ultra from €99.99/month in France ($99.99/month in the US, 5× AI Pro, and 20× option at €219.99/month). The free year of Google AI Pro is for US students only (until Dec. 31, 2026); outside the US, students get one free year of Google AI Plus.",
    "usage": [
     "Use Gemini Pro for demanding tasks",
     "Try Gemini 4 Argon with a paid subscription",
@@ -7978,10 +8007,10 @@
    ]
   },
   "minimax-hailuo": {
-   "_src": "fd36caa499",
-   "offre": "Coding plan at about $18/month, or $220/year.",
+   "_src": "4ef329749d",
    "accroche": "Chinese multimodal model lab: Hailuo video, voice, music and text",
    "description": "Chinese AI company building its own multimodal models (text, Speech voice, Music, Hailuo video) and products such as MiniMax Design and MiniMax Code. Limited free tier, paid plans and API.",
+   "offre": "M Plan subscription (coding and multimodal): Go from $22/month or $220/year (~$18.33/month billed annually), Explore at $55/month ($550/year), Build at $132/month ($1,320/year), and Scale at $200/month.",
    "usage": [
     "Generate a video with Hailuo",
     "Create voice and music for a project"
@@ -8022,10 +8051,10 @@
    ]
   },
   "mistral-vibe": {
-   "_src": "95ebe289a1",
-   "offre": "Free plan: limited chat, searches and coding sessions, with about €8.50 of usage credit per month shown in the account (noted on Dec 4, 2026). Vibe Pro at $14.99/month; education plan at $5.99/month for 12 months, only for people who have never used Vibe or Le Chat. The free month of Vibe Pro with code MISTRALVIBE is no longer available.",
+   "_src": "7028a14f50",
    "accroche": "Mistral's coding agent for writing and fixing code",
    "description": "Mistral Vibe (formerly Le Chat): Mistral's AI chat and coding agent, available as a desktop app and CLI. Product, model, and inference are European.",
+   "offre": "Free plan: limited chat, searches and coding sessions, with about €8.50 of usage credit per month shown in the account (noted on Dec. 4, 2026). Vibe Pro at €14.99/month excl. tax ($14.99/month excl. tax); education plan at €5.99/month excl. tax ($5.99/month excl. tax) for up to 12 months, only for verified students at accredited institutions who have never used Vibe or Le Chat. The free month of Vibe Pro with code MISTRALVIBE is no longer available.",
    "usage": [
     "Code with a European Mistral model, for free within the monthly credit",
     "Use the education plan for student usage"
@@ -9648,10 +9677,10 @@
    ]
   },
   "perplexity": {
-   "_src": "5cc9271d30",
-   "offre": "Free limited version. Perplexity Pro at $20/month; Education Pro at about $10/month.",
+   "_src": "8bce83c819",
    "accroche": "Answer engine that cites its sources",
    "description": "Research-oriented assistant: each answer is based on cited web pages, with a deep research mode and choice between multiple models.",
+   "offre": "Free limited tier. Perplexity Pro at $20/month; Education Pro at $10/month (SheerID verification, direct checkout on perplexity.ai).",
    "usage": [
     "Get a quick answer with its sources",
     "Prepare a documented synthesis on a topic"
@@ -9668,15 +9697,14 @@
    ]
   },
   "perplexity-pro-edu": {
-   "_src": "60bb3afc45",
-   "offre": "Education Pro at about $10/month instead of $20.",
-   "accroche": "Perplexity Pro offered for one year to students with a .edu email",
-   "description": "Perplexity Pro offered for one year to students with a .edu email address. It allows conducting sourced research for courses or theses, searching for information with cited sources, and preparing a presentation.",
+   "_src": "257e47d1f0",
+   "accroche": "50% student and educator discount on Perplexity Pro ($10/month instead of $20)",
+   "description": "Education Pro plan for students and educators verified via SheerID, cutting Perplexity Pro in half ($10/month instead of $20). The older one-year free .edu offer has ended; the discount applies only to direct checkout on perplexity.ai.",
+   "offre": "Education Pro at $10/month instead of $20, via SheerID verification and direct checkout on perplexity.ai (excludes App Store, Google Play and PayPal).",
    "usage": [
-    "Activate Perplexity Pro with .edu address",
-    "Conduct sourced research for courses or theses",
-    "Search for information with cited sources",
-    "Prepare a presentation from sourced research"
+    "Activate Education Pro via SheerID verification on perplexity.ai",
+    "Run sourced research for courses or theses",
+    "Use Learn Mode (flashcards and quizzes) on your documents"
    ]
   },
   "perq": {

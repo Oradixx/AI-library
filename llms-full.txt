@@ -1,4 +1,4 @@
-# AI library : index complet (1158 outils)
+# AI library : index complet (1160 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -8,6 +8,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 ### Agents personnels et messagerie
 
+- AI Integrator Agents — Agents personnels persistants d'AI Integrator avec instructions, connecteurs et routines planifiées. Freemium. Déclinaison de AI Integrator. https://www.aiintegrator.dev/docs/agents (ai-integrator-agents)
 - CowAgent — Agent personnel permanent pour déléguer des tâches, à évaluer avant adoption. Gratuit, Open source. https://github.com/zhayujie/CowAgent (cowagent)
 - Dusk Bot — Équipe de bots IA sur vos abonnements ChatGPT, Claude, Gemini ou Grok, chacun avec son ordinateur et sa mémoire. Freemium. https://dusk.bot (dusk-bot)
 - Fo (Wajo) — Assistant IA qui passe des appels, réserve, réclame des remboursements et paie à votre place. Freemium. https://wajo.ai (fo-wajo)
@@ -46,6 +47,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 
 - Agent of Empires — Une session tmux par agent, et un tableau de bord web pour le téléphone. Gratuit, Open source. https://github.com/agent-of-empires/agent-of-empires (agent-of-empires)
 - Agentastic — IDE Mac natif pour faire tourner beaucoup d'agents en parallèle. Gratuit. https://agentastic.dev (agentastic)
+- AI Integrator — Espace de travail multi-modèles et cockpit d'agents de code sur web, bureau et iPhone. Freemium. https://www.aiintegrator.dev/ (ai-integrator)
 - Aria — Suivre ses agents de code depuis l'encoche du Mac. Gratuit. https://joinariapp.com (aria)
 - bb — Un IDE d'agents local, extensible par plugins, qui se construit lui-même. Gratuit, Open source. https://github.com/get-bb/bb (bb-agentic-ide)
 - Claude Squad — Plusieurs agents Claude Code en parallèle depuis le terminal. Gratuit, Open source. https://github.com/smtg-ai/claude-squad (claude-squad)
@@ -581,7 +583,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Claude Code : crédit offert (/claim-credit) — Commande Claude Code qui permettait de réclamer un crédit, offre expirée. Crédits. Déclinaison de Claude Code. https://claude.ai/code (claude-code-credit-offert-claim-credit)
 - Claude for Education — Accès à Claude proposé par certaines universités partenaires d'Anthropic. Étudiant. Déclinaison de Claude. https://www.anthropic.com/education (claude-for-education)
 - Claude pour l'open source (Claude Ultra) — Six mois de Claude Ultra offerts aux mainteneurs et contributeurs de projets open source. Gratuit. Déclinaison de Claude. https://claude.com/contact-sales/claude-for-oss (claude-max-pour-mainteneurs-open-source)
-- Cursor Pro étudiant — Offre étudiante pour obtenir Cursor Pro, conditions à vérifier. Étudiant. Déclinaison de Grok Build (ex-Cursor). https://cursor.com/students (cursor-pro-etudiant)
+- Cursor Pro étudiant — Ancienne offre étudiante Cursor Pro (fermée ; Cursor s'appelle maintenant Grok Build). Étudiant. Déclinaison de Grok Build (ex-Cursor). https://cursor.com/students (cursor-pro-etudiant)
 - GitHub Copilot via Student Pack — Copilot gratuit pour les étudiants via le GitHub Student Pack. Étudiant. Déclinaison de GitHub Copilot. https://education.github.com (github-copilot-via-student-pack)
 - GitHub Student Developer Pack — Pack de 83 offres gratuites pour étudiants : Copilot, IDE, cloud, surveillance, cours, domaines. Étudiant. https://education.github.com/pack (github-student-developer-pack)
 - GitKraken — Client Git graphique pour visualiser et gérer l'historique de vos dépôts. Étudiant. [Agent : Serveur MCP] https://www.gitkraken.com (gitkraken)
@@ -591,7 +593,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - OpenAI Codex for OSS — Crédits Codex offerts par OpenAI aux mainteneurs open source. Crédits. Déclinaison de Codex CLI. https://openai.com/form/codex-open-source-fund/ (openai-codex-for-oss)
 - OpenAI Researcher Access Program — Jusqu'à 1 000 $ de crédits API OpenAI pour les chercheurs aux moyens limités. Crédits. Déclinaison de OpenAI API (crédits d'essai). https://openai.com/form/researcher-access-program/ (openai-researcher-access-program)
 - OVHcloud Startup Program — Programme d'OVHcloud qui donne 10 000 € de crédits cloud aux startups, jusqu'à 100 000 € aux scale-ups. Crédits. Déclinaison de OVHcloud. https://startup.ovhcloud.com/fr/ (ovhcloud-startup-program)
-- Perplexity Pro (.edu) — Perplexity Pro offert un an aux étudiants ayant un e-mail .edu. Étudiant. Déclinaison de Perplexity. https://www.perplexity.ai (perplexity-pro-edu)
+- Perplexity Education Pro — Tarif étudiant et enseignant à -50 % sur Perplexity Pro (10 $/mois au lieu de 20 $). Étudiant. Déclinaison de Perplexity. https://www.perplexity.ai (perplexity-pro-edu)
 - [Annuaire] Perq — Annuaire de 447 offres de crédits IA, paliers gratuits, programmes startups et offres étudiantes, vérifiées sur la page du fournisseur. Gratuit. [Agent : Skill, Serveur MCP, Plugin] https://perq.sh (perq)
 - [Annuaire] startupcredits.fyi — Annuaire de 265 programmes de crédits pour startups (cloud, IA, outils), avec un prompt d'agent qui remplit les candidatures. Gratuit. https://startupcredits.fyi (startupcredits-fyi)
 - Weights & Biases — Outil de suivi des expériences de machine learning, avec licence académique gratuite. Étudiant. https://wandb.ai (weights-biases)

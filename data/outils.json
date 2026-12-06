@@ -1149,7 +1149,7 @@
   ],
   "statut": "Noté",
   "description": "Éditeur de code avec IA intégrée, qui permet de modifier plusieurs fichiers à partir d'une seule demande, de compléter du code pendant la frappe et de poser des questions sur le code de son projet. Depuis décembre 2026, Cursor s'appelle Grok Build (xAI) : l'appli devient Grok Build Desktop, avec une appli de terminal ; agents cloud, IDE et choix du modèle restent. Formule freemium.",
-  "offre": "La remise étudiante automatique a fermé le 25 juin 2026.",
+  "offre": "Free gratuit limité ; Plus à 8 $/mois ; Premium à 30 $/mois (agents cloud et revue de code) ; Super à 100 $/mois ; Ultra à 200 $/mois HT. La remise étudiante automatique a fermé le 25 juin 2026.",
   "licence": "",
   "tags": [
    "ide"
@@ -1182,7 +1182,7 @@
   ],
   "statut": "Noté",
   "description": "Mistral Vibe (ex-Le Chat) : chat IA et agent de code de Mistral, en appli de bureau et en CLI. Produit, modèle et inférence européens.",
-  "offre": "Plan Free : chat, recherches et sessions de code limitées, avec environ 8,50 € de crédit d'usage par mois affiché dans le compte (relevé le 4 déc. 2026). Vibe Pro à 14,99 $/mois ; plan éducation à 5,99 $/mois pendant 12 mois, réservé à qui n'a jamais utilisé Vibe ni Le Chat. Le mois de Vibe Pro offert avec le code MISTRALVIBE n'est plus disponible.",
+  "offre": "Plan Free : chat, recherches et sessions de code limitées, avec environ 8,50 € de crédit d'usage par mois affiché dans le compte (relevé le 4 déc. 2026). Vibe Pro à 14,99 €/mois HT (14,99 $/mois HT) ; plan éducation à 5,99 €/mois HT (5,99 $/mois HT) pendant 12 mois maximum, réservé aux étudiants vérifiés d'établissements accrédités qui n'ont jamais utilisé Vibe ni Le Chat. Le mois de Vibe Pro offert avec le code MISTRALVIBE n'est plus disponible.",
   "licence": "",
   "tags": [
    "mistral",
@@ -2301,7 +2301,7 @@
   ],
   "statut": "Noté",
   "description": "Abonnements Google donnant accès aux modèles Gemini Pro et à Gemini 4 Argon, pour des tâches exigeantes. Ils permettent aussi d'activer l'agent Gemini Spark, inclus dès Google AI Pro.",
-  "offre": "Google AI Pro à 19,99 $/mois : plus de quota Gemini et Antigravity. Gratuit pour les étudiants seulement aux États-Unis.",
+  "offre": "Google AI Pro à 21,99 €/mois en France (19,99 $/mois aux É.-U., 5 To et plus de quota Gemini et Antigravity) ; Google AI Ultra dès 99,99 €/mois en France (99,99 $/mois aux É.-U., 5× AI Pro, et option 20× à 219,99 €/mois). L'année gratuite de Google AI Pro est réservée aux étudiants aux États-Unis (jusqu'au 31 déc. 2026) ; hors É.-U., les étudiants ont droit à un an de Google AI Plus gratuit.",
   "licence": "",
   "tags": [
    "abonnement",
@@ -12223,8 +12223,8 @@
    "Étudiant"
   ],
   "statut": "Noté",
-  "description": "Offre étudiante pour obtenir Cursor Pro, qui permet de coder avec Cursor Pro grâce à son statut d'étudiant. Les conditions sont à vérifier sur la page étudiante de Cursor, car des changements dans l'offre.",
-  "offre": "Pro à 16–20 $/mois. L'année gratuite serait fermée aux nouveaux étudiants (remise automatique arrêtée le 25 juin 2026).",
+  "description": "Ancienne offre étudiante qui donnait un an gratuit de Cursor Pro. La remise automatique a pris fin le 25 juin 2026 ; Cursor s'appelle désormais Grok Build (Free à 0 $, Plus à 8 $/mois, Premium à 30 $/mois ; l'ancien Pro à 16–20 $/mois n'est plus proposé aux nouveaux inscrits). Seules des promotions ponctuelles lors d'événements sur les campus ou en ligne subsistent.",
+  "offre": "Année gratuite fermée (remise automatique arrêtée le 25 juin 2026). Grok Build (ex-Cursor) démarre en Free à 0 $, puis Plus à 8 $/mois et Premium à 30 $/mois HT (ancien Pro à 16–20 $/mois retiré des nouvelles offres).",
   "licence": "",
   "tags": [
    "étudiant"
@@ -12232,10 +12232,10 @@
   "source": "Signets X",
   "post": "https://x.com/zefirium/status/2077025191561961519",
   "slug": "cursor-pro-etudiant",
-  "accroche": "Offre étudiante pour obtenir Cursor Pro, conditions à vérifier",
+  "accroche": "Ancienne offre étudiante Cursor Pro (fermée ; Cursor s'appelle maintenant Grok Build)",
   "usage": [
-   "Coder avec Cursor Pro grâce à son statut étudiant",
-   "Vérifier l'offre en cours sur la page étudiante de Cursor"
+   "Utiliser la formule gratuite Free de Grok Build (ex-Cursor)",
+   "Surveiller d'éventuels crédits promotionnels lors d'événements campus"
   ],
   "coeur": false,
   "lot": 1,
@@ -12268,15 +12268,15 @@
   "famille": "claude-ai"
  },
  {
-  "nom": "Perplexity Pro (.edu)",
+  "nom": "Perplexity Education Pro",
   "theme": "Offres étudiantes, OSS et crédits",
   "url": "https://www.perplexity.ai",
   "tarif": [
    "Étudiant"
   ],
   "statut": "Noté",
-  "description": "Perplexity Pro offert un an aux étudiants qui ont une adresse e-mail.edu. Il permet de faire des recherches sourcées pour ses cours ou ses mémoires, de chercher une information avec des sources citées et de préparer un exposé.",
-  "offre": "Education Pro à environ 10 $/mois au lieu de 20 $.",
+  "description": "Offre Education Pro pour les étudiants et enseignants vérifiés via SheerID, qui divise par deux le tarif de Perplexity Pro (10 $/mois au lieu de 20 $). L'ancienne offre d'un an gratuit avec une adresse .edu a pris fin ; la remise s'applique uniquement en paiement direct sur perplexity.ai.",
+  "offre": "Education Pro à 10 $/mois au lieu de 20 $, via vérification SheerID et paiement direct sur perplexity.ai (hors App Store, Google Play et PayPal).",
   "licence": "",
   "tags": [
    "étudiant",
@@ -12285,12 +12285,11 @@
   "source": "Signets X",
   "post": "https://x.com/zefirium/status/2077025191561961519",
   "slug": "perplexity-pro-edu",
-  "accroche": "Perplexity Pro offert un an aux étudiants ayant un e-mail .edu",
+  "accroche": "Tarif étudiant et enseignant à -50 % sur Perplexity Pro (10 $/mois au lieu de 20 $)",
   "usage": [
-   "Activer Perplexity Pro avec son adresse .edu",
+   "Activer Education Pro via la vérification SheerID sur perplexity.ai",
    "Faire des recherches sourcées pour ses cours ou mémoires",
-   "Chercher une information avec des sources citées",
-   "Préparer un exposé à partir de recherches sourcées"
+   "Utiliser le mode d'apprentissage (fiches et quiz) sur ses documents"
   ],
   "coeur": false,
   "lot": 1,
@@ -12304,8 +12303,8 @@
    "Étudiant"
   ],
   "statut": "Noté",
-  "description": "Copilot gratuit pour les étudiants, via le GitHub Student Pack. Il permet de coder avec Copilot dans son éditeur sans payer. Les nouvelles activations sont signalées en pause depuis avril 2026.",
-  "offre": "Gratuit avec le Student Pack ; nouvelles activations en pause depuis avril 2026.",
+  "description": "Copilot gratuit pour les étudiants vérifiés via le GitHub Student Pack (complétions illimitées, enveloppe de crédits IA GitHub, chat et agent limités). Les nouvelles activations avaient été suspendues en avril 2026 ; le pack l'affiche de nouveau comme disponible depuis décembre 2026.",
+  "offre": "Gratuit avec le GitHub Student Pack (complétions illimitées, crédits IA, chat et agent limités). Suspendu en avril 2026, puis réaffiché comme disponible sur la page du pack le 4 déc. 2026.",
   "licence": "",
   "tags": [
    "étudiant"
@@ -12315,8 +12314,8 @@
   "slug": "github-copilot-via-student-pack",
   "accroche": "Copilot gratuit pour les étudiants via le GitHub Student Pack",
   "usage": [
-   "Coder avec Copilot dans son éditeur sans payer",
-   "Vérifier que les activations ont repris avant de faire la demande"
+   "Coder avec Copilot dans son éditeur sans payer grâce au Student Pack",
+   "Vérifier son statut étudiant sur education.github.com/pack avant d'activer"
   ],
   "coeur": false,
   "lot": 1,
@@ -21187,7 +21186,7 @@
   ],
   "statut": "Noté",
   "description": "Modèle de code de Z.ai (Zhipu) sorti le 23 novembre 2026, le premier de la maison construit sur un « loop transformer » qui repasse plusieurs fois dans ses couches. Présenté comme un pas vers le code généraliste ; 1 187 points sur Hacker News, des testeurs le jugent meilleur modèle de code ouvert.",
-  "offre": "Disponible pour tous les abonnés du GLM Coding Plan (environ 18 $/mois). Poids pas encore publiés : Z.ai prévoit de les ouvrir plus tard, après avoir bridé ses capacités en cybersécurité.",
+  "offre": "Disponible pour tous les abonnés du GLM Coding Plan (Lite dès 18 $/mois, soit ~12,60 $/mois en annuel à 151,20 $/an ; Pro à 80 $/mois ; Max à 168 $/mois). Poids pas encore publiés : Z.ai prévoit de les ouvrir plus tard, après avoir bridé ses capacités en cybersécurité.",
   "licence": "",
   "tags": [
    "modèle",
@@ -23503,7 +23502,7 @@
   ],
   "statut": "Noté",
   "description": "Assistant d'OpenAI pour discuter, rédiger, analyser des fichiers et des images, chercher sur le web et lancer des recherches approfondies. Il propose aussi la voix, la génération d'images et des projets pour garder le contexte d'un travail.",
-  "offre": "Version gratuite limitée. ChatGPT Go à 8 €/mois (Codex seulement en accès d'essai léger) ; ChatGPT Plus à 23 €/mois, avec un vrai quota Codex. Pas de prix étudiant en France.",
+  "offre": "Version gratuite limitée (accès limité à Codex). ChatGPT Go à ~8 €/mois TTC en France (8 $/mois aux É.-U., avec publicités possibles et accès limité à Codex) ; ChatGPT Plus à ~23 €/mois TTC en France (20 $/mois HT aux É.-U., avec accès étendu à Codex). Pas de tarif étudiant en France.",
   "licence": "",
   "tags": [
    "openai",
@@ -23611,7 +23610,7 @@
   ],
   "statut": "Noté",
   "description": "Assistant orienté recherche : chaque réponse s'appuie sur des pages web citées, avec un mode de recherche approfondie et le choix entre plusieurs modèles.",
-  "offre": "Version gratuite limitée. Perplexity Pro à 20 $/mois ; Education Pro à environ 10 $/mois.",
+  "offre": "Version gratuite limitée. Perplexity Pro à 20 $/mois ; Education Pro à 10 $/mois (vérification SheerID, paiement direct sur perplexity.ai).",
   "licence": "",
   "tags": [
    "recherche",
@@ -27939,7 +27938,7 @@
   ],
   "statut": "",
   "description": "Entreprise chinoise d'IA qui développe ses propres modèles multimodaux (texte, voix Speech, musique Music, vidéo Hailuo) et des produits comme MiniMax Design et MiniMax Code. Offre gratuite limitée, formules payantes et API.",
-  "offre": "Abonnement de code à environ 18 $/mois, ou 220 $/an.",
+  "offre": "Abonnement M Plan (codage et multimodal) : Go dès 22 $/mois ou 220 $/an (soit ~18,33 $/mois en annuel), Explore à 55 $/mois (550 $/an), Build à 132 $/mois (1 320 $/an) et Scale à 200 $/mois.",
   "licence": "",
   "tags": [
    "vidéo",
@@ -33103,6 +33102,83 @@
   "slug": "google-ai-edge-eloquent",
   "coeur": false,
   "lot": 18,
+  "post": ""
+ },
+ {
+  "nom": "AI Integrator",
+  "slug": "ai-integrator",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://www.aiintegrator.dev/",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Espace de travail multi-modèles et cockpit d'agents de code sur web, bureau et iPhone",
+  "description": "Environnement de développement agentique (ADE) et espace de travail IA sur Mac, Windows, web et iPhone (TestFlight). Il réunit 107 modèles dans une même conversation (Claude, GPT, Gemini, Grok, DeepSeek…), 70 connecteurs (GitHub, Notion, Linear, Stripe, données publiques et financières avec graphiques sourcés), le pilotage d'agents de code (Claude Code, Codex, Cursor), des Agents persistants et l'accès à distance à son poste.",
+  "usage": [
+   "Piloter Claude Code, Codex et Cursor depuis une même fenêtre avec revue avant commit",
+   "Changer de modèle parmi 107 options en plein fil de discussion avec 70 connecteurs",
+   "Contrôler son Mac ou PC et suivre ses tâches de code à distance depuis son iPhone"
+  ],
+  "offre": "Free à 0 $ (usage mensuel limité, modèles standard, contrôle à distance de Code sur 1 poste, 5 projets) ; Pro à 20 $/mois (tous les modèles, 42 modèles runtime en Code, contrôle d'écran à distance) ; Max à 100 $/mois (5× ou 10× Pro). Code TESTFLIGHT : -75 % le premier mois en bêta. Attention : comptes proposés dans 19 pays seulement, indisponible dans l'UE, l'EEE et au Royaume-Uni.",
+  "tags": [
+   "cockpit",
+   "agent",
+   "multi-modèles",
+   "mac",
+   "mobile"
+  ],
+  "source": "Demande utilisateur",
+  "liens": [
+   {
+    "label": "Documentation Agents",
+    "url": "https://www.aiintegrator.dev/docs/agents"
+   },
+   {
+    "label": "Tarifs",
+    "url": "https://www.aiintegrator.dev/pricing"
+   }
+  ],
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 18,
+  "licence": "",
+  "post": ""
+ },
+ {
+  "nom": "AI Integrator Agents",
+  "slug": "ai-integrator-agents",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://www.aiintegrator.dev/docs/agents",
+  "tarif": [
+   "Freemium"
+  ],
+  "accroche": "Agents personnels persistants d'AI Integrator avec instructions, connecteurs et routines planifiées",
+  "description": "Agents personnels configurables dans AI Integrator et synchronisés entre web, Mac, Windows et iPhone. Chaque agent dispose d'une conversation continue dédiée, d'instructions jusqu'à 8 000 caractères, d'interrupteurs par skill, connecteur, mémoire et accès fichiers, de routines planifiées et de boutons de décision sur iPhone ; il peut aussi être appelé dans un chat ou une tâche Code.",
+  "usage": [
+   "Créer un agent spécialisé avec ses instructions, ses connecteurs et ses droits d'accès",
+   "Planifier une routine récurrente dont les résultats arrivent sur iPhone et ordinateur",
+   "Déléguer une revue ou une sous-tâche à un agent nommé depuis AI Integrator Code"
+  ],
+  "offre": "Inclus dans tous les forfaits AI Integrator (Free 0 $, Pro 20 $/mois, Max 100 $/mois ; bêta -75 % le premier mois avec TESTFLIGHT). Comptes non disponibles dans l'UE, l'EEE ni au Royaume-Uni.",
+  "tags": [
+   "agent",
+   "agent personnel",
+   "assistant",
+   "mobile",
+   "always-on"
+  ],
+  "source": "Demande utilisateur",
+  "liens": [
+   {
+    "label": "Page produit Agents",
+    "url": "https://www.aiintegrator.dev/products/agents"
+   }
+  ],
+  "famille": "ai-integrator",
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 18,
+  "licence": "",
   "post": ""
  }
 ]
