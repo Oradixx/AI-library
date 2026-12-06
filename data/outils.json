@@ -33180,5 +33180,49 @@
   "lot": 18,
   "licence": "",
   "post": ""
+ },
+ {
+  "nom": "Mammouth AI",
+  "slug": "mammouth-ai",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://mammouth.ai/",
+  "tarif": [
+   "Payant"
+  ],
+  "accroche": "Plateforme française multi-modèles (LLM, images, vidéo, voix, API et Mammouth Code) dès 10 €/mois en annuel",
+  "description": "Assistant et plateforme multi-modèles d'une entreprise française conforme au RGPD (aucun entraînement et zéro rétention chez les fournisseurs). Elle donne accès à GPT-6, Claude 5.5, Gemini 4, Mistral Large 4, Grok 4.7, DeepSeek V4.1, Qwen 3.8, Kimi K3.1, GLM 5.3 et Perplexity, ainsi qu'à la génération d'images (FLUX, Nano Banana, Recraft), de vidéos (Veo, Kling), de musique (Lyria) et à la voix. Inclut le reprompting en un clic, les Projets, des assistants personnalisés, des connecteurs MCP, une API compatible OpenAI et l'agent de terminal Mammouth Code.",
+  "usage": [
+   "Comparer plusieurs grands modèles sur un même fil grâce au reprompting en un clic",
+   "Centraliser chat, recherche Perplexity, images, vidéo et connecteurs MCP dans un abonnement RGPD",
+   "Utiliser ses crédits API inclus avec Mammouth Code ou un outil compatible OpenAI"
+  ],
+  "offre": "Pas d'offre gratuite. Starter à 12 €/mois TTC (10 €/mois TTC en annuel, 3 $ de crédits API inclus) ; Standard à 24 €/mois TTC (20 €/mois en annuel, quota 3×, 9 $ d'API) ; Expert à 72 €/mois TTC (60 €/mois en annuel, quota 10×, 30 $ d'API). API utilisable aussi sans abonnement par achat de crédits.",
+  "tags": [
+   "chat",
+   "multi-modèles",
+   "abonnement",
+   "europe",
+   "confidentialité"
+  ],
+  "source": "Demande utilisateur",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://mammouth.ai/pricing"
+   },
+   {
+    "label": "Documentation API",
+    "url": "https://info.mammouth.ai/docs/api-quick-start/"
+   },
+   {
+    "label": "Mammouth Code",
+    "url": "https://info.mammouth.ai/docs/mammouth-code/"
+   }
+  ],
+  "statut": "Noté",
+  "coeur": false,
+  "lot": 18,
+  "licence": "",
+  "post": ""
  }
 ]

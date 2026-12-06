@@ -1,4 +1,4 @@
-# AI library : index complet (1160 outils)
+# AI library : index complet (1161 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -464,6 +464,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Kimi — L'assistant de Moonshot AI, à l'aise avec les longs contextes. Freemium. https://www.kimi.com (kimi)
 - Le Chat (Mistral) — L'assistant de Mistral AI, entreprise française. Freemium. https://chat.mistral.ai (le-chat-mistral)
 - LibreChat — Un ChatGPT multi-modèles open source, hébergé chez soi. Gratuit, Open source. https://www.librechat.ai (librechat)
+- Mammouth AI — Plateforme française multi-modèles (LLM, images, vidéo, voix, API et Mammouth Code) dès 10 €/mois en annuel. Payant. https://mammouth.ai/ (mammouth-ai)
 - Meta AI — L'assistant de Meta, intégré à WhatsApp, Instagram et Messenger. Gratuit. https://www.meta.ai (meta-ai)
 - Microsoft Copilot — L'assistant grand public de Microsoft, intégré à Windows et Edge. Freemium. https://copilot.microsoft.com (microsoft-copilot)
 - Msty Studio — Appli de bureau qui mélange modèles locaux et en ligne. Freemium. https://msty.ai (msty-studio)

@@ -7495,6 +7495,22 @@
     "GitHub repo"
    ]
   },
+  "mammouth-ai": {
+   "_src": "5596295112",
+   "accroche": "French multi-model AI platform (LLMs, images, video, voice, API and Mammouth Code) from €10/month billed annually",
+   "description": "Multi-model assistant and platform from a French GDPR-compliant company (no model training and zero data retention at model providers). Gives access to GPT-6, Claude 5.5, Gemini 4, Mistral Large 4, Grok 4.7, DeepSeek V4.1, Qwen 3.8, Kimi K3.1, GLM 5.3 and Perplexity, plus image generation (FLUX, Nano Banana, Recraft), video (Veo, Kling), music (Lyria) and voice. Includes one-click reprompting, Projects, custom assistants, MCP connectors, an OpenAI-compatible API and the Mammouth Code terminal agent.",
+   "offre": "No free tier. Starter at €12/month incl. VAT (€10/month incl. VAT billed annually, $3 API credits included); Standard at €24/month incl. VAT (€20/month billed annually, 3× quota, $9 API); Expert at €72/month incl. VAT (€60/month billed annually, 10× quota, $30 API). The API can also be used without a subscription by purchasing credits directly.",
+   "usage": [
+    "Compare major models on the same thread with one-click reprompting",
+    "Centralize chat, Perplexity search, images, video and MCP connectors under one GDPR-compliant plan",
+    "Use included API credits with Mammouth Code or any OpenAI-compatible tool"
+   ],
+   "liens": [
+    "Pricing",
+    "API documentation",
+    "Mammouth Code"
+   ]
+  },
   "manicule": {
    "_src": "e512325e87",
    "accroche": "See whether AI assistants recommend your product, and why",
