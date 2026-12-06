@@ -11,6 +11,7 @@ cursor-cloud-agents
 datacamp
 designeer-xyz
 driftbase-app
+free-llm-com
 le-chat-mistral
 lovable
 magnific
@@ -20,11 +21,9 @@ midjourney
 perplexity
 perplexity-pro-edu
 pipedream-connect
-poe
 ported2browser-com
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
-scaleway
 skill-issue-in
 snowflake
 t3-chat
