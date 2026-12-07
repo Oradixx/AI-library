@@ -33224,5 +33224,43 @@
   "lot": 18,
   "licence": "",
   "post": ""
+ },
+ {
+  "nom": "Diri",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://diri.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "licence": "AGPL-3.0",
+  "accroche": "Tous ses agents de code côte à côte, et ceux qui attendent une réponse en évidence",
+  "description": "Appli de bureau native (Rust et GPUI, sans Electron) qui fait tourner Claude Code, Codex, Cursor, Gemini, OpenCode et une douzaine d'autres agents côte à côte, en local ou sur une machine SSH, et signale ceux qui attendent une réponse. Chaque tâche peut avoir son worktree Git, les sessions survivent à la fermeture de l'appli, et un serveur MCP intégré permet à un agent d'en lancer d'autres.",
+  "offre": "Gratuit, sans compte ni cloud intermédiaire : on paie seulement ses abonnements d'agents. macOS 15 ou plus, Linux en bêta.",
+  "usage": [
+   "Corriger dix bugs avec dix agents, chacun dans son worktree",
+   "Programmer un agent la nuit sur son Mac ou un serveur SSH"
+  ],
+  "tags": [
+   "cockpit",
+   "worktree",
+   "mac",
+   "notifications"
+  ],
+  "integrations": [
+   "mcp"
+  ],
+  "source": "Demande utilisateur",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/cristicretu/diri"
+   }
+  ],
+  "slug": "diri",
+  "coeur": false,
+  "lot": 18,
+  "post": ""
  }
 ]

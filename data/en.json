@@ -3487,6 +3487,19 @@
     "Index files with EmbeddingGemma 2 locally"
    ]
   },
+  "diri": {
+   "_src": "c9b54b631e",
+   "accroche": "All your coding agents side by side, with the ones waiting on you up front",
+   "description": "Native desktop app (Rust and GPUI, no Electron) that runs Claude Code, Codex, Cursor, Gemini, OpenCode and a dozen other agents side by side, locally or on an SSH host, and flags the ones waiting for input. Each task can get its own Git worktree, sessions outlive the app, and a built-in MCP server lets one agent launch others.",
+   "offre": "Free, no account and no cloud in the middle: you only pay for your agent subscriptions. macOS 15 or later, Linux in beta.",
+   "usage": [
+    "Fix ten bugs with ten agents, each in its own worktree",
+    "Schedule an agent overnight on your Mac or an SSH server"
+   ],
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "docker": {
    "_src": "2cfc81006a",
    "accroche": "Packages an application and its dependencies in a portable container",

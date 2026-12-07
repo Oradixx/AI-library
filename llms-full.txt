@@ -1,4 +1,4 @@
-# AI library : index complet (1161 outils)
+# AI library : index complet (1162 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -55,6 +55,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - cmux — Un terminal Mac fait pour les agents, qui prévient quand l'un d'eux attend. Gratuit, Open source. https://github.com/manaflow-ai/cmux (cmux)
 - Conductor — App Mac gratuite pour lancer des agents de code en parallèle, chacun dans son worktree. Freemium. https://conductor.build (conductor)
 - Delta (Zed) — Suivre et relire ce que font ses agents, chaque changement relié à sa conversation. Freemium. https://delta.dev (delta-zed)
+- Diri — Tous ses agents de code côte à côte, et ceux qui attendent une réponse en évidence. Gratuit, Open source. [Agent : Serveur MCP] https://diri.sh (diri)
 - Emdash — Plusieurs agents en parallèle, un worktree chacun, puis relecture et fusion. Gratuit, Open source. https://github.com/generalaction/emdash (emdash)
 - farion1231/cc-switch — Outil pour basculer entre plusieurs projets et contextes. Gratuit, Open source. https://github.com/farion1231/cc-switch (farion1231-cc-switch)
 - Gas Town — Un « maire » qui fait travailler vingt agents de code en parallèle. Gratuit, Open source. https://github.com/gastownhall/gastown (gas-town)
