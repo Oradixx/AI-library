@@ -274,7 +274,9 @@
   "pixel": "pixel",
   "android": "android",
   "appli": "app",
-  "dictée": "dictation"
+  "dictée": "dictation",
+  "manus": "manus",
+  "messagerie": "messaging"
  },
  "outils": {
   "1password": {
@@ -2310,6 +2312,17 @@
     "Train a team in prompting with practical exercises"
    ]
   },
+  "claude-duet": {
+   "_src": "b6187cd5db",
+   "accroche": "Anthropic's proactive agent you message, which keeps working while you are away",
+   "description": "Anthropic's proactive agent, launched as a research preview on October 21, 2026. You message it like a colleague: it watches your inbox and calendar, flags what needs your attention and drafts replies. It runs on Claude Opus 5.5, reuses the memory and skills of your Claude account, keeps working in the cloud once the app is closed and asks for your approval before sending a message or making a payment.",
+   "usage": [
+    "Triage your inbox and calendar without opening them",
+    "Have replies drafted for you to approve",
+    "Compare Anthropic's original with Suparagent, its open source alternative"
+   ],
+   "offre": "Research preview behind a waitlist, in the US, for Pro and Max subscribers; not yet for Team or Enterprise."
+  },
   "claude-for-education": {
    "_src": "aa5d8b03c7",
    "accroche": "Claude access offered by some Anthropic partner universities",
@@ -3105,6 +3118,17 @@
     "Run agent code away from your system",
     "Test an agent in an isolated environment before production"
    ]
+  },
+  "cue-manus": {
+   "_src": "ceb50a4731",
+   "accroche": "Manus's personal agents, each with its own email, phone, wallet and computer",
+   "description": "Personal agent app launched by Manus on September 28, 2026, alongside Manus 2.0. Each agent has its own email address, phone number, wallet and computer: it can write, call, pay and finish a task on its own, even with your computer closed. Several agents can work together in a group chat. On web, desktop and mobile.",
+   "usage": [
+    "Have a flight or hotel booked by an agent with its own identity",
+    "Get several agents to collaborate in a group chat",
+    "Compare Cue with other always-on agents"
+   ],
+   "offre": "Free early access with an invite code; pricing after early access has not been published."
   },
   "cursor": {
    "_src": "0e36406397",
@@ -7816,6 +7840,20 @@
     "Discover an alternative to tokenization"
    ]
   },
+  "meta-muse": {
+   "_src": "7adae2204c",
+   "accroche": "Meta's personal agent that works on its own virtual machine",
+   "description": "Personal agent launched by Meta on September 8, 2026, running on the Muse Spark model. It works on its own virtual machine with its own browser, learns from your conversations and acts across your apps. It asks for your approval before sending an email or making a purchase, keeps a log of what it has done, and a second agent, Sentinel, screens all of its internet access.",
+   "usage": [
+    "Hand everyday tasks to an always-on agent",
+    "Compare Meta's original with its open source clones",
+    "Let the agent pay for a purchase after approval"
+   ],
+   "offre": "US only, on iOS, Android and muse.ai. Free for most uses; $20 and $100 per month subscriptions for heavier use (Axios).",
+   "liens": [
+    "Meta announcement"
+   ]
+  },
   "metr-time-horizons": {
    "_src": "6e03995e83",
    "nom": "METR: task time horizon",
@@ -8936,14 +8974,18 @@
    ]
   },
   "open-duet-anil-matcha": {
-   "_src": "f7a26d9ab4",
-   "accroche": "Team of AI coworkers that controls your code agents and models",
-   "description": "Tool that brings together a team of named AI coworkers, each controlling a code agent or model: Claude Code, Codex, Gemini CLI, ACP, OpenRouter, Ollama, or LM Studio. It lets you distribute work among them and connect local models. License Apache-2.0.",
+   "_src": "6259e48bfd",
+   "nom": "Suparagent (formerly Open Duet)",
+   "accroche": "Self-hosted team of named AI coworkers, an open alternative to Claude Duet and Grok Bot",
+   "description": "Open source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI dots, Meta Muse, Instinct and Cue: named AI coworkers, each with its own instructions, memory, routines and isolated computer, that ask for your approval before acting. They drive Claude Code, Codex, ACP agents or an OpenAI-compatible model, including a local one. Formerly Open Duet. Apache-2.0 license.",
    "offre": "Free (Apache-2.0), Docker optional. Not to be confused with CopilotKit's OpenDuet, merged into OpenBot.",
    "usage": [
-    "Distribute work among multiple named AI coworkers",
-    "Have Claude Code, Codex, and Gemini CLI work together",
-    "Connect local models via Ollama or LM Studio"
+    "Split work across several named AI coworkers",
+    "Plug in local models",
+    "Self-host an alternative to the big labs' always-on agents"
+   ],
+   "liens": [
+    "Website"
    ]
   },
   "open-grokbot": {
@@ -9035,13 +9077,13 @@
    ]
   },
   "openai-dots": {
-   "_src": "e9c50ea9ac",
-   "accroche": "OpenAI personal agent that handles tasks for you",
-   "description": "OpenAI personal agent.",
-   "offre": "Pro still excludes the EU.",
+   "_src": "095cf0fddc",
+   "accroche": "OpenAI's personal agent that takes care of tasks for you",
+   "description": "OpenAI's always-on personal agents, unveiled at DevDay on September 29, 2026. Each dot works on its own virtual machine in the cloud: you can close your computer and it carries on with long projects and everyday tasks. OpenAI plans teams of dots working together, and an integration with Microsoft's Agent 365 for businesses.",
+   "offre": "First for Pro, Business Premium and Enterprise plans in eligible countries, then extended to ChatGPT Plus (TechCrunch, December 2, 2026). The first dot is included; conversations with it do not count toward ChatGPT usage limits.",
    "usage": [
-    "Assign routine tasks to OpenAI's agent",
-    "Compare OpenAI's agent to open source personal agents"
+    "Hand everyday tasks to OpenAI's agent",
+    "Compare OpenAI's agent with open source personal agents"
    ]
   },
   "openai-file-search": {
@@ -9216,13 +9258,13 @@
    ]
   },
   "opendots-copilotkit": {
-   "_src": "876177cae6",
-   "accroche": "Open source version of OpenAI dots personal agent, tied to CopilotKit cloud",
-   "description": "Open source clone of OpenAI dots.",
-   "offre": "Depends on CopilotKit cloud.",
+   "_src": "6e097b6bc2",
+   "accroche": "Open source clone of OpenAI dots by CopilotKit",
+   "description": "Open source clone of OpenAI dots published by CopilotKit: always-on AI coworkers that move between text, calls and Slack. MIT license.",
+   "offre": "Relies on the CopilotKit cloud.",
    "usage": [
-    "Try an open source alternative to OpenAI dots",
-    "Read the code of an agent inspired by OpenAI dots"
+    "Self-host an equivalent of OpenAI dots",
+    "Study how a dots clone is built"
    ]
   },
   "openfisca": {
@@ -9259,19 +9301,23 @@
    ]
   },
   "openmausbot": {
-   "_src": "415400cd59",
-   "accroche": "Team of bots leveraging Claude, Codex, and Grok CLIs",
-   "description": "Team of bots that collaborates multiple bots on the same task, leveraging Claude, Codex, and Grok CLIs. Open source project under Apache-2.0 license, with about 23,000 stars on GitHub.",
-   "offre": "",
+   "_src": "4619c76ab9",
+   "accroche": "Open source Grok Bot alternative: a team of bots in a chat app",
+   "description": "Open source alternative to Grok Bot, also called MausBot (formerly OpenGrokBot): a team of bots in a chat app installed on your own machine (Mac, Windows, Linux). Each bot gets its own computer, either a cloud desktop from a provider you connect or your own machine, with a live screen preview. It uses the AI account you already have or an API key. Apache-2.0 license, about 31,000 stars on GitHub.",
+   "offre": "Free open source app (AI provider fees and limits apply). Starter plan at $15 per month for bots that keep working with your computer closed, with 100 cloud computer-hours per month.",
    "usage": [
-    "Have multiple bots collaborate on the same task",
-    "Reuse your Claude, Codex, and Grok CLIs in a team"
+    "Run a team of bots on your own machine",
+    "Replace Grok Bot with a free alternative"
+   ],
+   "liens": [
+    "Website"
    ]
   },
   "openmuse-copilotkit": {
-   "_src": "f214951924",
-   "accroche": "Self-hosted version of Meta Muse published by CopilotKit",
-   "description": "Self-hosted version of Meta Muse published by CopilotKit. It lets you host your own personal agent and keep your data on your machine or server. Free, open source.",
+   "_src": "9310bd68cb",
+   "nom": "OpenFuse (formerly OpenMuse, CopilotKit)",
+   "accroche": "CopilotKit's self-hosted personal agent, formerly an open version of Meta Muse",
+   "description": "CopilotKit's self-hosted personal agent, first released as OpenMuse, an open version of Meta Muse. It has a browser, a terminal and files, and keeps working in the background; built with CopilotKit and AG-UI. MIT license.",
    "offre": "",
    "usage": [
     "Host your own personal agent",
@@ -9960,6 +10006,17 @@
     "Keep agents running in the cloud with the laptop closed"
    ],
    "offre": "Free forever on one machine, with 2 cloud machine hours to try; Pro at $180/year (30 cloud hours per month, team with no seat fees)."
+  },
+  "poke": {
+   "_src": "14c6b9d577",
+   "accroche": "Proactive assistant you use by text, in Messages, WhatsApp or Telegram",
+   "description": "Proactive assistant with no dedicated app: you write to it in Apple Messages, WhatsApp, Telegram or another messaging app, and it replies in a human tone. It connects to your apps, gets to know you and runs automations in the background.",
+   "usage": [
+    "Drive an assistant from your usual messaging app",
+    "Get proactive reminders and actions",
+    "Compare Poke with Instinct and the big labs' agents"
+   ],
+   "offre": "Free with no credit card. Pro at $19 per month: frontier models and proactive background automations."
   },
   "polypane": {
    "_src": "401dba0d47",

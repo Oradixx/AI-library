@@ -337,15 +337,15 @@
   "lot": 1
  },
  {
-  "nom": "Open Duet (Anil-matcha)",
+  "nom": "Suparagent (ex-Open Duet)",
   "theme": "Agents personnels et messagerie",
-  "url": "",
+  "url": "https://github.com/Anil-matcha/suparagent",
   "tarif": [
    "Gratuit",
    "Open source"
   ],
   "statut": "À tester",
-  "description": "Outil qui réunit une équipe de collègues IA nommés, chacun pilotant un agent de code ou un modèle : Claude Code, Codex, Gemini CLI, ACP, OpenRouter, Ollama ou LM Studio. Il permet de répartir le travail entre eux et de brancher des modèles locaux. Licence Apache-2.0.",
+  "description": "Alternative open source et auto-hébergée à Grok Bot, Claude Duet, OpenAI dots, Meta Muse, Instinct et Cue : des collègues IA nommés, chacun avec ses consignes, sa mémoire, ses routines et son propre ordinateur isolé, qui demandent votre accord avant d'agir. Ils pilotent Claude Code, Codex, des agents ACP ou un modèle compatible OpenAI, y compris local. Anciennement Open Duet. Licence Apache-2.0.",
   "offre": "Gratuit (Apache-2.0), Docker optionnel. À ne pas confondre avec OpenDuet de CopilotKit, fondu dans OpenBot.",
   "licence": "Apache-2.0",
   "tags": [
@@ -355,14 +355,20 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "open-duet-anil-matcha",
-  "accroche": "Équipe de collègues IA qui pilote vos agents de code et vos modèles",
+  "accroche": "Équipe auto-hébergée de collègues IA nommés, alternative ouverte à Claude Duet et Grok Bot",
   "usage": [
    "Répartir le travail entre plusieurs collègues IA nommés",
-   "Faire travailler ensemble Claude Code, Codex et Gemini CLI",
-   "Brancher des modèles locaux via Ollama ou LM Studio"
+   "Brancher des modèles locaux",
+   "Héberger soi-même une alternative aux agents toujours actifs des grands labos"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Site",
+    "url": "https://suparagent.ai"
+   }
+  ]
  },
  {
   "nom": "OpenDot (ndunl075)",
@@ -397,19 +403,19 @@
    "Gratuit"
   ],
   "statut": "Écarté",
-  "description": "Clone open source d'OpenAI dots.",
+  "description": "Clone open source d'OpenAI dots publié par CopilotKit : des collègues IA toujours actifs, qui passent d'un échange écrit à un appel ou à Slack. Licence MIT.",
   "offre": "Dépend du cloud CopilotKit.",
-  "licence": "",
+  "licence": "MIT",
   "tags": [
    "agent"
   ],
   "source": "Documents et fil",
   "post": "",
   "slug": "opendots-copilotkit",
-  "accroche": "Version open source de l'agent personnel OpenAI dots, liée au cloud CopilotKit",
+  "accroche": "Clone open source d'OpenAI dots par CopilotKit",
   "usage": [
-   "Essayer une alternative open source à OpenAI dots",
-   "Lire le code d'un agent inspiré d'OpenAI dots"
+   "Héberger soi-même un équivalent d'OpenAI dots",
+   "Étudier la construction d'un clone de dots"
   ],
   "coeur": false,
   "lot": 1
@@ -417,16 +423,18 @@
  {
   "nom": "OpenAI dots",
   "theme": "Agents personnels et messagerie",
-  "url": "https://openai.com",
+  "url": "https://openai.com/index/introducing-dots/",
   "tarif": [
    "Payant"
   ],
   "statut": "Écarté",
-  "description": "Agent personnel d'OpenAI.",
-  "offre": "Pro exclut encore l'UE.",
+  "description": "Agents personnels toujours actifs d'OpenAI, présentés au DevDay le 29 septembre 2026. Chaque dot travaille sur sa propre machine virtuelle dans le cloud : on peut fermer son ordinateur, il continue les projets longs et les tâches du quotidien. OpenAI prévoit des équipes de dots qui travaillent ensemble, et une intégration à Agent 365 de Microsoft pour les entreprises.",
+  "offre": "D'abord pour les forfaits Pro, Business Premium et Enterprise des pays éligibles, puis étendu à ChatGPT Plus (TechCrunch, 2 décembre 2026). Le premier dot est inclus ; les conversations avec lui ne comptent pas dans les limites d'usage de ChatGPT.",
   "licence": "",
   "tags": [
-   "agent"
+   "agent personnel",
+   "openai",
+   "always-on"
   ],
   "source": "Documents et fil",
   "post": "",
@@ -493,16 +501,16 @@
   "lot": 1
  },
  {
-  "nom": "OpenMausBot",
+  "nom": "OpenMausBot (MausBot)",
   "theme": "Agents personnels et messagerie",
-  "url": "",
+  "url": "https://github.com/milind-soni/OpenMausBot",
   "tarif": [
    "Gratuit",
    "Open source"
   ],
   "statut": "À lire",
-  "description": "Équipe de bots qui fait collaborer plusieurs bots sur une même tâche, en s'appuyant sur les CLI de Claude, Codex et Grok. Projet open source sous licence Apache-2.0, suivi par environ 23 000 étoiles sur GitHub.",
-  "offre": "",
+  "description": "Alternative open source à Grok Bot, aussi appelée MausBot (anciennement OpenGrokBot) : une équipe de bots dans une appli de discussion, installée sur sa propre machine (Mac, Windows, Linux). Chaque bot a son propre ordinateur, un bureau cloud chez un fournisseur que l'on branche ou sa propre machine, avec un aperçu de l'écran en direct. Il utilise le compte d'IA que l'on a déjà ou une clé API. Licence Apache-2.0, environ 31 000 étoiles sur GitHub.",
+  "offre": "Appli gratuite et open source (frais et limites du fournisseur d'IA en plus). Formule Starter à 15 $ par mois pour des bots qui continuent ordinateur fermé, avec 100 heures de machine cloud par mois.",
   "licence": "Apache-2.0",
   "tags": [
    "agent",
@@ -511,13 +519,19 @@
   "source": "Documents et fil + Signets X",
   "post": "https://x.com/AdityaUmale17/status/2121931902248694085",
   "slug": "openmausbot",
-  "accroche": "Équipe de bots qui s'appuie sur les CLI de Claude, Codex et Grok",
+  "accroche": "Alternative open source à Grok Bot : une équipe de bots dans une appli de discussion",
   "usage": [
-   "Faire collaborer plusieurs bots sur une même tâche",
-   "Réutiliser ses CLI Claude, Codex et Grok dans une équipe"
+   "Faire tourner une équipe de bots sur sa propre machine",
+   "Remplacer Grok Bot par une alternative gratuite"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Site",
+    "url": "https://mausbot.com"
+   }
+  ]
  },
  {
   "nom": "T3 Code",
@@ -11333,24 +11347,24 @@
   "lot": 1
  },
  {
-  "nom": "OpenMuse (CopilotKit)",
+  "nom": "OpenFuse (ex-OpenMuse, CopilotKit)",
   "theme": "Agents personnels et messagerie",
-  "url": "https://github.com/CopilotKit/openmuse",
+  "url": "https://github.com/CopilotKit/openfuse",
   "tarif": [
    "Gratuit",
    "Open source"
   ],
   "statut": "Noté",
-  "description": "Version auto-hébergée de Meta Muse, publiée par CopilotKit. Elle permet d'héberger son propre agent personnel et de garder ses données sur sa machine ou sur son serveur. Gratuite, open source.",
+  "description": "Agent personnel auto-hébergé de CopilotKit, d'abord publié sous le nom OpenMuse comme version ouverte de Meta Muse. Il dispose d'un navigateur, d'un terminal et de fichiers, et poursuit son travail en arrière-plan ; construit avec CopilotKit et AG-UI. Licence MIT.",
   "offre": "",
-  "licence": "",
+  "licence": "MIT",
   "tags": [
    "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/eli__berman/status/2115387371281584583",
   "slug": "openmuse-copilotkit",
-  "accroche": "Version auto-hébergée de Meta Muse, publiée par CopilotKit",
+  "accroche": "Agent personnel auto-hébergé de CopilotKit, d'abord version ouverte de Meta Muse",
   "usage": [
    "Héberger son propre agent personnel",
    "Garder ses données sur sa machine ou son serveur"
@@ -33262,5 +33276,123 @@
   "coeur": false,
   "lot": 18,
   "post": ""
+ },
+ {
+  "nom": "Meta Muse",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://muse.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Demande utilisateur",
+  "post": "",
+  "accroche": "Agent personnel de Meta qui travaille sur sa propre machine virtuelle",
+  "description": "Agent personnel lancé par Meta le 8 septembre 2026, sur le modèle Muse Spark. Il travaille sur sa propre machine virtuelle avec son navigateur, apprend de vos conversations et agit dans vos applications. Il demande votre accord avant un envoi de courriel ou un achat, garde un journal de ce qu'il a fait, et un second agent, Sentinel, filtre tous ses accès à Internet.",
+  "usage": [
+   "Confier des tâches du quotidien à un agent toujours actif",
+   "Comparer l'original de Meta avec ses clones open source",
+   "Faire payer un achat par l'agent après validation"
+  ],
+  "offre": "États-Unis seulement, sur iOS, Android et muse.ai. Gratuit pour l'essentiel ; abonnements à 20 $ et 100 $ par mois pour un usage plus intensif (Axios).",
+  "tags": [
+   "agent personnel",
+   "meta",
+   "always-on"
+  ],
+  "liens": [
+   {
+    "label": "Annonce de Meta",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+   }
+  ],
+  "slug": "meta-muse",
+  "coeur": false,
+  "lot": 18,
+  "licence": ""
+ },
+ {
+  "nom": "Claude Duet",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://claude.com/product/claude-duet",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Demande utilisateur",
+  "post": "",
+  "accroche": "Agent proactif d'Anthropic, à qui l'on écrit et qui travaille en votre absence",
+  "description": "Agent proactif d'Anthropic, lancé en avant-première de recherche le 21 octobre 2026. On lui écrit comme à un collègue : il surveille la boîte mail et l'agenda, signale ce qui demande votre attention et prépare des réponses. Il tourne sur Claude Opus 5.5, reprend la mémoire et les skills du compte Claude, continue dans le cloud une fois l'appli fermée et demande votre accord avant d'envoyer un message ou de payer.",
+  "usage": [
+   "Trier sa boîte mail et son agenda sans les ouvrir",
+   "Faire préparer des réponses à valider",
+   "Comparer l'original d'Anthropic avec Suparagent, son alternative open source"
+  ],
+  "offre": "Avant-première de recherche sur liste d'attente, aux États-Unis, pour les abonnés Pro et Max ; pas encore pour Team ni Enterprise.",
+  "tags": [
+   "agent personnel",
+   "anthropic",
+   "always-on"
+  ],
+  "slug": "claude-duet",
+  "coeur": false,
+  "lot": 18,
+  "licence": ""
+ },
+ {
+  "nom": "Cue (Manus)",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://cue.im",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Demande utilisateur",
+  "post": "",
+  "accroche": "Agents personnels de Manus, chacun avec son courriel, son téléphone, son portefeuille et son ordinateur",
+  "description": "Appli d'agents personnels lancée par Manus le 28 septembre 2026, avec Manus 2.0. Chaque agent a sa propre adresse e-mail, son numéro de téléphone, son portefeuille et son ordinateur : il peut écrire, appeler, payer et finir une tâche seul, même ordinateur fermé. Plusieurs agents peuvent travailler ensemble dans une discussion de groupe. Sur le web, l'ordinateur et le mobile.",
+  "usage": [
+   "Faire réserver un vol ou un hôtel par un agent qui a sa propre identité",
+   "Faire collaborer plusieurs agents dans une discussion de groupe",
+   "Comparer Cue aux autres agents toujours actifs"
+  ],
+  "offre": "Accès anticipé gratuit avec un code d'invitation ; prix d'après l'accès anticipé non publiés.",
+  "tags": [
+   "agent personnel",
+   "manus",
+   "always-on"
+  ],
+  "slug": "cue-manus",
+  "coeur": false,
+  "lot": 18,
+  "licence": ""
+ },
+ {
+  "nom": "Poke",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://poke.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Demande utilisateur",
+  "post": "",
+  "accroche": "Assistant proactif qu'on utilise par SMS, dans Messages, WhatsApp ou Telegram",
+  "description": "Assistant proactif sans appli dédiée : on lui écrit dans Messages d'Apple, WhatsApp, Telegram ou une autre messagerie, et il répond sur le ton d'une personne. Il se branche à vos applications, apprend à vous connaître et lance des automatisations qui tournent en arrière-plan.",
+  "usage": [
+   "Piloter un assistant depuis sa messagerie habituelle",
+   "Recevoir des rappels et des actions proactives",
+   "Comparer Poke à Instinct et aux agents des grands labos"
+  ],
+  "offre": "Gratuit sans carte bancaire. Pro à 19 $ par mois : modèles de pointe et automatisations proactives en arrière-plan.",
+  "tags": [
+   "agent personnel",
+   "messagerie",
+   "always-on"
+  ],
+  "slug": "poke",
+  "coeur": false,
+  "lot": 18,
+  "licence": ""
  }
 ]
