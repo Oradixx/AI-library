@@ -11241,26 +11241,28 @@
   ]
  },
  {
-  "nom": "Strawberry 1.0",
+  "nom": "Strawberry",
   "theme": "Navigation web et pilotage d'écran",
-  "url": "",
+  "url": "https://strawberrybrowser.com/",
   "tarif": [
-   "Payant"
+   "Freemium"
   ],
   "statut": "Noté",
-  "description": "Navigateur web avec IA intégrée, pensé pour le travail en équipe. Il permet de déléguer des recherches web à un assistant intégré et de partager des tâches de navigation assistée au sein d'une équipe. Formule payante.",
-  "offre": "",
+  "description": "Navigateur à IA pour Mac et Windows : des compagnons IA font en quelques minutes des heures de travail dans les sites où vous êtes déjà connecté. Ils se branchent à Gmail, Slack ou Notion, créent des tableaux de bord, gardent une mémoire et exécutent des tâches planifiées. La version 1.0 est sortie de la bêta.",
+  "offre": "Gratuit avec 500 crédits par mois. Intern à 20 $ par mois (6 000 crédits), Part-Time à 85 $ (25 000), Full-Time à 250 $ (75 000) ; deux mois offerts à l'année. On peut aussi brancher ChatGPT pour plus d'usage.",
   "licence": "",
   "tags": [
-   "navigateur"
+   "navigateur",
+   "agent"
   ],
   "source": "Signets X",
   "post": "https://x.com/charles_maddock/status/2114659351470247986",
   "slug": "strawberry-1-0",
-  "accroche": "Navigateur web avec IA intégrée, pensé pour le travail en équipe",
+  "accroche": "Navigateur à IA dont les « collègues » travaillent dans les comptes où vous êtes connecté",
   "usage": [
-   "Déléguer des recherches web à un assistant intégré",
-   "Partager des tâches de navigation assistée en équipe"
+   "Confier à l'IA des tâches dans ses comptes en ligne",
+   "Planifier des tâches web récurrentes",
+   "Comparer Strawberry aux autres navigateurs à agents"
   ],
   "coeur": false,
   "image_post": "https://pbs.twimg.com/amplify_video_thumb/2114634365208567808/img/kxMM5g5eFCuhWi2O.jpg",
@@ -33393,6 +33395,1263 @@
   "slug": "poke",
   "coeur": false,
   "lot": 18,
+  "licence": ""
+ },
+ {
+  "nom": "Safari",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://www.apple.com/safari/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur d'Apple, intégré au Mac, à l'iPhone et à l'iPad",
+  "description": "Navigateur d'Apple livré avec macOS, iOS et iPadOS, synchronisé par iCloud entre les appareils. Apple met en avant son autonomie sur batterie ; les extensions passent par l'App Store, avec un choix plus réduit que sur Chrome.",
+  "usage": [
+   "Naviguer sur Mac en ménageant la batterie",
+   "Retrouver ses onglets et mots de passe sur iPhone et iPad",
+   "Comparer les navigateurs classiques aux navigateurs à agents"
+  ],
+  "offre": "Gratuit, inclus dans les appareils Apple.",
+  "tags": [
+   "navigateur",
+   "mac"
+  ],
+  "slug": "safari",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Firefox",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://www.firefox.com/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "licence": "MPL-2.0",
+  "accroche": "Navigateur libre de Mozilla, le principal qui n'est pas bâti sur Chromium",
+  "description": "Navigateur gratuit et open source de la fondation Mozilla, organisation à but non lucratif. Il tourne sur son propre moteur, Gecko, alors que la plupart des autres navigateurs reposent sur Chromium. Disponible sur ordinateur et mobile.",
+  "usage": [
+   "Garder un navigateur indépendant de Chromium",
+   "Servir de base à des navigateurs dérivés comme Zen",
+   "Tester un site sur un autre moteur que Chromium"
+  ],
+  "offre": "Gratuit, open source (MPL-2.0).",
+  "tags": [
+   "navigateur",
+   "open source"
+  ],
+  "slug": "firefox",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Brave",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://brave.com/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur basé sur Chromium qui bloque publicités et pisteurs par défaut",
+  "description": "Navigateur basé sur Chromium, pour ordinateur et mobile, qui bloque publicités et pisteurs sans réglage. Il ajoute de nombreux services autour : VPN, portefeuille de cryptomonnaies, assistant IA Leo et fil d'actualités.",
+  "usage": [
+   "Naviguer sans publicités ni pisteurs sans extension",
+   "Utiliser les extensions Chrome dans un navigateur plus discret",
+   "Interroger un assistant IA intégré au navigateur"
+  ],
+  "offre": "Navigateur gratuit ; le VPN et certaines options de Leo sont payants.",
+  "tags": [
+   "navigateur",
+   "vie privée"
+  ],
+  "slug": "brave",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Arc",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://arc.net/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Écarté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur à barre latérale de The Browser Company, arrêté le 22 décembre 2026",
+  "description": "Navigateur de The Browser Company qui a popularisé les onglets en barre latérale et les espaces. L'éditeur a cessé de le développer en mai 2025 pour se concentrer sur Dia. Depuis le 22 octobre 2026, on ne peut plus créer de compte, et Arc cessera de fonctionner sur Mac et Windows le 22 décembre 2026. L'import vers Dia est prévu.",
+  "usage": [
+   "Exporter ses espaces et onglets épinglés vers Dia avant l'arrêt",
+   "Choisir une alternative comme Zen, Ardia ou Dew"
+  ],
+  "offre": "Gratuit jusqu'à l'arrêt du 22 décembre 2026 ; plus d'inscription depuis le 22 octobre 2026.",
+  "tags": [
+   "navigateur",
+   "mac"
+  ],
+  "slug": "arc",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Dia",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://www.diabrowser.com/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur à IA de The Browser Company, successeur d'Arc, racheté par Atlassian",
+  "description": "Navigateur de The Browser Company, que l'éditeur présente comme le successeur d'Arc, racheté avec lui par Atlassian pour 610 millions de dollars. La version gratuite est un navigateur sans IA : profils, groupes d'onglets, écran partagé, bloqueur de publicités et synchronisation. Les formules payantes ajoutent un brief du matin et un assistant qui cherche, résume, rédige et travaille dans vos outils connectés.",
+  "usage": [
+   "Reprendre ses habitudes d'Arc après son arrêt",
+   "Faire résumer ou rédiger à partir des onglets ouverts",
+   "Recevoir un brief quotidien de ce qu'on a manqué"
+  ],
+  "offre": "Gratuit sans IA. Better Answers à 10 $ par mois ; Better Days à 100 $ par mois (20 fois plus de demandes). Crédits en supplément.",
+  "tags": [
+   "navigateur",
+   "agent"
+  ],
+  "slug": "dia",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Comet (Perplexity)",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://www.perplexity.ai/comet",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur à IA de Perplexity, avec un assistant qui agit dans les pages",
+  "description": "Navigateur de Perplexity avec un assistant intégré qui fait des recherches, remplit des formulaires, trie ses e-mails et enchaîne des tâches en plusieurs étapes dans les sites ouverts. Gratuit pour tous depuis octobre 2025 ; les abonnés Max ont des assistants qui travaillent en arrière-plan.",
+  "usage": [
+   "Confier une réservation ou un formulaire à l'assistant du navigateur",
+   "Faire une recherche web avec sources sans quitter la page",
+   "Comparer Comet aux autres navigateurs à agents"
+  ],
+  "offre": "Gratuit. Comet Plus (contenus d'éditeurs) à 5 $ par mois, inclus dans Perplexity Pro (20 $ par mois) ; assistants en arrière-plan avec Max (200 $ par mois).",
+  "tags": [
+   "navigateur",
+   "agent",
+   "perplexity"
+  ],
+  "slug": "comet-perplexity",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "ChatGPT Atlas",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://chatgpt.com/atlas",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Écarté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur d'OpenAI, arrêté à l'été 2026 moins d'un an après son lancement",
+  "description": "Navigateur d'OpenAI avec ChatGPT intégré et un mode agent capable par exemple de réserver un voyage. OpenAI a annoncé son arrêt en juillet 2026, dans le cadre du regroupement de ses produits dans ChatGPT ; la fermeture est donnée pour le 9 août 2026 par la plupart des sources. Ses fonctions passent dans l'appli ChatGPT pour ordinateur et dans une extension Chrome.",
+  "usage": [
+   "Retrouver les fonctions d'Atlas dans l'appli ChatGPT ou son extension Chrome",
+   "Comprendre pourquoi un navigateur à IA a été abandonné"
+  ],
+  "offre": "Arrêté : plus disponible depuis l'été 2026.",
+  "tags": [
+   "navigateur",
+   "openai"
+  ],
+  "slug": "chatgpt-atlas",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Zen Browser",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://zen-browser.app/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "licence": "MPL-2.0",
+  "accroche": "Navigateur basé sur Firefox, avec l'organisation en barre latérale d'Arc",
+  "description": "Navigateur open source construit sur Firefox, qui reprend l'esprit d'Arc : espaces de travail pour séparer les projets, mode compact qui masque la barre d'onglets, aperçu rapide d'un lien (Glance) et écran partagé. Licence MPL-2.0, environ 46 000 étoiles sur GitHub.",
+  "usage": [
+   "Remplacer Arc sans quitter le moteur de Firefox",
+   "Séparer ses projets dans des espaces de travail",
+   "Afficher deux onglets côte à côte"
+  ],
+  "offre": "Gratuit, financé par les dons et les sponsors.",
+  "tags": [
+   "navigateur",
+   "open source"
+  ],
+  "slug": "zen-browser",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Helium",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://helium.computer/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "licence": "GPL-3.0",
+  "accroche": "Chromium sans les services de Google, avec blocage des publicités par défaut",
+  "description": "Navigateur open source d'imput, construit sur ungoogled-chromium : les services et les pisteurs de Google sont retirés. Il bloque publicités, pisteurs, bannières de cookies et cookies tiers par défaut, ne collecte aucune donnée d'usage et garde la compatibilité avec les extensions Chromium, y compris en Manifest V2. Pas de synchronisation entre appareils. Mac, Windows et Linux.",
+  "usage": [
+   "Utiliser les extensions Chrome sans les services de Google",
+   "Naviguer sans publicités ni bannières de cookies dès l'installation",
+   "Garder uBlock Origin complet grâce au Manifest V2"
+  ],
+  "offre": "Gratuit, open source (GPL-3.0).",
+  "tags": [
+   "navigateur",
+   "vie privée",
+   "open source"
+  ],
+  "slug": "helium",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Ardia",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://ardia.dev/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "licence": "GPL-3.0",
+  "accroche": "Alternative gratuite à Arc sur Chromium, avec uBlock Origin et un CLI pour les agents",
+  "description": "Navigateur open source qui reprend la barre latérale d'Arc et le style de Dia sur Chromium. uBlock Origin complet intégré, pas d'IA intégrée : un CLI (ardia browse, ardia computer) laisse Claude Code ou Codex piloter le navigateur et le Mac. Import depuis Arc (espaces, onglets épinglés, thèmes), Dia, Chrome, Safari ou Firefox, synchronisation chiffrée par iCloud. Mac (macOS 14 ou plus, puce Apple), Windows, Linux, iPhone en TestFlight et Android.",
+  "usage": [
+   "Quitter Arc en gardant ses espaces et onglets épinglés",
+   "Faire piloter le navigateur par Claude Code ou Codex",
+   "Naviguer sans publicités avec uBlock Origin intégré"
+  ],
+  "offre": "Gratuit, open source (GPL-3.0), environ 3 800 étoiles sur GitHub.",
+  "tags": [
+   "navigateur",
+   "mac",
+   "claude code"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/mantrakp04/ardia"
+   }
+  ],
+  "slug": "ardia",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Aside",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://aside.com/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur à agent qui fait le travail dans vos comptes et vos sites connectés",
+  "description": "Navigateur à agent qui mène des tâches longues dans les sites où l'on est connecté, sans intégration à configurer, avec des routines planifiées et une mémoire personnelle. Il revendique la première place sur trois bancs d'essai d'agents de navigation (Online-Mind2Web avec 297 tâches sur 300, BU-Bench-V1, Odyssey), des résultats publiés par Aside lui-même et non audités. Son harnais écrit du JavaScript Playwright plutôt que d'utiliser des outils de clic.",
+  "usage": [
+   "Confier une recherche longue ou un rapport au navigateur",
+   "Planifier un brief quotidien",
+   "Réutiliser son abonnement d'IA existant dans un navigateur à agent"
+  ],
+  "offre": "Gratuit avec son abonnement d'IA (500 crédits par mois, 3 routines). Pro à 20 $ par mois (3 fois plus d'usage, routines illimitées) ; Max à 200 $ par mois (40 fois l'usage gratuit).",
+  "tags": [
+   "navigateur",
+   "agent"
+  ],
+  "liens": [
+   {
+    "label": "Résultats des bancs d'essai",
+    "url": "https://github.com/at-inc/aside-benchmarks"
+   }
+  ],
+  "slug": "aside",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Dew",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://dewbrowser.com/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MahyadGhassemi/status/2130169925813866781",
+  "accroche": "Navigateur calme dans l'esprit d'Arc, avec des agents qui travaillent pour vous",
+  "description": "Navigateur lancé le 1er décembre 2026 par Mahyad Ghassemi, cofondateur de SigmaOS et auteur du tweet. Il reprend l'esprit d'Arc : barre latérale, sites favoris, espaces de travail, dossiers, barre de commande, écran partagé, rangement automatique des pages, et un agent intégré. Il s'appuie à la fois sur Chromium et WebKit. Seulement sur Mac à puce Apple pour l'instant ; Windows et Linux sont prévus, et une ouverture du code est annoncée.",
+  "usage": [
+   "Remplacer Arc par un navigateur à barre latérale",
+   "Traiter ses pages comme une liste de tâches",
+   "Confier une tâche web à l'agent intégré"
+  ],
+  "offre": "Gratuit avec 500 crédits d'IA par mois ; formules payantes dès 20 $ par mois pour 2 000 crédits (TechCrunch). On peut brancher ses propres modèles.",
+  "tags": [
+   "navigateur",
+   "mac",
+   "agent"
+  ],
+  "slug": "dew",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Muse Charm",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://www.meta.com/muse-charm/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/Muse/status/2129955245694365777",
+  "famille": "meta-muse",
+  "accroche": "Petit appareil de poche de Meta, fait pour parler à son agent Muse",
+  "description": "Premier appareil conçu pour Muse, l'agent personnel de Meta : on appuie sur un bouton et on demande ce qu'on veut, sans ouvrir d'appli. Il prend des notes de réunion, gère rappels et tâches, et prévient d'un changement de programme ou d'une baisse de prix. Commandes ouvertes le 1er décembre 2026.",
+  "usage": [
+   "Parler à son agent Muse sans sortir son téléphone",
+   "Enregistrer des notes de réunion",
+   "Recevoir rappels et alertes en déplacement"
+  ],
+  "offre": "299 $ aux États-Unis, avec 12 mois de 5G Verizon ; l'abonnement suivant n'est pas encore chiffré. Réservé aux plus de 18 ans résidant aux États-Unis, commandé en demandant à Muse ou dans les boutiques Meta Lab.",
+  "tags": [
+   "agent personnel",
+   "meta",
+   "appareil"
+  ],
+  "slug": "muse-charm",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Theta (Weight Space Labs)",
+  "theme": "Entraînement et fine-tuning",
+  "url": "https://weightspacelabs.ai/",
+  "tarif": [],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+  "accroche": "Premier modèle de fondation entraîné sur les poids d'autres réseaux de neurones",
+  "description": "Modèle publié le 8 décembre 2026 par Weight Space Labs, qui lit et écrit des poids de réseaux de neurones. Entraîné sur 50 000 modèles de Hugging Face (2 345 architectures, 55 tâches, 170 milliards de jetons de poids), il place n'importe quel réseau dans un même espace latent pour le décrire, l'affiner ou l'optimiser. Trois tailles : 200M, 1B et 3B. Il s'appuie sur des travaux publiés à ICML, ICLR et CVPR.",
+  "usage": [
+   "Comprendre l'apprentissage dans l'espace des poids",
+   "Générer ou affiner des poids sans entraînement complet",
+   "Suivre une nouvelle piste de recherche"
+  ],
+  "offre": "Conditions d'accès non précisées dans l'annonce.",
+  "tags": [
+   "modèle",
+   "recherche"
+  ],
+  "slug": "theta-weight-space-labs",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "airgap",
+  "theme": "Sandboxes et isolation",
+  "url": "https://www.useairgap.dev/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/bydhruvil/status/2130179153169420658",
+  "licence": "MIT OR Apache-2.0",
+  "accroche": "Serveur MCP qui fait tourner installations, builds et tests de l'agent dans des microVM jetables",
+  "description": "Serveur MCP open source qui déplace les installations, builds et tests d'un agent de code dans une microVM Linux jetable chez GMI Cloud, au lieu de votre machine. Il analyse d'abord le texte non fiable (injection de prompt), audite les manifestes avant installation et retire les secrets des journaux. 10 outils MCP, 6 cibles prêtes ; fonctionne avec Claude Code, Cursor, VS Code, Factory Droid et tout client MCP stdio.",
+  "usage": [
+   "Laisser un agent lancer npm install sans risque pour son poste",
+   "Tester une pull request inconnue dans une machine jetable",
+   "Repérer une injection de prompt avant qu'elle n'atteigne l'agent"
+  ],
+  "offre": "Logiciel gratuit (MIT ou Apache-2.0), version 0.3.2 ; les microVM tournent chez GMI Cloud. Les analyses locales ne demandent pas de clé.",
+  "tags": [
+   "sandbox",
+   "mcp",
+   "sécurité"
+  ],
+  "integrations": [
+   "mcp"
+  ],
+  "slug": "airgap",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Infisical",
+  "theme": "Réseau, tunnels et sécurité",
+  "url": "https://infisical.com/",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/theflowp_/status/2130242433422070267",
+  "accroche": "Plateforme de gestion des secrets, certificats et accès, pour développeurs et agents",
+  "description": "Plateforme open source qui gère les secrets d'application, les certificats et les accès privilégiés, dans le cloud, sur site et pour les agents IA (Agent Vault). Signet d'un setup tout cloud : T3 Code, machines boat.dev et secrets dans Infisical, avec connexion par Tailscale.",
+  "usage": [
+   "Sortir les clés API des fichiers .env",
+   "Donner à un agent des secrets sans les écrire dans son contexte",
+   "Monter un poste de développement tout cloud avec T3 Code"
+  ],
+  "offre": "Offre gratuite pour démarrer ; formules payantes pour les équipes. Environ 33 000 étoiles sur GitHub.",
+  "tags": [
+   "sécurité",
+   "secrets"
+  ],
+  "slug": "infisical",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Buffy (Freebuff)",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://freebuff.com/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/FreebuffHQ/status/2130220130357653988",
+  "famille": "freebuff",
+  "accroche": "Assistant personnel gratuit de Freebuff, qui utilise son propre ordinateur",
+  "description": "Assistant personnel de Freebuff annoncé comme gratuit et illimité : il utilise son propre ordinateur pour faire des achats en ligne, réserver, répondre aux e-mails, et vous écrit quand c'est fait. Freebuff propose aussi un agent de code, un chat et un créateur de sites. Sur Mac, mobile et web.",
+  "usage": [
+   "Faire commander un repas ou réserver un voyage",
+   "Faire répondre à ses e-mails",
+   "Essayer un agent personnel sans abonnement"
+  ],
+  "offre": "Gratuit et illimité selon l'éditeur.",
+  "tags": [
+   "agent personnel",
+   "gratuit"
+  ],
+  "slug": "buffy-freebuff",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Stitch Loop (Google)",
+  "theme": "Agents cloud et équipes autonomes",
+  "url": "https://stitch.google.com/loop/",
+  "tarif": [],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/tokumin/status/2130045096527892760",
+  "accroche": "Agent produit de Google Labs qui surveille un indicateur, teste un correctif et ouvre une pull request",
+  "description": "Expérience de Google Labs annoncée le 18 novembre 2026 : un agent qui tourne en continu sur un produit en ligne. Il regroupe les signaux en une priorité, teste un correctif dans un bac à sable et ouvre une pull request à valider, puis surveille l'indicateur. Boucles prêtes pour la sécurité, la latence et l'accessibilité, ou objectif personnalisé comme le taux de conversion. Rien n'est fusionné sans relecture humaine.",
+  "usage": [
+   "Faire corriger les problèmes de latence ou d'accessibilité d'un site",
+   "Suivre un indicateur produit après une mise en ligne",
+   "Recevoir des correctifs sous forme de pull requests"
+  ],
+  "offre": "Sur liste d'attente, ouverte à tous ; priorité aux abonnés Google AI Ultra. Prix non publié.",
+  "tags": [
+   "agent",
+   "google"
+  ],
+  "slug": "stitch-loop-google",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Flowith AgentBox",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://flowith.io/",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/flowith/status/2129945826508292112",
+  "accroche": "Claude Code, Codex et Gemini sur le canvas de Flowith, pour coder des vidéos",
+  "description": "Fonction de Flowith 3.0, un canvas qui réunit plus de 60 modèles pour écrire, dessiner et filmer. AgentBox confie une carte du canvas à Claude Code, Codex, Gemini ou MiniMax : l'agent travaille sur son propre Mac mini dans le cloud et dépose pages, rapports, outils, vidéos ou rendus 3D (Blender, RTX PRO 6000) à côté. Pensé pour coder des animations graphiques, de la typographie animée et des démos produit.",
+  "usage": [
+   "Coder une vidéo de démo produit avec un agent",
+   "Créer de la typographie animée",
+   "Accéder à plusieurs agents de code avec un seul abonnement"
+  ],
+  "offre": "Abonnements Flowith (Pro et au-delà pour tout Flowith 3.0) et crédits ; promotion Black Pass fin 2026.",
+  "tags": [
+   "vidéo",
+   "motion",
+   "claude code"
+  ],
+  "slug": "flowith-agentbox",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Liquid Glass UI",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://liquidglass.onemorethink.dev/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/sankitdev/status/2129984283628736987",
+  "licence": "MIT",
+  "accroche": "Composants React en verre liquide, dessinés en WebGL2 avec une vraie réfraction",
+  "description": "Bibliothèque open source de composants React à effet verre liquide, dessinés en WebGL2 avec une réfraction réelle : boutons, onglets, cartes, curseurs, interrupteurs, menus, boîtes de dialogue, notifications. Installation avec le CLI de shadcn. Licence MIT, environ 2 800 étoiles sur GitHub.",
+  "usage": [
+   "Donner un effet verre liquide à une interface React",
+   "Ajouter un composant avec le CLI de shadcn",
+   "Comparer avec Glisse, l'autre bibliothèque de verre liquide"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "react",
+   "ui",
+   "shadcn"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/bilalgursen/liquid-glass"
+   }
+  ],
+  "slug": "liquid-glass-ui",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Map Story Collage (skill de Bruce)",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://bruce-map-animation.pages.dev/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/Bruceisrich/status/2129928851094388986",
+  "accroche": "Skill gratuite pour faire avec Claude des animations de cartes façon Vox",
+  "description": "Skill et scripts pour créer avec Claude des animations de cartes dans le style des vidéos de Vox ; l'auteur dit avoir fait la sienne en 10 minutes. Le téléchargement se débloque en collant le lien d'un post X de l'auteur.",
+  "usage": [
+   "Faire une vidéo explicative avec une carte animée",
+   "Raconter un voyage ou un récit sur une carte",
+   "Ajouter une skill vidéo à Claude"
+  ],
+  "offre": "Gratuit ; il faut coller le lien d'un post de l'auteur pour débloquer le fichier.",
+  "tags": [
+   "vidéo",
+   "motion",
+   "claude"
+  ],
+  "slug": "map-story-collage-skill-de-bruce",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Free Social API (Monid)",
+  "theme": "Connecteurs, MCP et intégrations",
+  "url": "https://monid.ai/lp/free-social-api",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/MonidHQ/status/2130010453384556739",
+  "accroche": "Recherche Reddit, TikTok et YouTube gratuite pour les agents, avec une seule clé",
+  "description": "Offre de Monid qui rend gratuits, pour les agents, ses accès Reddit (recherche, posts, commentaires, profils), TikTok (recherche, profils, vidéos, commentaires, transcriptions) et YouTube. Une seule clé, sans abonnement ; l'agent se configure avec le fichier SKILL.md de Monid.",
+  "usage": [
+   "Faire repérer par un agent les TikTok les plus vus sur un sujet",
+   "Récupérer des transcriptions de vidéos",
+   "Faire une veille Reddit sans payer d'API"
+  ],
+  "offre": "0 $ par appel sur ces points d'accès (au lieu de quelques dixièmes de centime) ; clé gratuite.",
+  "tags": [
+   "api",
+   "gratuit",
+   "veille"
+  ],
+  "slug": "free-social-api-monid",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Launch Video",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://launchvideo.in/",
+  "tarif": [],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/itsmeekaran/status/2129571308208005186",
+  "accroche": "Vidéo de lancement en 4K générée à partir du seul lien de votre site",
+  "description": "On colle l'adresse de son site : l'outil le lit, écrit le storyboard à partir de ses textes et monte une vidéo de lancement en 4K, en 16:9 et 9:16, sur une musique originale. Ni prompt, ni montage, ni abonnement d'IA. Pensé pour Product Hunt, YouTube, X, LinkedIn, Reels, TikTok et Shorts.",
+  "usage": [
+   "Faire la vidéo d'un lancement sur Product Hunt",
+   "Décliner une vidéo en format vertical pour les réseaux",
+   "Présenter un projet sans savoir monter"
+  ],
+  "offre": "Tarifs non affichés au moment de la vérification (page de prix introuvable).",
+  "tags": [
+   "vidéo",
+   "marketing"
+  ],
+  "slug": "launch-video",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Agent-Reach",
+  "theme": "Connecteurs, MCP et intégrations",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/0xdierich/status/2129886104325173659",
+  "licence": "MIT",
+  "accroche": "Un CLI qui donne à un agent la lecture et la recherche sur X, Reddit, YouTube et GitHub",
+  "description": "CLI open source qui permet à un agent de lire et de chercher sur Twitter/X, Reddit, YouTube, GitHub, Bilibili et XiaoHongShu, sans payer d'API ni d'abonnement Grok Bot. Licence MIT, environ 118 000 étoiles sur GitHub.",
+  "usage": [
+   "Faire lire et chercher X par un agent sans l'API de X",
+   "Faire une veille Reddit ou YouTube depuis un agent",
+   "Donner un accès web large à un agent de code"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "cli",
+   "veille",
+   "agent"
+  ],
+  "slug": "agent-reach",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Bonsai Image WebGPU",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://huggingface.co/spaces/webml-community/bonsai-image-webgpu",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/Enzoooai/status/2129596521461236154",
+  "accroche": "Génération d'images dans le navigateur, en WebGPU, sans serveur ni frais",
+  "description": "Espace Hugging Face de la communauté webml qui génère des images directement dans le navigateur grâce à WebGPU : on décrit l'image, on règle éventuellement taille et style, et le résultat s'affiche dans une galerie. Rien ne passe par un serveur payant.",
+  "usage": [
+   "Générer des images sans abonnement",
+   "Tester la génération d'images en local dans le navigateur"
+  ],
+  "offre": "Gratuit ; demande un navigateur compatible WebGPU.",
+  "tags": [
+   "image",
+   "webgpu",
+   "gratuit"
+  ],
+  "slug": "bonsai-image-webgpu",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Serein",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://serein.pro/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/TanayVasishtha/status/2129554316143046780",
+  "licence": "MIT",
+  "accroche": "Assistant personnel open source pour Mac qui pilote Claude Code et Codex avec vos comptes",
+  "description": "Assistant personnel gratuit et open source pour Mac : il fait travailler Claude Code, Codex et les autres applis d'IA que vous avez déjà, avec vos propres comptes, et demande avant toute action irréversible. Il apprend à vous connaître à partir de vos conversations d'IA récentes, planifie des tâches récurrentes et propose un chat vocal. Présenté sur freegrokbot.com comme alternative gratuite à Grok Bot. Version 1.0.",
+  "usage": [
+   "Remplacer Grok Bot par un assistant gratuit sur son Mac",
+   "Planifier un résumé quotidien de sa boîte mail",
+   "Réutiliser ses abonnements Claude et ChatGPT dans un assistant"
+  ],
+  "offre": "Gratuit, open source (MIT), environ 60 étoiles sur GitHub.",
+  "tags": [
+   "agent personnel",
+   "mac",
+   "claude code"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/codejunkie99/Serein-Bot"
+   }
+  ],
+  "slug": "serein",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Studio (mtthoas)",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://mtthoas.github.io/Studio/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/Thwe0Ma_/status/2129644709824155684",
+  "licence": "AGPL-3.0",
+  "accroche": "Carnet Markdown chiffré où l'IA range vos notes et confie le code à Claude Code",
+  "description": "Carnet de notes en Markdown où l'IA lit ce que vous écrivez, range vos captures, lance vos routines et confie le code à une équipe d'agents Claude Code, chacun dans son bac à sable. Tout est chiffré et reste sur vos appareils, sans compte ni serveur. Fonctionne avec Claude, OpenAI ou un modèle local ; Mac, iPhone, iPad et web.",
+  "usage": [
+   "Transformer une idée notée en tâche confiée à des agents",
+   "Garder des notes chiffrées sans serveur",
+   "Faire tourner des routines à partir de ses notes"
+  ],
+  "offre": "Gratuit, sans compte, open source (AGPL-3.0). Environ 1 Mo, macOS 13 ou plus.",
+  "tags": [
+   "notes",
+   "markdown",
+   "claude code"
+  ],
+  "slug": "studio-mtthoas",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Ressources de Jane Street avec prompts (fullist)",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://fck-janestreet.fullist.dev/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/51bodila/status/2129274809229959268",
+  "annuaire": true,
+  "accroche": "720 conférences, podcasts, énigmes et dépôts publics de Jane Street, avec un prompt pour les étudier",
+  "description": "Liste indépendante de 720 ressources publiques de Jane Street et de ses équipes : 87 conférences, 54 vidéos, 43 podcasts, 226 billets, 80 dépôts de code et 164 énigmes. On coche ce qui intéresse et on copie un prompt pour que son IA l'étudie. Même auteur que la liste qui remplace TradingView et Bloomberg.",
+  "usage": [
+   "Préparer un entretien en trading quantitatif",
+   "Faire étudier des conférences par son assistant",
+   "Découvrir OCaml et les énigmes de Jane Street"
+  ],
+  "offre": "Gratuit ; site non affilié à Jane Street.",
+  "tags": [
+   "finance",
+   "liste",
+   "prompt"
+  ],
+  "slug": "ressources-de-jane-street-avec-prompts-fullist",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "rootfree",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://fck-claude.dev/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/N01ennn/status/2129337855709171802",
+  "annuaire": true,
+  "accroche": "Index de 125 modèles d'IA utilisables gratuitement en ligne ou à faire tourner chez soi",
+  "description": "Index simple de 125 modèles d'IA (158 liens, 17 éditeurs) qu'on peut utiliser gratuitement dans un navigateur ou télécharger pour les faire tourner sur sa machine. Chaque fiche renvoie à la source, indique la taille du téléchargement et signale quand un service peut s'entraîner sur vos conversations. Filtres par éditeur et guide pour choisir. Mis à jour le 3 décembre 2026.",
+  "usage": [
+   "Trouver un modèle gratuit en ligne pour remplacer un abonnement",
+   "Choisir un modèle local selon la taille du téléchargement",
+   "Repérer les services qui entraînent sur vos conversations"
+  ],
+  "offre": "Gratuit ; rien n'est hébergé sur le site.",
+  "tags": [
+   "liste",
+   "gratuit",
+   "local"
+  ],
+  "slug": "rootfree",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "TrenTorch",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://trentorch.com/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/maanas_tyagi/status/2129244715208061370",
+  "accroche": "1 639 exercices gratuits : PyTorch refait de zéro, algorithmique et CUDA sur A100 virtuel",
+  "description": "Plateforme d'exercices gratuits pour apprendre le machine learning en le codant : 1 639 problèmes sur 74 sujets, de l'apprentissage classique aux transformers. On reconstruit PyTorch pas à pas, on fait de l'algorithmique (454 problèmes) et on écrit du CUDA C++ multi-GPU sur un NVIDIA A100 virtuel, dans le navigateur. Financée par sponsors et dons.",
+  "usage": [
+   "Comprendre PyTorch en le réécrivant",
+   "S'entraîner au CUDA sans GPU",
+   "Préparer des entretiens en ML et en algorithmique"
+  ],
+  "offre": "Gratuit, sans abonnement. Code sur GitHub (environ 950 étoiles).",
+  "tags": [
+   "cours",
+   "pytorch",
+   "cuda"
+  ],
+  "slug": "trentorch",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "aileak.zip : offres GPU gratuites",
+  "theme": "GPU et calcul cloud",
+  "url": "https://aileak.zip/gpu",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/h100envy/status/2129304995052900451",
+  "annuaire": true,
+  "accroche": "Liste de 54 offres de GPU gratuites : notebooks, programmes de crédits, locations bon marché",
+  "description": "Rubrique de l'annuaire aileak.zip qui recense 54 accès GPU gratuits ou peu chers : notebooks, programmes de crédits, locations à bas prix et inférence gratuite. Un outil indique quels modèles tiennent dans une quantité de VRAM donnée. Le reste du site couvre d'autres rubriques (modèles locaux, agents, MCP, image, voix, cours…). Site financé par la publicité.",
+  "usage": [
+   "Trouver un GPU gratuit pour un entraînement ponctuel",
+   "Voir quels modèles tiennent dans sa VRAM",
+   "Comparer les programmes de crédits GPU"
+  ],
+  "offre": "Gratuit, avec des emplacements sponsorisés.",
+  "tags": [
+   "gpu",
+   "gratuit",
+   "liste"
+  ],
+  "slug": "aileak-zip-offres-gpu-gratuites",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Pinstack",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://pinstack.app/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/pankajstwt/status/2129303148745638326",
+  "integrations": [
+   "mcp"
+  ],
+  "accroche": "Sections de pages d'accueil en React et Tailwind, à copier en code, en prompt ou dans Figma",
+  "description": "Catalogue de 42 sections pour pages d'accueil et sites SaaS (en-têtes, fonctionnalités, tarifs, témoignages, pieds de page, formulaires). Chacune se copie en code React et Tailwind, en prompt pour son IA ou dans Figma ; un serveur MCP permet de les ajouter depuis un agent. La plupart des sections sont réservées à la formule Pro.",
+  "usage": [
+   "Monter une page d'accueil à partir de sections prêtes",
+   "Faire insérer une section par son agent via MCP",
+   "Coller une maquette dans Figma"
+  ],
+  "offre": "Quelques sections gratuites ; la plupart sont en formule Pro payante.",
+  "tags": [
+   "react",
+   "tailwind",
+   "ui"
+  ],
+  "slug": "pinstack",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Sundogs",
+  "theme": "Connecteurs, MCP et intégrations",
+  "url": "https://sundo.gs/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/samrexford/status/2128926785584902247",
+  "accroche": "Serveur MCP auto-hébergé qui laisse votre agent gérer vos sites sur Cloudflare",
+  "description": "Plan de contrôle et serveur MCP auto-hébergés pour ses sites : l'agent de code (Claude Code, Codex, Cursor et sept autres) pilote applis, analytics, marketing et administration du site par une connexion MCP encadrée. Fonctionne sur l'offre gratuite de Cloudflare (Workers, Pages) ou sur son propre serveur (bêta), avec un garde-fou de dépenses et une administration visuelle.",
+  "usage": [
+   "Laisser Claude Code gérer les analytics de son site",
+   "Brancher un agent à l'administration d'un site sur Cloudflare",
+   "Limiter les dépenses qu'un agent peut engager"
+  ],
+  "offre": "Bêta ouverte : connexion d'agent et 4 applis gratuites sur un nombre illimité de sites. Applis payantes à 7 $ ou 19 $ une fois, remboursables sous 7 jours.",
+  "tags": [
+   "mcp",
+   "cloudflare",
+   "agent"
+  ],
+  "slug": "sundogs",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Evil Buttons",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://www.evilbuttons.com/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/shadcnlabs/status/2129167768931241997",
+  "licence": "Apache-2.0",
+  "accroche": "Boutons animés pour shadcn/ui, installables en une commande",
+  "description": "Registre shadcn/ui de boutons animés avec Motion : confettis, explosion en cendres, bouton Minecraft, révélation, raccourci clavier, etc. Chaque bouton a un aperçu en direct, une documentation à copier et une installation en une commande par le CLI.",
+  "usage": [
+   "Ajouter un bouton animé à une interface React",
+   "Installer un composant shadcn en une commande"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0).",
+  "tags": [
+   "react",
+   "shadcn",
+   "ui"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/shadcn-labs/evil-buttons"
+   }
+  ],
+  "slug": "evil-buttons",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Gemini Decisions API",
+  "theme": "Modèles de décision et classement",
+  "url": "https://aistudio.google.com/learn/getting-started-with-gemini-decisions-api",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/GoogleAIStudio/status/2128941754313269431",
+  "accroche": "API de Google qui répond oui/non, choix ou note, avec des probabilités calibrées",
+  "description": "API de Google, appuyée sur le modèle Gemini Decision 1, qui répond à des questions typées (oui/non, choix, note selon une grille) en une seule passe et renvoie des probabilités calibrées et un score de confiance, sans générer de texte. Jusqu'à 1 000 questions par appel, en 50 à 100 ms, sur du texte, des images, du son, de la vidéo ou des PDF. Guide de démarrage dans Google AI Studio.",
+  "usage": [
+   "Classer ou filtrer de gros volumes de contenus",
+   "Noter des réponses selon une grille",
+   "Remplacer un LLM bavard par une décision calibrée"
+  ],
+  "offre": "0,10 $ par million de jetons en entrée, 0 $ en sortie.",
+  "tags": [
+   "google",
+   "api",
+   "décision"
+  ],
+  "slug": "gemini-decisions-api",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "opencode-antigravity",
+  "theme": "Connecteurs, MCP et intégrations",
+  "url": "https://github.com/lassejlv/opencode-antigravity",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/lassejlv/status/2129526833393639665",
+  "accroche": "Plugin OpenCode qui utilise Antigravity par ACP, dans le respect de ses conditions",
+  "description": "Plugin pour OpenCode qui fait d'OpenCode un simple client d'Antigravity : le CLI agy acp reste l'agent, avec sa connexion, ses outils, sa boucle et son historique. Conçu pour respecter les conditions d'Antigravity du 1er décembre 2026 : aucun jeton lu ni transmis, ni prompt système, ni AGENTS.md, ni skills, ni serveurs MCP envoyés, et Antigravity n'est pas utilisé comme simple fournisseur de modèle. Non officiel.",
+  "usage": [
+   "Utiliser son abonnement Antigravity depuis OpenCode",
+   "Garder un accès Gemini sans risquer le bannissement du compte"
+  ],
+  "offre": "Gratuit. Demande OpenCode 2.4 ou plus et le CLI Antigravity (agy) 1.5.10 ou plus. Pas de licence indiquée.",
+  "tags": [
+   "opencode",
+   "antigravity",
+   "acp"
+  ],
+  "slug": "opencode-antigravity",
+  "coeur": false,
+  "lot": 19,
+  "licence": ""
+ },
+ {
+  "nom": "Uzu (Mirai)",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/trymirai/uzu",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/norpadon/status/2129345181849915623",
+  "licence": "MIT",
+  "accroche": "Moteur d'inférence de Mirai, présenté comme le plus rapide pour Qwen4 35B A3B sur Mac",
+  "description": "Moteur d'inférence en Rust de Mirai. Ses auteurs le donnent comme le moyen le plus rapide de faire tourner Qwen4-35B-A3B sur Mac : plus rapide que Splash en décodage, et une meilleure qualité qu'Unsloth à mémoire égale. Mirai publie une version 4 bits et une version S de moins de 13 Go, utilisable sur un MacBook de 16 Go. Licence MIT, environ 3 600 étoiles sur GitHub.",
+  "usage": [
+   "Faire tourner Qwen4 35B sur un Mac de 16 Go",
+   "Comparer Uzu à Splash et MLX",
+   "Servir un modèle local rapide pour un agent"
+  ],
+  "offre": "Gratuit, open source (MIT). Demande macOS 27.",
+  "tags": [
+   "inférence",
+   "mac",
+   "qwen"
+  ],
+  "slug": "uzu-mirai",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "OpenWorker (Andrew Ng)",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://openworker.com/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/vineerpasam/status/2129137357433819587",
+  "licence": "MIT",
+  "accroche": "Collègue IA open source d'Andrew Ng, en appli de bureau et en SDK de harnais",
+  "description": "Projet open source d'Andrew Ng en deux parties. L'appli de bureau (macOS sur puce Apple, Windows) fait des recherches, rédige, relit du code et mène des tâches dans vos outils, avec votre clé de modèle ou en local par Ollama ; on choisit les intégrations et les actions qui demandent votre accord, et les commandes peuvent tourner dans un bac à sable NVIDIA OpenShell. Le Harness SDK (TypeScript sur npm, moteur Rust) gère la boucle d'agent, les outils, les validations et les sessions pour ses propres applis.",
+  "usage": [
+   "Préparer une réunion ou trier un incident avec un collègue IA local",
+   "Construire sa propre appli d'agent sur le Harness SDK",
+   "Faire tourner un agent de bureau sur un modèle local"
+  ],
+  "offre": "Gratuit, open source (MIT), en bêta ouverte ; environ 22 000 étoiles sur GitHub.",
+  "tags": [
+   "agent",
+   "sdk",
+   "ollama"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/andrewyng/openworker"
+   }
+  ],
+  "slug": "openworker-andrew-ng",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "qwengine",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/satellitedown/qwengine",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/satellitedown/status/2129014637475832165",
+  "licence": "Apache-2.0",
+  "accroche": "Moteur d'inférence C++/CUDA pour Qwen4-35B-A3B en NVFP4 sur une seule RTX 5090",
+  "description": "Moteur d'inférence en C++20 et CUDA, dédié à Qwen4-35B-A3B quantifié en NVFP4 sur une seule RTX 5090, installable en une commande. L'auteur publie aussi une version sans refus (abliterated) du modèle sur Hugging Face. Licence Apache-2.0.",
+  "usage": [
+   "Faire tourner Qwen4 35B sur une RTX 5090",
+   "Tester une version sans refus de Qwen4"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0).",
+  "tags": [
+   "inférence",
+   "cuda",
+   "qwen"
+  ],
+  "liens": [
+   {
+    "label": "Modèle abliterated",
+    "url": "https://huggingface.co/satellitedown/Qwen4-35B-A3B-NVFP4-Abliterated"
+   }
+  ],
+  "slug": "qwengine",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Rapid-MLX",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/raullenchai/Rapid-MLX",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/rapidmlx/status/2129304014483607705",
+  "licence": "Apache-2.0",
+  "accroche": "Serveur d'inférence MLX compatible OpenAI et Anthropic, fiable pour les appels d'outils",
+  "description": "Serveur d'inférence open source pour Mac à puce Apple, construit sur MLX et compatible avec les API OpenAI et Anthropic, pensé pour des appels d'outils fiables avec les agents de code. Jusqu'à 4 fois plus rapide que mlx-lm sur les mêmes poids selon l'auteur. La version 1.1.5 accélère Qwen4-35B-A3B de 35 % en fusionnant de nombreuses petites opérations GPU. Installation par Homebrew ou pip.",
+  "usage": [
+   "Servir un modèle local à Claude Code ou OpenCode",
+   "Accélérer Qwen4 sur Mac",
+   "Remplacer Ollama par un serveur plus rapide"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0), environ 4 200 étoiles sur GitHub.",
+  "tags": [
+   "inférence",
+   "mlx",
+   "mac"
+  ],
+  "slug": "rapid-mlx",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Locals (Generated Computers)",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/Generated-Computers/Locals",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/talkaboutdesign/status/2129245762525528462",
+  "licence": "Apache-2.0",
+  "accroche": "Serveur local pour Mac qui fait tourner plusieurs agents à la fois, jusqu'à 3 fois plus vite",
+  "description": "Serveur local pour Mac pensé pour les agents plutôt que pour le chat : appels d'outils, longues conversations et plusieurs agents en parallèle, pour OpenCode, OpenHands, Cline, Aider, Claude Code et toute appli OpenAI, Anthropic ou Ollama. Cité pour Qwen4-35B-A3B sur un Mac de 24 Go : 73 jetons par seconde sur une requête et 165 avec huit requêtes à la fois, la table n-gram étant lue depuis le SSD. Il fait aussi tourner Inkling 2 Mini et LFM3.",
+  "usage": [
+   "Faire tourner huit agents de code en local sur un Mac",
+   "Servir Qwen4 à Claude Code sans le cloud",
+   "Comparer Locals à MLX et LM Studio"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0).",
+  "tags": [
+   "inférence",
+   "mac",
+   "agent"
+  ],
+  "slug": "locals-generated-computers",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Octopus OS",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://octopus-os.si/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/miu21590/status/2129996236925084013",
+  "licence": "MIT",
+  "accroche": "Système d'exploitation pour agents qui organisent eux-mêmes leur travail sur des jours",
+  "description": "Avant-première de recherche d'un « OS » pour agents autonomes sur la durée : objectifs, permissions, exécutions, outils et événements sont des enregistrements durables, gérés par un petit noyau en Rust avec un journal en ajout seul. L'agent peut créer ses objectifs, ses déclencheurs et ses outils, et ces changements persistent d'une tâche à l'autre. Appli macOS 14 ou plus (puce Apple) et client terminal ; Gemini 4 Neon par Antigravity par défaut. Les auteurs préviennent qu'un agent comme Codex CLI reste meilleur pour une tâche de code ordinaire.",
+  "usage": [
+   "Étudier une architecture d'agent autonome sur plusieurs jours",
+   "Laisser un agent organiser ses propres objectifs et déclencheurs",
+   "Comparer un harnais « OS » à une boucle d'agent classique"
+  ],
+  "offre": "Gratuit, open source (MIT), environ 1 300 étoiles sur GitHub.",
+  "tags": [
+   "agent",
+   "rust",
+   "recherche"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/miuuyy/Octopus-SI-OS"
+   }
+  ],
+  "slug": "octopus-os",
+  "coeur": false,
+  "lot": 19
+ },
+ {
+  "nom": "Kit AI UGC V2 (Jason)",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://jasonkit.pages.dev/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/jasonugc/status/2129766391817629919",
+  "accroche": "Guide gratuit en 12 étapes pour faire des publicités vidéo « UGC » avec l'IA",
+  "description": "Kit gratuit pour produire des publicités vidéo au format « contenu d'utilisateur » avec l'IA : création d'un personnage crédible, accroche, découpage, en 12 étapes avec 12 prompts à copier, une méthode sans visage et un guide hors ligne. Formats : face caméra, démo produit, présentation d'appli. Le kit se débloque en collant le lien du post X de l'auteur ; un kit quasi identique circule sous le nom de Heatscales.",
+  "usage": [
+   "Produire une première publicité vidéo IA pour un produit",
+   "Récupérer des prompts de vidéo à copier",
+   "Faire une démo d'appli sans se filmer"
+  ],
+  "offre": "Gratuit ; il faut coller le lien du post de l'auteur pour débloquer le kit.",
+  "tags": [
+   "vidéo",
+   "marketing",
+   "prompt"
+  ],
+  "slug": "kit-ai-ugc-v2-jason",
+  "coeur": false,
+  "lot": 19,
   "licence": ""
  }
 ]

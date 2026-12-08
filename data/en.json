@@ -276,7 +276,16 @@
   "appli": "app",
   "dictée": "dictation",
   "manus": "manus",
-  "messagerie": "messaging"
+  "messagerie": "messaging",
+  "vie privée": "privacy",
+  "perplexity": "perplexity",
+  "appareil": "device",
+  "secrets": "secrets",
+  "shadcn": "shadcn",
+  "webgpu": "webgpu",
+  "antigravity": "antigravity",
+  "sdk": "sdk",
+  "mlx": "mlx"
  },
  "outils": {
   "1password": {
@@ -521,6 +530,17 @@
     "Monitor tmux sessions from your phone"
    ]
   },
+  "agent-reach": {
+   "_src": "610b17c109",
+   "accroche": "A CLI that lets an agent read and search X, Reddit, YouTube and GitHub",
+   "description": "Open source CLI that lets an agent read and search Twitter/X, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu, with no API fees or Grok Bot subscription. MIT license, about 118,000 stars on GitHub.",
+   "usage": [
+    "Let an agent read and search X without the X API",
+    "Monitor Reddit or YouTube from an agent",
+    "Give a coding agent broad web access"
+   ],
+   "offre": "Free, open source (MIT)."
+  },
   "agentastic": {
    "_src": "ff99dc1b84",
    "accroche": "Native Mac IDE to run many agents in parallel",
@@ -691,6 +711,29 @@
    "usage": [
     "Call Doubao or Qwen with the same client as GPT"
    ]
+  },
+  "aileak-zip-offres-gpu-gratuites": {
+   "_src": "94a2fffa30",
+   "nom": "aileak.zip: free GPU offers",
+   "accroche": "List of 54 free GPU offers: notebooks, credit programs, cheap rentals",
+   "description": "Section of the aileak.zip directory listing 54 free or cheap GPU options: notebooks, credit programs, low-cost rentals and free inference. A tool shows which models fit in a given amount of VRAM. The rest of the site covers other sections (local models, agents, MCP, image, voice, courses…). Ad-supported site.",
+   "usage": [
+    "Find a free GPU for a one-off training run",
+    "See which models fit in your VRAM",
+    "Compare GPU credit programs"
+   ],
+   "offre": "Free, with sponsored slots."
+  },
+  "airgap": {
+   "_src": "2a3b53ca7a",
+   "accroche": "MCP server that runs the agent's installs, builds and tests in disposable microVMs",
+   "description": "Open source MCP server that moves a coding agent's installs, builds and tests into a disposable Linux microVM on GMI Cloud instead of your machine. It first scans untrusted text (prompt injection), audits manifests before install and scrubs secrets from logs. 10 MCP tools, 6 prebuilt targets; works with Claude Code, Cursor, VS Code, Factory Droid and any stdio MCP client.",
+   "usage": [
+    "Let an agent run npm install without risk to your computer",
+    "Test an unknown pull request in a disposable machine",
+    "Catch a prompt injection before it reaches the agent"
+   ],
+   "offre": "Free software (MIT or Apache-2.0), version 0.3.2; the microVMs run on GMI Cloud. Local scanners need no key."
   },
   "airllm": {
    "_src": "26ed5d7aa6",
@@ -1124,6 +1167,16 @@
     "Group non-urgent work before the agent"
    ]
   },
+  "arc": {
+   "_src": "6986831290",
+   "accroche": "The Browser Company's sidebar browser, shut down on December 22, 2026",
+   "description": "The Browser Company's browser that popularized sidebar tabs and spaces. The company stopped developing it in May 2025 to focus on Dia. Since October 22, 2026 no new accounts can be created, and Arc will stop working on Mac and Windows on December 22, 2026. Import into Dia is provided.",
+   "usage": [
+    "Export your spaces and pinned tabs to Dia before the shutdown",
+    "Pick an alternative such as Zen, Ardia or Dew"
+   ],
+   "offre": "Free until the December 22, 2026 shutdown; no sign-ups since October 22, 2026."
+  },
   "arc-agi": {
    "_src": "04aadcc3bf",
    "accroche": "Puzzles easy for humans, hard for AI: the generalization test",
@@ -1132,6 +1185,20 @@
    "usage": [
     "See if a model truly generalizes",
     "Compare score and cost per task"
+   ]
+  },
+  "ardia": {
+   "_src": "b82bccd502",
+   "accroche": "Free Arc alternative on Chromium, with uBlock Origin and a CLI for agents",
+   "description": "Open source browser that brings Arc's sidebar and Dia's look to Chromium. Full uBlock Origin built in, no built-in AI: a CLI (ardia browse, ardia computer) lets Claude Code or Codex drive the browser and the Mac. Imports from Arc (spaces, pinned tabs, themes), Dia, Chrome, Safari or Firefox, with encrypted sync through iCloud. Mac (macOS 14 or later, Apple silicon), Windows, Linux, iPhone via TestFlight and Android.",
+   "usage": [
+    "Leave Arc while keeping your spaces and pinned tabs",
+    "Let Claude Code or Codex drive the browser",
+    "Browse ad-free with built-in uBlock Origin"
+   ],
+   "offre": "Free, open source (GPL-3.0), about 3,800 stars on GitHub.",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "arete-27b-nous-research": {
@@ -1208,6 +1275,20 @@
    "usage": [
     "Compare model quality before choosing one",
     "Find a model with the best price-quality ratio for a task"
+   ]
+  },
+  "aside": {
+   "_src": "3d118dec89",
+   "accroche": "Agent browser that does the work inside your accounts and connected sites",
+   "description": "Agent browser that carries out long tasks on sites where you are signed in, with no integration to set up, plus scheduled routines and personal memory. It claims first place on three browser-agent benchmarks (Online-Mind2Web with 297 of 300 tasks, BU-Bench-V1, Odyssey), results published by Aside itself and not audited. Its harness writes Playwright JavaScript instead of using click tools.",
+   "usage": [
+    "Hand a long research task or a report to the browser",
+    "Schedule a daily brief",
+    "Reuse your existing AI subscription in an agent browser"
+   ],
+   "offre": "Free with your own AI subscription (500 credits per month, 3 routines). Pro at $20 per month (3 times the usage, unlimited routines); Max at $200 per month (40 times the free usage).",
+   "liens": [
+    "Benchmark results"
    ]
   },
   "astorie": {
@@ -1691,6 +1772,16 @@
     "Test the model with MTPLX"
    ]
   },
+  "bonsai-image-webgpu": {
+   "_src": "47df7dc13c",
+   "accroche": "Image generation in the browser with WebGPU, no server and no fees",
+   "description": "Hugging Face Space from the webml community that generates images directly in the browser with WebGPU: you describe the image, optionally tweak size and style, and the result appears in a gallery. Nothing goes through a paid server.",
+   "usage": [
+    "Generate images with no subscription",
+    "Try local image generation in the browser"
+   ],
+   "offre": "Free; needs a WebGPU-capable browser."
+  },
   "boot-dev": {
    "_src": "b6ed3dab4e",
    "accroche": "Game-like backend and DevOps learning: Python, Go, TypeScript, SQL",
@@ -1732,6 +1823,17 @@
     "Run agents without keeping your laptop open",
     "Give each agent a clean, disposable environment"
    ]
+  },
+  "brave": {
+   "_src": "baf646a0a9",
+   "accroche": "Chromium-based browser that blocks ads and trackers by default",
+   "description": "Chromium-based browser for desktop and mobile that blocks ads and trackers out of the box. It bundles many services around it: VPN, crypto wallet, Leo AI assistant and a news feed.",
+   "usage": [
+    "Browse without ads or trackers and no extension",
+    "Use Chrome extensions in a more private browser",
+    "Ask an AI assistant built into the browser"
+   ],
+   "offre": "Free browser; the VPN and some Leo options are paid."
   },
   "brave-search-api": {
    "_src": "ab80b138eb",
@@ -1821,6 +1923,17 @@
     "Stop a process from the interface",
     "Monitor network traffic in real time"
    ]
+  },
+  "buffy-freebuff": {
+   "_src": "36f17daea0",
+   "accroche": "Freebuff's free personal assistant, which uses its own computer",
+   "description": "Freebuff's personal assistant, announced as free and unlimited: it uses its own computer to shop online, book reservations and answer email, and texts you when done. Freebuff also offers a coding agent, a chat and a website builder. On Mac, mobile and web.",
+   "usage": [
+    "Have a meal ordered or a trip booked",
+    "Have your emails answered",
+    "Try a personal agent with no subscription"
+   ],
+   "offre": "Free and unlimited according to the publisher."
   },
   "buildaicurrent-credits-de-calcul-ia": {
    "_src": "1cbe6156ed",
@@ -2084,6 +2197,16 @@
     "Analyze a PDF, spreadsheet or image",
     "Run a sourced web search"
    ]
+  },
+  "chatgpt-atlas": {
+   "_src": "c441f0f4fb",
+   "accroche": "OpenAI's browser, shut down in summer 2026 less than a year after launch",
+   "description": "OpenAI's browser with ChatGPT built in and an agent mode able, for example, to book a trip. OpenAI announced its shutdown in July 2026, as part of folding its products into ChatGPT; most sources give August 9, 2026 as the closing date. Its features move to the ChatGPT desktop app and a Chrome extension.",
+   "usage": [
+    "Find Atlas features in the ChatGPT app or its Chrome extension",
+    "Understand why an AI browser was abandoned"
+   ],
+   "offre": "Discontinued: no longer available since summer 2026."
   },
   "chatgpt-plus-etudiant": {
    "_src": "3c8248610d",
@@ -2838,6 +2961,17 @@
     "Compare text RAG and visual RAG on the same corpus"
    ]
   },
+  "comet-perplexity": {
+   "_src": "9dcd704aaa",
+   "accroche": "Perplexity's AI browser, with an assistant that acts inside pages",
+   "description": "Perplexity's browser with a built-in assistant that researches, fills in forms, sorts your email and chains multi-step tasks across open sites. Free for everyone since October 2025; Max subscribers get assistants that work in the background.",
+   "usage": [
+    "Hand a booking or a form to the browser's assistant",
+    "Run a sourced web search without leaving the page",
+    "Compare Comet with other agent browsers"
+   ],
+   "offre": "Free. Comet Plus (publisher content) at $5 per month, included in Perplexity Pro ($20 per month); background assistants with Max ($200 per month)."
+  },
   "comfyui-challenge-open-source-higgsfield": {
    "_src": "942a0e57b1",
    "nom": "ComfyUI (Higgsfield Open Source challenge)",
@@ -3460,6 +3594,28 @@
     "Advance tickets while working on something else"
    ]
   },
+  "dew": {
+   "_src": "a712003b4b",
+   "accroche": "Calm Arc-style browser, with agents that do the work for you",
+   "description": "Browser launched on December 1, 2026 by Mahyad Ghassemi, SigmaOS co-founder and author of the tweet. It follows Arc's approach: sidebar, favorite sites, workspaces, folders, command bar, split view, automatic tidying of pages, and a built-in agent. It relies on both Chromium and WebKit. Apple silicon Macs only for now; Windows and Linux are planned, and opening the code is announced.",
+   "usage": [
+    "Replace Arc with a sidebar browser",
+    "Treat your pages like a to-do list",
+    "Hand a web task to the built-in agent"
+   ],
+   "offre": "Free with 500 AI credits per month; paid plans from $20 per month for 2,000 credits (TechCrunch). You can plug in your own models."
+  },
+  "dia": {
+   "_src": "9c4fc9f5d1",
+   "accroche": "The Browser Company's AI browser, Arc's successor, bought by Atlassian",
+   "description": "Browser from The Browser Company, presented by the company as Arc's successor and bought with it by Atlassian for $610 million. The free version is a browser without AI: profiles, tab groups, split view, ad blocker and sync. Paid plans add a morning brief and an assistant that searches, summarizes, drafts and works across your connected tools.",
+   "usage": [
+    "Keep your Arc habits after its shutdown",
+    "Have open tabs summarized or turned into drafts",
+    "Get a daily brief of what you missed"
+   ],
+   "offre": "Free without AI. Better Answers at $10 per month; Better Days at $100 per month (20 times more asks). Extra credits available."
+  },
   "diagram-design": {
    "_src": "dbbf4597e1",
    "accroche": "Skill that helps an agent produce clear diagrams",
@@ -3959,6 +4115,19 @@
     "Make informed budgeting decisions"
    ]
   },
+  "evil-buttons": {
+   "_src": "f472222a17",
+   "accroche": "Animated buttons for shadcn/ui, installed in one command",
+   "description": "shadcn/ui registry of animated buttons built with Motion: confetti, ash burst, Minecraft button, reveal, keyboard shortcut and more. Each button has a live preview, copy-paste docs and a one-command CLI install.",
+   "usage": [
+    "Add an animated button to a React interface",
+    "Install a shadcn component in one command"
+   ],
+   "offre": "Free, open source (Apache-2.0).",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "exa": {
    "_src": "ef363769f8",
    "accroche": "Semantic web search engine designed for LLMs",
@@ -4250,6 +4419,17 @@
     "Stay cautious without data information"
    ]
   },
+  "firefox": {
+   "_src": "66ed5d6d93",
+   "accroche": "Mozilla's free browser, the main one not built on Chromium",
+   "description": "Free and open source browser from the non-profit Mozilla foundation. It runs on its own engine, Gecko, while most other browsers are based on Chromium. Available on desktop and mobile.",
+   "usage": [
+    "Keep a browser independent from Chromium",
+    "Serve as the base for derived browsers such as Zen",
+    "Test a site on an engine other than Chromium"
+   ],
+   "offre": "Free, open source (MPL-2.0)."
+  },
   "fireworks-ai": {
    "_src": "c425970d3f",
    "accroche": "Inference and fine-tuning platform for open models",
@@ -4279,6 +4459,17 @@
     "Re-rank vector search results",
     "Remove off-topic passages from the prompt"
    ]
+  },
+  "flowith-agentbox": {
+   "_src": "85d91f13fc",
+   "accroche": "Claude Code, Codex and Gemini on Flowith's canvas, to code videos",
+   "description": "Feature of Flowith 3.0, a canvas that brings together more than 60 models to write, design and film. AgentBox hands a canvas card to Claude Code, Codex, Gemini or MiniMax: the agent works on its own cloud Mac mini and drops pages, reports, tools, videos or 3D renders (Blender, RTX PRO 6000) next to it. Built for coding motion graphics, kinetic typography and product demos.",
+   "usage": [
+    "Code a product demo video with an agent",
+    "Create kinetic typography",
+    "Access several coding agents with one subscription"
+   ],
+   "offre": "Flowith subscriptions (Pro and above for all of Flowith 3.0) and credits; Black Pass promotion in late 2026."
   },
   "floyo": {
    "_src": "b718762b71",
@@ -4423,6 +4614,17 @@
    "liens": [
     "GitHub repository"
    ]
+  },
+  "free-social-api-monid": {
+   "_src": "8cad033d1f",
+   "accroche": "Free Reddit, TikTok and YouTube search for agents, with a single key",
+   "description": "Monid offer that makes its Reddit (search, posts, comments, profiles), TikTok (search, profiles, videos, comments, transcripts) and YouTube endpoints free for agents. One key, no subscription; the agent is set up with Monid's SKILL.md file.",
+   "usage": [
+    "Have an agent find the most viewed TikToks on a topic",
+    "Fetch video transcripts",
+    "Monitor Reddit without paying for an API"
+   ],
+   "offre": "$0 per call on these endpoints (instead of a few tenths of a cent); free key."
   },
   "freebuff": {
    "_src": "bd299f5b3c",
@@ -4592,6 +4794,17 @@
     "Use Gemini in the terminal with your own API key",
     "Run old scripts based on Gemini CLI"
    ]
+  },
+  "gemini-decisions-api": {
+   "_src": "785a15711f",
+   "accroche": "Google API that answers yes/no, choice or score, with calibrated probabilities",
+   "description": "Google API, backed by the Gemini Decision 1 model, that answers typed questions (yes/no, choice, rubric score) in a single pass and returns calibrated probabilities and a confidence score, without generating text. Up to 1,000 questions per call, in 50 to 100 ms, over text, images, audio, video or PDFs. Getting-started guide in Google AI Studio.",
+   "usage": [
+    "Classify or filter large volumes of content",
+    "Score answers against a rubric",
+    "Replace a verbose LLM with a calibrated decision"
+   ],
+   "offre": "$0.10 per million input tokens, $0 for output."
   },
   "gemini-deep-research": {
    "_src": "2a96198528",
@@ -5536,6 +5749,17 @@
     "Manage access to a private network on your own infrastructure"
    ]
   },
+  "helium": {
+   "_src": "ef2f7d7ad5",
+   "accroche": "Chromium without Google's services, with ad blocking by default",
+   "description": "Open source browser from imput, built on ungoogled-chromium: Google's services and trackers are removed. It blocks ads, trackers, cookie banners and third-party cookies by default, collects no usage data and stays compatible with Chromium extensions, including Manifest V2. No sync across devices. Mac, Windows and Linux.",
+   "usage": [
+    "Use Chrome extensions without Google's services",
+    "Browse without ads or cookie banners from the start",
+    "Keep the full uBlock Origin thanks to Manifest V2"
+   ],
+   "offre": "Free, open source (GPL-3.0)."
+  },
   "helm": {
    "_src": "ae3d0a287a",
    "accroche": "Package manager for deploying applications on Kubernetes",
@@ -6131,6 +6355,17 @@
     "Adjust inference engine configuration"
    ]
   },
+  "infisical": {
+   "_src": "732f7231bb",
+   "accroche": "Platform for managing secrets, certificates and access, for developers and agents",
+   "description": "Open source platform that manages application secrets, certificates and privileged access, in the cloud, on premises and for AI agents (Agent Vault). Bookmarked from an all-cloud setup: T3 Code, boat.dev machines and secrets in Infisical, connected through Tailscale.",
+   "usage": [
+    "Move API keys out of .env files",
+    "Give an agent secrets without writing them into its context",
+    "Build an all-cloud development setup with T3 Code"
+   ],
+   "offre": "Free tier to get started; paid plans for teams. About 33,000 stars on GitHub."
+  },
   "infomaniak-ai-services": {
    "_src": "1e2c5e4143",
    "accroche": "Swiss sovereign AI API on open models, with one million free credits for a month",
@@ -6681,6 +6916,18 @@
     "Trigger automatic actions on file save"
    ]
   },
+  "kit-ai-ugc-v2-jason": {
+   "_src": "5cb4c1951d",
+   "nom": "AI UGC Kit V2 (Jason)",
+   "accroche": "Free 12-step guide to making \"UGC\" video ads with AI",
+   "description": "Free kit for producing user-generated-content style video ads with AI: building a believable character, hook and shot list, in 12 steps with 12 copyable prompts, a faceless workflow and an offline guide. Formats: talking head, product demo, app walkthrough. The kit unlocks when you paste the link to the author's X post; a near-identical kit circulates under the Heatscales name.",
+   "usage": [
+    "Produce a first AI video ad for a product",
+    "Get copyable video prompts",
+    "Make an app demo without filming yourself"
+   ],
+   "offre": "Free; you paste the link to the author's post to unlock the kit."
+  },
   "kite-new": {
    "_src": "bd6ad621ae",
    "accroche": "Component and design token system for consistent interfaces",
@@ -6808,6 +7055,17 @@
     "Know what the community thinks of a tool",
     "Prepare an article with recent opinions"
    ]
+  },
+  "launch-video": {
+   "_src": "0c82c536be",
+   "accroche": "4K launch video generated from just your website link",
+   "description": "You paste your site's address: the tool reads it, writes the storyboard from its copy and cuts a 4K launch video, in 16:9 and 9:16, to an original score. No prompt, no editing, no AI subscription. Built for Product Hunt, YouTube, X, LinkedIn, Reels, TikTok and Shorts.",
+   "usage": [
+    "Make a Product Hunt launch video",
+    "Turn a video into a vertical format for social media",
+    "Present a project without editing skills"
+   ],
+   "offre": "Pricing not shown at the time of checking (pricing page not found)."
   },
   "lauren-tan-all-code-is-slop-except-mine": {
    "_src": "19531689ea",
@@ -7050,6 +7308,20 @@
     "Automate choices from text, images, or audio",
     "Classify varied content with a single model",
     "Compare their scores on the Decision Index"
+   ]
+  },
+  "liquid-glass-ui": {
+   "_src": "02a6de2ffa",
+   "accroche": "Liquid glass React components drawn in WebGL2 with real refraction",
+   "description": "Open source library of liquid glass React components drawn in WebGL2 with real refraction: buttons, tabs, cards, sliders, switches, menus, dialogs and toasts. Installed with the shadcn CLI. MIT license, about 2,800 stars on GitHub.",
+   "usage": [
+    "Give a React interface a liquid glass effect",
+    "Add a component with the shadcn CLI",
+    "Compare with Glisse, the other liquid glass library"
+   ],
+   "offre": "Free, open source (MIT).",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "litellm": {
@@ -7338,6 +7610,17 @@
     "Publish your own measurements with the lmx CLI"
    ]
   },
+  "locals-generated-computers": {
+   "_src": "4db8b6731b",
+   "accroche": "Local Mac server that runs several agents at once, up to 3 times faster",
+   "description": "Local Mac server built for agents rather than chat: tool calls, long conversations and several agents in parallel, for OpenCode, OpenHands, Cline, Aider, Claude Code and any OpenAI, Anthropic or Ollama app. Cited for Qwen4-35B-A3B on a 24 GB Mac: 73 tokens per second on one request and 165 with eight requests at once, with the n-gram table read from the SSD. It also runs Inkling 2 Mini and LFM3.",
+   "usage": [
+    "Run eight coding agents locally on a Mac",
+    "Serve Qwen4 to Claude Code without the cloud",
+    "Compare Locals with MLX and LM Studio"
+   ],
+   "offre": "Free, open source (Apache-2.0)."
+  },
   "localstack": {
    "_src": "d7e355225d",
    "accroche": "Emulator for AWS services on your computer, to build and test without touching the real cloud",
@@ -7578,6 +7861,18 @@
     "Have an agent produce 3D animations",
     "Create explanatory videos faster than with ManimCE"
    ]
+  },
+  "map-story-collage-skill-de-bruce": {
+   "_src": "b2f5a0f85e",
+   "nom": "Map Story Collage (Bruce's skill)",
+   "accroche": "Free skill for making Vox-style map animations with Claude",
+   "description": "Skill and scripts for making Vox-style map animations with Claude; the author says he made his in 10 minutes. The download unlocks when you paste the link to one of the author's X posts.",
+   "usage": [
+    "Make an explainer video with an animated map",
+    "Tell a trip or a story on a map",
+    "Add a video skill to Claude"
+   ],
+   "offre": "Free; you paste the link to one of the author's posts to unlock the file."
   },
   "markitdown-microsoft": {
    "_src": "92110de587",
@@ -8448,6 +8743,17 @@
     "Track the progress of multiple agents on a single board"
    ]
   },
+  "muse-charm": {
+   "_src": "146a992675",
+   "accroche": "Meta's pocket device made for talking to your Muse agent",
+   "description": "First device built for Muse, Meta's personal agent: you press a button and ask for anything, with no app to open. It takes meeting notes, handles reminders and tasks, and warns you about a schedule change or a price drop. Orders opened on December 1, 2026.",
+   "usage": [
+    "Talk to your Muse agent without taking out your phone",
+    "Record meeting notes",
+    "Get reminders and alerts on the go"
+   ],
+   "offre": "$299 in the US, with 12 months of Verizon 5G; the following plan has not been priced yet. Limited to people 18 and over living in the US, ordered by asking Muse or at Meta Lab stores."
+  },
   "muse-spark-open-kernel-challenge": {
    "_src": "cb690c350f",
    "accroche": "Prize competition to run Muse Spark the fastest",
@@ -8848,6 +9154,20 @@
     "Give an agent a quick first pass on submitted documents"
    ]
   },
+  "octopus-os": {
+   "_src": "b17d0e82b9",
+   "accroche": "Operating system for agents that organize their own work over days",
+   "description": "Research preview of an \"OS\" for long-horizon autonomous agents: goals, permissions, runs, tools and events are durable records, managed by a small Rust kernel with an append-only ledger. The agent can create its own goals, triggers and tools, and these changes persist from one task to the next. macOS 14 or later app (Apple silicon) and a terminal client; Gemini 4 Neon through Antigravity by default. The authors warn that an agent like Codex CLI remains better for an ordinary coding task.",
+   "usage": [
+    "Study an autonomous agent architecture over several days",
+    "Let an agent organize its own goals and triggers",
+    "Compare an \"OS\" harness with a classic agent loop"
+   ],
+   "offre": "Free, open source (MIT), about 1,300 stars on GitHub.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "og-computer": {
    "_src": "9d71ad85f9",
    "accroche": "Gallery of link preview images for inspiration",
@@ -9226,6 +9546,16 @@
     "Switch models without changing tools"
    ]
   },
+  "opencode-antigravity": {
+   "_src": "81c100df39",
+   "accroche": "OpenCode plugin that uses Antigravity over ACP while respecting its terms",
+   "description": "OpenCode plugin that turns OpenCode into a thin client for Antigravity: the agy acp CLI stays the agent, with its own sign-in, tools, loop and history. Built to respect Antigravity's December 1, 2026 terms: no tokens read or forwarded, no system prompt, AGENTS.md, skills or MCP servers sent, and Antigravity is not used as a raw model provider. Unofficial.",
+   "usage": [
+    "Use your Antigravity subscription from OpenCode",
+    "Keep Gemini access without risking an account ban"
+   ],
+   "offre": "Free. Needs OpenCode 2.4 or later and the Antigravity CLI (agy) 1.5.10 or later. No license stated."
+  },
   "opencode-go": {
    "_src": "e28177fa6c",
    "accroche": "OpenCode subscription to continue working beyond the free quota",
@@ -9379,6 +9709,20 @@
     "Share one agent setup with a team"
    ],
    "offre": "Free desktop app (MIT), no account needed. The ee/ folder has a separate license; team and organization plans on top.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
+  "openworker-andrew-ng": {
+   "_src": "b34866a757",
+   "accroche": "Andrew Ng's open source AI coworker, as a desktop app and a harness SDK",
+   "description": "Open source project from Andrew Ng in two parts. The desktop app (macOS on Apple silicon, Windows) researches, writes, reviews code and carries out tasks across your tools, with your own model key or locally through Ollama; you choose the integrations and which actions need your approval, and commands can run in an NVIDIA OpenShell sandbox. The Harness SDK (TypeScript on npm, Rust engine) handles the agent loop, tools, approvals and sessions for your own apps.",
+   "usage": [
+    "Prepare a meeting or triage an incident with a local AI coworker",
+    "Build your own agent app on the Harness SDK",
+    "Run a desktop agent on a local model"
+   ],
+   "offre": "Free, open source (MIT), in open beta; about 22,000 stars on GitHub.",
    "liens": [
     "GitHub repository"
    ]
@@ -9892,6 +10236,17 @@
     "Access a machine behind NAT via SSH",
     "Test a webhook with a temporary URL"
    ]
+  },
+  "pinstack": {
+   "_src": "0a7bef2f22",
+   "accroche": "React and Tailwind landing page sections to copy as code, as a prompt or into Figma",
+   "description": "Catalog of 42 sections for landing pages and SaaS sites (heroes, features, pricing, testimonials, footers, forms). Each one can be copied as React and Tailwind code, as a prompt for your AI or into Figma; an MCP server lets an agent add them. Most sections are Pro-only.",
+   "usage": [
+    "Build a landing page from ready-made sections",
+    "Have your agent insert a section through MCP",
+    "Paste a design into Figma"
+   ],
+   "offre": "A few free sections; most are in the paid Pro plan."
   },
   "pipedream-connect": {
    "_src": "3f8dc38bec",
@@ -10602,6 +10957,19 @@
     "Compare this model with open models that run locally"
    ]
   },
+  "qwengine": {
+   "_src": "b0e475372e",
+   "accroche": "C++/CUDA inference engine for Qwen4-35B-A3B in NVFP4 on a single RTX 5090",
+   "description": "C++20 and CUDA inference engine dedicated to Qwen4-35B-A3B quantized to NVFP4 on a single RTX 5090, installed in one command. The author also publishes an abliterated (no refusals) version of the model on Hugging Face. Apache-2.0 license.",
+   "usage": [
+    "Run Qwen4 35B on an RTX 5090",
+    "Try an abliterated version of Qwen4"
+   ],
+   "offre": "Free, open source (Apache-2.0).",
+   "liens": [
+    "Abliterated model"
+   ]
+  },
   "rag-vs-graph-rag-vs-agentic-rag": {
    "_src": "23b8603d95",
    "accroche": "Course comparing classic RAG, Graph RAG and Agentic RAG",
@@ -10631,6 +10999,17 @@
     "Deploy an application from a GitHub repository",
     "Add a database to a project"
    ]
+  },
+  "rapid-mlx": {
+   "_src": "7b1c460dab",
+   "accroche": "OpenAI- and Anthropic-compatible MLX inference server, reliable for tool calls",
+   "description": "Open source inference server for Apple silicon Macs, built on MLX and compatible with the OpenAI and Anthropic APIs, designed for reliable tool calling with coding agents. Up to 4 times faster than mlx-lm on the same weights according to the author. Version 1.1.5 speeds up Qwen4-35B-A3B by 35% by fusing many small GPU operations. Installed through Homebrew or pip.",
+   "usage": [
+    "Serve a local model to Claude Code or OpenCode",
+    "Speed up Qwen4 on a Mac",
+    "Replace Ollama with a faster server"
+   ],
+   "offre": "Free, open source (Apache-2.0), about 4,200 stars on GitHub."
   },
   "rareui-com": {
    "_src": "40d1c66560",
@@ -10881,6 +11260,18 @@
     "Access multiple models through a single router"
    ]
   },
+  "ressources-de-jane-street-avec-prompts-fullist": {
+   "_src": "ad2bf41d5e",
+   "nom": "Jane Street resources with prompts (fullist)",
+   "accroche": "720 public Jane Street talks, podcasts, puzzles and repos, with a prompt to study them",
+   "description": "Independent list of 720 public resources from Jane Street and its people: 87 talks, 54 videos, 43 podcasts, 226 blog posts, 80 code repositories and 164 puzzles. You tick what interests you and copy a prompt so your AI studies it. Same author as the list that replaces TradingView and Bloomberg.",
+   "usage": [
+    "Prepare for a quantitative trading interview",
+    "Have your assistant study talks",
+    "Discover OCaml and Jane Street puzzles"
+   ],
+   "offre": "Free; site not affiliated with Jane Street."
+  },
   "retours-openbot-vs-hermes": {
    "_src": "541b843095",
    "accroche": "Usage feedback from someone who uses OpenBot and Hermes daily",
@@ -10912,6 +11303,17 @@
     "Use the $25 in credits offered at sign-up",
     "Test DeepSeek V4.1 Flash on a real project"
    ]
+  },
+  "rootfree": {
+   "_src": "acbc8c60f1",
+   "accroche": "Index of 125 AI models you can use free online or run at home",
+   "description": "Plain index of 125 AI models (158 links, 17 vendors) you can use for free in a browser or download and run on your own machine. Each entry links to the source, gives the download size and flags when a service may train on your chats. Vendor filters and a guide to choose. Updated December 3, 2026.",
+   "usage": [
+    "Find a free online model to replace a subscription",
+    "Pick a local model by download size",
+    "Spot services that train on your chats"
+   ],
+   "offre": "Free; nothing is hosted on the site."
   },
   "rosebud-ai": {
    "_src": "0a10bfc908",
@@ -11084,6 +11486,17 @@
    ],
    "offre": "Free and open source (MIT)."
   },
+  "safari": {
+   "_src": "3fb63f0c59",
+   "accroche": "Apple's browser, built into the Mac, iPhone and iPad",
+   "description": "Apple's browser shipped with macOS, iOS and iPadOS, synced through iCloud across devices. Apple highlights its battery life; extensions go through the App Store, with a smaller choice than on Chrome.",
+   "usage": [
+    "Browse on a Mac while saving battery",
+    "Get your tabs and passwords on iPhone and iPad",
+    "Compare classic browsers with agent browsers"
+   ],
+   "offre": "Free, included with Apple devices."
+  },
   "safe-exam-browser": {
    "_src": "7c74a1a554",
    "accroche": "Locked browser for taking online exams without access to the rest of the system",
@@ -11235,6 +11648,20 @@
     "Have the agent suggest a fix from an error"
    ],
    "offre": "Free tier for one developer. Students (GitHub Student Pack): 50,000 errors, 100,000 transactions, 1 GB of attachments, 500 replays and Team features, for 1 year, renewable."
+  },
+  "serein": {
+   "_src": "529cf0d923",
+   "accroche": "Open source personal assistant for Mac that drives Claude Code and Codex with your accounts",
+   "description": "Free, open source personal assistant for Mac: it puts Claude Code, Codex and the other AI apps you already use to work, with your own accounts, and asks before any irreversible action. It learns about you from your recent AI chats, schedules recurring tasks and offers voice chat. Promoted on freegrokbot.com as a free Grok Bot alternative. Version 1.0.",
+   "usage": [
+    "Replace Grok Bot with a free assistant on your Mac",
+    "Schedule a daily inbox summary",
+    "Reuse your Claude and ChatGPT subscriptions in an assistant"
+   ],
+   "offre": "Free, open source (MIT), about 60 stars on GitHub.",
+   "liens": [
+    "GitHub repository"
+   ]
   },
   "setup-ia-100-gratuit-hermes-opencode": {
    "_src": "eccca4202f",
@@ -11538,6 +11965,17 @@
     "Decorate a project or presentation with stickers"
    ]
   },
+  "stitch-loop-google": {
+   "_src": "f521a2484e",
+   "accroche": "Google Labs product agent that watches a metric, tests a fix and opens a pull request",
+   "description": "Google Labs experiment announced on November 18, 2026: an agent that runs continuously on a live product. It turns scattered signals into one priority, tests a fix in a sandbox and opens a pull request for approval, then monitors the metric. Ready-made loops for security, latency and accessibility, or a custom goal such as conversion rate. Nothing is merged without human review.",
+   "usage": [
+    "Get a site's latency or accessibility issues fixed",
+    "Track a product metric after launch",
+    "Receive fixes as pull requests"
+   ],
+   "offre": "Waitlist open to everyone; Google AI Ultra subscribers get priority. Price not published."
+  },
   "strata": {
    "_src": "f97c883197",
    "accroche": "Runs Qwen3.8-Flash-Next on a consumer graphics card",
@@ -11549,13 +11987,14 @@
    ]
   },
   "strawberry-1-0": {
-   "_src": "bc88c50993",
-   "accroche": "Web browser with integrated AI designed for teamwork",
-   "description": "Web browser with integrated AI designed for teamwork. It lets you delegate web searches to an integrated assistant and share AI-assisted browsing tasks within a team. Paid.",
-   "offre": "",
+   "_src": "7877c7b4a3",
+   "accroche": "AI browser whose \"coworkers\" work inside the accounts you are signed into",
+   "description": "AI browser for Mac and Windows: AI companions do hours of work in minutes on sites where you are already signed in. They connect to Gmail, Slack or Notion, build dashboards, keep a memory and run scheduled tasks. Version 1.0 is out of beta.",
+   "offre": "Free with 500 credits per month. Intern at $20 per month (6,000 credits), Part-Time at $85 (25,000), Full-Time at $250 (75,000); two months free when paying yearly. You can also connect ChatGPT for more usage.",
    "usage": [
-    "Delegate web searches to an integrated assistant",
-    "Share AI-assisted browsing tasks within a team"
+    "Hand AI tasks inside your online accounts",
+    "Schedule recurring web tasks",
+    "Compare Strawberry with other agent browsers"
    ]
   },
   "streamlit": {
@@ -11593,6 +12032,17 @@
     "Consult Stripe documentation from the agent without leaving the project"
    ]
   },
+  "studio-mtthoas": {
+   "_src": "b1c2c75e86",
+   "accroche": "Encrypted Markdown notebook where AI files your notes and hands code to Claude Code",
+   "description": "Markdown notebook where AI reads what you write, files your captures, runs your routines and hands code off to a team of Claude Code agents, each in its own sandbox. Everything is encrypted and stays on your devices, with no account or server. Works with Claude, OpenAI or a local model; Mac, iPhone, iPad and web.",
+   "usage": [
+    "Turn a noted idea into a task handed to agents",
+    "Keep encrypted notes without a server",
+    "Run routines from your notes"
+   ],
+   "offre": "Free, no account, open source (AGPL-3.0). About 1 MB, macOS 13 or later."
+  },
   "subq-savant": {
    "_src": "fe8b397905",
    "accroche": "Model with a 4-million-token context, to read a whole repository at once",
@@ -11602,6 +12052,17 @@
     "Analyze a whole code repository in a single request",
     "Query hundreds of documents without RAG chunking"
    ]
+  },
+  "sundogs": {
+   "_src": "084fa1c3f6",
+   "accroche": "Self-hosted MCP server that lets your agent run your sites on Cloudflare",
+   "description": "Self-hosted control plane and MCP server for your sites: your coding agent (Claude Code, Codex, Cursor and seven others) drives the site's apps, analytics, marketing and admin through a controlled MCP connection. Runs on Cloudflare's free plan (Workers, Pages) or on your own server (beta), with a spend guard and a visual admin.",
+   "usage": [
+    "Let Claude Code manage your site's analytics",
+    "Connect an agent to a site's admin on Cloudflare",
+    "Cap what an agent can spend"
+   ],
+   "offre": "Open beta: agent connection and 4 free apps on unlimited sites. Paid apps at $7 or $19 one-time, refundable within 7 days."
   },
   "supabase": {
    "_src": "8586171b87",
@@ -11966,6 +12427,17 @@
     "See where to place human effort around an agent"
    ]
   },
+  "theta-weight-space-labs": {
+   "_src": "734d5c34bb",
+   "accroche": "First foundation model trained on the weights of other neural networks",
+   "description": "Model released on December 8, 2026 by Weight Space Labs that reads and writes neural network weights. Trained on 50,000 Hugging Face models (2,345 architectures, 55 tasks, 170 billion weight tokens), it maps any network into one latent space to embed, refine or optimize it. Three sizes: 200M, 1B and 3B. It builds on work published at ICML, ICLR and CVPR.",
+   "usage": [
+    "Understand weight space learning",
+    "Generate or refine weights without a full training run",
+    "Follow a new research direction"
+   ],
+   "offre": "Access terms not specified in the announcement."
+  },
   "three-js": {
    "_src": "3b03dd596f",
    "accroche": "Display and animate 3D in a web page",
@@ -12201,6 +12673,17 @@
    "liens": [
     "GitHub repo"
    ]
+  },
+  "trentorch": {
+   "_src": "ca63a1b58c",
+   "accroche": "1,639 free exercises: PyTorch from scratch, algorithms and CUDA on a virtual A100",
+   "description": "Free practice platform for learning machine learning by coding it: 1,639 problems across 74 topics, from classical ML to transformers. You rebuild PyTorch step by step, practice algorithms (454 problems) and write multi-GPU CUDA C++ on a virtual NVIDIA A100, in the browser. Funded by sponsors and donations.",
+   "usage": [
+    "Understand PyTorch by rewriting it",
+    "Practice CUDA without a GPU",
+    "Prepare for ML and algorithm interviews"
+   ],
+   "offre": "Free, no subscription. Code on GitHub (about 950 stars)."
   },
   "tri-signets": {
    "_src": "681ac3692b",
@@ -12530,6 +13013,17 @@
     "Install a specific Python version",
     "Run a Python tool without installing it using uvx"
    ]
+  },
+  "uzu-mirai": {
+   "_src": "057cd1b15e",
+   "accroche": "Mirai's inference engine, presented as the fastest for Qwen4 35B A3B on a Mac",
+   "description": "Rust inference engine from Mirai. Its authors present it as the fastest way to run Qwen4-35B-A3B on a Mac: faster than Splash at decoding, and better quality than Unsloth at the same memory. Mirai releases a 4-bit build and an S build under 13 GB that runs on a 16 GB MacBook. MIT license, about 3,600 stars on GitHub.",
+   "usage": [
+    "Run Qwen4 35B on a 16 GB Mac",
+    "Compare Uzu with Splash and MLX",
+    "Serve a fast local model to an agent"
+   ],
+   "offre": "Free, open source (MIT). Needs macOS 27."
   },
   "v0-vercel": {
    "_src": "62e299061a",
@@ -13090,6 +13584,17 @@
     "Run multiple code agents in separate panes",
     "Replace tmux with a tool that displays shortcuts on screen"
    ]
+  },
+  "zen-browser": {
+   "_src": "d48a3a71d9",
+   "accroche": "Firefox-based browser with Arc-style sidebar organization",
+   "description": "Open source browser built on Firefox that follows Arc's approach: workspaces to separate projects, compact mode that hides the tab bar, quick link preview (Glance) and split view. MPL-2.0 license, about 46,000 stars on GitHub.",
+   "usage": [
+    "Replace Arc while keeping Firefox's engine",
+    "Separate your projects into workspaces",
+    "Show two tabs side by side"
+   ],
+   "offre": "Free, funded by donations and sponsors."
   },
   "zep": {
    "_src": "1983f291fa",

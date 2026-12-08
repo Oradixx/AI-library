@@ -6,6 +6,6 @@ réessayer depuis un autre réseau avant de les trier.
 
 | Site | Signet | Ce qu'en dit le post |
 |---|---|---|
-| (aucun : les 4 sites du 3 décembre s'ouvrent depuis le 4 décembre et ont été ajoutés au lot 17) | | |
+| Ask (navigateur, adresse introuvable le 8 décembre 2026 : askbrowser.com, askbrowser.ai et useask.com sont des domaines parqués) | https://x.com/MahyadGhassemi/status/2130169925813866781 | Navigateur à agent, logo en sphère de points : « réserve tout le voyage, mais demande ton accord 47 fois ». Cité comme navigateur principal par un lecteur en réponse. |
 
 Une fois un site trié, retire sa ligne d'ici.
