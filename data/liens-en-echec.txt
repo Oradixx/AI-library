@@ -7,6 +7,7 @@ claude-ai
 claude-code-credit-offert-claim-credit
 claude-in-chrome
 claude-pro
+comet-perplexity
 cursor-cloud-agents
 datacamp
 designeer-xyz
@@ -24,9 +25,9 @@ pipedream-connect
 ported2browser-com
 rareui-com
 reddit-r-localaistack-reglages-qwen3-6
+scaleway
 skill-issue-in
 snowflake
 t3-chat
 uber-software-factory
-voicestudio
 vultr
