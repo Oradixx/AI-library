@@ -14,7 +14,7 @@ async function catalogue(lang) {
   const observer = class { observe() {} disconnect() {} };
   const element = (id) => elements[id] ??= {
     value: "", addEventListener() {}, setAttribute() {}, focus() {}, style: { setProperty() {} },
-    classList: { toggle() {}, add() {}, remove() {} }, querySelector: element, getElementsByClassName: () => [],
+    classList: { toggle() {}, add() {}, remove() {} }, querySelector: element, querySelectorAll: () => [], options: [{}],
   };
   const ctx = vm.createContext({
     URL, URLSearchParams, location: new URL("https://library.test/?lang=" + lang), window: element("window"),
@@ -38,7 +38,9 @@ for (const lang of ["fr", "en"]) test("Tarifs, groupes et offres • " + lang, a
   run('state.tarifs = new Set(["Crédits", "Payant"]); viewResults()');
   assert.match(elements.list.innerHTML, /t-Essai/);
   assert.match(elements.list.innerHTML, /t-Crédits/);
-  for (const slug of run("lastList.map(x => x.slug)")) {
+  const slugs = [...elements.list.innerHTML.matchAll(/data-outil="([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(slugs.length > 0);
+  for (const slug of slugs) {
     const html = elements.list.innerHTML.split(`data-outil="${slug}"`)[1].split("</li>")[0];
     for (const t of run(`bySlug["${slug}"].tarif`)) assert.ok(html.includes("t-" + t.replace(" ", "-")), slug);
   }

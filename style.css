@@ -477,6 +477,7 @@ main:focus { outline: none; }
 #list.longue .entries:not(.vedettes) .entry { content-visibility: auto; contain-intrinsic-size: auto 64px; }
 .entry a {
   display: grid;
+  overflow-wrap: anywhere;
   grid-template-columns: 42px minmax(0, 1fr) auto;
   align-items: center;
   gap: 4px 16px;
