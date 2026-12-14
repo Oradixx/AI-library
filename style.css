@@ -362,7 +362,7 @@ a.couche:hover, button.couche:hover, a.couche:focus-visible, button.couche:focus
 .plus summary::-webkit-details-marker { display: none; }
 .plus[open] summary { color: var(--or-clair); }
 .plus-corps { display: flex; flex-wrap: wrap; gap: 12px 20px; padding: 12px 0 4px; color: var(--lin-2); font-size: 0.95rem; }
-.plus-corps label { display: flex; align-items: center; gap: 8px; }
+.plus-corps label:not([hidden]) { display: flex; align-items: center; gap: 8px; }
 .plus-corps select { padding: 8px 10px; border: 1px solid var(--bord-champ); border-radius: 4px; background: var(--fond); }
 .plus-corps input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--or-clair); }
 .plus[open] { flex-basis: 100%; }

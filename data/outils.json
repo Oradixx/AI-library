@@ -28401,7 +28401,10 @@
   ],
   "coeur": false,
   "lot": 15,
-  "offre_fin": "2027-02-01"
+  "offre_fin": "2027-02-01",
+  "tarif_apres": [
+   "Payant"
+  ]
  },
  {
   "nom": "Docker VMM",

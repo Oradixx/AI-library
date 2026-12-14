@@ -36,7 +36,7 @@ const UI = {
     pileTxt: "Les fiches mises de côté avec « Mettre de côté ». Elles restent dans ce navigateur.", pileTout: (n) => `Tout ajouter à ma pile (${n})`,
     pileLien: "Copier le lien de toute la pile", pileMd: "Copier toute la pile en Markdown", mdCopie: "Markdown copié", lienCopie: "Lien copié",
     triPile: "Ordre d’ajout", triPert: "Recommandés d'abord", pileCompte: (n, total) => `${plural(n, "fiche")} sur ${total}`,
-    pileAucun: "Aucune fiche de cette pile ne correspond aux filtres.", pileEffacer: "Effacer les filtres", pileEcartes: "Afficher les fiches écartées", pileVideP: "Cette pile partagée ne contient aucune fiche disponible.",
+    pileAucun: "Aucune fiche de cette pile ne correspond aux filtres.", pileEffacer: "Effacer les filtres", pileVideP: "Cette pile partagée ne contient aucune fiche disponible.",
     pileVide: "Votre pile est vide. Ouvrez une fiche et choisissez « Mettre de côté » pour la retrouver ici.", nouvTxt: "Les derniers outils et lectures ajoutés au catalogue.",
     mettre: "Mettre de côté", retirer: "Retirer de ma pile", maj: (d) => `Mis à jour le ${d}`, publie: (d) => ` · publié sur X le ${d}`,
     verifie: (d) => `Lien vérifié le ${d}. `, ouvrirGh: "Ouvrir le dépôt GitHub", ouvrirHf: "Ouvrir sur Hugging Face", lireArt: "Lire l'article", postX: "Voir le post X",
@@ -70,7 +70,7 @@ const UI = {
     pileTxt: "The entries you saved with “Save for later”. They stay in this browser.", pileTout: (n) => `Add all to my stack (${n})`,
     pileLien: "Copy link to entire stack", pileMd: "Copy entire stack as Markdown", mdCopie: "Markdown copied", lienCopie: "Link copied",
     triPile: "Order added", pileCompte: (n, total) => `${n} of ${plural(total, "fiche")}`,
-    pileAucun: "No entries in this stack match your filters.", pileEffacer: "Clear filters", pileEcartes: "Show set-aside entries", pileVideP: "No entries in this shared stack are available.",
+    pileAucun: "No entries in this stack match your filters.", pileEffacer: "Clear filters", pileVideP: "No entries in this shared stack are available.",
     pileVide: "Your stack is empty. Open an entry and choose “Save for later” to find it here.", nouvTxt: "The latest tools and readings added to the catalogue.",
     mettre: "Save for later", retirer: "Remove from my stack", maj: (d) => `Updated ${d}`, publie: (d) => ` · published on X on ${d}`,
     verifie: (d) => `Link checked on ${d}. `, ouvrirGh: "Open the GitHub repository", ouvrirHf: "Open on Hugging Face", lireArt: "Read the article", postX: "View the X post",
@@ -222,7 +222,7 @@ function score(it, nomSeul = false) {
 }
 function filtered(ignoreRayon = false, ignoreTarifs = false, pool = items) {
   const words = queryWords();
-  const source = $("source").value, showOut = $("ecartes").checked;
+  const source = $("source").value, showOut = state.vue === "pile" || $("ecartes").checked;
   const wanted = CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
   return pool.filter((it) => {
     if (!ignoreRayon && state.rayon && (rayonOf[it.theme] || {}).nom !== state.rayon) return false;
@@ -479,7 +479,6 @@ function viewPile(stack) {
   // La recherche conserve l'ordre d'ajout. Les copies et l'import portent sur la pile complète.
   const list = filtered(true, false, stack);
   if ($("tri").value === "nom") sorted(list);
-  const onlyDiscarded = !ecartesVisibles() && stack.every((it) => it.statut === "Écarté");
   const lien = location.origin + location.pathname + "#pile=" + pile.join(",");
   const actions = !stack.length ? "" : partage
     ? `<button class="link-btn" type="button" data-pile-tout>${t("pileTout", stack.length)}</button>`
@@ -489,7 +488,7 @@ function viewPile(stack) {
     <div class="pile-actions">${actions}<button class="link-btn" type="button" data-home>${t("retourSel")}</button></div></div>` +
     (list.length ? `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`
       : !stack.length ? `<div class="empty"><p>${t(partage ? "pileVideP" : "pileVide")}</p></div>`
-      : `<div class="empty"><p>${t("pileAucun")}</p><button class="link-btn" type="button" data-clear${onlyDiscarded ? " data-show-discarded" : ""}>${t(onlyDiscarded ? "pileEcartes" : "pileEffacer")}</button></div>`);
+      : `<div class="empty"><p>${t("pileAucun")}</p><button class="link-btn" type="button" data-clear>${t("pileEffacer")}</button></div>`);
   $("count").textContent = list.length === stack.length ? plural(list.length, "fiche") : t("pileCompte", list.length, stack.length);
 }
 const pileMarkdown = () => pile.map((s) => bySlug[s]).filter(Boolean)
@@ -517,6 +516,7 @@ function render() {
   renderShelf();
   const stack = state.vue === "pile" ? (state.partage.length ? pileSlugs(state.partage) : pile).map((slug) => bySlug[slug]) : null;
   $("tri").options[0].textContent = t(stack ? "triPile" : "triPert");
+  document.querySelector(".plus .chk").hidden = !!stack;
   renderChips(stack);
   if (state.rayon) viewRayon();
   else if (state.vue === "nouveautes") viewNouveautes();
@@ -770,7 +770,6 @@ document.addEventListener("click", (e) => {
     return focusList();
   }
   if (e.target.closest("[data-clear]")) {
-    if (e.target.closest("[data-show-discarded]")) $("ecartes").checked = true;
     state.q = ""; state.tarifs.clear(); $("q").value = ""; $("source").value = "";
     replaceHash(); render();
     return $("q").focus();
@@ -847,9 +846,7 @@ new IntersectionObserver(([e]) => { $("rail").hidden = e.isIntersecting || !$("r
 // La date de fin est incluse. Une promotion peut accompagner un produit permanent.
 function retirerPromotion(it, en, auj) {
   if (!it.offre_fin || it.offre_fin >= auj) return;
-  it.tarif = (it.tarif || []).filter((t) => ["Payant", "Freemium", "Open source"].includes(t));
-  // Seule la période gratuite de Manicule est temporaire, l'abonnement qui suit est explicite.
-  if (it.slug === "manicule" && it.offre_fin === "2027-02-01") it.tarif = ["Payant"];
+  it.tarif = it.tarif_apres ?? (it.tarif || []).filter((t) => ["Payant", "Freemium", "Open source"].includes(t));
   it.offreEchue = !it.tarif.some((t) => t !== "Open source");
   if (it.offreEchue) it.tags = (it.tags || []).filter((g) => !["crédits", "essai", "gratuit"].includes(g));
   // Les traductions des liens sont indexées dans l'ordre des liens français.
@@ -864,7 +861,7 @@ function retirerPromotion(it, en, auj) {
       texte.usage = [];
     } else {
       // L'accroche peut annoncer le bonus expiré. Garder la description du produit.
-      texte.accroche = texte.description || "";
+      texte.accroche = (texte.description || "").split(/(?<=[.!?])\s+/, 1)[0];
     }
   }
 }

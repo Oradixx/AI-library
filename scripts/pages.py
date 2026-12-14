@@ -25,15 +25,16 @@ def retirer_promotion(e, aujourdhui):
     if not fin or fin >= aujourdhui:
         return
     tarifs = [t for t in (e.get("tarif") or []) if t in ("Payant", "Freemium", "Open source")]
-    if e["slug"] == "manicule" and fin == "2027-02-01":  # abonnement explicite après la période gratuite
-        tarifs = ["Payant"]
+    tarifs = e.get("tarif_apres", tarifs)
     e["tarif"] = tarifs
     e["offre"] = ""
     e["liens"] = [l for l in e.get("liens", []) if not re.match(r"(offre|s'inscrire)\b", l["label"], re.I)]
     if any(t != "Open source" for t in tarifs):
-        e["accroche"] = e.get("description", "")
+        e["accroche"] = re.split(r"(?<=[.!?])\s+", e.get("description", ""), maxsplit=1)[0]
     else:
-        date = datetime.strptime(fin, "%Y-%m-%d").strftime("%d/%m/%Y")
+        jour = datetime.strptime(fin, "%Y-%m-%d")
+        mois = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+        date = f"{jour.day} {mois[jour.month - 1]} {jour.year}"
         e.update(offre_echue=True, accroche=f"La date limite du {date} est passée.", description="", usage=[])
 
 

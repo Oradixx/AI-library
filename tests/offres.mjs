@@ -65,6 +65,10 @@ for (const lang of ["fr", "en"]) test("Tarifs, groupes et offres • " + lang, a
   assert.deepEqual(offre.tarif, ["Freemium"]);
   assert.equal(offre.offre, "");
   assert.equal(offre.description, "produit");
+  const promo = { tarif: ["Freemium"], tarif_apres: ["Payant"], offre_fin: "2027-02-01", description: "Produit. Détails." };
+  retirer(promo, {}, "2027-02-02");
+  assert.deepEqual(promo.tarif, ["Payant"]);
+  assert.equal(promo.accroche, "Produit.");
 });
 
 test("Pages, résumé parent, données structurées et index compact", () => {

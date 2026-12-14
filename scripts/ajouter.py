@@ -116,7 +116,10 @@ def main():
         if it.get("theme") not in themes:
             proches = difflib.get_close_matches(it.get("theme") or "", themes, 3, 0.4)
             err(f"thème inconnu « {it.get('theme')} »" + (f" ; voulais-tu : {' | '.join(proches)} ?" if proches else ""))
-        for t in it.get("tarif", []):
+        if not isinstance(it.get("tarif_apres", []), list) or (it.get("tarif_apres") and not it.get("offre_fin")):
+            err("tarif_apres exige une liste et une date offre_fin")
+            continue
+        for t in it.get("tarif", []) + it.get("tarif_apres", []):
             if t not in TARIFS:
                 err(f"tarif inconnu « {t} » (connus : {', '.join(sorted(TARIFS))})")
         if it.get("statut", "Noté") not in STATUTS:

@@ -11,6 +11,7 @@ tag français sans libellé anglais, tags en double ou fiche sans tag = avertiss
 import json
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,9 +54,12 @@ def verifier(outils, rayons):
         if ig is not None and (not isinstance(ig, list) or not ig or len(set(ig)) != len(ig) or set(ig) - {"skill", "mcp", "plugin"}):
             erreurs.append(f"{qui} : integrations doit être une liste non vide de valeurs distinctes parmi skill, mcp, plugin")
         fin = it.get("offre_fin")
+        apres = it.get("tarif_apres", [])
+        if not isinstance(apres, list) or any(t not in TARIFS for t in apres) or (apres and not fin):
+            erreurs.append(f"{qui} : tarif_apres exige une liste de tarifs connus et une date offre_fin")
         if fin and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(fin)):
             erreurs.append(f"{qui} : offre_fin « {fin} » n'est pas une date AAAA-MM-JJ")
-        elif fin and str(fin) < __import__("datetime").date.today().isoformat():
+        elif fin and str(fin) < datetime.now(timezone.utc).date().isoformat():
             avert.append(f"{qui} : offre expirée le {fin} → vérifier le tarif et les textes FR/EN avant de retirer ou renouveler l'offre datée")
         if not isinstance(it.get("lot", 1), int):
             erreurs.append(f"{qui} : lot non entier")

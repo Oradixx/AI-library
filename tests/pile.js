@@ -34,6 +34,11 @@ export function verifier() {
     assert(!rows().length && !counts().some(Boolean), "Recherche vide");
     $("list").querySelector("[data-clear]").click();
     assert(rows().length === 2, "Effacement dans la pile");
+    const ecarte = items.find((it) => it.statut === "Écarté");
+    if (ecarte) {
+      view("pile=claude-pro," + ecarte.slug);
+      assert(rows().includes(ecarte.slug) && $("ecartes").closest("label").hidden, "Pile mixte");
+    }
 
     pile = ["hermes-agent", "claude-pro"]; // En mémoire uniquement, sans écriture dans le stockage.
     view("vue=pile&tarif=Gratuit");
