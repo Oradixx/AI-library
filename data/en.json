@@ -145,7 +145,7 @@
   "modeles": "models",
   "modèle": "model",
   "modèle local": "local-model",
-  "modèle ouvert": "open-model",
+  "modèle ouvert": "open model",
   "modèles ouverts": "open models",
   "montage": "editing",
   "multi-agents": "multi-agent",
@@ -285,7 +285,19 @@
   "webgpu": "webgpu",
   "antigravity": "antigravity",
   "sdk": "sdk",
-  "mlx": "mlx"
+  "mlx": "mlx",
+  "grafana": "grafana",
+  "diffusion": "diffusion",
+  "spécification": "specification",
+  "usine logicielle": "software factory",
+  "gestion de projet": "project management",
+  "neurosciences": "neuroscience",
+  "pi": "pi",
+  "json": "json",
+  "regex": "regex",
+  "avatar": "avatar",
+  "retouche": "photo editing",
+  "transcription": "transcription"
  },
  "outils": {
   "1password": {
@@ -465,6 +477,16 @@
     "Learn how to ask Opus for advice while working with Sonnet",
     "Know that advisor calls count toward limits"
    ]
+  },
+  "ael-agentic-engineering-language": {
+   "_src": "f60d13db24",
+   "accroche": "Machine-checked description of a repository's intent and architecture",
+   "description": "Open format that describes a repository's intent, architecture, behavior and reasoning, bound to the source code and machine-checked, so that coding agents stick to it. You generate your description in two steps with your agent, then \"ael serve\" opens a workbench to browse it. Published examples for SQLite, Redis, Tokio and Preact; Rust, TypeScript and C are supported.",
+   "usage": [
+    "Give your agent a reliable map of a project's architecture",
+    "Explore the specification of a well-known project such as SQLite"
+   ],
+   "offre": "Free and open."
   },
   "aerospace": {
    "_src": "5602c1b271",
@@ -832,6 +854,16 @@
     "Assist leadership decisions"
    ]
   },
+  "all-uncensored-ai": {
+   "_src": "8cdd56c970",
+   "accroche": "One command installs the best uncensored model that fits your device",
+   "description": "Script that examines your computer or phone, picks the best-ranked uncensored model that fits, then installs and tunes it in Ollama. Everything works offline. More than 6,500 stars on GitHub.",
+   "usage": [
+    "Install an uncensored model suited to your machine",
+    "Have an offline local AI"
+   ],
+   "offre": "Free, open source (MIT)."
+  },
   "alleger-projet": {
    "_src": "94b85b2b85",
    "accroche": "Audits a Claude project, removes or condenses the unnecessary to reduce context",
@@ -1146,6 +1178,19 @@
    ],
    "offre": "Free report. Mac app on pre-order at $99 (one-time payment, instead of $249), shipping by Dec. 8, 2026 or refunded."
   },
+  "appubot": {
+   "_src": "1815fc2002",
+   "accroche": "Open source Grok Bot alternative that uses the apps on your own computer",
+   "description": "Open source desktop app presented as an alternative to Grok Bot: a team of bots that use the apps on your Mac, Windows or Linux PC. The bots run on a plan you already pay for (Claude, ChatGPT, Grok, Cursor or Copilot), with no API key. Free during early access, with no account and no card. The appu.bot site is blocked by the current network's filter: this entry is based on the GitHub repository.",
+   "usage": [
+    "Have bots work on your computer with your Claude or ChatGPT plan",
+    "Try a free alternative to Grok Bot"
+   ],
+   "offre": "Free during early access, open source (Apache-2.0). A paid cloud plan is mentioned by a third-party site, not verified.",
+   "liens": [
+    "Website"
+   ]
+  },
   "appwrite": {
    "_src": "62d1c59f95",
    "accroche": "Open source backend for web, mobile and AI apps: databases, auth, storage, functions and hosting",
@@ -1380,6 +1425,26 @@
     "Compare skills before installing one"
    ]
   },
+  "awesome-claude-trading": {
+   "_src": "a8e5cb29cd",
+   "accroche": "List of resources for trading with Claude",
+   "description": "List of resources on trading with Claude: skills, MCP servers, prompts and examples. More than 4,500 stars on GitHub. Read with caution: the same author also posts promises of easy gains.",
+   "usage": [
+    "Find resources for analyzing markets with Claude",
+    "Spot financial data connectors"
+   ],
+   "offre": "Free on GitHub; license not specified."
+  },
+  "awesome-free-ai-apis": {
+   "_src": "3e8d15fef5",
+   "accroche": "List of 89 free AI API providers and 458 free models",
+   "description": "Verified list of free AI APIs: 89 providers, 458 free models and up to 200,000 free requests a month according to the author. Useful for finding a free model before paying for an API. Nearly 2,800 stars on GitHub.",
+   "usage": [
+    "Find a free API for a prototype",
+    "Compare providers' free quotas"
+   ],
+   "offre": "Free on GitHub; license not specified."
+  },
   "awesome-free-compute-2026": {
    "_src": "eaa57dee79",
    "accroche": "List of free compute offers to consult before paying for a server",
@@ -1389,6 +1454,16 @@
     "Find free GPU and server offers",
     "Compare terms of free compute offers"
    ]
+  },
+  "awesome-grokbot-trading": {
+   "_src": "b477cd65e3",
+   "accroche": "Quantitative trading course with Grok Bot, in simulation only",
+   "description": "Repository for learning quantitative trading from scratch with Grok Bot: 44 strategies, 13 backtests, 100 prompts and a desk of seven agents that paper-trades around the clock. Treat it as learning material: no result is guaranteed and nothing should run with real money without oversight.",
+   "usage": [
+    "Learn the basics of quantitative trading with an agent",
+    "Test strategies in simulation"
+   ],
+   "offre": "Free on GitHub; license not specified."
   },
   "awesome-llm-apps-shubhamsaboo": {
    "_src": "13f6617d2d",
@@ -1508,6 +1583,16 @@
     "Understand the risk of using Antigravity via third-party tools",
     "Discover cases of suspended accounts for third-party OAuth"
    ]
+  },
+  "basil-1b": {
+   "_src": "0461f1dc3d",
+   "accroche": "Small diffusion model from the University of Basel, for math and code",
+   "description": "One-billion-parameter diffusion language model, trained from scratch on about 90 billion tokens by the Rhine AI Lab at the University of Basel. Built for reasoning in math and code, it reaches 72% on GSM8K and 48% on MATH-500 according to the author, at more than 1,200 tokens per second on an H200. It knows little outside math and code and only speaks English.",
+   "usage": [
+    "Study a fully open diffusion model",
+    "Try a small, fast math and code model"
+   ],
+   "offre": "Free, fully open according to the author."
   },
   "bat": {
    "_src": "c713e512b3",
@@ -1642,6 +1727,16 @@
     "Choose v3 rather than v2 offered by Ollama",
     "Compare its Decision Index score with other decision makers"
    ]
+  },
+  "best-designs-on-x": {
+   "_src": "b40f97f094",
+   "accroche": "The best visuals shared on X, updated every hour",
+   "description": "Inspiration site that gathers the best visuals posted on X by creatives: interfaces, logos, visual identities and more. The page is updated every hour with hand-picked choices.",
+   "usage": [
+    "Find interface or logo inspiration",
+    "Follow design trends on X without spending hours there"
+   ],
+   "offre": "Free."
   },
   "best-self-hosted-ai-agents-2026-ssd-nodes": {
    "_src": "6b00faa4dc",
@@ -1823,6 +1918,16 @@
     "Run agents without keeping your laptop open",
     "Give each agent a clean, disposable environment"
    ]
+  },
+  "brain-perception-decoder-meta": {
+   "_src": "3afebbac32",
+   "accroche": "Meta model that reconstructs video, sound and dialogue from brain scans",
+   "description": "Research from Meta's Brain & AI team (Jean-Rémi King): from the functional MRI of four volunteers watching movies, the model reconstructs the video, the sound and the dialogue at the same time. It infers the content of the scene and generative models render a plausible version of it. It needs hours of the person's own scans, and faces or fine details are not recovered.",
+   "usage": [
+    "Follow the state of research on brain decoding",
+    "Understand the current limits of these reconstructions"
+   ],
+   "offre": "Research publication, not a tool to install."
   },
   "brave": {
    "_src": "baf646a0a9",
@@ -2187,6 +2292,16 @@
     "Sort imports automatically"
    ]
   },
+  "chatcn": {
+   "_src": "48772e7739",
+   "accroche": "More than 750 shadcn components for chat and agent interfaces",
+   "description": "UI kit for AI products: more than 750 shadcn components for chat, agents, voice and evals, with every state already designed. It serves as a replacement for AI Elements and provides themes, icons and animations.",
+   "usage": [
+    "Build the interface of a chatbot or an agent",
+    "Replace AI Elements in a shadcn project"
+   ],
+   "offre": "Free to start; Pro version at $99 as a one-time payment."
+  },
   "chatgpt": {
    "_src": "0ce5671dc1",
    "accroche": "OpenAI's conversational assistant on web, desktop and mobile",
@@ -2281,6 +2396,16 @@
     "Run an open or uncensored model cheaply",
     "Deploy your own model without managing a server"
    ]
+  },
+  "citadel-fastfill": {
+   "_src": "e16d6c299d",
+   "accroche": "Reconstruction of the two strategies the SEC sanctioned at Citadel Securities",
+   "description": "Rule-by-rule reconstruction of FastFill and SmartProvide, the two algorithmic strategies described in the SEC's $22.6 million order against Citadel Securities. They are replayed on public BTC/USD order books. It is material for understanding these practices, not a strategy to copy.",
+   "usage": [
+    "Understand how the sanctioned strategies worked",
+    "Study a real case of algorithmic trading regulation"
+   ],
+   "offre": "Free, open source (MIT)."
   },
   "civo": {
    "_src": "aae49f191b",
@@ -2540,6 +2665,16 @@
     "Run multiple Claude Code tasks without a GUI",
     "Isolate each agent in its own worktree"
    ]
+  },
+  "claude-swap": {
+   "_src": "6318b0e887",
+   "accroche": "Switch between several Claude Code accounts when the usage limit is reached",
+   "description": "Tool that switches from one Claude Code account to another, with automatic rotation when a usage limit is reached, a usage dashboard and parallel sessions. A post recommends it with T3 Code to run swarms of agents at lower cost. More than 5,300 stars on GitHub.",
+   "usage": [
+    "Keep working when a Claude account hits its limit",
+    "Track usage across several plans"
+   ],
+   "offre": "Free, open source (MIT)."
   },
   "claude-usage-tracker": {
    "_src": "af90a5574d",
@@ -2949,6 +3084,16 @@
     "Create embeddings for semantic search",
     "Test the API within free monthly call limits"
    ]
+  },
+  "cohere-transcribe-2": {
+   "_src": "a01cd27749",
+   "accroche": "Open speech transcription models, including a Nano version for laptops",
+   "description": "Cohere speech recognition models released on December 7, 2026: Transcribe 2 (2 billion parameters) and Transcribe 2 Nano (450 million). They cover 14 languages with word-level timestamps and language detection. According to Cohere, the large model is the best open model on the Hugging Face Open ASR leaderboard. Superwhisper already offers them for local dictation on Mac.",
+   "usage": [
+    "Transcribe audio locally without a paid service",
+    "Dictate on Mac with Superwhisper and the Nano model"
+   ],
+   "offre": "Free, open weights (Apache-2.0) on Hugging Face."
   },
   "colpali": {
    "_src": "33f17c13ff",
@@ -3753,6 +3898,17 @@
     "Write multilingual technical documentation in Markdown",
     "Insert an interactive React page in the middle of documentation"
    ]
+  },
+  "does-code-mode-help-test-sur-netexec-mcp": {
+   "_src": "95581704cb",
+   "nom": "Does Code Mode Help? (test on netexec-mcp)",
+   "accroche": "Test: does having the agent write code instead of calling MCP tools help?",
+   "description": "Article by mpgn that tests the idea from Anthropic and Cloudflare that an agent should write code rather than call MCP tools. On his netexec-mcp server: no gain on short tasks, much worse with a small model, and the same score across 400 hosts but with less than half the context.",
+   "usage": [
+    "Decide whether to switch your MCP tools to code mode",
+    "See how model size affects this choice"
+   ],
+   "offre": "Free article."
   },
   "dolphin-3-cognitive-computations": {
    "_src": "4ec250fce4",
@@ -5449,6 +5605,16 @@
     "Receive an alert when a metric exceeds a threshold"
    ]
   },
+  "grafana-o11y-1-flash": {
+   "_src": "51666ee26b",
+   "accroche": "27-billion-parameter open model specialized in observability",
+   "description": "Open-weight model released by Grafana Labs on December 10, 2026, fine-tuned from Qwen3.8-27B. It builds dashboards, writes queries and investigates incidents on the team's own infrastructure, connecting to the Grafana stack through Grafana's open source MCP server. Grafana released Gavel-1 at the same time, models that check whether an agent did what it was asked.",
+   "usage": [
+    "Have a local model write your Grafana queries and dashboards",
+    "Investigate an incident without sending your logs to an API"
+   ],
+   "offre": "Free, open weights (Apache-2.0) on Hugging Face, in BF16 and FP8."
+  },
   "grand-debat-national-open-data": {
    "_src": "190da0b7d8",
    "nom": "Grand débat national (French public debate, open data)",
@@ -6453,6 +6619,17 @@
     "Switch to hotspot"
    ]
   },
+  "inspicado": {
+   "_src": "49519135d8",
+   "accroche": "Free library of screens, flows and ads from well-known apps",
+   "description": "Library of design references taken from real products: app screens, complete user flows, websites, UI elements and creator ads, for more than 1,000 apps such as ChatGPT, Duolingo, Strava or Spotify. The site also has an MCP and skills page so your agent can browse the library. The public library is free.",
+   "usage": [
+    "Find screen references before making a mockup",
+    "Study the full flow of a well-known app",
+    "Give real examples to your coding agent"
+   ],
+   "offre": "Free public library, funded by sponsor slots."
+  },
   "inspora-design": {
    "_src": "1c3e419e24",
    "accroche": "Interface inspiration for vibecoders creating with AI",
@@ -7280,6 +7457,20 @@
     "Test the rule on a project with old instructions"
    ]
   },
+  "linear-workbench-et-linear-code": {
+   "_src": "16ea13479a",
+   "nom": "Linear (Workbench and Linear Code)",
+   "accroche": "The Linear project tracker becomes a place to have agents write code",
+   "description": "New version of Linear presented at its Orbit conference: you start from customer feedback, have agents write the code, then review it against the problem it is meant to solve. Workbench is an online IDE for all your agents, in the cloud or locally with your existing plans. Linear Code is the in-house coding agent: it reads the issue, proposes an approach, writes the code and opens the pull request. Codex, Cursor, Devin or your own agent can also work there. Workbench is in beta on sign-up.",
+   "usage": [
+    "Have an agent take an issue all the way to a pull request",
+    "Track and review the work of several agents in one place"
+   ],
+   "offre": "Linear has a free plan and paid plans; Workbench is in beta on sign-up.",
+   "liens": [
+    "Linear Code"
+   ]
+  },
   "ling-3-1-flash-uncensored": {
    "_src": "7456ddaa08",
    "accroche": "Uncensored model with 1 million tokens, built for cybersecurity",
@@ -7506,6 +7697,16 @@
     "Reduce the cost of long prompts",
     "Fit more context in the window"
    ]
+  },
+  "llmman": {
+   "_src": "490c1dedd8",
+   "accroche": "Run any agent on any model, stored as an OCI image",
+   "description": "Command-line tool that runs a coding agent with the model of your choice, with models stored as OCI images, like containers. You pull and version your models with the same registries as your Docker images. About 630 stars on GitHub.",
+   "usage": [
+    "Connect a coding agent to a local model",
+    "Store your models in a container registry"
+   ],
+   "offre": "Free, open source (Apache-2.0)."
   },
   "llmrouter": {
    "_src": "1d50af59c3",
@@ -7779,6 +7980,16 @@
     "Monitor multiple agents from a single window"
    ]
   },
+  "magenta-realtime-3-google": {
+   "_src": "57d795db6a",
+   "accroche": "Google's open music model that accompanies what you play, live",
+   "description": "Google's real-time music accompaniment model: it follows the harmony and rhythm of what you play or sing, or suggests new directions. The weights are open and the HelloA2A app lets you play with it from your computer's microphone or audio interface.",
+   "usage": [
+    "Improvise with an accompaniment generated live",
+    "Try an open audio model on your Mac"
+   ],
+   "offre": "Free: open weights and the HelloA2A app for Apple Silicon Macs."
+  },
   "magnific": {
    "_src": "6c6a3a426f",
    "accroche": "Upscales and enhances images and videos to high resolution with AI",
@@ -7873,6 +8084,16 @@
     "Add a video skill to Claude"
    ],
    "offre": "Free; you paste the link to one of the author's posts to unlock the file."
+  },
+  "marked-dev": {
+   "_src": "d344983731",
+   "accroche": "Keep your design references and give them to your coding agent through MCP",
+   "description": "Tool from the design team at Eno for saving the interfaces and animations you like on X, Pinterest and the web, with a Chrome extension. Claude Code, Codex and Cursor then read these references through MCP to code in the same taste. Collections can be shared with your team.",
+   "usage": [
+    "Save interface references in one click",
+    "Have your agent code in the style of your references"
+   ],
+   "offre": "Free sign-up."
   },
   "markitdown-microsoft": {
    "_src": "92110de587",
@@ -8304,9 +8525,9 @@
    ]
   },
   "midjourney": {
-   "_src": "1846a8100b",
+   "_src": "a49ea3e1ff",
+   "description": "Midjourney generates images from text, widely used for moodboards, illustrations and art direction exploration. Version V9, released on December 9, 2026, adds a live preview while typing, upscaling up to 4K, a new editing model, better typography and a \"thinking\" mode for long, complex prompts. Sources indicate it has no free plan: access requires a subscription.",
    "accroche": "AI image generation known for aesthetic quality and art direction",
-   "description": "Midjourney generates images from text, widely used for moodboards, illustrations and art direction exploration. Sources indicate it has no free plan: access requires a subscription.",
    "offre": "Subscription required; entry around $10/month according to secondary sources (another comparison cites $30/month for Standard: price not verified on official page, blocked by anti-bot).",
    "usage": [
     "Explore an art direction and create moodboards",
@@ -8754,6 +8975,16 @@
    ],
    "offre": "$299 in the US, with 12 months of Verizon 5G; the following plan has not been priced yet. Limited to people 18 and over living in the US, ordered by asking Muse or at Meta Lab stores."
   },
+  "muse-ember-1-1-meta": {
+   "_src": "cf844f8ed6",
+   "accroche": "Meta's small, fast model, free on the API until December 15, 2026",
+   "description": "Lightweight model in Meta's Muse family, released on December 8, 2026 and presented as a good balance between price and quality. It is available on the Meta Model API, on Muse Code and in a limited free version on OpenRouter.",
+   "usage": [
+    "Call a cheap model for simple tasks",
+    "Try the Muse family without paying"
+   ],
+   "offre": "Free on the Meta Model API until December 15, 2026, with rate limits; then paid per token. Free version on OpenRouter with 200 requests per day."
+  },
   "muse-spark-open-kernel-challenge": {
    "_src": "cb690c350f",
    "accroche": "Prize competition to run Muse Spark the fastest",
@@ -8795,6 +9026,16 @@
     "Synchronize data from an external API into your app",
     "Avoid coding token refresh yourself"
    ]
+  },
+  "nano-banana-3-google": {
+   "_src": "ea769d3b37",
+   "accroche": "Google image model that splits an image into layers and removes backgrounds",
+   "description": "Google DeepMind image model released on December 8, 2026, designed for step-by-step editing: it isolates objects, splits a scene into layers while rebuilding what was hidden, and produces PNGs with a transparent background. It is available in the Gemini app, Google Search and Google AI Studio, and through the paid Gemini API.",
+   "usage": [
+    "Cut out an object or get a transparent background",
+    "Split an image into editable layers"
+   ],
+   "offre": "Usable in the Gemini app; through the API, about $0.034 per 1K image according to the press."
   },
   "nanoattention": {
    "_src": "85406d394a",
@@ -9168,6 +9409,19 @@
     "GitHub repository"
    ]
   },
+  "ods-osmantic": {
+   "_src": "85eff2e187",
+   "accroche": "Installs a complete local AI stack on your own hardware in one command",
+   "description": "Osmantic's installation system that sets up a local AI stack in one command on Linux, Apple Silicon macOS or Windows (WSL2). It detects the graphics card, picks a suitable model, generates credentials and starts services that are already connected: inference, dashboard, chat, workflows, agents and search. More than 8,000 stars on GitHub.",
+   "usage": [
+    "Set up a private AI server at home",
+    "Avoid assembling inference, chat and workflows yourself"
+   ],
+   "offre": "Free, open source (Apache-2.0; the portal has its own license).",
+   "liens": [
+    "Website"
+   ]
+  },
   "og-computer": {
    "_src": "9d71ad85f9",
    "accroche": "Gallery of link preview images for inspiration",
@@ -9308,6 +9562,16 @@
     "Website"
    ]
   },
+  "open-factory-spec-warp": {
+   "_src": "84e2a40e9c",
+   "accroche": "Open specification for describing an agent software factory as code",
+   "description": "Declarative specification published by Warp on December 10, 2026 for defining \"software factories\" (chains of agents that produce code) as code. It is the basis of Warp Factories, shared so other tools can adopt it.",
+   "usage": [
+    "Describe your agent chain in a versioned file",
+    "Compare your own software factory with Warp's"
+   ],
+   "offre": "Free, open source (MIT)."
+  },
   "open-grokbot": {
    "_src": "2c30a41028",
    "accroche": "Open source reproduction of Grok Bot obtained by reverse engineering",
@@ -9328,6 +9592,16 @@
     "Analyze local data without writing the script yourself",
     "Automatize repetitive tasks from the terminal"
    ]
+  },
+  "open-source-mac-os-apps": {
+   "_src": "f476aeb7a9",
+   "accroche": "Large list of open source applications for macOS",
+   "description": "List of open source applications for macOS, sorted by category, with more than 52,000 stars on GitHub. It helps you find a free alternative to a paid Mac app.",
+   "usage": [
+    "Find an open source Mac app for a specific need",
+    "Replace a paid app with a free alternative"
+   ],
+   "offre": "Free, public domain (CC0-1.0)."
   },
   "open-webui": {
    "_src": "f57509da10",
@@ -10084,6 +10358,16 @@
    "liens": [
     "GitHub repo"
    ]
+  },
+  "pastefix": {
+   "_src": "dfba24c924",
+   "accroche": "Paste an error, JSON or a regex and AI fixes and explains it",
+   "description": "Small free tools for developers: paste an error, JSON, a regular expression, a cURL command, a JWT or a cron line, and the tool formats, converts or fixes it with an AI explanation.",
+   "usage": [
+    "Understand an error message",
+    "Convert a cURL command into Python or JavaScript code"
+   ],
+   "offre": "Free."
   },
   "patch-gg": {
    "_src": "b2da9105a0",
@@ -10957,6 +11241,16 @@
     "Compare this model with open models that run locally"
    ]
   },
+  "qwen4-tensorfold-fitq": {
+   "_src": "a830c15046",
+   "accroche": "Recipes for serving Qwen4-35B very fast on a single graphics card",
+   "description": "Verified recipes and settings for serving Qwen4 with TensorFold, using FITQ quantization and a DFlash2 drafter. The authors measure about 945 tokens per second on average on an RTX 5090, with peaks of 2,648 tokens per second when the model copies text already in the prompt, which is not the speed of a normal conversation.",
+   "usage": [
+    "Speed up Qwen4 on a desktop graphics card",
+    "Reuse quantization settings that were already measured"
+   ],
+   "offre": "Free, open source (Apache-2.0)."
+  },
   "qwengine": {
    "_src": "b0e475372e",
    "accroche": "C++/CUDA inference engine for Qwen4-35B-A3B in NVFP4 on a single RTX 5090",
@@ -10969,6 +11263,16 @@
    "liens": [
     "Abliterated model"
    ]
+  },
+  "radius-earendil": {
+   "_src": "b07ad2165a",
+   "accroche": "Single account for the Pi agent's models and tools, by Earendil",
+   "description": "Platform from Earendil, the maker of the Pi coding agent: one account gives access to models from Anthropic, OpenAI, Google, DeepSeek and Moonshot from Pi. Extensions add web search (with Parallel), image generation and decision models, paid from the same balance. Members get $1 of free usage for every $5 spent.",
+   "usage": [
+    "Use several model providers in Pi with one account",
+    "Add web search and images to Pi"
+   ],
+   "offre": "Light at $15, Pro at $35, Heavy at $95 and Max at $195 per person per month, with slightly more credits than the price paid; or pay-as-you-go."
   },
   "rag-vs-graph-rag-vs-agentic-rag": {
    "_src": "23b8603d95",
@@ -11282,6 +11586,16 @@
     "Learn that OpenBot connects without Tailscale",
     "See why keep two agents daily"
    ]
+  },
+  "rip-usage-limits": {
+   "_src": "f2013c912a",
+   "accroche": "Switches the agent to an uncensored local model when the plan hits 100%",
+   "description": "Tool that moves Claude Code, Codex, Antigravity or Grok Bot to an uncensored model installed on your own computer as soon as the plan's usage limit is reached. Work continues locally instead of stopping.",
+   "usage": [
+    "Continue an agent session after the usage limit",
+    "Switch automatically to a local model"
+   ],
+   "offre": "Free, open source (MIT)."
   },
   "ripgrep": {
    "_src": "145c7958ec",
@@ -12117,6 +12431,16 @@
     "Give an agent access to its past knowledge"
    ]
   },
+  "superwhisper": {
+   "_src": "8ca162fe15",
+   "accroche": "Voice dictation for Mac that transcribes locally in any app",
+   "description": "Dictation app for Mac that turns your voice into text in any app, with models that run on the computer. It now offers Cohere Transcribe 2 (the default local model) and Transcribe 2 Nano for less powerful machines; the audio stays on the device. The Pro plan adds the large models and cloud models.",
+   "usage": [
+    "Dictate your messages and prompts in any app",
+    "Transcribe without sending your voice over the Internet"
+   ],
+   "offre": "Free with no time limit with small local models; Pro at about $8.49 per month, $84.99 per year or $249.99 for life according to comparison sites."
+  },
   "sushegaad-claude-skills-governance-risk-and-compliance": {
    "_src": "f128540747",
    "accroche": "Skills for governance, risk, and compliance",
@@ -12738,6 +13062,16 @@
     "Compare results with the official TypeScript compiler"
    ]
   },
+  "turnstone": {
+   "_src": "76b68b2b3a",
+   "accroche": "Free desktop app for a team of agents shared with your whole team",
+   "description": "Free desktop app that brings together a team of AI agents with memory on a single computer, in one conversation where the whole human team takes part. The agents work on the project's real code and run on a ChatGPT, Claude, Gemini or Grok plan you already pay for. Company backed by Y Combinator.",
+   "usage": [
+    "Give the same team of agents to a whole team",
+    "Have agents work on your code with your existing plan"
+   ],
+   "offre": "Free app for Mac; uses the AI plan you already pay for."
+  },
   "twil-8b": {
    "_src": "4409c85aac",
    "accroche": "Open source 8.8B parameter model to run locally",
@@ -13312,6 +13646,16 @@
     "Share experiment results with your team"
    ]
   },
+  "wensity-ui": {
+   "_src": "e7b2b8ce02",
+   "accroche": "Animated React and Next.js components and blocks, free and premium",
+   "description": "Library of React and Next.js components, blocks, templates and icons for Tailwind CSS: text animations, micro-interactions, agent interfaces, AI chat, carousels and 3D components. It also provides a background studio and free design tools.",
+   "usage": [
+    "Add polished animations to a Next.js page",
+    "Grab ready-to-use SaaS blocks"
+   ],
+   "offre": "Free components and paid premium components."
+  },
   "which-skills": {
    "_src": "5c8bbce120",
    "accroche": "Indicates which skills, connectors and modes suit a request",
@@ -13321,6 +13665,19 @@
     "Choose the right skills before starting a project",
     "Find a forgotten connector in your catalog",
     "Launch /which-skills when unsure about the tool"
+   ]
+  },
+  "winkfold": {
+   "_src": "0175c0fdb2",
+   "accroche": "Animated SVG avatars generated from a name, for React and the web",
+   "description": "118 hand-drawn animated SVG avatars, in six styles, generated from any name. With no dependencies, they replace boring-avatars in React, Server Components and Web Components, and a free URL API provides the images.",
+   "usage": [
+    "Give an animated avatar to users without a photo",
+    "Replace boring-avatars in a React project"
+   ],
+   "offre": "Free, open source (MIT).",
+   "liens": [
+    "GitHub repository"
    ]
   },
   "winnow-12b": {
@@ -13539,6 +13896,16 @@
     "Learn an existing codebase"
    ]
   },
+  "zaya1-5-8b-diffusion-zyphra": {
+   "_src": "e80f30c08e",
+   "accroche": "Small diffusion coding model, twice as fast as its standard version",
+   "description": "Diffusion language model from Zyphra, released on December 10, 2026: 8.8 billion parameters, 1.3 billion of them active. It drafts tokens by diffusion and then checks them itself, which roughly doubles speed with no quality loss according to Zyphra (about 1,200 tokens per second on a B200). It claims 61.1% on SWE-bench Verified; it remains weaker at long-context reasoning.",
+   "usage": [
+    "Serve a fast small coding model with vLLM",
+    "Compare a diffusion model with a standard model"
+   ],
+   "offre": "Free, open weights (Apache-2.0) on Hugging Face."
+  },
   "zcode-z-ai": {
    "_src": "eae868aec0",
    "accroche": "Z.ai tool for coding with GLM 5.3 and GLM 5.3 Flash",
@@ -13584,6 +13951,16 @@
     "Run multiple code agents in separate panes",
     "Replace tmux with a tool that displays shortcuts on screen"
    ]
+  },
+  "zelva-style-kit-caesar": {
+   "_src": "65c645f700",
+   "accroche": "Free kit for recreating true-story animations with Claude",
+   "description": "Free kit from Caesar for recreating the Zelva studio's true-story animations with Claude, Nano Banana 3 and HappyWan: a frame-by-frame study of 14 videos, style rules, a camera method, 11 guides, 7 tools and a Claude skill. The content only unlocks after you paste the link to his post and follow his X account.",
+   "usage": [
+    "Produce narrative animation videos with Claude",
+    "Study a frame-by-frame staging method"
+   ],
+   "offre": "Free, in exchange for following his X account."
   },
   "zen-browser": {
    "_src": "d48a3a71d9",

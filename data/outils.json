@@ -25678,7 +25678,7 @@
    "Payant"
   ],
   "statut": "Noté",
-  "description": "Midjourney génère des images à partir de texte, très utilisé pour les moodboards, les illustrations et l'exploration de direction artistique. Les sources consultées indiquent qu'il n'a pas de formule gratuite : l'accès passe par un abonnement.",
+  "description": "Midjourney génère des images à partir de texte, très utilisé pour les moodboards, les illustrations et l'exploration de direction artistique. La version V9, sortie le 9 décembre 2026, ajoute un aperçu en direct pendant la frappe, un agrandissement jusqu'en 4K, un nouveau modèle de retouche, une meilleure typographie et un mode « thinking » pour les prompts longs et complexes. Les sources consultées indiquent qu'il n'a pas de formule gratuite : l'accès passe par un abonnement.",
   "offre": "Abonnement requis ; entrée autour de 10 $/mois selon des sources secondaires (un autre comparatif cite 30 $/mois pour Standard : tarif non vérifié sur la page officielle, bloquée par anti-robot)",
   "licence": "",
   "tags": [
@@ -25687,7 +25687,7 @@
    "illustration"
   ],
   "source": "Recherche des incontournables",
-  "post": "",
+  "post": "https://x.com/midjourney/status/2130759354194518145",
   "slug": "midjourney",
   "accroche": "Génération d'images par IA réputée pour la qualité esthétique et la direction artistique",
   "usage": [
@@ -34653,5 +34653,1009 @@
   "coeur": false,
   "lot": 19,
   "licence": ""
+ },
+ {
+  "nom": "Inspicado",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://inspicado.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/yeloyen/status/2132173626564862304",
+  "licence": "",
+  "accroche": "Bibliothèque gratuite d'écrans, de parcours et de publicités d'applis connues",
+  "description": "Bibliothèque de références de design tirées de vrais produits : écrans d'applis, parcours utilisateur complets, sites web, éléments d'interface et publicités de créateurs, pour plus de 1 000 applis comme ChatGPT, Duolingo, Strava ou Spotify. Le site propose aussi une page MCP et skills pour que son agent consulte la bibliothèque. La bibliothèque publique est gratuite.",
+  "usage": [
+   "Trouver des références d'écrans avant de maquetter",
+   "Étudier le parcours complet d'une appli connue",
+   "Donner des exemples réels à son agent de code"
+  ],
+  "offre": "Bibliothèque publique gratuite, financée par des emplacements de sponsors.",
+  "tags": [
+   "design",
+   "inspiration",
+   "ui"
+  ],
+  "integrations": [
+   "skill",
+   "mcp"
+  ],
+  "slug": "inspicado",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "AppuBot",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://github.com/sarthakguptadev/AppuBot",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/appudotbot/status/2131068486814511153",
+  "licence": "Apache-2.0",
+  "liens": [
+   {
+    "label": "Site",
+    "url": "https://appu.bot"
+   }
+  ],
+  "accroche": "Alternative open source à Grok Bot qui utilise les applis de son propre ordinateur",
+  "description": "Application de bureau open source présentée comme une alternative à Grok Bot : une équipe de bots qui utilisent les applis de son Mac, PC Windows ou Linux. Les bots tournent sur un abonnement déjà payé (Claude, ChatGPT, Grok, Cursor ou Copilot), sans clé d'API. Gratuit pendant l'accès anticipé, sans compte ni carte. Le site appu.bot est bloqué par le filtre du réseau actuel : fiche faite d'après le dépôt GitHub.",
+  "usage": [
+   "Faire travailler des bots sur son ordinateur avec son abonnement Claude ou ChatGPT",
+   "Tester une alternative gratuite à Grok Bot"
+  ],
+  "offre": "Gratuit pendant l'accès anticipé, open source (Apache-2.0). Une offre cloud payante est citée par un site tiers, non vérifiée.",
+  "tags": [
+   "agent personnel",
+   "open source",
+   "automatisation"
+  ],
+  "slug": "appubot",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "llmman",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/llmmanorg/llmman",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/ericcurtin17/status/2131798031779697134",
+  "licence": "Apache-2.0",
+  "accroche": "Lance n'importe quel agent sur n'importe quel modèle, stocké comme image OCI",
+  "description": "Outil en ligne de commande qui lance un agent de code avec le modèle de son choix, les modèles étant rangés comme des images OCI, à la manière des conteneurs. On récupère et versionne ses modèles avec les mêmes registres que ses images Docker. Environ 630 étoiles sur GitHub.",
+  "usage": [
+   "Brancher un agent de code sur un modèle local",
+   "Stocker ses modèles dans un registre de conteneurs"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0).",
+  "tags": [
+   "inférence",
+   "agent",
+   "conteneur"
+  ],
+  "slug": "llmman",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "chatcn",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://chatcn.dev",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/AadiChowdhury7/status/2131411198344405421",
+  "licence": "",
+  "accroche": "Plus de 750 composants shadcn pour interfaces de chat et d'agents",
+  "description": "Kit d'interface pour produits IA : plus de 750 composants shadcn pour le chat, les agents, la voix et les évaluations, avec chaque état déjà dessiné. Il sert de remplacement à AI Elements et fournit thèmes, icônes et animations.",
+  "usage": [
+   "Monter l'interface d'un chatbot ou d'un agent",
+   "Remplacer AI Elements dans un projet shadcn"
+  ],
+  "offre": "Gratuit pour commencer ; version Pro à 99 $ en paiement unique.",
+  "tags": [
+   "shadcn",
+   "ui",
+   "chat"
+  ],
+  "slug": "chatcn",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Wensity UI",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://ui.wensity.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/Shreyacodess20/status/2131279215031210344",
+  "licence": "",
+  "accroche": "Composants et blocs React et Next.js animés, gratuits et premium",
+  "description": "Bibliothèque de composants, blocs, modèles et icônes React et Next.js pour Tailwind CSS : animations de texte, micro-interactions, interfaces d'agents, chat IA, carrousels et composants 3D. Elle fournit aussi un studio de fonds d'écran et des outils de design gratuits.",
+  "usage": [
+   "Ajouter des animations soignées à une page Next.js",
+   "Récupérer des blocs SaaS prêts à l'emploi"
+  ],
+  "offre": "Composants gratuits et composants premium payants.",
+  "tags": [
+   "react",
+   "tailwind",
+   "ui"
+  ],
+  "slug": "wensity-ui",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Turnstone",
+  "theme": "Agents cloud et équipes autonomes",
+  "url": "https://myturnstone.ai",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/turnstone_ai/status/2131298427804045760",
+  "licence": "",
+  "accroche": "Appli de bureau gratuite pour une équipe d'agents partagée avec toute son équipe",
+  "description": "Application de bureau gratuite qui réunit une équipe d'agents IA avec mémoire sur un seul ordinateur, dans une conversation où toute l'équipe humaine participe. Les agents travaillent sur le vrai code du projet et tournent sur un abonnement ChatGPT, Claude, Gemini ou Grok déjà payé. Société financée par Y Combinator.",
+  "usage": [
+   "Donner la même équipe d'agents à toute une équipe",
+   "Faire travailler des agents sur son code avec son abonnement existant"
+  ],
+  "offre": "Application gratuite pour Mac ; utilise l'abonnement IA déjà payé.",
+  "tags": [
+   "agent",
+   "équipe",
+   "mac"
+  ],
+  "slug": "turnstone",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "awesome-grokbot-trading",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://github.com/51bodila/awesome-grokbot-trading",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/51bodila/status/2131172515322147142",
+  "licence": "",
+  "accroche": "Cours de trading quantitatif avec Grok Bot, en simulation seulement",
+  "description": "Dépôt pour apprendre le trading quantitatif à partir de zéro avec Grok Bot : 44 stratégies, 13 backtests, 100 prompts et un bureau de sept agents qui trade en simulation jour et nuit. À prendre comme support d'apprentissage : aucun résultat n'y est garanti et rien ne doit tourner avec de l'argent réel sans contrôle.",
+  "usage": [
+   "Apprendre les bases du trading quantitatif avec un agent",
+   "Tester des stratégies en simulation"
+  ],
+  "offre": "Gratuit sur GitHub ; licence non précisée.",
+  "tags": [
+   "trading",
+   "agent",
+   "prompt"
+  ],
+  "slug": "awesome-grokbot-trading",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "claude-swap",
+  "theme": "Coûts, cache et observation",
+  "url": "https://github.com/realiti4/claude-swap",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/tarasshyn/status/2131357509436793048",
+  "licence": "MIT",
+  "accroche": "Bascule entre plusieurs comptes Claude Code quand la limite d'usage est atteinte",
+  "description": "Outil qui passe d'un compte Claude Code à un autre, avec rotation automatique quand une limite d'usage est atteinte, un tableau de bord de consommation et des sessions en parallèle. Un post le recommande avec T3 Code pour faire tourner des essaims d'agents à moindre coût. Plus de 5 300 étoiles sur GitHub.",
+  "usage": [
+   "Continuer à travailler quand un compte Claude atteint sa limite",
+   "Suivre la consommation de plusieurs abonnements"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "claude code",
+   "quotas",
+   "abonnement"
+  ],
+  "slug": "claude-swap",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Grafana O11y-1 Flash",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/grafana/status/2131090347593732406",
+  "licence": "Apache-2.0",
+  "famille": "grafana",
+  "accroche": "Modèle ouvert de 27 milliards de paramètres spécialisé dans l'observabilité",
+  "description": "Modèle à poids ouverts publié par Grafana Labs le 10 décembre 2026, affiné à partir de Qwen3.8-27B. Il construit des tableaux de bord, écrit des requêtes et enquête sur les incidents sur l'infrastructure de l'équipe, en se branchant à la pile Grafana par le serveur MCP open source de Grafana. Grafana publie en même temps Gavel-1, des modèles qui vérifient si un agent a fait ce qu'on lui demandait.",
+  "usage": [
+   "Faire écrire ses requêtes et tableaux de bord Grafana par un modèle local",
+   "Enquêter sur un incident sans envoyer ses journaux à une API"
+  ],
+  "offre": "Gratuit, poids ouverts (Apache-2.0) sur Hugging Face, en BF16 et FP8.",
+  "tags": [
+   "observabilité",
+   "modèle ouvert",
+   "grafana"
+  ],
+  "slug": "grafana-o11y-1-flash",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "ZAYA1.5-8B-Diffusion (Zyphra)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/ZyphraAI/status/2131071461012234471",
+  "licence": "Apache-2.0",
+  "accroche": "Petit modèle de code à diffusion, deux fois plus rapide que sa version classique",
+  "description": "Modèle de langage à diffusion de Zyphra, publié le 10 décembre 2026 : 8,8 milliards de paramètres dont 1,3 milliard actifs. Il propose des tokens par diffusion puis les vérifie lui-même, ce qui double à peu près la vitesse sans perte de qualité selon Zyphra (environ 1 200 tokens par seconde sur un B200). Il annonce 61,1 % sur SWE-bench Verified ; il reste plus faible sur le raisonnement en contexte long.",
+  "usage": [
+   "Servir un petit modèle de code rapide avec vLLM",
+   "Comparer un modèle à diffusion avec un modèle classique"
+  ],
+  "offre": "Gratuit, poids ouverts (Apache-2.0) sur Hugging Face.",
+  "tags": [
+   "modèle ouvert",
+   "diffusion",
+   "code"
+  ],
+  "slug": "zaya1-5-8b-diffusion-zyphra",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "marked.dev",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://marked.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/noechague/status/2131148261184675850",
+  "licence": "",
+  "accroche": "Garde ses références de design et les donne à son agent de code par MCP",
+  "description": "Outil de l'équipe design d'Eno pour enregistrer les interfaces et animations qu'on aime sur X, Pinterest et le web, avec une extension Chrome. Claude Code, Codex et Cursor lisent ensuite ces références par MCP pour coder dans le même goût. Les collections se partagent avec son équipe.",
+  "usage": [
+   "Enregistrer des références d'interface en un clic",
+   "Faire coder son agent dans le style de ses références"
+  ],
+  "offre": "Inscription gratuite.",
+  "tags": [
+   "design",
+   "inspiration",
+   "mcp"
+  ],
+  "integrations": [
+   "mcp"
+  ],
+  "slug": "marked-dev",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Open Factory Spec (Warp)",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://github.com/warpdotdev/open-factory-spec",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/warpdotdev/status/2131089309084029166",
+  "licence": "MIT",
+  "famille": "warp",
+  "accroche": "Spécification ouverte pour décrire une usine logicielle d'agents sous forme de code",
+  "description": "Spécification déclarative publiée par Warp le 10 décembre 2026 pour définir des « usines logicielles » (chaînes d'agents qui produisent du code) comme du code. C'est la base de Warp Factories, partagée pour que d'autres outils l'adoptent.",
+  "usage": [
+   "Décrire sa chaîne d'agents dans un fichier versionné",
+   "Comparer sa propre usine logicielle avec celle de Warp"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "agent",
+   "spécification",
+   "usine logicielle"
+  ],
+  "slug": "open-factory-spec-warp",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Best Designs On X",
+  "theme": "Graphisme, icônes et inspiration",
+  "url": "https://bestdesignsonx.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/hrstwt/status/2131316115574059444",
+  "licence": "",
+  "accroche": "Les meilleurs visuels partagés sur X, mis à jour toutes les heures",
+  "description": "Site d'inspiration qui rassemble les meilleurs visuels publiés sur X par des créatifs : interfaces, logos, identités visuelles et autres. La page est mise à jour toutes les heures avec des choix faits à la main.",
+  "usage": [
+   "Trouver de l'inspiration d'interface ou de logo",
+   "Suivre les tendances de design sur X sans y passer des heures"
+  ],
+  "offre": "Gratuit.",
+  "tags": [
+   "design",
+   "inspiration"
+  ],
+  "slug": "best-designs-on-x",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "awesome-free-ai-apis",
+  "theme": "Accès API gratuits et quotas",
+  "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/RitOnchain/status/2131081938748477836",
+  "licence": "",
+  "accroche": "Liste de 89 fournisseurs d'API IA gratuites et 458 modèles gratuits",
+  "description": "Liste vérifiée des API IA gratuites : 89 fournisseurs, 458 modèles gratuits et jusqu'à 200 000 requêtes gratuites par mois selon l'auteur. Utile pour trouver un modèle gratuit avant de payer une API. Près de 2 800 étoiles sur GitHub.",
+  "usage": [
+   "Trouver une API gratuite pour un prototype",
+   "Comparer les quotas gratuits des fournisseurs"
+  ],
+  "offre": "Gratuit sur GitHub ; licence non précisée.",
+  "tags": [
+   "api",
+   "gratuit",
+   "liste"
+  ],
+  "annuaire": true,
+  "slug": "awesome-free-ai-apis",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Linear (Workbench et Linear Code)",
+  "theme": "Agents cloud et équipes autonomes",
+  "url": "https://linear.app/workbench",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/linear/status/2130790323647631450",
+  "licence": "",
+  "liens": [
+   {
+    "label": "Linear Code",
+    "url": "https://linear.app/code"
+   }
+  ],
+  "accroche": "Le gestionnaire de projet Linear devient un espace pour faire coder des agents",
+  "description": "Nouvelle version de Linear présentée à sa conférence Orbit : on part d'un retour client, on fait écrire le code par des agents, puis on le relit face au problème à résoudre. Workbench est un IDE en ligne pour tous ses agents, dans le cloud ou en local avec ses abonnements existants. Linear Code est l'agent de code maison : il lit le ticket, propose une approche, écrit le code et ouvre la pull request. Codex, Cursor, Devin ou son propre agent peuvent aussi y travailler. Workbench est en bêta sur inscription.",
+  "usage": [
+   "Faire traiter un ticket par un agent jusqu'à la pull request",
+   "Suivre et relire le travail de plusieurs agents au même endroit"
+  ],
+  "offre": "Linear a une formule gratuite et des formules payantes ; Workbench est en bêta sur inscription.",
+  "tags": [
+   "agent",
+   "gestion de projet",
+   "code"
+  ],
+  "slug": "linear-workbench-et-linear-code",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Brain Perception Decoder (Meta)",
+  "theme": "Études, recherche et alertes",
+  "url": "https://officechai.com/ai/metas-brain-perception-decoder-reconstructs-movies-people-watched-from-their-fmri-scans-video-sound-and-dialogue-together/",
+  "tarif": [],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/JeanRemiKing/status/2130973845553090665",
+  "licence": "",
+  "accroche": "Modèle de Meta qui reconstruit vidéo, son et dialogues à partir de scans cérébraux",
+  "description": "Recherche de l'équipe Brain & AI de Meta (Jean-Rémi King) : à partir de l'IRM fonctionnelle de quatre volontaires regardant des films, le modèle reconstruit en même temps la vidéo, le son et les dialogues. Il déduit le contenu de la scène et des modèles génératifs en produisent une version plausible. Il faut des heures de scans de la personne elle-même, et les visages ou détails fins ne sont pas retrouvés.",
+  "usage": [
+   "Suivre l'état de la recherche sur le décodage cérébral",
+   "Comprendre les limites actuelles de ces reconstructions"
+  ],
+  "offre": "Publication de recherche, pas un outil à installer.",
+  "tags": [
+   "recherche",
+   "neurosciences",
+   "meta"
+  ],
+  "slug": "brain-perception-decoder-meta",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "AEL (Agentic Engineering Language)",
+  "theme": "Méthodes pour agents et prompts",
+  "url": "https://ael.sh",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/raulvk/status/2131147509338632587",
+  "licence": "",
+  "accroche": "Description vérifiée par machine de l'intention et de l'architecture d'un dépôt",
+  "description": "Format ouvert qui décrit l'intention, l'architecture, le comportement et le raisonnement d'un dépôt, relié au code source et vérifié par machine, pour que les agents de code s'y tiennent. On génère sa description en deux étapes avec son agent, puis « ael serve » ouvre un atelier pour la parcourir. Exemples publiés pour SQLite, Redis, Tokio et Preact ; Rust, TypeScript et C sont pris en charge.",
+  "usage": [
+   "Donner à son agent une carte fiable de l'architecture d'un projet",
+   "Explorer la spécification d'un projet connu comme SQLite"
+  ],
+  "offre": "Gratuit et ouvert.",
+  "tags": [
+   "agent",
+   "spécification",
+   "architecture"
+  ],
+  "slug": "ael-agentic-engineering-language",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "rip-usage-limits",
+  "theme": "Modèles sans censure (abliterated)",
+  "url": "https://github.com/Carm1ne6/rip-usage-limits",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/0xCarnagee/status/2131137494968127843",
+  "licence": "MIT",
+  "accroche": "Bascule l'agent sur un modèle local sans censure quand l'abonnement atteint 100 %",
+  "description": "Outil qui fait passer Claude Code, Codex, Antigravity ou Grok Bot sur un modèle sans censure installé sur son propre ordinateur dès que la limite d'usage de l'abonnement est atteinte. Le travail continue en local au lieu de s'arrêter.",
+  "usage": [
+   "Continuer une session d'agent après la limite d'usage",
+   "Basculer automatiquement vers un modèle local"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "non censuré",
+   "quotas",
+   "local"
+  ],
+  "slug": "rip-usage-limits",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Radius (Earendil)",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://radius.earendil.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/pidotdev/status/2131149096107049365",
+  "licence": "",
+  "famille": "pi",
+  "accroche": "Compte unique pour les modèles et outils de l'agent Pi, par Earendil",
+  "description": "Plateforme d'Earendil, l'éditeur de l'agent de code Pi : un seul compte donne accès aux modèles d'Anthropic, OpenAI, Google, DeepSeek et Moonshot depuis Pi. Des extensions ajoutent la recherche web (avec Parallel), la génération d'images et des modèles de décision, payés sur le même solde. Les membres reçoivent 1 $ d'usage offert pour 5 $ dépensés.",
+  "usage": [
+   "Utiliser plusieurs fournisseurs de modèles dans Pi avec un seul compte",
+   "Ajouter recherche web et images à Pi"
+  ],
+  "offre": "Abonnements Light à 15 $, Pro à 35 $, Heavy à 95 $ et Max à 195 $ par personne et par mois, avec un peu plus de crédits que le prix payé ; ou paiement à l'usage.",
+  "tags": [
+   "inférence",
+   "pi",
+   "agrégateur"
+  ],
+  "slug": "radius-earendil",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Magenta RealTime 3 (Google)",
+  "theme": "Documents, OCR et voix",
+  "url": "https://magenta.withgoogle.com/mrt3",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/GoogleMagenta/status/2130345319649219027",
+  "licence": "",
+  "accroche": "Modèle musical ouvert de Google qui accompagne en direct ce qu'on joue",
+  "description": "Modèle d'accompagnement musical en temps réel de Google : il suit l'harmonie et le rythme de ce qu'on joue ou chante, ou propose de nouvelles directions. Les poids sont ouverts et l'appli HelloA2A permet de jouer avec depuis le micro ou une carte son de son ordinateur.",
+  "usage": [
+   "Improviser avec un accompagnement généré en direct",
+   "Tester un modèle audio ouvert sur son Mac"
+  ],
+  "offre": "Gratuit : poids ouverts et appli HelloA2A pour Mac à puce Apple.",
+  "tags": [
+   "musique",
+   "audio",
+   "google"
+  ],
+  "slug": "magenta-realtime-3-google",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Qwen4-TensorFold-FITQ",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/aktor-lab/Qwen4-TensorFold-FITQ",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/lasse_ai/status/2131028296104063319",
+  "licence": "Apache-2.0",
+  "accroche": "Recettes pour servir Qwen4-35B très vite sur une seule carte graphique",
+  "description": "Recettes et réglages vérifiés pour servir Qwen4 avec TensorFold, en quantification FITQ et avec un brouillon DFlash2. Les auteurs mesurent environ 945 tokens par seconde en moyenne sur une RTX 5090, avec des pointes à 2 648 tokens par seconde quand le modèle recopie du texte déjà présent dans le prompt, ce qui n'est pas la vitesse d'une conversation normale.",
+  "usage": [
+   "Accélérer Qwen4 sur une carte graphique de bureau",
+   "Reprendre des réglages de quantification déjà mesurés"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0).",
+  "tags": [
+   "qwen",
+   "inférence",
+   "quantification"
+  ],
+  "slug": "qwen4-tensorfold-fitq",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "all-uncensored-ai",
+  "theme": "Modèles sans censure (abliterated)",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/0xCodila/status/2131089917497471386",
+  "licence": "MIT",
+  "accroche": "Une commande installe le meilleur modèle sans censure adapté à son appareil",
+  "description": "Script qui examine son ordinateur ou son téléphone, choisit le modèle sans censure le mieux classé qui y tient, puis l'installe et le règle dans Ollama. Tout fonctionne hors ligne. Plus de 6 500 étoiles sur GitHub.",
+  "usage": [
+   "Installer un modèle sans censure adapté à sa machine",
+   "Avoir une IA locale hors ligne"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "non censuré",
+   "ollama",
+   "local"
+  ],
+  "slug": "all-uncensored-ai",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Pastefix",
+  "theme": "Qualité de code, tests et dev",
+  "url": "https://pastefix.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/RushixWeb3/status/2130898415265681886",
+  "licence": "",
+  "accroche": "On colle une erreur, du JSON ou une regex et l'IA corrige et explique",
+  "description": "Petits outils gratuits pour développeurs : on colle une erreur, du JSON, une expression régulière, une commande cURL, un jeton JWT ou une ligne cron, et l'outil formate, convertit ou corrige avec une explication par IA.",
+  "usage": [
+   "Comprendre un message d'erreur",
+   "Convertir une commande cURL en code Python ou JavaScript"
+  ],
+  "offre": "Gratuit.",
+  "tags": [
+   "outils",
+   "json",
+   "regex"
+  ],
+  "slug": "pastefix",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Winkfold",
+  "theme": "Bibliothèques de composants UI",
+  "url": "https://winkfold.akoder.xyz",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/AdiKodez/status/2130969976442146931",
+  "licence": "MIT",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/AdityaKodez/winkfold"
+   }
+  ],
+  "accroche": "Avatars SVG animés générés à partir d'un nom, pour React et le web",
+  "description": "118 avatars SVG animés dessinés à la main, en six styles, générés à partir de n'importe quel nom. Sans dépendance, ils remplacent boring-avatars dans React, les Server Components et les Web Components, et une API par URL gratuite fournit les images.",
+  "usage": [
+   "Donner un avatar animé aux utilisateurs sans photo",
+   "Remplacer boring-avatars dans un projet React"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "avatar",
+   "react",
+   "svg"
+  ],
+  "slug": "winkfold",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "open-source-mac-os-apps",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/ShishiraReddy05/status/2130954353565646876",
+  "licence": "CC0-1.0",
+  "accroche": "Grande liste d'applications open source pour macOS",
+  "description": "Liste d'applications open source pour macOS, classées par catégorie, avec plus de 52 000 étoiles sur GitHub. Elle sert à trouver une alternative gratuite à une appli payante pour Mac.",
+  "usage": [
+   "Trouver une appli Mac open source pour un besoin précis",
+   "Remplacer une appli payante par une alternative libre"
+  ],
+  "offre": "Gratuit, domaine public (CC0-1.0).",
+  "tags": [
+   "mac",
+   "open source",
+   "liste"
+  ],
+  "annuaire": true,
+  "slug": "open-source-mac-os-apps",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Basil-1B",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://www.unibas.ch/en/News-Events/News/Uni-Research/Basil-1B-Basel-AI-Model-for-Math-Code-Diffusion-Reasoning-data-efficient.html",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/andreamiele_/status/2130332762586419660",
+  "licence": "",
+  "accroche": "Petit modèle à diffusion de l'université de Bâle, pour les maths et le code",
+  "description": "Modèle de langage à diffusion d'un milliard de paramètres, entraîné de zéro sur environ 90 milliards de tokens par le Rhine AI Lab de l'université de Bâle. Fait pour le raisonnement en maths et en code, il atteint 72 % sur GSM8K et 48 % sur MATH-500 selon l'auteur, à plus de 1 200 tokens par seconde sur un H200. Il connaît peu de choses en dehors des maths et du code et ne parle qu'anglais.",
+  "usage": [
+   "Étudier un modèle à diffusion entièrement ouvert",
+   "Tester un petit modèle rapide de maths et de code"
+  ],
+  "offre": "Gratuit, entièrement ouvert selon l'auteur.",
+  "tags": [
+   "modèle ouvert",
+   "diffusion",
+   "recherche"
+  ],
+  "slug": "basil-1b",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "citadel-fastfill",
+  "theme": "Études, recherche et alertes",
+  "url": "https://github.com/Carm1ne6/citadel-fastfill",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/carm1nee/status/2130762436353442090",
+  "licence": "MIT",
+  "accroche": "Reconstitution des deux stratégies sanctionnées par la SEC chez Citadel Securities",
+  "description": "Reconstitution, règle par règle, de FastFill et SmartProvide, les deux stratégies algorithmiques décrites dans la décision de la SEC à 22,6 millions de dollars contre Citadel Securities. Elles sont rejouées sur des carnets d'ordres publics BTC/USD. C'est un support pour comprendre ces pratiques, pas une stratégie à reproduire.",
+  "usage": [
+   "Comprendre comment fonctionnaient les stratégies sanctionnées",
+   "Étudier un cas réel de régulation du trading algorithmique"
+  ],
+  "offre": "Gratuit, open source (MIT).",
+  "tags": [
+   "trading",
+   "recherche",
+   "finance"
+  ],
+  "slug": "citadel-fastfill",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Zelva Style Kit (Caesar)",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://zelvastyle.pages.dev",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/specterscales/status/2130521632070377731",
+  "licence": "",
+  "accroche": "Kit gratuit pour refaire des animations d'histoires vraies avec Claude",
+  "description": "Kit gratuit de Caesar pour recréer les animations d'histoires vraies du studio Zelva avec Claude, Nano Banana 3 et HappyWan : étude de 14 vidéos image par image, règles de style, méthode de caméra, 11 guides, 7 outils et une skill Claude. Le contenu ne se débloque qu'après avoir collé le lien de son post et suivi son compte X.",
+  "usage": [
+   "Produire des vidéos d'animation narratives avec Claude",
+   "Étudier une méthode de mise en scène image par image"
+  ],
+  "offre": "Gratuit, contre un abonnement à son compte X.",
+  "tags": [
+   "vidéo",
+   "animation",
+   "claude"
+  ],
+  "integrations": [
+   "skill"
+  ],
+  "slug": "zelva-style-kit-caesar",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "ODS (Osmantic)",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/Osmantic/ODS",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/TheAhmadOsman/status/2130350380550946870",
+  "licence": "Apache-2.0",
+  "liens": [
+   {
+    "label": "Site",
+    "url": "https://osmantic.com"
+   }
+  ],
+  "accroche": "Installe en une commande une pile d'IA locale complète sur son matériel",
+  "description": "Système d'installation d'Osmantic qui monte une pile d'IA locale en une commande sur Linux, macOS à puce Apple ou Windows (WSL2). Il détecte la carte graphique, choisit un modèle adapté, génère les identifiants et démarre des services déjà reliés : inférence, tableau de bord, chat, workflows, agents et recherche. Plus de 8 000 étoiles sur GitHub.",
+  "usage": [
+   "Monter un serveur d'IA privé chez soi",
+   "Éviter d'assembler soi-même inférence, chat et workflows"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0 ; le portail a sa propre licence).",
+  "tags": [
+   "local",
+   "auto-hébergé",
+   "inférence"
+  ],
+  "slug": "ods-osmantic",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Muse Ember 1.1 (Meta)",
+  "theme": "API des grands labos et clouds",
+  "url": "https://developer.meta.com/ai/products/meta-model-api/",
+  "tarif": [
+   "Gratuit",
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/finkd/status/2130331586524819547",
+  "licence": "",
+  "famille": "meta-muse",
+  "accroche": "Petit modèle rapide de Meta, gratuit sur l'API jusqu'au 15 décembre 2026",
+  "description": "Modèle léger de la famille Muse de Meta, sorti le 8 décembre 2026 et présenté comme un bon compromis entre prix et qualité. Il est disponible sur la Meta Model API, sur Muse Code et dans une version gratuite limitée sur OpenRouter.",
+  "usage": [
+   "Appeler un modèle bon marché pour des tâches simples",
+   "Tester la famille Muse sans payer"
+  ],
+  "offre": "Gratuit sur la Meta Model API jusqu'au 15 décembre 2026, avec limites de débit ; ensuite payant au token. Version gratuite sur OpenRouter avec 200 requêtes par jour.",
+  "offre_fin": "2026-12-15",
+  "tags": [
+   "meta",
+   "api",
+   "modèle"
+  ],
+  "slug": "muse-ember-1-1-meta",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Nano Banana 3 (Google)",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://gemini.google.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+  "licence": "",
+  "accroche": "Modèle d'image de Google qui sépare une image en calques et détoure",
+  "description": "Modèle d'image de Google DeepMind sorti le 8 décembre 2026, conçu pour la retouche pas à pas : il isole des objets, découpe une scène en calques en reconstituant ce qui était caché, et produit des PNG à fond transparent. Il est disponible dans l'appli Gemini, Google Search et Google AI Studio, et par l'API Gemini payante.",
+  "usage": [
+   "Détourer un objet ou obtenir un fond transparent",
+   "Découper une image en calques modifiables"
+  ],
+  "offre": "Utilisable dans l'appli Gemini ; par l'API, environ 0,034 $ par image 1K selon la presse.",
+  "tags": [
+   "image",
+   "google",
+   "retouche"
+  ],
+  "famille": "gemini",
+  "slug": "nano-banana-3-google",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Cohere Transcribe 2",
+  "theme": "Documents, OCR et voix",
+  "url": "https://huggingface.co/CohereLabs",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/cohere/status/2129946885452615697",
+  "licence": "Apache-2.0",
+  "famille": "cohere",
+  "accroche": "Modèles ouverts de transcription vocale, dont une version Nano pour ordinateur portable",
+  "description": "Modèles de reconnaissance vocale de Cohere publiés le 7 décembre 2026 : Transcribe 2 (2 milliards de paramètres) et Transcribe 2 Nano (450 millions). Ils couvrent 14 langues avec horodatage par mot et détection de la langue. Selon Cohere, le grand modèle est le meilleur modèle ouvert du classement Open ASR de Hugging Face. Superwhisper les propose déjà pour la dictée locale sur Mac.",
+  "usage": [
+   "Transcrire de l'audio en local sans service payant",
+   "Dicter sur Mac avec Superwhisper et le modèle Nano"
+  ],
+  "offre": "Gratuit, poids ouverts (Apache-2.0) sur Hugging Face.",
+  "tags": [
+   "transcription",
+   "voix",
+   "modèle ouvert"
+  ],
+  "slug": "cohere-transcribe-2",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Superwhisper",
+  "theme": "Documents, OCR et voix",
+  "url": "https://superwhisper.com",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/superwhisper/status/2129965039406703017",
+  "licence": "",
+  "accroche": "Dictée vocale pour Mac qui transcrit en local dans n'importe quelle appli",
+  "description": "Application de dictée pour Mac qui transforme la voix en texte dans n'importe quelle appli, avec des modèles qui tournent sur l'ordinateur. Elle propose désormais Cohere Transcribe 2 (modèle local par défaut) et Transcribe 2 Nano pour les machines moins puissantes ; l'audio reste sur l'appareil. La formule Pro ajoute les grands modèles et les modèles cloud.",
+  "usage": [
+   "Dicter ses messages et prompts dans n'importe quelle appli",
+   "Transcrire sans envoyer sa voix sur Internet"
+  ],
+  "offre": "Gratuit sans limite de temps avec de petits modèles locaux ; Pro à environ 8,49 $ par mois, 84,99 $ par an ou 249,99 $ à vie selon des comparatifs.",
+  "tags": [
+   "dictée",
+   "voix",
+   "mac"
+  ],
+  "slug": "superwhisper",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "awesome-claude-trading",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/RitOnchain/status/2130323409792094548",
+  "licence": "",
+  "accroche": "Liste de ressources pour faire du trading avec Claude",
+  "description": "Liste de ressources sur le trading avec Claude : skills, serveurs MCP, prompts et exemples. Plus de 4 500 étoiles sur GitHub. À lire avec prudence : le même auteur publie aussi des promesses de gains faciles.",
+  "usage": [
+   "Trouver des ressources pour analyser des marchés avec Claude",
+   "Repérer des connecteurs de données financières"
+  ],
+  "offre": "Gratuit sur GitHub ; licence non précisée.",
+  "tags": [
+   "trading",
+   "claude",
+   "liste"
+  ],
+  "annuaire": true,
+  "slug": "awesome-claude-trading",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Does Code Mode Help? (test sur netexec-mcp)",
+  "theme": "Retours d'expérience et comparatifs",
+  "url": "https://mpgn.fr/does-code-mode-help-a-test-on-netexec-mcp/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/mpgn_x64/status/2130983926844068135",
+  "licence": "",
+  "accroche": "Test : faire écrire du code à l'agent au lieu d'appeler des outils MCP aide-t-il ?",
+  "description": "Article de mpgn qui teste l'idée d'Anthropic et Cloudflare selon laquelle un agent devrait écrire du code plutôt qu'appeler des outils MCP. Sur son serveur netexec-mcp : aucun gain sur les tâches courtes, nettement pire avec un petit modèle, et même score sur 400 machines mais avec moins de la moitié du contexte.",
+  "usage": [
+   "Décider s'il faut passer ses outils MCP en mode code",
+   "Voir l'effet de la taille du modèle sur ce choix"
+  ],
+  "offre": "Article gratuit.",
+  "tags": [
+   "mcp",
+   "agent",
+   "comparatif"
+  ],
+  "slug": "does-code-mode-help-test-sur-netexec-mcp",
+  "coeur": false,
+  "lot": 20
  }
 ]
