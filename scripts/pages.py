@@ -9,18 +9,48 @@ et skills/search-ai-library.zip (la skill à télécharger depuis agents.html).
 """
 import html
 import json
+import re
 import shutil
 import zipfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://oradixx.github.io/AI-library/"
+
+
+def retirer_promotion(e, aujourdhui):
+    """Même règle que retirerPromotion dans app.js, avant les familles, le JSON-LD et les exports."""
+    fin = e.get("offre_fin")
+    if not fin or fin >= aujourdhui:
+        return
+    tarifs = [t for t in (e.get("tarif") or []) if t in ("Payant", "Freemium", "Open source")]
+    if e["slug"] == "manicule" and fin == "2027-02-01":  # abonnement explicite après la période gratuite
+        tarifs = ["Payant"]
+    e["tarif"] = tarifs
+    e["offre"] = ""
+    e["liens"] = [l for l in e.get("liens", []) if not re.match(r"(offre|s'inscrire)\b", l["label"], re.I)]
+    if any(t != "Open source" for t in tarifs):
+        e["accroche"] = e.get("description", "")
+    else:
+        date = datetime.strptime(fin, "%Y-%m-%d").strftime("%d/%m/%Y")
+        e.update(offre_echue=True, accroche=f"La date limite du {date} est passée.", description="", usage=[])
+
+
+def libelles(e):
+    source = e.get("tarif") or []
+    tarifs = [t for t in source if t != "Open source"]
+    if not tarifs:
+        tarifs.append("Offre à revérifier" if e.get("offre_echue") else "Tarif à vérifier")
+    if "Open source" in source:
+        tarifs.append("Open source")
+    return tarifs
+
+
 DATA = json.loads((ROOT / "data/outils.json").read_text())
-# Offre datée (promotion, crédits ponctuels) : passé « offre_fin » (AAAA-MM-JJ), elle n'est plus publiée.
-_AUJOURDHUI = __import__("datetime").date.today().isoformat()
+_AUJOURDHUI = datetime.now(timezone.utc).date().isoformat()
 for _e in DATA:
-    if _e.get("offre_fin") and _e["offre_fin"] < _AUJOURDHUI:
-        _e["offre"] = ""
+    retirer_promotion(_e, _AUJOURDHUI)
 RAYONS = json.loads((ROOT / "data/rayons.json").read_text())
 MEDIAS = json.loads((ROOT / "data/medias.json").read_text()) if (ROOT / "data/medias.json").exists() else {}
 
@@ -72,7 +102,7 @@ def corps(e):
     p = PAR_SLUG.get(e.get("famille") or "")
     if p:
         out.append(f'<p>Fait partie de <a href="../{h(p["slug"])}/">{h(p["nom"])}</a>.</p>')
-    if e.get("description"):
+    if e.get("description") and e["description"] != e.get("accroche"):
         out.append(f"<h2>À quoi ça sert</h2><p>{h(e['description'])}</p>")
     if e.get("usage"):
         out.append("<h2>Cas d'usage</h2><ul>" + "".join(f"<li>{h(u)}</li>" for u in e["usage"]) + "</ul>")
@@ -98,7 +128,7 @@ def jsonld(e, url, lecture):
         d["applicationCategory"] = e.get("theme", "")
         if e.get("url"):
             d["sameAs"] = e["url"]
-        if "Gratuit" in (e.get("tarif") or []) or "Open source" in (e.get("tarif") or []):
+        if "Gratuit" in (e.get("tarif") or []):
             d["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
         if e.get("licence"):
             d["license"] = e["licence"]
@@ -110,7 +140,7 @@ LLMS = """# AI library
 
 > Bibliothèque française d'environ {n} outils IA : agents, modèles, API et offres gratuites ou étudiantes, hébergement,
 > outils pour construire, design, skills et lectures. Chaque outil a une fiche : description, cas d'usage, offre réelle
-> (quotas, conditions), licence et tarifs (Gratuit, Open source, Étudiant, Crédits, Essai, Freemium, Payant).
+> (quotas, conditions), licence (dont Open source), tarifs et conditions (Gratuit, Étudiant, Crédits, Essai, Freemium, Payant).
 
 Les cas d'usage ont été rédigés avec une IA et les offres gratuites changent souvent : vérifier sur le site officiel.
 Fiche d'un outil pour un humain : {base}#outil=<slug>.
@@ -154,7 +184,7 @@ def llms():
             lignes += ["", f"### {t}", ""]
             for e in outils:
                 accroche = (e.get("accroche") or e.get("description") or "").rstrip(".")
-                tarif = ", ".join(e.get("tarif") or []) or "tarif non précisé"
+                tarif = ", ".join(libelles(e))
                 lien = f" {e['url']}" if e.get("url") else ""
                 fam = f" Déclinaison de {PAR_SLUG[e['famille']]['nom']}." if e.get("famille") in PAR_SLUG else ""
                 ann = "[Annuaire] " if e.get("annuaire") else ""
@@ -192,10 +222,12 @@ def main():
     h = html.escape
     for e in DATA:
         img = (MEDIAS.get(e["slug"]) or {}).get("image") or e.get("image_post") or ""
+        if e.get("offre_echue"):
+            img = ""
         url = f"{BASE}outil/{e['slug']}/"
         rayon = rayon_de.get(e.get("theme"), "")
         lecture = bool(e.get("article")) or rayon == "Lire et apprendre"
-        pills = ["Annuaire"] * bool(e.get("annuaire")) + list(e.get("tarif") or []) + [INTEG[k] for k in e.get("integrations", [])] + ([e["licence"]] if e.get("licence") else [])
+        pills = ["Annuaire"] * bool(e.get("annuaire")) + libelles(e) + [INTEG[k] for k in e.get("integrations", [])] + ([e["licence"]] if e.get("licence") else [])
         page = PAGE.format(
             titre=h(e["nom"]),
             desc=h(e.get("accroche") or e.get("description") or "Fiche de la bibliothèque AI library"),

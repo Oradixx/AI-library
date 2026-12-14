@@ -2,7 +2,7 @@
 
 > Bibliothèque française d'environ 1244 outils IA : agents, modèles, API et offres gratuites ou étudiantes, hébergement,
 > outils pour construire, design, skills et lectures. Chaque outil a une fiche : description, cas d'usage, offre réelle
-> (quotas, conditions), licence et tarifs (Gratuit, Open source, Étudiant, Crédits, Essai, Freemium, Payant).
+> (quotas, conditions), licence (dont Open source), tarifs et conditions (Gratuit, Étudiant, Crédits, Essai, Freemium, Payant).
 
 Les cas d'usage ont été rédigés avec une IA et les offres gratuites changent souvent : vérifier sur le site officiel.
 Fiche d'un outil pour un humain : https://oradixx.github.io/AI-library/#outil=<slug>.

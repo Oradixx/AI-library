@@ -495,7 +495,7 @@ main:focus { outline: none; }
 .vedettes .thumb { width: 112px; height: 63px; }
 .vedettes .coeur-mark { display: none; }
 .coeur-mark { white-space: nowrap; margin-left: 6px; color: var(--or-clair); font: 500 0.85rem var(--sc); letter-spacing: 0.04em; }
-/* Produit qui regroupe ses offres et extensions : la mention reste visible même quand les pastilles sont masquées. */
+/* Produit qui regroupe ses offres et extensions. */
 .famille-mark { white-space: nowrap; margin-left: 6px; color: var(--lin-2); font-size: 0.85rem; }
 .fiche .famille { margin: -4px 0 10px; color: var(--lin-2); }
 /* Annuaire ou liste qui renvoie vers d'autres outils : petite étiquette encadrée, pour ne pas le confondre avec un outil. */
@@ -513,7 +513,7 @@ main:focus { outline: none; }
   font: 700 1.25rem/1 var(--sc);
 }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.entry .tags { justify-content: flex-end; }
+.entry .tags { justify-content: flex-end; max-width: 15rem; }
 
 .pill {
   padding: 2px 9px;
@@ -522,7 +522,7 @@ main:focus { outline: none; }
   color: var(--lin-2);
   font-size: 0.8rem;
   font-weight: 500;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 .t-Gratuit { color: #a7d39a; }
 .t-Open-source { color: var(--or-clair); }
@@ -782,5 +782,5 @@ footer p { max-width: 58ch; margin: 0; color: var(--lin-3); font-size: 0.92rem; 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
-.chapitre .entry .tags { display: none; }
+.chapitre .entry .tags { grid-column: 2; justify-content: flex-start; }
 .chapitre .entry a { grid-template-columns: 40px minmax(0, 1fr); }
