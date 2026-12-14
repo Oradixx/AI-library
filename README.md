@@ -10,7 +10,7 @@ Bibliothèque en ligne d'outils tech, design et agents IA, d'API et de routeurs,
 - Comparaison de deux outils : depuis une fiche, « Comparer avec » propose les outils du même thème (ou du même rayon) et les aligne ligne par ligne. Lien direct : `#outil=<slug>&avec=<slug>`.
 - Rayons en chapitres : un rayon s'ouvre sur son sommaire (un chapitre par thème, ses trois meilleurs titres, « Ouvrir le chapitre »). L'onglet « Tout » (`#rayon=…&theme=*`) garde la liste complète ; une recherche ou un filtre affiche directement les résultats.
 - Les modèles et services non censurés ou abliterated sont regroupés dans le thème « Modèles sans censure (abliterated) », avec le tag `non censuré` (et `18+` pour les contenus adultes).
-- Ma pile : « Mettre de côté » dans une fiche range l'outil dans une pile gardée dans le navigateur (localStorage, rien n'est envoyé). La pile se partage par lien (`#pile=a,b,c`, ouvert en lecture avec « Tout ajouter à ma pile ») et se copie en Markdown.
+- « Mettre de côté » dans une fiche ajoute l’outil à « Ma pile », conservée dans ce navigateur. La recherche et les filtres s’appliquent aux fiches de la pile, présentées par défaut dans l’ordre d’ajout. Le lien de partage (`#pile=a,b,c`), la copie en Markdown et « Tout ajouter à ma pile » portent toujours sur la pile entière, même si un filtre masque certaines fiches.
 - Recherche : les noms qui correspondent passent en tête (« Meilleurs résultats ») ; tirets et points valent des espaces ; un mot de 1 ou 2 lettres ne compte qu'en début de mot.
 - Fiche d'un outil payant ou freemium : « Alternatives gratuites » du même thème. « Signaler une erreur » ouvre un formulaire GitHub pré-rempli.
 - Les outils écartés sont masqués par défaut (« Plus de filtres »).
