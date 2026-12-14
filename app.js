@@ -29,7 +29,7 @@ const UI = {
     voirTous: (n) => `Voir les ${n} outils`, dansBib: (n) => `${n} ${n > 1 ? "outils" : "outil"} dans la bibliothèque.`,
     aucun: (ou, quoi) => `Aucun outil ne correspond${ou}${quoi}.`, ouRayon: " dans ce rayon", ouNouv: " parmi les nouveautés",
     quoiQ: (q) => ` à la recherche « ${q} »`, quoiF: (n, l) => ` avec ${n > 1 ? "les filtres" : "le filtre"} ${l}`,
-    partout: (q, n) => `Chercher « ${q} » dans toute la bibliothèque (${n})`, effacer: "Retirer les filtres", chapitres: "Chapitres",
+    partout: (n) => `Chercher partout (${n})`, effacer: "Retirer les filtres", chapitres: "Chapitres",
     resultats: "Résultats", sommaire: "Sommaire", tout: "Tout", ouvrir: "Ouvrir le chapitre", ouvrirN: (n) => `Ouvrir le chapitre (${n})`,
     retourSel: "Revenir à la sélection", dansRayon: (n, r) => `${n} dans ${r}`, enChap: (n, r, k) => `${n} dans ${r}, en ${k}`,
     meilleurs: "Meilleurs résultats", pileP: "Pile partagée", pileTxtP: "Une sélection envoyée par quelqu'un. Votre propre pile n'est pas modifiée.",
@@ -63,7 +63,7 @@ const UI = {
     voirTous: (n) => `See all ${plural(n, "outil")}`, dansBib: (n) => `${plural(n, "outil")} in the library.`,
     aucun: (ou, quoi) => `No tool matches${ou}${quoi}.`, ouRayon: " in this shelf", ouNouv: " among the new tools",
     quoiQ: (q) => ` for “${q}”`, quoiF: (n, l) => ` with the ${l} ${n > 1 ? "filters" : "filter"}`,
-    partout: (q, n) => `Search “${q}” across the whole library (${n})`, effacer: "Clear filters", chapitres: "Chapters",
+    partout: (n) => `Search everywhere (${n})`, effacer: "Clear filters", chapitres: "Chapters",
     resultats: "Results", sommaire: "Contents", tout: "All", ouvrir: "Open chapter", ouvrirN: (n) => `Open chapter (${n})`,
     retourSel: "Back to the selection", dansRayon: (n, r) => `${n} in ${r}`, enChap: (n, r, k) => `${n} in ${r}, in ${k}`,
     meilleurs: "Best matches", pileP: "Shared stack", pileTxtP: "A selection sent by someone. Your own stack is not changed.",
@@ -400,7 +400,7 @@ function emptyState(where) {
   const what = (state.q ? t("quoiQ", state.q) : "") + (filters.length ? t("quoiF", filters.length, joinList(filters)) : "");
   const ailleurs = where && state.q ? grouper(filtered(true)).length : 0;
   return `<div class="empty"><p>${esc(t("aucun", where, what))}</p>
-    ${ailleurs ? `<button class="link-btn" type="button" data-partout>${esc(t("partout", state.q, ailleurs))}</button> ` : ""}<button class="link-btn" type="button" data-clear>${t("effacer")}</button></div>`;
+    ${ailleurs ? `<button class="link-btn" type="button" data-partout>${esc(t("partout", ailleurs))}</button>` : ""}<button class="link-btn" type="button" data-clear>${t("effacer")}</button></div>`;
 }
 
 // Un rayon s'ouvre sur son sommaire : un chapitre par thème, avec ses meilleurs titres, plutôt qu'une liste de 150 lignes.
