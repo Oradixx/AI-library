@@ -35657,5 +35657,62 @@
   "slug": "does-code-mode-help-test-sur-netexec-mcp",
   "coeur": false,
   "lot": 20
+ },
+ {
+  "nom": "NuboBot (Siteglade)",
+  "theme": "Agents cloud et équipes autonomes",
+  "url": "https://siteglade.com/fr/NuboBot",
+  "tarif": [
+   "Freemium",
+   "Essai"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/siteglade/status/2131796272247939198",
+  "licence": "",
+  "accroche": "Bots IA qui ont chacun leur ordinateur dans le cloud, sans serveur à héberger",
+  "description": "Application de Siteglade présentée comme une alternative hébergée à Grok Bot, ChatGPT Dots et Claude Duet : on crée des bots qui travaillent chacun sur un ordinateur dans le cloud. Ils font des recherches sur le web, créent des fichiers, ont leur propre adresse e-mail, passent des appels, lancent des routines (chaque lundi, à la réception d'un e-mail Gmail, quand une page change) et confient les gros projets aux agents de Siteglade (sites, applis, jeux). Appli Mac et Windows ou navigateur ; service basé dans l'UE.",
+  "usage": [
+   "Confier des tâches récurrentes à un bot sans héberger de serveur",
+   "Faire tourner un bot avec son abonnement Codex ou Claude sur la formule gratuite"
+  ],
+  "offre": "Starter gratuit avec ses propres clés API ou abonnements (Codex, Claude, Antigravity, OpenCode), 1 ordinateur à la fois. Standard à 19,99 € par mois avec 7 jours d'essai gratuit et 3 000 crédits, Pro à 39,99 € (30 000 crédits, 5 ordinateurs), Max à 79,99 €. TVA incluse.",
+  "tags": [
+   "agent",
+   "cloud",
+   "agent personnel"
+  ],
+  "slug": "nubobot-siteglade",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "N3 Code",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://github.com/jasonkneen/n3code",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/jasonkneen/status/2131141906771935619",
+  "licence": "MIT",
+  "famille": "t3-code",
+  "accroche": "Version non officielle de T3 Code pour Mac, sans Electron, 109 fois plus légère",
+  "description": "Fork non officiel de T3 Code par Jason Kneen : l'enveloppe Electron est remplacée sur macOS par une appli native (Cocoa et WebKit) compilée avec scriptc de Vercel, en gardant le serveur, l'interface web et les applis mobiles de T3 Code. Selon l'auteur, le fichier passe de 261 Mo à 2,4 Mo et la mémoire au lancement de 500 Mo à moins de 100 Mo. Il pilote les mêmes agents : Claude Code, Codex, OpenCode, Antigravity, Kiro, Pi et tout agent ACP.",
+  "usage": [
+   "Utiliser T3 Code sur Mac avec moins de mémoire",
+   "Comparer une appli native et une appli Electron"
+  ],
+  "offre": "Gratuit, open source (MIT), macOS uniquement pour l'appli native.",
+  "tags": [
+   "agent",
+   "mac",
+   "open source"
+  ],
+  "slug": "n3-code",
+  "coeur": false,
+  "lot": 20
  }
 ]

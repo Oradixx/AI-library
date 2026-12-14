@@ -9005,6 +9005,16 @@
     "Entrust recurring tasks to agents that work overnight"
    ]
   },
+  "n3-code": {
+   "_src": "0e752eed7a",
+   "accroche": "Unofficial version of T3 Code for Mac, without Electron, 109 times lighter",
+   "description": "Unofficial fork of T3 Code by Jason Kneen: the Electron shell is replaced on macOS by a native app (Cocoa and WebKit) compiled with Vercel's scriptc, while keeping T3 Code's server, web interface and mobile apps. According to the author, the file goes from 261 MB to 2.4 MB and memory at launch from 500 MB to under 100 MB. It drives the same agents: Claude Code, Codex, OpenCode, Antigravity, Kiro, Pi and any ACP agent.",
+   "usage": [
+    "Use T3 Code on Mac with less memory",
+    "Compare a native app with an Electron app"
+   ],
+   "offre": "Free, open source (MIT), macOS only for the native app."
+  },
   "n8n": {
    "_src": "89f86f8d6b",
    "accroche": "Workflow and webhook automation tool you can self-host",
@@ -9321,6 +9331,16 @@
     "Call Hermes models from an application",
     "Connect Hermes Agent to the Nous Research API"
    ]
+  },
+  "nubobot-siteglade": {
+   "_src": "9617c50296",
+   "accroche": "AI bots that each have their own cloud computer, with no server to host",
+   "description": "Siteglade app presented as a hosted alternative to Grok Bot, ChatGPT Dots and Claude Duet: you create bots that each work on a computer in the cloud. They search the web, create files, have their own email address, take calls, run routines (every Monday, when a Gmail email arrives, when a page changes) and hand big projects to Siteglade's agents (sites, apps, games). Mac and Windows app or browser; service based in the EU.",
+   "usage": [
+    "Hand recurring tasks to a bot without hosting a server",
+    "Run a bot with your Codex or Claude plan on the free tier"
+   ],
+   "offre": "Free Starter with your own API keys or plans (Codex, Claude, Antigravity, OpenCode), 1 computer at a time. Standard at €19.99 per month with a 7-day free trial and 3,000 credits, Pro at €39.99 (30,000 credits, 5 computers), Max at €79.99. VAT included."
   },
   "nvdriver": {
    "_src": "b84a28845e",

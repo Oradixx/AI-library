@@ -1,4 +1,4 @@
-# AI library : index complet (1242 outils)
+# AI library : index complet (1244 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -76,6 +76,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Mainplane — Harnais d'agents auto-hébergé qui relie vos ordinateurs et se pilote depuis le téléphone. Gratuit, Open source. https://mainplane.ai (mainplane)
 - Melon — Navigateur Mac où chaque projet a son espace : onglets, agents Claude et Codex, terminaux, code et notes. Gratuit, Open source. https://melon.surf (melon)
 - MonoCode — Claude Code, Codex, Cursor et OpenCode dans une seule fenêtre à onglets. Gratuit, Open source. https://github.com/hardbeat920/monocode (monocode)
+- N3 Code — Version non officielle de T3 Code pour Mac, sans Electron, 109 fois plus légère. Gratuit, Open source. Déclinaison de T3 Code. https://github.com/jasonkneen/n3code (n3-code)
 - Nimbalyst — Un espace visuel (documents, maquettes, diffs) autour de Claude Code et Codex. Gratuit, Open source. https://nimbalyst.com (nimbalyst)
 - OpenChamber — L'interface graphique open source pour OpenCode. Gratuit, Open source. https://openchamber.dev (openchamber)
 - OpenWork — Alternative open source à Claude Cowork : des agents travaillent sur vos fichiers, avec le modèle de votre choix. Gratuit, Open source. [Agent : Serveur MCP] https://openworklabs.com (openwork)
@@ -106,6 +107,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - insideout.sh — Outil pour ingénieurs IA, cité aux côtés d'orchestrator.inc. Freemium. https://insideout.sh (insideout-sh)
 - Linear (Workbench et Linear Code) — Le gestionnaire de projet Linear devient un espace pour faire coder des agents. Freemium. https://linear.app/workbench (linear-workbench-et-linear-code)
 - Multica — Un tableau de tickets où les agents travaillent comme des coéquipiers. Freemium, Open source. https://github.com/multica-ai/multica (multica)
+- NuboBot (Siteglade) — Bots IA qui ont chacun leur ordinateur dans le cloud, sans serveur à héberger. Freemium, Essai. https://siteglade.com/fr/NuboBot (nubobot-siteglade)
 - OpenBot (openbot.run) — Espace de travail pour des équipiers IA persistants, sur serveur et sur mobile. Freemium. https://openbot.run (openbot-openbot-run)
 - OpenHands — Agent de développement open source avec interface web, CLI et API REST. Freemium, Open source. https://openhands.dev (openhands)
 - orchestrator.inc — Outil d'orchestration d'agents destiné aux ingénieurs IA. Freemium. https://orchestrator.inc (orchestrator-inc)
