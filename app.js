@@ -32,8 +32,10 @@ const UI = {
     resultats: "Résultats", sommaire: "Sommaire", tout: "Tout", ouvrir: "Ouvrir le chapitre", ouvrirN: (n) => `Ouvrir le chapitre (${n})`,
     retourSel: "Revenir à la sélection", dansRayon: (n, r) => `${n} dans ${r}`, enChap: (n, r, k) => `${n} dans ${r}, en ${k}`,
     meilleurs: "Meilleurs résultats", pileP: "Pile partagée", pileTxtP: "Une sélection envoyée par quelqu'un. Votre propre pile n'est pas modifiée.",
-    pileTxt: "Les fiches mises de côté avec « Mettre de côté ». Elles restent dans ce navigateur.", pileTout: "Tout ajouter à ma pile",
-    pileLien: "Copier le lien de partage", pileMd: "Copier en Markdown", mdCopie: "Markdown copié", lienCopie: "Lien copié",
+    pileTxt: "Les fiches mises de côté avec « Mettre de côté ». Elles restent dans ce navigateur.", pileTout: (n) => `Tout ajouter à ma pile (${n})`,
+    pileLien: "Copier le lien de toute la pile", pileMd: "Copier toute la pile en Markdown", mdCopie: "Markdown copié", lienCopie: "Lien copié",
+    triPile: "Ordre d’ajout", triPert: "Recommandés d'abord", pileCompte: (n, total) => `${plural(n, "fiche")} sur ${total}`,
+    pileAucun: "Aucune fiche de cette pile ne correspond aux filtres.", pileEffacer: "Effacer les filtres", pileEcartes: "Afficher les fiches écartées", pileVideP: "Cette pile partagée ne contient aucune fiche disponible.",
     pileVide: "Votre pile est vide. Ouvrez une fiche et choisissez « Mettre de côté » pour la retrouver ici.", nouvTxt: "Les derniers outils et lectures ajoutés au catalogue.",
     mettre: "Mettre de côté", retirer: "Retirer de ma pile", maj: (d) => `Mis à jour le ${d}`, publie: (d) => ` · publié sur X le ${d}`,
     verifie: (d) => `Lien vérifié le ${d}. `, ouvrirGh: "Ouvrir le dépôt GitHub", ouvrirHf: "Ouvrir sur Hugging Face", lireArt: "Lire l'article", postX: "Voir le post X",
@@ -63,8 +65,10 @@ const UI = {
     resultats: "Results", sommaire: "Contents", tout: "All", ouvrir: "Open chapter", ouvrirN: (n) => `Open chapter (${n})`,
     retourSel: "Back to the selection", dansRayon: (n, r) => `${n} in ${r}`, enChap: (n, r, k) => `${n} in ${r}, in ${k}`,
     meilleurs: "Best matches", pileP: "Shared stack", pileTxtP: "A selection sent by someone. Your own stack is not changed.",
-    pileTxt: "The entries you saved with “Save for later”. They stay in this browser.", pileTout: "Add all to my stack",
-    pileLien: "Copy share link", pileMd: "Copy as Markdown", mdCopie: "Markdown copied", lienCopie: "Link copied",
+    pileTxt: "The entries you saved with “Save for later”. They stay in this browser.", pileTout: (n) => `Add all to my stack (${n})`,
+    pileLien: "Copy link to entire stack", pileMd: "Copy entire stack as Markdown", mdCopie: "Markdown copied", lienCopie: "Link copied",
+    triPile: "Order added", pileCompte: (n, total) => `${n} of ${plural(total, "fiche")}`,
+    pileAucun: "No entries in this stack match your filters.", pileEffacer: "Clear filters", pileEcartes: "Show set-aside entries", pileVideP: "No entries in this shared stack are available.",
     pileVide: "Your stack is empty. Open an entry and choose “Save for later” to find it here.", nouvTxt: "The latest tools and readings added to the catalogue.",
     mettre: "Save for later", retirer: "Remove from my stack", maj: (d) => `Updated ${d}`, publie: (d) => ` · published on X on ${d}`,
     verifie: (d) => `Link checked on ${d}. `, ouvrirGh: "Open the GitHub repository", ouvrirHf: "Open on Hugging Face", lireArt: "Read the article", postX: "View the X post",
@@ -135,6 +139,9 @@ const PILE_KEY = "ai-library-pile";
 let pile = (() => { try { const v = JSON.parse(localStorage.getItem(PILE_KEY)); return Array.isArray(v) ? v : []; } catch { return []; } })();
 const savePile = () => { try { localStorage.setItem(PILE_KEY, JSON.stringify(pile)); } catch { /* navigation privée : la pile vit le temps de la page */ } };
 const inPile = (slug) => pile.includes(slug);
+const viewingMyPile = () => state.vue === "pile" && !state.partage.length;
+// Garder chaque fiche une seule fois à sa première position, y compris après une fusion.
+const pileSlugs = (slugs) => [...new Set(slugs.map((s) => alias[s] || s).filter((s) => Object.hasOwn(bySlug, s)))];
 let lastList = [];
 let lastFocus = null;
 let pouce = null;
@@ -165,6 +172,7 @@ function readHash() {
   // Pile partagée : #pile=a,b,c ouvre la liste de quelqu'un d'autre, sans toucher à la sienne.
   state.partage = (p.get("pile") || "").split(",").filter(Boolean).map((s) => alias[s] || s);
   if (state.partage.length) state.vue = "pile";
+  if (state.vue === "pile") state.rayon = state.theme = "";
   $("q").value = state.q;
 }
 function hashFor(over = {}) {
@@ -210,11 +218,11 @@ function score(it, nomSeul = false) {
   }
   return s;
 }
-function filtered(ignoreRayon = false, ignoreTarifs = false) {
+function filtered(ignoreRayon = false, ignoreTarifs = false, pool = items) {
   const words = queryWords();
   const source = $("source").value, showOut = $("ecartes").checked;
   const wanted = CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
-  return items.filter((it) => {
+  return pool.filter((it) => {
     if (!ignoreRayon && state.rayon && (rayonOf[it.theme] || {}).nom !== state.rayon) return false;
     if (!ignoreRayon && chap() && it.theme !== chap()) return false;
     if (!showOut && it.statut === "Écarté") return false;
@@ -317,7 +325,7 @@ function renderShelf() {
     <div class="pile" role="group" aria-label="${t("raccourcis")}">
       <button class="couche c1" type="button" data-home aria-pressed="${home}">${t("coeurs")}<span class="signet" aria-hidden="true"></span></button>
       <button class="couche c2" type="button" data-vue="nouveautes" aria-pressed="${state.vue === "nouveautes"}">${t("nouveautes")} <span class="n">${nouv}</span><span class="signet" aria-hidden="true"></span></button>
-      <button class="couche c4" type="button" data-vue="pile" aria-pressed="${state.vue === "pile"}">${t("pile")} <span class="n" data-pile-n>${pile.length}</span><span class="signet" aria-hidden="true"></span></button>
+      <button class="couche c4" type="button" data-vue="pile" aria-pressed="${viewingMyPile()}">${t("pile")} <span class="n" data-pile-n>${pile.length}</span><span class="signet" aria-hidden="true"></span></button>
       <a class="couche c3" href="${REPO}/issues/new?template=outil.yml" target="_blank" rel="noopener" aria-label="${t("proposerAria")}">${t("proposer")}</a>
       <span class="couche c5" aria-hidden="true"></span>
     </div></div>`;
@@ -333,7 +341,7 @@ function updateShelf() {
   $("rail").querySelector("[data-home]")?.setAttribute("aria-pressed", !state.rayon && !state.vue && !filtersActive());
   sh.querySelector("[data-home]").setAttribute("aria-pressed", !state.rayon && !state.vue && !filtersActive());
   sh.querySelector('[data-vue="nouveautes"]').setAttribute("aria-pressed", state.vue === "nouveautes");
-  sh.querySelector('[data-vue="pile"]').setAttribute("aria-pressed", state.vue === "pile");
+  sh.querySelector('[data-vue="pile"]').setAttribute("aria-pressed", viewingMyPile());
   sh.querySelector("[data-pile-n]").textContent = pile.length;
   sh.classList.toggle("ouvert", !!state.rayon);
 }
@@ -352,10 +360,11 @@ function sizeSpines() {
 }
 
 // Chaque pastille dit combien d'outils elle donnerait dans la vue en cours (rayon, recherche, autres filtres).
-function renderChips() {
-  const scope = filtered(true, true).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!chap() || it.theme === chap()) && (state.vue !== "nouveautes" || it.lot === maxLot));
+function renderChips(stack) {
+  const scope = filtered(true, true, stack || items).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!chap() || it.theme === chap()) && (state.vue !== "nouveautes" || it.lot === maxLot));
   $("chips").innerHTML = CHIPS.map((c) => {
-    const n = grouper(scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t))), !!state.rayon).length;
+    const matches = scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t)));
+    const n = stack ? matches.length : grouper(matches, !!state.rayon).length;
     return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(chipLabel(c))}, ${plural(n, "outil")}">${esc(chipLabel(c))} <span class="n" aria-hidden="true">${n}</span></button>`;
   }).join("");
 }
@@ -374,7 +383,6 @@ function viewSelection() {
   }).join("");
   $("list").innerHTML = `<div class="intro"><h2>${t("laSelection")}</h2><p>${t("introSel")}</p></div>` + blocks;
   $("count").textContent = t("dansBib", items.filter((it) => it.statut !== "Écarté").length);
-  lastList = rayons.flatMap((r) => sorted(items.filter((it) => rayonOf[it.theme].nom === r.nom && it.coeur)));
 }
 
 function groupBlock(title, list, skip = []) {
@@ -405,7 +413,7 @@ function viewRayon() {
   const tab = (val, label, n) => `<button class="tab" type="button" data-theme="${esc(val)}" aria-pressed="${state.theme === val}">${esc(label)}${n == null ? "" : ` <small>${n}</small>`}</button>`;
   const tabs = !multi ? "" : [tab("", filtersActive() ? t("resultats") : t("sommaire"), filtersActive() ? base.length : null),
     ...themes.map((th) => tab(th, lab.theme(th), tcount(th))), filtersActive() ? "" : tab("*", t("tout"), base.length)].join("");
-  let body, order;
+  let body;
   if (!list.length) body = emptyState(t("ouRayon"));
   else if (sommaire) {
     const chapitres = themes.map((t) => [t, sorted(base.filter((it) => it.theme === t))]);
@@ -414,7 +422,6 @@ function viewRayon() {
       <ul class="entries">${g.slice(0, 3).map((it) => row(it, [], true)).join("")}</ul>
       <button class="link-btn" type="button" data-theme="${esc(t)}">${g.length > 3 ? tt("ouvrirN", g.length) : tt("ouvrir")}</button>
     </section>`).join("")}</div>`;
-    order = chapitres.flatMap(([, g]) => g.slice(0, 3));
   }
   else if (state.tarifs.size > 1) body = chipGroups(list).map(([label, g, skip]) => groupBlock(label, g, skip)).join("");
   else if (chap() || !multi || $("tri").value === "nom") body = `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`;
@@ -423,7 +430,6 @@ function viewRayon() {
     <button class="link-btn" type="button" data-home>${t("retourSel")}</button></div>
     <div class="tabs" role="group" aria-label="${t("chapitres")}">${tabs}</div>${body}`;
   $("count").textContent = sommaire ? t("enChap", plural(base.length, "outil"), lab.rayon(r.nom), plural(themes.length, "chapitre")) : t("dansRayon", plural(list.length, "outil"), lab.rayon(r.nom));
-  lastList = order || (chap() || $("tri").value === "nom" ? list : r.themes.flatMap((t) => list.filter((it) => it.theme === t)));
 }
 
 // Plusieurs tarifs choisis : une section par tarif (le plus rare d'abord), pour que chacun reste visible.
@@ -444,7 +450,6 @@ function viewResults() {
   if (!list.length) {
     $("list").innerHTML = emptyState("");
     $("count").textContent = plural(0, "resultat");
-    lastList = [];
     return;
   }
   if (state.tarifs.size > 1) {
@@ -453,7 +458,6 @@ function viewResults() {
     $("list").innerHTML = groups.map(([label, g, skip]) => `<div class="rayon-head"><h2>${esc(label)}</h2><p>${plural(g.length, "outil")}</p></div>` +
       parRayon(g).map((x) => groupBlock(lab.rayon(rayonName(x[0])), x, skip)).join("")).join("");
     $("count").textContent = `${plural(list.length, "resultat")}${LANG === "fr" ? " : " : ": "}` + groups.map(([label, g]) => `${g.length} ${label.toLowerCase()}`).join(", ");
-    lastList = groups.flatMap(([, g]) => parRayon(g).flat());
     return;
   }
   // Les outils dont le nom correspond passent devant, puis le reste, rangé par rayon.
@@ -463,22 +467,25 @@ function viewResults() {
   $("list").innerHTML = (best.length ? `<div class="rayon-head"><h2>${t("meilleurs")}</h2></div><ul class="entries">${best.map((it) => row(it)).join("")}</ul>` : "") +
     groups.map((g) => { const r = rayonOf[g[0].theme]; return `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>`; }).join("");
   $("count").textContent = plural(list.length, "resultat");
-  lastList = [...best, ...groups.flat()];
 }
 
-function viewPile() {
+function viewPile(stack) {
   const partage = state.partage.length > 0;
-  const list = (partage ? state.partage : pile).map((s) => bySlug[alias[s] || s]).filter(Boolean);
-  const lien = location.origin + location.pathname + "#pile=" + list.map((it) => it.slug).join(",");
-  const actions = !list.length ? "" : partage
-    ? `<button class="link-btn" type="button" data-pile-tout>${t("pileTout")}</button>`
+  // La recherche conserve l'ordre d'ajout. Les copies et l'import portent sur la pile complète.
+  const list = filtered(true, false, stack);
+  if ($("tri").value === "nom") sorted(list);
+  const onlyDiscarded = !ecartesVisibles() && stack.every((it) => it.statut === "Écarté");
+  const lien = location.origin + location.pathname + "#pile=" + pile.join(",");
+  const actions = !stack.length ? "" : partage
+    ? `<button class="link-btn" type="button" data-pile-tout>${t("pileTout", stack.length)}</button>`
     : `<button class="link-btn" type="button" data-copy="${esc(lien)}">${t("pileLien")}</button> <button class="link-btn" type="button" data-pile-md>${t("pileMd")}</button>`;
   $("list").innerHTML = `<div class="rayon-head"><h2>${partage ? t("pileP") : t("pile")}</h2>
     <p>${partage ? t("pileTxtP") : t("pileTxt")}</p>
-    ${actions} <button class="link-btn" type="button" data-home>${t("retourSel")}</button></div>` +
-    (list.length ? `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>` : `<div class="empty"><p>${t("pileVide")}</p></div>`);
-  $("count").textContent = plural(list.length, "fiche");
-  lastList = list;
+    <div class="pile-actions">${actions}<button class="link-btn" type="button" data-home>${t("retourSel")}</button></div></div>` +
+    (list.length ? `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`
+      : !stack.length ? `<div class="empty"><p>${t(partage ? "pileVideP" : "pileVide")}</p></div>`
+      : `<div class="empty"><p>${t("pileAucun")}</p><button class="link-btn" type="button" data-clear${onlyDiscarded ? " data-show-discarded" : ""}>${t(onlyDiscarded ? "pileEcartes" : "pileEffacer")}</button></div>`);
+  $("count").textContent = list.length === stack.length ? plural(list.length, "fiche") : t("pileCompte", list.length, stack.length);
 }
 const pileMarkdown = () => pile.map((s) => bySlug[s]).filter(Boolean)
   .map((it) => `- [${tr(it, "nom")}](${safeUrl(it.url) || safeUrl(it.post) || location.origin + location.pathname + "#outil=" + it.slug}) — ${accroche(it)}`).join("\n");
@@ -493,24 +500,27 @@ function viewNouveautes() {
       return g.length ? groupBlock(lab.rayon(r.nom), g) : "";
     }).join("");
   $("count").textContent = plural(list.length, "nouveaute");
-  lastList = rayons.flatMap((r) => list.filter((it) => rayonOf[it.theme].nom === r.nom));
 }
 
 // Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
 const TITRE = document.title;
 function setTitle() {
-  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : state.vue === "nouveautes" ? `${t("nouveautes")} — AI library` : state.vue === "pile" ? `${t("pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
+  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : state.vue === "nouveautes" ? `${t("nouveautes")} — AI library` : state.vue === "pile" ? `${t(state.partage.length ? "pileP" : "pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
 }
 function render() {
   setTitle();
   renderShelf();
-  renderChips();
+  const stack = state.vue === "pile" ? (state.partage.length ? pileSlugs(state.partage) : pile).map((slug) => bySlug[slug]) : null;
+  $("tri").options[0].textContent = t(stack ? "triPile" : "triPert");
+  renderChips(stack);
   if (state.rayon) viewRayon();
   else if (state.vue === "nouveautes") viewNouveautes();
-  else if (state.vue === "pile") viewPile();
+  else if (stack) viewPile(stack);
   else if (filtersActive()) viewResults();
   else viewSelection();
-  $("list").classList.toggle("longue", $("list").getElementsByClassName("entry").length > 300);
+  // Un seul ordre pour toutes les vues, après sélection, regroupement et tri des lignes.
+  lastList = Array.from($("list").querySelectorAll(".entry a[data-outil]"), (a) => bySlug[a.dataset.outil]);
+  $("list").classList.toggle("longue", lastList.length > 300);
 }
 
 // ---------- Fiche ----------
@@ -680,6 +690,7 @@ function closeFiche(push = true) {
 function step(d) {
   if (state.avec) return;
   const i = lastList.findIndex((x) => x.slug === state.outil);
+  if (i < 0) return;
   const next = lastList[i + d];
   if (next) openFiche(next.slug, false), replaceHash();
 }
@@ -728,9 +739,9 @@ document.addEventListener("click", (e) => {
     $("list").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     return focusList();
   }
-  const t = e.target.closest("[data-theme]");
-  if (t) {
-    state.theme = t.dataset.theme; replaceHash(); render();
+  const tab = e.target.closest("[data-theme]");
+  if (tab) {
+    state.theme = tab.dataset.theme; replaceHash(); render();
     return $("list").querySelector(`[data-theme="${CSS.escape(state.theme)}"]`)?.focus();
   }
   const c = e.target.closest("[data-chip]");
@@ -752,6 +763,7 @@ document.addEventListener("click", (e) => {
     return focusList();
   }
   if (e.target.closest("[data-clear]")) {
+    if (e.target.closest("[data-show-discarded]")) $("ecartes").checked = true;
     state.q = ""; state.tarifs.clear(); $("q").value = ""; $("source").value = "";
     replaceHash(); render();
     return $("q").focus();
@@ -764,14 +776,22 @@ document.addEventListener("click", (e) => {
     const slug = pb.dataset.pile;
     pile = inPile(slug) ? pile.filter((s) => s !== slug) : [...pile, slug];
     savePile();
-    pb.setAttribute("aria-pressed", inPile(slug));
-    pb.textContent = inPile(slug) ? t("retirer") : t("mettre");
-    updateShelf();
-    if (state.vue === "pile" && !state.partage.length) viewPile();
+    if (viewingMyPile()) {
+      // La fiche peut sortir de la liste ou la rejoindre. Recalculer aussi ses deux barres de navigation.
+      const scroll = $("fiche").scrollTop;
+      render();
+      openFiche(slug, false);
+      $("fiche").scrollTop = scroll;
+      $("fiche").querySelector("[data-pile]").focus({ preventScroll: true });
+    } else {
+      pb.setAttribute("aria-pressed", inPile(slug));
+      pb.textContent = inPile(slug) ? t("retirer") : t("mettre");
+      updateShelf();
+    }
     return;
   }
   if (e.target.closest("[data-pile-tout]")) {
-    pile = [...new Set([...pile, ...state.partage])]; savePile();
+    pile = pileSlugs([...pile, ...state.partage]); savePile();
     state.partage = []; pushHash(); render();
     return focusList();
   }
@@ -840,6 +860,7 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
         _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, it.offre && e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags, ...(it.integrations || []).flatMap((k) => [k, UI.fr.integ[k], UI.en.integ[k]])].join(" ")) };
     });
     for (const it of items) bySlug[it.slug] = it;
+    pile = pileSlugs(pile);
     for (const it of items) if (it.famille && bySlug[it.famille]) (enfants[it.famille] ||= []).push(it);
     maxLot = Math.max(1, ...items.map((it) => it.lot || 1));
     readHash();
