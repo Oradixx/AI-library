@@ -2,31 +2,11 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import vm from "node:vm";
+import { catalogue } from "./catalogue.mjs";
 
 const lire = (f) => readFileSync(f, "utf8");
 const echues = ["kimi-for-science", "halo-competition-white-circle"];
 const promesses = /20[ ,]000|200[ ,]000|400[ ,]000|7 (milliards|billion)|\(Luma\)|Win API|Gagner des crédits/i;
-
-// Exécuter le chargement et le rendu réels sans navigateur ni accès réseau.
-async function catalogue(lang) {
-  const elements = {};
-  const observer = class { observe() {} disconnect() {} };
-  const element = (id) => elements[id] ??= {
-    value: "", addEventListener() {}, setAttribute() {}, focus() {}, style: { setProperty() {} },
-    classList: { toggle() {}, add() {}, remove() {} }, querySelector: element, querySelectorAll: () => [], options: [{}],
-  };
-  const ctx = vm.createContext({
-    URL, URLSearchParams, location: new URL("https://library.test/?lang=" + lang), window: element("window"),
-    document: { ...element("document"), documentElement: {}, body: element("body"), getElementById: element, querySelectorAll: () => [] },
-    ResizeObserver: observer, IntersectionObserver: observer,
-    fetch: async (url) => ({ ok: true, headers: { get: () => null }, json: () => JSON.parse(lire(url)) }),
-  });
-  const run = (code) => vm.runInContext(code, ctx);
-  await run(lire("app.js"));
-  assert.match(elements.list.innerHTML, /class="entry/);
-  return { run, elements };
-}
 
 for (const lang of ["fr", "en"]) test("Tarifs, groupes et offres • " + lang, async () => {
   const { run, elements } = await catalogue(lang);

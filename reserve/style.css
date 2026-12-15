@@ -520,7 +520,8 @@ main:focus { outline: none; }
 .entry.reading .mono { width: 96px; height: 54px; border-radius: 3px; font-size: 1.5rem; }
 .thumb { width: 96px; height: 54px; border-radius: 3px; object-fit: cover; background: #36251a; }
 .logo, .mono { width: 42px; height: 42px; border-radius: 6px; flex: none; }
-.logo { object-fit: contain; padding: 5px; background: var(--papier); }
+.logo { object-fit: contain; padding: 5px; background: rgba(239, 231, 218, 0.08); }
+.logo.ok { background: var(--papier); filter: drop-shadow(0 0 1px rgba(43, 29, 22, 0.4)); }
 .mono {
   display: grid;
   place-items: center;
@@ -617,7 +618,7 @@ main:focus { outline: none; }
 #fiche-titre { display: flex; align-items: center; gap: 14px; margin-top: 14px; color: var(--or-dos); font: 700 2rem/1.1 var(--sc); letter-spacing: 0.02em; }
 #fiche-titre:focus { outline: none; }
 .bande .mono { box-shadow: 0 0 0 1px rgba(240, 210, 131, 0.6); }
-.bande .logo { background: #fff; }
+.bande .logo.ok { background: #fff; }
 .fiche .body { flex: 1 0 auto; padding: 20px 30px 36px; }
 .fiche .body :focus-visible, .pouce :focus-visible { outline-color: var(--bind); }
 .fiche .acc { margin: 0; color: var(--encre-2); font-size: 1.15rem; font-style: italic; }

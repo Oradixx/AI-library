@@ -173,7 +173,8 @@ main:has(#tray:not([hidden])) :is(button,a) { scroll-margin-bottom: 140px }
 .acc { display: block; font-size: .94rem; margin-top: 3px; color: #51514b }
 .mono, .logo, .thumb { width: 40px; height: 40px; border-radius: 9px; object-fit: contain; flex: none }
 .mono { display: grid; place-items: center; font-weight: 650; font-size: 1.16rem }
-.logo { background: white; border: 1px solid #1111 }
+.logo { background: #1d1d190a }
+.logo.ok { background: white; border: 1px solid #1111 }
 .thumb { width: 72px; height: 50px; object-fit: cover }
 .date, .famille-mark, .integ-mark, .annuaire-mark, .coeur-mark { display: inline-block; color: var(--weak); font-size: .8rem; margin-left: .3em }
 .coeur-mark, .s-coeur { color: #ad3417 }
@@ -217,7 +218,8 @@ footer { margin-top: 60px; padding: 24px 0 80px; border-top: 1px solid var(--lin
 .nav [data-step="1"]::after { content: " →" }
 #fiche-titre, .ou { max-width: 76% }
 #fiche-titre { display: flex; align-items: center; gap: 14px; font-size: clamp(2.25rem, 3.9vw, 3.25rem); font-weight: 610; line-height: 1.05 }
-#fiche-titre :is(.mono, .logo) { display: block; margin-bottom: .12em; background: var(--page); text-align: center; line-height: 40px; letter-spacing: 0; font-family: var(--sans) }
+#fiche-titre :is(.mono, .logo) { display: block; margin-bottom: .12em; text-align: center; line-height: 40px; letter-spacing: 0; font-family: var(--sans) }
+#fiche-titre .logo.ok { background: var(--page) }
 .ou { margin-top: 12px; font-size: .88rem; font-weight: 500 }
 .body { padding: 28px var(--pad) 48px; line-height: 1.63 }
 .body > .acc { font: 440 1.46rem/1.35 var(--serif); letter-spacing: -.01em; color: var(--ink); margin: 0 0 14px }

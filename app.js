@@ -16,7 +16,10 @@ document.documentElement.lang = LANG;
 const joinList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} ${t("et")} ${l.at(-1)}` : l[0] || "");
 // Intégrations pour agents (skill, serveur MCP, plugin) qu'un outil fournit en plus de son produit principal.
 const integ = (it) => (it.integrations || []).filter((k) => ["skill", "mcp", "plugin"].includes(k));
-const integMark = (it) => (integ(it).length ? ` <span class="integ-mark" title="${t("integTitre")}">${integ(it).map((k) => t("integCourt")[k]).join(" · ")}</span>` : "");
+function integMark(it) {
+  const keys = integ(it);
+  return keys.length ? ` <span class="integ-mark" title="${t("integTitre")}">${keys.map((k) => t("integCourt")[k]).join(" · ")}</span>` : "";
+}
 const UI = {
   fr: {
     examples: ["Créer une vidéo", "Coder en local", "Transcrire un audio"], try: "Essayez",
@@ -216,6 +219,15 @@ function hashFor(over = {}) {
   const h = p.toString();
   return h ? "#" + h : location.pathname + location.search;
 }
+// Même ordre et mêmes filtres que hashFor, y compris pour la pile partagée.
+function hashOutil(slug) {
+  if (!renderCache || !/^[a-z0-9-]+$/.test(slug)) return hashFor({ outil: slug, avec: "" });
+  if (!renderCache.prefix) {
+    const base = hashFor({ outil: "", avec: "" });
+    renderCache.prefix = (base.startsWith("#") ? base + "&" : "#") + "outil=";
+  }
+  return renderCache.prefix + slug;
+}
 const replaceHash = () => history.replaceState(null, "", hashFor());
 // Changer de rayon ou de vue crée une entrée : le bouton Retour revient à la vue précédente.
 const pushHash = () => history.pushState(null, "", hashFor());
@@ -223,16 +235,17 @@ const pushHash = () => history.pushState(null, "", hashFor());
 // ---------- Filtres ----------
 // Le champ reste intact. Le tarif reconnu peut être retiré sans réécrire la requête.
 // Les noms comme « Free-LLM » restent recherchables tels quels.
-let terms = [];
+let terms = [], queryName = "", starts = [];
 function setQuery(q, ignored = state.free === "ignored") {
   if (state.free === "auto") state.tarifs.delete("Gratuit");
   state.q = q;
   state.free = "";
-  const words = norm(q).replace(/[’',?!:]/g, " ").split(/\s+/).filter(Boolean);
+  queryName = norm(q).trim();
+  const words = queryName.replace(/[’',?!:]/g, " ").split(/\s+/).filter(Boolean);
   const free = /^(gratuite?s?|free)$/;
-  const name = norm(q).trim();
-  const named = words.some((w) => free.test(w)) && items.some((it) => it._nom.includes(name));
-  if (!named && words.some((w) => free.test(w))) {
+  const hasFree = words.some((w) => free.test(w));
+  const named = hasFree && items.some((it) => it._nom.includes(queryName));
+  if (!named && hasFree) {
     if (state.tarifs.has("Gratuit")) state.free = "manual";
     else if (ignored) state.free = "ignored";
     else {
@@ -245,48 +258,52 @@ function setQuery(q, ignored = state.free === "ignored") {
   const intent = significant.filter((w) => !/^(outil|outils|logiciel|app|tool|tools|software)$/.test(w));
   terms = (intent.length || rest.length < words.length ? intent : significant.length ? significant : rest)
     .map((w) => w === "locally" ? "local" : w === "coder" ? "code" : /^(creer|generer|resumer)$/.test(w) ? w.slice(0, -1) : w);
+  // Les mots courts ne comptent qu’en début de mot (« ia » ne trouve pas « via »).
+  starts = terms.map((w) => w.length > 2 ? null : new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`));
 }
-// Les mots courts ne comptent qu’en début de mot (« ia » ne trouve pas « via »).
-const hit = (hay, w) => (w.length > 2 ? hay.includes(w) : new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(hay));
+const hit = (hay, i) => starts[i] ? starts[i].test(hay) : hay.includes(terms[i]);
+const matchesQuery = (text) => terms.every((_, i) => hit(text, i));
 // Favoriser un usage complet plutôt que des mots dispersés dans plusieurs sections.
-const matchingUsage = (it) => terms.length > 1 && tr(it, "usage")?.find((u) => {
-  const text = norm(u);
-  return terms.every((w) => hit(text, w));
-});
+const matchingUsage = (it) => terms.length > 1 && tr(it, "usage")?.find((u) => matchesQuery(norm(u)));
 function score(it, nomSeul = false) {
-  const q = norm(state.q).trim(), words = terms;
+  const q = queryName;
   if (!q) return 0;
   // _nom : le nom dans chaque langue chargée ; le meilleur des deux compte.
   const parNom = (n) => {
     let s = n === q ? 1000 : n.startsWith(q) ? 500 : 0;
-    for (const w of words) {
-      if (new RegExp(`(^| )${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(n)) s += 120;
+    for (const w of terms) {
+      if (n.startsWith(w) || n.includes(" " + w)) s += 120;
       else if (n.includes(w)) s += 60;
     }
     return s;
   };
   let s = Math.max(...it._nom.map(parNom));
   if (nomSeul) return s;
-  if (terms.length > 1 && (terms.every((w) => hit(it._acc, w)) || matchingUsage(it))) s += 58;
-  for (const w of words) {
-    if (it._tags.includes(w)) s += 30;
-    if (hit(it._acc, w)) s += 15;
-    if (hit(it._usage, w)) s += 12;
+  if (terms.length > 1 && (matchesQuery(it._acc) || matchingUsage(it))) s += 58;
+  for (let i = 0; i < terms.length; i++) {
+    if (it._tags.includes(terms[i])) s += 30;
+    if (hit(it._acc, i)) s += 15;
+    if (hit(it._usage, i)) s += 12;
   }
   return s;
 }
+// Seule la recherche commune aux compteurs et à la liste est mémorisée, par
+// collection et pour un rendu. Chaque appel rend sa propre liste (tri en place).
+let renderCache = null;
 function filtered(ignoreRayon = false, ignoreTarifs = false, pool = items, partout = false) {
-  const source = $("source").value, showOut = state.vue === "pile" || $("ecartes").checked;
-  const wanted = CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
-  return pool.filter((it) => {
-    if (!ignoreRayon && state.rayon && (rayonOf[it.theme] || {}).nom !== state.rayon) return false;
-    if (!ignoreRayon && chap() && it.theme !== chap()) return false;
-    if (!partout && state.vue === "coeurs" && !it.coeur) return false;
-    if (!showOut && it.statut === "Écarté") return false;
-    if (source && !(it.source || "").includes(source)) return false;
-    if (!ignoreTarifs && wanted.length && !(it.tarif || []).some((t) => wanted.includes(t))) return false;
-    return terms.every((w) => hit(it._hay, w));
-  });
+  let base = renderCache?.matches.get(pool);
+  if (!base) {
+    const source = $("source").value, showOut = state.vue === "pile" || $("ecartes").checked;
+    base = pool.filter((it) => (showOut || it.statut !== "Écarté") &&
+      (!source || (it.source || "").includes(source)) && matchesQuery(it._hay));
+    renderCache?.matches.set(pool, base);
+  }
+  const rayon = !ignoreRayon && state.rayon, theme = !ignoreRayon && chap();
+  const coeurs = !partout && state.vue === "coeurs";
+  const wanted = ignoreTarifs ? [] : CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
+  if (!rayon && !theme && !coeurs && !wanted.length) return base.slice();
+  return base.filter((it) => (!rayon || rayonName(it) === rayon) && (!theme || it.theme === theme) &&
+    (!coeurs || it.coeur) && (!wanted.length || it.tarif?.some((t) => wanted.includes(t))));
 }
 const COLL = new Intl.Collator(LANG);
 function sorted(list) {
@@ -319,13 +336,23 @@ function grouper(list, memeTheme = false, recherche = state.q) {
 }
 
 // ---------- Rendu des petits éléments ----------
-function logo(it, size = "") {
-  const m = medias[it.slug] || {};
+function logo(it, thumb = "") {
   const letter = esc((tr(it, "nom").match(/[A-Za-z0-9À-ÿ]/) || ["?"])[0].toUpperCase());
   const mono = `<span class="mono" style="background:${colorOf(it)}" aria-hidden="true">${letter}</span>`;
-  if (!m.logo || isSkill(it)) return mono;
-  return `<img class="logo" src="${esc(m.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>`;
+  const src = thumb || (!isSkill(it) && medias[it.slug]?.logo);
+  if (!src) return mono;
+  return `<img class="${thumb ? "thumb" : "logo"}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-f='${mono.replace(/'/g, "&#39;")}'>`;
 }
+// En capture : load et error ne remontent pas. Un pixel de suivi ou une
+// miniature inutilisable doit garder le même monogramme qu'une URL cassée.
+function checkImage({ target: img, type }) {
+  if (!img.matches?.("img[data-f]")) return;
+  const min = img.classList.contains("thumb") ? 16 : 8;
+  if (type === "error" || img.naturalWidth < min || img.naturalHeight < min) img.outerHTML = img.dataset.f;
+  else img.classList.add("ok");
+}
+document.addEventListener("load", checkImage, true);
+document.addEventListener("error", checkImage, true);
 // Le statut personnel reste en coulisse : seul « Écarté » se montre, quand on affiche les écartés.
 // « Open source » décrit la licence, jamais le prix. Conserver toutes les conditions, même en groupe.
 function pills(it, licence = true) {
@@ -352,7 +379,12 @@ function xDate(it) {
   const m = [it.post, it.url].map((u) => /\/\/(?:www\.)?(?:x|twitter)\.com\/[^/]+\/status\/(\d{15,})/.exec(u || "")).find(Boolean);
   return m ? new Date(Number((BigInt(m[1]) >> 22n) + 1288834974657n)) : null;
 }
-const fmtDate = (d, mois = "long") => d.toLocaleDateString(LANG === "fr" ? "fr-FR" : "en-US", { day: "numeric", month: mois, year: "numeric" });
+const dateFormats = {};
+function fmtDate(d, mois = "long") {
+  if (isNaN(d)) return d.toString();
+  dateFormats[mois] ??= new Intl.DateTimeFormat(LANG === "fr" ? "fr-FR" : "en-US", { day: "numeric", month: mois, year: "numeric" });
+  return dateFormats[mois].format(d);
+}
 
 function row(it, plain = false, inPanel = false) {
   const name = esc(tr(it, "nom"));
@@ -364,11 +396,10 @@ function row(it, plain = false, inPanel = false) {
   </div>`;
   const reading = rayonName(it) === "Lire et apprendre" && !plain;
   const thumb = reading && coverUrl(it);
-  const mono = logo({ ...it, slug: "" });
-  const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
-  return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
-    ${visual}
-    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integMark(it)}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(usage || accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
+  const decl = declinaisons(it), date = reading && xDate(it);
+  return `<li class="entry${reading ? " reading" : ""}"><a href="${hashOutil(it.slug)}" data-outil="${slug}">
+    ${logo(it, thumb)}
+    <span><span class="nom">${name}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integMark(it)}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${decl.length ? ` <span class="famille-mark" title="${esc(decl.map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", decl.length)}</span>` : ""}<span class="acc">${esc(usage || accroche(it))}</span>${date ? `<span class="date">${esc(fmtDate(date, "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it)}</span>
   </a>${actions}</li>`;
 }
@@ -450,7 +481,7 @@ function showDraw() {
   $("prints").innerHTML = draws.at(-1).map((it) => {
     const r = rayonOf[it.theme];
     return `<li class="entry print" style="${printStyle(r)}">
-      <a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
+      <a href="${hashOutil(it.slug)}" data-outil="${esc(it.slug)}">
         <span class="cover" aria-hidden="true"></span>
         <span class="nom">${esc(tr(it, "nom"))}</span>
         <span class="acc">${esc(accroche(it))}</span>
@@ -637,6 +668,14 @@ function editionLink() {
 }
 
 function render() {
+  renderCache = { matches: new Map() };
+  try {
+    renderView();
+  } finally {
+    renderCache = null;
+  }
+}
+function renderView() {
   setTitle();
   renderShelf();
   const stack = state.vue === "pile" ? (state.partage.length ? pileSlugs(state.partage) : pile).map((slug) => bySlug[slug]) : null;
@@ -749,7 +788,7 @@ function openFiche(slug, push = true) {
   const it = bySlug[slug];
   if (!it?.slug) return closeFiche(false);
   const m = medias[it.slug] || {};
-  const img = coverUrl(it);
+  const img = coverUrl(it), date = xDate(it);
   const idx = lastList.findIndex((x) => x.slug === slug);
   // Même thème et même nature. Seul un tarif gratuit sans condition garantit la gratuité.
   const voisins = sorted(items.filter((x) => x.theme === it.theme && x.slug !== it.slug && x.statut !== "Écarté" && !x.annuaire === !it.annuaire && !x.famille && !memeFamille(x, it)));
@@ -768,7 +807,7 @@ function openFiche(slug, push = true) {
     <div class="bar"><span class="nav">${idx > 0 ? `<button type="button" data-step="-1" aria-label="${t("precAria")}">${t("prec")}</button>` : ""}${idx >= 0 && idx < lastList.length - 1 ? `<button type="button" data-step="1" aria-label="${t("suivAria")}">${t("suiv")}</button>` : ""}<button type="button" data-close>${t("fermer")}</button></span></div>
     <header class="bande" style="${printStyle(rayonOf[it.theme])}">
       <h2 id="fiche-titre" tabindex="-1">${logo(it)}<span>${esc(tr(it, "nom"))}</span></h2>
-      <p class="ou">${esc(lab.rayon(rayonOf[it.theme].nom))} › ${esc(lab.theme(it.theme))}${xDate(it) ? esc(t("publie", fmtDate(xDate(it)))) : ""}</p>
+      <p class="ou">${esc(lab.rayon(rayonOf[it.theme].nom))} › ${esc(lab.theme(it.theme))}${date ? esc(t("publie", fmtDate(date))) : ""}</p>
     </header>
     <div class="body">
       ${it.accroche ? `<p class="acc">${esc(tr(it, "accroche"))}</p>` : ""}
