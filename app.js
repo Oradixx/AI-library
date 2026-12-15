@@ -192,6 +192,7 @@ function readHash({ restoreFilters = false } = {}) {
   $("q").value = state.q;
   if (restoreFilters) {
     $("source").value = p.get("source") || "";
+    if ($("source").selectedIndex < 0) $("source").value = "";
     $("tri").value = p.get("tri") === "nom" ? "nom" : "pertinence";
     $("ecartes").checked = p.has("ecartes");
   }
@@ -625,8 +626,9 @@ function viewNouveautes() {
 
 // Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
 const TITRE = document.title;
+const editionTitle = reserve ? TITRE : "AI library";
 function setTitle() {
-  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : ["nouveautes", "coeurs"].includes(state.vue) ? `${t(state.vue)} — AI library` : state.vue === "pile" ? `${t(state.partage.length ? "pileP" : "pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
+  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — ${editionTitle}` : ["nouveautes", "coeurs"].includes(state.vue) ? `${t(state.vue)} — ${editionTitle}` : state.vue === "pile" ? `${t(state.partage.length ? "pileP" : "pile")} — ${editionTitle}` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — ${editionTitle}` : TITRE;
 }
 // Deux vraies pages : ouvrir dans un autre onglet et revenir avec le navigateur
 // gardent le même état. Les liens de partage restent indépendants des filtres.
@@ -789,7 +791,7 @@ function openFiche(slug, push = true) {
     </div>
     <div class="pouce">${idx > 0 ? `<button class="btn ico" type="button" data-step="-1" aria-label="${t("precAria")}">${ICO.prec}</button>` : ""}${linkBtn(links[0], true)}${idx >= 0 && idx < lastList.length - 1 ? `<button class="btn ico" type="button" data-step="1" aria-label="${t("suivAria")}">${ICO.suiv}</button>` : ""}<button class="btn ico" type="button" data-close aria-label="${t("fermerFiche")}">${ICO.fermer}</button></div>`;
   showPanel(f, push, slug, "");
-  document.title = `${tr(it, "nom")} — AI library`;
+  document.title = `${tr(it, "nom")} — ${editionTitle}`;
   f.classList.remove("cmp");
   pouce?.disconnect();
   pouce = new IntersectionObserver(([e]) => f.classList.toggle("defile", !e.isIntersecting && e.boundingClientRect.top < 0), { root: f });
@@ -865,7 +867,7 @@ function openCompare(a, b, push = true) {
       <p class="foot">${t("footComp")}</p>
     </div>`;
   showPanel(f, push, a, b);
-  document.title = `${t("ouComp", nomA, nomB)} — AI library`;
+  document.title = `${t("ouComp", nomA, nomB)} — ${editionTitle}`;
   f.classList.add("cmp");
   pouce?.disconnect();
   $("fiche-titre").focus({ preventScroll: true });
@@ -1043,7 +1045,7 @@ document.addEventListener("click", (e) => {
   }
   if (e.target.id === "haut") {
     window.scrollTo({ top: 0 });
-    if (reserve) $("edition").focus({ preventScroll: true });
+    if (reserve) $("home").focus({ preventScroll: true });
   }
 });
 document.addEventListener("keydown", (e) => {

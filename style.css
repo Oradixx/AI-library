@@ -464,10 +464,15 @@ footer { margin-top: 60px; padding: 24px 0 80px; border-top: 1px solid var(--lin
 .cle { position: relative; display: grid; place-items: center; width: 40px; height: 44px; color: #825728 }
 .cle svg { width: 29px; height: 29px; stroke-width: 2; filter: drop-shadow(0 1px #e6cfa1) }
 .cle span { position: absolute; z-index: 1; top: 100%; right: 0; width: max-content; color: var(--page); background: var(--ink); padding: 8px 12px; border-radius: 6px; opacity: 0; pointer-events: none }
-.cle:is(:hover, :focus-visible) span { opacity: 1; pointer-events: auto }
-@media (max-width: 760px) {
-  .tete .search { max-width: none; grid-template-columns: minmax(0, 1fr) }
-  .tete .recherche, .cle { grid-area: 1 / 1 }
-  .cle { justify-self: end; margin-right: 2px; outline-offset: -3px }
-  .search .recherche { padding-right: 44px }
+.cle:is(:hover, :focus-visible) span { opacity: 1 }
+@media (max-width: 820px) {
+  .tete h1 { margin-right: auto }
+  .tete .search { max-width: none; flex: 1 1 100%; order: 2; column-gap: 6px; padding-block: 0 }
+  .cle { border: 1px solid var(--line); border-radius: 10px; background: var(--page) }
+}
+@media (min-width: 761px) and (max-width: 820px) {
+  .tete { padding-block: 10px }
+}
+@media (max-width: 360px) {
+  .tete .recherche { padding-inline: 8px; gap: 5px }
 }
