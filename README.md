@@ -74,11 +74,11 @@ Les cas d'usage et les accroches ont été rédigés avec une IA à partir des n
 
 ## Scripts
 
-- `python3 scripts/enrich.py` : vérifie les liens, récupère images et logos (bibliothèque standard Python uniquement).
+- `python3 scripts/enrich.py` : vérifie les liens et récupère les images et logos. Les succès de moins de 14 jours sont réutilisés si l’URL et le besoin en médias restent identiques. Les échecs sont retentés à chaque passage. Utiliser `--jours N` pour ajuster la durée ou `--tout` pour ignorer le cache.
 - `python3 scripts/ajouter.py lot.json --nouveau-lot | --lot N [--essai]` : ajoute ou met à jour des fiches en français et en anglais, avec tous les contrôles ci-dessus.
-- `python3 scripts/pages.py` : régénère les pages de partage `outil/<slug>/`, `llms.txt`, `llms-full.txt` et le zip de la skill.
+- `python3 scripts/pages.py` : met à jour les pages de partage `outil/<slug>/`, les redirections, les index, le sitemap et le zip de la skill. Les fichiers identiques ne sont pas réécrits.
 - `python3 scripts/traduction.py etat|exporter DOSSIER|fusionner DOSSIER` : liste les fiches non traduites ou périmées (leur français a changé), les exporte par lots, puis valide et fusionne les lots traduits (mêmes champs, mêmes chiffres, rien de vidé).
-- La GitHub Action `verifier.yml` régénère et teste les pages chaque jour pour retirer les promotions échues. Elle vérifie les liens externes le 1er du mois, à chaque modification des données et sur lancement manuel.
+- La GitHub Action `verifier.yml` régénère et teste les pages chaque jour pour retirer les promotions échues. Le contrôle des liens est intégral le 1er du mois et sur lancement manuel. Les envois Git qui déclenchent le workflow utilisent le cache. Les autres exécutions quotidiennes ne sollicitent aucun site externe.
 
 ## Développement local
 
