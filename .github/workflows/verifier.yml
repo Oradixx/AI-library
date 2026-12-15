@@ -15,8 +15,10 @@ on:
       - "scripts/traduction.py"
       - "scripts/ajouter.py"
       - "skills/**"
+      - "scripts/enrich.py"
       - "scripts/pages.py"
       - "scripts/verifier_donnees.py"
+      - "tests/test_generation.py"
       - ".github/workflows/verifier.yml"
 
 permissions:
@@ -37,9 +39,14 @@ jobs:
           python-version: "3.12"
       - name: Contrôler les données du catalogue
         run: python3 scripts/verifier_donnees.py
-      - name: Vérifier les liens, images et logos
-        if: github.event.schedule != '17 0 2-31 * *'
+      - name: Tester la génération et le cache hors ligne
+        run: python3 -m unittest discover -s tests -p test_generation.py
+      - name: Vérifier les liens nouveaux, modifiés, en échec ou périmés
+        if: github.event_name == 'push'
         run: python3 scripts/enrich.py
+      - name: Vérifier tous les liens, images et logos
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 0 1 * *'
+        run: python3 scripts/enrich.py --tout
       - name: Générer les pages de partage
         run: python3 scripts/pages.py
       - name: Tester les offres et les pages générées

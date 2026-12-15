@@ -8,9 +8,9 @@ Génère aussi la version pour les agents : llms.txt, llms-full.txt (une ligne p
 et skills/search-ai-library.zip (la skill à télécharger depuis agents.html).
 """
 import html
+import io
 import json
 import re
-import shutil
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -168,10 +168,25 @@ Fiche d'un outil pour un humain : {base}#outil=<slug>.
 """
 
 
+def ecrire(fichier, contenu):
+    """Conserve le fichier et sa date si le contenu est identique."""
+    if fichier.is_symlink() or fichier.parent.is_symlink():
+        raise ValueError(f"Lien symbolique interdit pour {fichier}")
+    if isinstance(contenu, str):
+        contenu = contenu.encode()
+    if fichier.exists():
+        ancien = fichier.read_bytes()
+        if ancien == contenu:
+            return
+        if fichier.name == "index.html" and not page_generee(fichier, ancien):
+            raise ValueError(f"Fichier étranger à la génération : {fichier}")
+    fichier.write_bytes(contenu)
+
+
 def llms():
     actifs = [e for e in DATA if e.get("statut") != "Écarté"]
     rayons = "\n".join(f"- {r['nom']} : {', '.join(r['themes'])}" for r in RAYONS)
-    (ROOT / "llms.txt").write_text(LLMS.format(n=len(actifs), base=BASE, rayons=rayons))
+    ecrire(ROOT / "llms.txt", LLMS.format(n=len(actifs), base=BASE, rayons=rayons))
     lignes = [f"# AI library : index complet ({len(actifs)} outils)", "",
               "Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)",
               "[Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.",
@@ -192,18 +207,20 @@ def llms():
                 ag = f" [Agent : {', '.join(INTEG[k] for k in e['integrations'])}]" if e.get("integrations") else ""
                 lignes.append(f"- {ann}{e['nom']} — {accroche}. {tarif}.{fam}{ag}{lien} ({e['slug']})")
         lignes.append("")
-    (ROOT / "llms-full.txt").write_text("\n".join(lignes))
+    ecrire(ROOT / "llms-full.txt", "\n".join(lignes))
 
 
 def skill_zip():
     # Date fixe : le zip ne change que si la skill change, sans commit inutile de l'Action.
     src = ROOT / "skills/search-ai-library"
-    with zipfile.ZipFile(ROOT / "skills/search-ai-library.zip", "w", zipfile.ZIP_DEFLATED) as z:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(src.rglob("*")):
             if f.is_file():
                 info = zipfile.ZipInfo(f"search-ai-library/{f.relative_to(src)}", (2026, 1, 1, 0, 0, 0))
                 info.compress_type = zipfile.ZIP_DEFLATED
                 z.writestr(info, f.read_bytes())
+    ecrire(ROOT / "skills/search-ai-library.zip", buf.getvalue())
 
 
 def sitemap():
@@ -212,13 +229,54 @@ def sitemap():
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     xml += [f"  <url><loc>{html.escape(u)}</loc></url>" for u in urls]
     xml.append("</urlset>")
-    (ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n")
+    ecrire(ROOT / "sitemap.xml", "\n".join(xml) + "\n")
+
+
+def redirection(neuf):
+    cible = f"{BASE}outil/{neuf}/"
+    return (f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Fiche déplacée — AI library</title>'
+            f'<link rel="canonical" href="{cible}"><meta http-equiv="refresh" content="0; url={cible}"></head>'
+            f'<body><p><a href="{cible}">La fiche a été fusionnée : ouvrir la nouvelle fiche</a></p></body></html>\n')
+
+
+def page_generee(fichier, contenu):
+    """Reconnaît les sorties déjà publiées sans ajouter de marqueur au HTML."""
+    slug = fichier.parent.name
+    page = contenu.decode("utf-8", errors="replace")
+    if (f'<link rel="canonical" href="{BASE}outil/{slug}/">' in page
+            and f'location.replace("{BASE}#outil={slug}");</script>' in page
+            and '<meta property="og:site_name" content="AI library">' in page):
+        return True
+    cible = re.search(r'<link rel="canonical" href="' + re.escape(BASE) + r'outil/([a-z0-9-]+)/">', page)
+    return bool(cible and page == redirection(cible[1]))
+
+
+def nettoyer(out, attendus):
+    for d in out.iterdir():
+        if d.name in attendus or d.is_symlink() or not d.is_dir():
+            continue
+        f = d / "index.html"
+        if not f.is_symlink() and f.is_file() and page_generee(f, f.read_bytes()):
+            f.unlink()
+            if not any(d.iterdir()):
+                d.rmdir()
 
 
 def main():
     out = ROOT / "outil"
-    if out.exists():
-        shutil.rmtree(out)
+    if out.is_symlink():
+        raise ValueError(f"Lien symbolique interdit pour {out}")
+    out.mkdir(exist_ok=True)
+    attendus = set()
+
+    def fiche(slug, contenu):
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
+            raise ValueError(f"Slug invalide : {slug}")
+        attendus.add(slug)
+        d = out / slug
+        d.mkdir(exist_ok=True)
+        ecrire(d / "index.html", contenu)
+
     rayon_de = {t: r["nom"] for r in RAYONS for t in r["themes"]}
     h = html.escape
     for e in DATA:
@@ -244,18 +302,12 @@ def main():
             pills="".join(f'<span class="pill">{h(p)}</span>' for p in pills),
             corps=corps(e),
         )
-        d = out / e["slug"]
-        d.mkdir(parents=True)
-        (d / "index.html").write_text(page)
+        fiche(e["slug"], page)
     # Fiches fusionnées : l'ancienne adresse de partage renvoie vers la fiche gardée.
     alias = json.loads((ROOT / "data/alias.json").read_text()) if (ROOT / "data/alias.json").exists() else {}
     for vieux, neuf in alias.items():
-        d = out / vieux
-        d.mkdir(parents=True, exist_ok=True)
-        cible = f"{BASE}outil/{neuf}/"
-        (d / "index.html").write_text(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Fiche déplacée — AI library</title>'
-                                      f'<link rel="canonical" href="{cible}"><meta http-equiv="refresh" content="0; url={cible}"></head>'
-                                      f'<body><p><a href="{cible}">La fiche a été fusionnée : ouvrir la nouvelle fiche</a></p></body></html>\n')
+        fiche(vieux, redirection(neuf))
+    nettoyer(out, attendus)
     sitemap()
     print(f"{len(DATA)} pages de partage générées dans outil/")
     llms()
