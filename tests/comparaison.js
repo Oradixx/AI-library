@@ -7,6 +7,16 @@ export async function verifier() {
   const source = $("source").value;
   try {
     $("source").value = "";
+    history.replaceState(null, "", "#q=free");
+    readHash();
+    render();
+    $("chips").querySelector('[data-chip="Gratuit"]').click();
+    assert(terms[0] === "free" && !state.tarifs.size, "Recherche littérale après retrait du tarif");
+    history.replaceState(null, "", "#vue=catalogue");
+    readHash();
+    render();
+    const all = $("shelf").querySelector('[data-rayon=""]');
+    assert(all.getAttribute("aria-pressed") === "true" && lastList.length >= Number(all.querySelector(".n").textContent), "Catalogue complet");
     history.replaceState(null, "", "#q=Je+veux+un+outil+gratuit+pour+créer+une+vidéo");
     readHash();
     render();

@@ -161,7 +161,7 @@ summary::-webkit-details-marker { display: none }
 #tray strong { max-width: 42%; text-overflow: ellipsis; overflow: hidden; white-space: nowrap }
 #tray button { white-space: nowrap; min-height: 40px; font-size: .9rem }
 #tray select { flex: 1; color: var(--ink); font-size: 1rem }
-main:has(#tray:not([hidden])) { padding-bottom: 125px }
+main:has(#tray:not([hidden])) ~ footer { padding-bottom: calc(var(--tray-size, 125px) + 32px + env(safe-area-inset-bottom)) }
 main:has(#tray:not([hidden])) ~ #haut { display: none }
 main:has(#tray:not([hidden])) :is(button,a) { scroll-margin-bottom: 140px }
 .derived { font-size: .78rem; font-weight: 400 }
@@ -445,6 +445,10 @@ footer { margin-top: 60px; padding: 24px 0 80px; border-top: 1px solid var(--lin
 }
 @media (max-height: 540px), (max-width: 330px) {
   .cmp-head { position: static }
+}
+@media (max-width: 920px) and (min-height: 640px) {
+  #shelf { position: sticky; top: var(--header-size, var(--head)); background: var(--fond); z-index: 3 }
+  #catalogue :is(button,a,select,input) { scroll-margin-top: calc(var(--header-size, var(--head)) + 5rem) }
 }
 @media (max-height: 540px) {
   .salle { position: static }

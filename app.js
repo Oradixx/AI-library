@@ -227,11 +227,11 @@ function setQuery(q, ignored = state.free === "ignored") {
       state.tarifs.add("Gratuit");
     }
   }
-  const rest = named ? words : words.filter((w) => !free.test(w));
+  const rest = named || (state.free === "ignored" && words.length === 1) ? words : words.filter((w) => !free.test(w));
   const significant = rest.filter((w) => !/^(je|j|l|veux|voudrais|cherche|pour|un|une|des|du|le|la|les|de|en|sur|mon|ma|to|a|an|the|my|for|i|want|with)$/.test(w));
   const intent = significant.filter((w) => !/^(outil|outils|logiciel|app|tool|tools|software)$/.test(w));
   terms = (intent.length || rest.length < words.length ? intent : significant.length ? significant : rest)
-    .map((w) => w === "locally" ? "local" : /^(creer|generer|resumer)$/.test(w) ? w.slice(0, -1) : w);
+    .map((w) => w === "locally" ? "local" : w === "coder" ? "code" : /^(creer|generer|resumer)$/.test(w) ? w.slice(0, -1) : w);
 }
 // Les mots courts ne comptent qu’en début de mot (« ia » ne trouve pas « via »).
 const hit = (hay, w) => (w.length > 2 ? hay.includes(w) : new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(hay));
@@ -386,7 +386,7 @@ function renderShelf() {
   updateShelf();
 }
 function updateShelf() {
-  document.querySelectorAll(".dos").forEach((d) => d.setAttribute("aria-pressed", !state.vue && state.rayon === d.dataset.rayon));
+  document.querySelectorAll(".dos").forEach((d) => d.setAttribute("aria-pressed", d.dataset.rayon ? !state.vue && state.rayon === d.dataset.rayon : state.vue === "catalogue"));
   const selected = $("shelf").querySelector('[aria-pressed=true]');
   if (selected && $("shelf").scrollWidth > $("shelf").clientWidth) {
     $("shelf").scrollLeft = selected.offsetLeft - ($("shelf").clientWidth - selected.offsetWidth) / 2;
@@ -416,7 +416,11 @@ function draw(first = false) {
     if (picked.length === 4) break;
     if (picked.some((it) => rayonName(it) === r.nom)) continue;
     const pool = items.filter((it) => rayonName(it) === r.nom && discoverable(it) && !draws.at(-1)?.includes(it));
-    if (pool.length) picked.push(pool[Math.floor(Math.random() * pool.length)]);
+    const tools = pool.filter((it) => !it.article && it.statut !== "À lire" && safeUrl(it.url) &&
+      !/^https?:\/\/(?:www\.)?(?:x|twitter)\.com\//i.test(it.url));
+    const favorites = tools.filter((it) => it.coeur);
+    const candidates = favorites.length && Math.random() < 0.25 ? favorites : tools;
+    if (candidates.length) picked.push(candidates[Math.floor(Math.random() * candidates.length)]);
   }
   draws.push(picked);
 }
@@ -460,7 +464,7 @@ function renderChips(stack) {
   const scope = filtered(true, true, stack || items).filter((it) => (!state.rayon || rayonName(it) === state.rayon) && (!chap() || it.theme === chap()) && (state.vue !== "nouveautes" || it.lot === maxLot));
   $("chips").innerHTML = CHIPS.map((c) => {
     const matches = scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t)));
-    const n = stack ? matches.length : grouper(matches, !!state.rayon).length;
+    const n = stack ? matches.length : grouper(matches, !!state.rayon || state.vue === "catalogue").length;
     const auto = c.id === "Gratuit" && state.free === "auto";
     return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(chipLabel(c))}${auto ? ", " + t("inferred") : ""}, ${plural(n, "outil")}">${esc(chipLabel(c))}${auto ? ` <span class="derived">${t("inferred")} ×</span>` : ""} <span class="n" aria-hidden="true">${n}</span></button>`;
   }).join("");
@@ -547,7 +551,7 @@ function chipGroups(list) {
 }
 
 function viewResults() {
-  const list = grouper(sorted(filtered(true)));
+  const list = grouper(sorted(filtered(true)), state.vue === "catalogue");
   if (!list.length) {
     $("list").innerHTML = emptyState(state.vue === "coeurs" ? t("ouCoeurs") : "");
     $("count").textContent = plural(0, "resultat");
@@ -806,8 +810,8 @@ function openCompare(a, b, push = true) {
   const txt = (v) => (v ? `<p>${esc(v)}</p>` : "<p>—</p>");
   const nomA = tr(A, "nom"), nomB = tr(B, "nom");
   const picker = (it, other, first) => {
-    if (!peersOf(other).includes(it)) return "";
-    return `<select data-compare="${esc(other.slug)}"${first ? " data-first" : ""} aria-label="${t("changer")} · ${esc(tr(it, "nom"))}">${compareOptions(other, it.slug)}</select>`;
+    const current = peersOf(other).includes(it) ? "" : `<option selected value="${esc(it.slug)}">${esc(tr(it, "nom"))}</option>`;
+    return `<select data-compare="${esc(other.slug)}"${first ? " data-first" : ""} aria-label="${t("changer")} · ${esc(tr(it, "nom"))}">${current}${compareOptions(other, it.slug)}</select>`;
   };
   const share = location.origin + location.pathname + "#" + new URLSearchParams({ outil: a, avec: b });
   f.style.setProperty("--paper", colorOf(A));
@@ -927,7 +931,7 @@ document.addEventListener("click", (e) => {
   const r = e.target.closest("[data-rayon]");
   if (r) {
     state.rayon = state.rayon === r.dataset.rayon && r.classList.contains("dos") ? "" : r.dataset.rayon;
-    state.theme = ""; state.vue = "";
+    state.theme = ""; state.vue = state.rayon ? "" : "catalogue";
     pushHash(); render();
     window.scrollTo({ top: 0 });
     return focusList();
@@ -939,6 +943,7 @@ document.addEventListener("click", (e) => {
     const id = c.dataset.chip;
     if (id === "Gratuit" && state.free) state.free = state.tarifs.has(id) ? "ignored" : "auto";
     state.tarifs.has(id) ? state.tarifs.delete(id) : state.tarifs.add(id);
+    if (id === "Gratuit" && state.free) setQuery(state.q);
     replaceHash(); render();
     return $("chips").querySelector(`[data-chip="${CSS.escape(id)}"]`).focus();
   }
@@ -1061,6 +1066,9 @@ for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", (
   if ($("deal").hidden) window.scrollTo({ top: 0 });
   else document.querySelector(".plus").scrollIntoView({ block: "nearest" });
 });
+for (const [el, prop] of [[document.querySelector(".salle"), "--header-size"], [$("tray"), "--tray-size"]]) {
+  new ResizeObserver(() => document.documentElement.style.setProperty(prop, el.offsetHeight + "px")).observe(el);
+}
 new IntersectionObserver(([e]) => { $("haut").hidden = e.isIntersecting || e.boundingClientRect.top >= 0; }).observe($("catalogue").querySelector(".index-top"));
 document.addEventListener("click", (e) => {
   if (!e.target.closest(".plus")) document.querySelector(".plus").open = false;
