@@ -24,7 +24,7 @@ SANS_IMAGE = {t for r in RAYONS if r["nom"] == "Skills" for t in r["themes"]}
 UA = {"User-Agent": "Mozilla/5.0 (AI-library link checker; +https://github.com/Oradixx/AI-library)"}
 TODAY = dt.date.today()
 TIMEOUT = 8
-MAX_PAGE = 128 * 1024
+MAX_PAGE = 400_000
 CHUNK = 16 * 1024
 GH = re.compile(r"https://github\.com/([^/#?]+)(?:/([^/#?]+))?")
 FIN_HEAD = re.compile(b"</head>", re.I)
@@ -61,8 +61,8 @@ def meta(page, base):
     return img, icon
 
 
-def read_head(r):
-    """Lit la page par blocs de 16 Ko (128 Ko au plus), s'arrête à </head>."""
+def read_head(r, base=""):
+    """Lit au plus 400 Ko, en incluant les métadonnées tardives si nécessaire."""
     buf = bytearray()
     while len(buf) < MAX_PAGE:
         chunk = r.read(min(CHUNK, MAX_PAGE - len(buf)))
@@ -72,7 +72,12 @@ def read_head(r):
         buf.extend(chunk)
         fin = FIN_HEAD.search(buf, debut)
         if fin:
-            del buf[fin.end():]
+            # Certains sites diffusent leurs métadonnées après </head>.
+            head = buf[:fin.end()].decode("utf-8", "ignore")
+            if base and not meta(head, base)[0]:
+                buf.extend(r.read(MAX_PAGE - len(buf)))
+            else:
+                del buf[fin.end():]
             break
     return buf.decode("utf-8", "ignore")
 
@@ -92,7 +97,11 @@ def favicon(base):
     url = up.urljoin(base, "/favicon.ico")
     try:
         with entetes(url, 4) as r:
-            if r.status == 200 and r.headers.get("Content-Type", "").lower().startswith("image/"):
+            mime = r.headers.get("Content-Type", "").lower().split(";")[0]
+            if r.status == 200 and mime == "application/octet-stream":
+                with ur.urlopen(ur.Request(url, headers=UA), timeout=4) as icon:
+                    return url if icon.read(4) == bytes.fromhex("00000100") else ""
+            if r.status == 200 and mime.startswith("image/"):
                 return url
     except ur.HTTPError as err:
         err.close()
@@ -123,7 +132,7 @@ def one(e):
                     out["status"] = r.status
                     final = r.geturl()
                     if "html" in r.headers.get("Content-Type", "").lower():
-                        page = read_head(r)
+                        page = read_head(r, final)
             break
         except ur.HTTPError as err:
             out["status"] = err.code

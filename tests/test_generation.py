@@ -152,6 +152,13 @@ class Generation(unittest.TestCase):
         self.assertEqual(enrich.one(self.fiche)[1]["logo"], "https://final.test/favicon.ico")
         self.assertNotIn("logo", enrich.one(self.fiche)[1])
 
+    def test_medias_tardifs(self):
+        for prefixe in (b"x" * 290000, b"</head>" + b"x" * 70000):
+            flux = io.BytesIO(prefixe + b'<meta property="og:image" content="/ok.png"></head>')
+            self.assertIn("ok.png", enrich.read_head(flux, "https://test.example"))
+        self.http.side_effect = [Reponse(mime="application/octet-stream"), Reponse(bytes.fromhex("00000100"))]
+        self.assertEqual(enrich.favicon("https://test.example"), "https://test.example/favicon.ico")
+
     def test_lecture_bornee(self):
         flux = io.BytesIO(b"x" * (enrich.CHUNK - 2) + b"</HEAD>" + b"x" * enrich.MAX_PAGE)
         self.assertTrue(enrich.read_head(flux).endswith("</HEAD>"))

@@ -395,7 +395,8 @@
   "url": "https://console.groq.com",
   "verifie": "2026-12-15",
   "status": 200,
-  "logo": "https://console.groq.com/favicon.ico?cache=rounded-bolt"
+  "logo": "https://console.groq.com/favicon.ico?cache=rounded-bolt",
+  "image": "https://console.groq.com/og_cloudv5.jpg"
  },
  "cerebras": {
   "url": "https://cloud.cerebras.ai",
@@ -747,7 +748,8 @@
   "url": "https://n8n.io",
   "verifie": "2026-12-15",
   "status": 200,
-  "logo": "https://n8n.io/favicon.ico"
+  "logo": "https://n8n.io/favicon.ico",
+  "image": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-prod/assets/og_image_website_3_afd66761a9.png"
  },
  "github-student-developer-pack": {
   "url": "https://education.github.com/pack",
@@ -1566,7 +1568,8 @@
   "url": "https://www.agno.com",
   "verifie": "2026-12-15",
   "status": 200,
-  "logo": "https://www.agno.com/apple-touch-icon.png"
+  "logo": "https://www.agno.com/apple-touch-icon.png",
+  "image": "https://www.agno.com/og/home.png"
  },
  "langgraph": {
   "url": "https://www.langchain.com/langgraph",
@@ -4239,7 +4242,8 @@
   "url": "https://patch.gg",
   "verifie": "2026-12-15",
   "status": 200,
-  "logo": "https://patch.gg/favicon.ico"
+  "logo": "https://patch.gg/favicon.ico",
+  "image": "https://patch.gg/link-preview.png"
  },
  "effect-ui": {
   "url": "https://ui.effect.website",
@@ -5215,7 +5219,8 @@
  "sqlite": {
   "url": "https://sqlite.org",
   "verifie": "2026-12-15",
-  "status": 200
+  "status": 200,
+  "logo": "https://sqlite.org/favicon.ico"
  },
  "supabase": {
   "url": "https://supabase.com",
@@ -5391,7 +5396,9 @@
  "runway": {
   "url": "https://runwayml.com",
   "verifie": "2026-12-15",
-  "status": 200
+  "status": 200,
+  "logo": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png",
+  "image": "https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v4.png"
  },
  "kling-ai": {
   "url": "https://klingai.com",
@@ -6007,7 +6014,8 @@
   "url": "https://q.ua/x",
   "verifie": "2026-12-15",
   "status": 200,
-  "logo": "https://quadrillion.ai/favicon.ico"
+  "logo": "https://quadrillion.ai/favicon.ico",
+  "image": "https://quadrillion.ai/opengraph-image?v=2026-11-20"
  },
  "claude-corps": {
   "url": "https://www.anthropic.com/claude-corps",
@@ -6730,7 +6738,8 @@
   "url": "https://icons8.com",
   "verifie": "2026-12-15",
   "status": 200,
-  "logo": "https://icons8.com/favicon.ico"
+  "logo": "https://icons8.com/favicon.ico",
+  "image": "https://icons8.com/vue-static/landings/primary-landings/preview_icons8_home.png"
  },
  "notion": {
   "url": "https://www.notion.com",
@@ -7204,7 +7213,9 @@
  "pinstack": {
   "url": "https://pinstack.app/",
   "verifie": "2026-12-15",
-  "status": 200
+  "status": 200,
+  "logo": "https://pinstack.app/brand/pinstack-apple-touch.png",
+  "image": "https://www.pinstack.app/og/pinstack-share-2026-11-15c.png"
  },
  "sundogs": {
   "url": "https://sundo.gs/",
