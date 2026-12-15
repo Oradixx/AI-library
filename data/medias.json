@@ -1011,9 +1011,9 @@
  "omlx-ai-benchmarks": {
   "url": "https://omlx.ai/benchmarks",
   "verifie": "2026-12-15",
-  "status": 500,
-  "image": "https://omlx.ai/images/omlx_dashboard_light.png",
-  "logo": "https://omlx.ai/images/icon-rounded-dark.svg"
+  "status": 200,
+  "logo": "https://omlx.ai/images/icon-rounded-dark.svg",
+  "image": "https://omlx.ai/images/omlx_dashboard_light.png"
  },
  "llama-bench": {
   "url": "https://github.com/ggml-org/llama.cpp",
@@ -4054,7 +4054,8 @@
  "cursor-cloud-agents": {
   "url": "https://cursor.com/agents",
   "verifie": "2026-12-15",
-  "status": 403
+  "status": 200,
+  "logo": "https://cursor.com/favicon.ico"
  },
  "algrow-mcp-youtube": {
   "url": "https://algrow.online",
@@ -5445,7 +5446,9 @@
  "scaleway": {
   "url": "https://www.scaleway.com",
   "verifie": "2026-12-15",
-  "status": 403
+  "status": 200,
+  "logo": "https://www.scaleway.com/favicon/website/apple-touch-icon-180x180.png",
+  "image": "https://www-uploads.scaleway.com/Scaleway_3_D_Logo_57e7fb833f.png"
  },
  "runpod": {
   "url": "https://www.runpod.io",
