@@ -75,7 +75,12 @@
       return a ? `<rect x="${(x - 1).toFixed(1)}" y="${C - 1.5}" width="3" height="${(2.5 + gap * 0.25).toFixed(1)}" opacity="${a.toFixed(2)}"/>` : "";
     }).join("");
     logo.innerHTML = `<svg width="${Math.round(vw)}" height="${Math.round(vh)}" viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}" style="font:${font}" aria-hidden="true">
-      <defs><filter id="logo-flou" x="-10%" y="-300%" width="120%" height="700%"><feGaussianBlur stdDeviation="1.3"/></filter>
+      <defs>
+        <linearGradient id="laiton" x2="0" y2="1">
+          <stop stop-color="#f8d582"/><stop offset=".38" stop-color="#d89e44"/>
+          <stop offset=".57" stop-color="#f2c469"/><stop offset="1" stop-color="#b97728"/>
+        </linearGradient>
+        <filter id="logo-flou" x="-10%" y="-300%" width="120%" height="700%"><feGaussianBlur stdDeviation="1.3"/></filter>
       <filter id="logo-porte" x="-5%" y="-20%" width="115%" height="140%"><feDropShadow dx="3" dy="-2" stdDeviation="2" flood-opacity="0.4"/></filter></defs>
       <g filter="url(#logo-flou)">${contact}</g><g filter="url(#logo-porte)"></g></svg>`;
     // Point de fuite du dessus du meuble : ses bords rentrent de 1,4 % de la largeur sur 20 px de haut.

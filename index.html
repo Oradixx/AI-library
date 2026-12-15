@@ -24,7 +24,7 @@
   <link rel="alternate" type="text/plain" href="llms.txt" title="Version pour les agents IA" data-i18n-attr="title:llms">
   <link rel="preload" href="revue/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="revue/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=reliures-1">
+  <link rel="stylesheet" href="style.css?v=cle-1">
 </head>
 <body>
   <a class="evite" href="#q" data-evite data-i18n="evite">Aller à la recherche</a>
@@ -38,6 +38,15 @@
           <input id="q" type="search" enterkeyhint="search" data-i18n-attr="placeholder:ph" placeholder="Que voulez-vous faire ?" autocomplete="off">
           <kbd class="raccourci" aria-hidden="true">/</kbd>
         </label>
+        <a class="cle" id="edition" href="reserve.html">
+          <svg viewBox="0 0 42 42" aria-hidden="true">
+            <g transform="rotate(-45 21 21)">
+              <path d="M17 18V7a4 4 0 0 1 8 0v11M17 8a5 5 0 1 0 0 10h8a5 5 0 1 0 0-10M21 19v20" />
+              <circle cx="21" cy="12" r="2.3"/><path d="M17 21h8m-7 3h6m-3 6h7v3h-3v2h3v3h-7"/>
+            </g>
+          </svg>
+          <span data-i18n="entrer">Ouvrir La Réserve</span>
+        </a>
         <div id="examples" hidden></div>
       </div>
       <a class="proposer" href="https://github.com/Oradixx/AI-library/issues/new?template=outil.yml" target="_blank" rel="noopener" data-i18n-attr="aria-label:proposerAria" aria-label="Proposer un outil (ouvre GitHub dans un nouvel onglet)"><span aria-hidden="true">＋</span><span data-i18n="proposer">Proposer un outil</span></a>
@@ -117,6 +126,6 @@
     </div>
     <p data-i18n="pied">Les quotas et offres gratuites changent souvent : vérifiez sur le site officiel avant de compter dessus. Les cas d'usage ont été rédigés avec une IA à partir des notes et restent à vérifier.</p>
   </footer>
-  <script src="app.js?v=reliures-1"></script>
+  <script src="app.js?v=reserve-1"></script>
 </body>
 </html>

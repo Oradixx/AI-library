@@ -87,9 +87,16 @@ python3 -m http.server
 # puis http://localhost:8000
 ```
 
-Pas d'étape de build : `index.html`, `style.css` et `app.js` suffisent.
+Le site fonctionne sans étape de build.
+
+### Maintenir les deux éditions
+
+- `index.html` et `style.css` servent l’accueil par défaut. La clé ouvre `reserve.html`, qui charge seule `reserve/style.css`, `reserve/meuble.js` et `logo.js`. Le meuble reprend celui de `e5a55d0` décrit dans `DESIGN.md`. Les motifs et les textures sont locaux. La fonte du logo est Alfa Slab One Latin 400 (Fontsource, licence OFL dans `reserve/`).
+- Modifier les recherches, tarifs, listes, fiches, comparaisons et partages dans `app.js`, commun aux deux pages. Conserver les mêmes identifiants pour les contrôles des filtres. Les deux éditions lisent les mêmes fichiers de `data/` et les mêmes clés locales `lang` et `ai-library-pile`.
+- Les liens de passage reprennent la langue éventuelle et le fragment courant. Pour tout nouveau filtre, compléter `readHash` et `hashFor`, puis tester un aller-retour via la clé et via l’historique. Une fiche partagée depuis La Réserve utilise `reserve.html#outil=…`. L’accueil par défaut garde les pages `outil/…/`.
 
 ### Vérifier les parcours
 
 - Après génération des pages, lancer `node --test tests/offres.mjs` pour contrôler les tarifs, les échéances et les données structurées.
-- Sur l’accueil local chargé, sans fiche ouverte, exécuter `await import("./tests/pile.js").then(m => m.verifier())` dans la console du navigateur. Le test vérifie les actions, le filtrage des piles et la navigation. Rejouer à 720 et 721 px en français et en anglais.
+- Sur chacune des deux pages chargées, sans fiche ouverte, exécuter `await import("./tests/pile.js").then(m => m.verifier())` dans la console du navigateur. Le test vérifie les actions, le filtrage des piles et la navigation. Rejouer à 720 et 721 px en français et en anglais.
+- Dans les mêmes conditions, lancer `await import("./tests/comparaison.js").then(m => m.verifier())` pour contrôler la recherche et la comparaison.

@@ -1,6 +1,7 @@
 // AI library : 8 rayons, sélection de coups de cœur, recherche et fiche outil.
 // Données : data/outils.json, data/rayons.json, data/medias.json (images, logos, état des liens).
 const $ = (id) => document.getElementById(id);
+const reserve = window.meubleReserve; // Présent uniquement dans reserve.html
 const REPO = "https://github.com/Oradixx/AI-library";
 // ---------- Langue ----------
 // ?lang=fr|en gagne, puis le choix gardé (localStorage « lang »), puis la langue du navigateur. Jamais dans le hash : un lien partagé n'impose rien.
@@ -55,6 +56,7 @@ const UI = {
     erreur: "Le catalogue n'a pas pu se charger. Vérifiez votre connexion, puis rechargez la page.", recharger: "Recharger",
   },
   en: {
+    entrer: "Open La Réserve", sortir: "Back to the library", phReserve: "Search for a tool",
     examples: ["Create a video", "Code locally", "Transcribe audio"], try: "Try",
     curation: "Hand-picked", random: "Random draw", inferred: "From your search",
     copyCompare: "Copy comparison link", second: "Pick a second tool", annuler: "Cancel",
@@ -129,6 +131,7 @@ function applyStatic() {
   document.querySelectorAll("[data-i18n-attr]").forEach((el) => el.dataset.i18nAttr.split(",").forEach((p) => { const [a, k] = p.split(":"); el.setAttribute(a.trim(), t(k.trim())); }));
 }
 if (LANG === "en") applyStatic();
+if (reserve) document.title = "La Réserve — AI library";
 document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === LANG));
 const CHIPS = [
   { id: "Gratuit", match: ["Gratuit"] },
@@ -146,7 +149,8 @@ let items = [], rayons = [], medias = {}, bySlug = {}, rayonOf = {}, maxLot = 1;
 const state = { rayon: "", theme: "", q: "", tarifs: new Set(), outil: "", vue: "", avec: "", partage: [] };
 // « Ma pile » : les fiches mises de côté, gardées dans ce navigateur seulement (rien n'est envoyé).
 const PILE_KEY = "ai-library-pile";
-let pile = (() => { try { const v = JSON.parse(localStorage.getItem(PILE_KEY)); return Array.isArray(v) ? v : []; } catch { return []; } })();
+const readPile = () => { try { const v = JSON.parse(localStorage.getItem(PILE_KEY)); return Array.isArray(v) ? v : []; } catch { return []; } };
+let pile = readPile();
 const savePile = () => { try { localStorage.setItem(PILE_KEY, JSON.stringify(pile)); } catch { /* navigation privée : la pile vit le temps de la page */ } };
 const inPile = (slug) => pile.includes(slug);
 const viewingMyPile = () => state.vue === "pile" && !state.partage.length;
@@ -162,12 +166,12 @@ const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036
 const esc = (s) => (s || "").toString().replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (/^https?:\/\//.test(u || "") ? u : "");
 const chipLabel = (c) => t("chips")[c.id];
-const colorOf = (it) => papiers[rayons.indexOf(rayonOf[it.theme])] || "#efefe7";
+const colorOf = (it) => reserve ? rayonOf[it.theme].couleur : papiers[rayons.indexOf(rayonOf[it.theme])] || "#efefe7";
 const rayonName = (it) => (rayonOf[it.theme] || {}).nom;
 const isSkill = (it) => rayonName(it) === "Skills" && !it.article && !it.nom.startsWith("Article");
 
 // ---------- État dans l'URL ----------
-function readHash() {
+function readHash({ restoreFilters = false } = {}) {
   const p = new URLSearchParams(location.hash.slice(1));
   state.rayon = p.get("rayon") || "";
   state.theme = p.get("theme") || "";
@@ -186,6 +190,11 @@ function readHash() {
   if (state.partage.length) state.vue = "pile";
   if (state.vue === "pile") state.rayon = state.theme = "";
   $("q").value = state.q;
+  if (restoreFilters) {
+    $("source").value = p.get("source") || "";
+    $("tri").value = p.get("tri") === "nom" ? "nom" : "pertinence";
+    $("ecartes").checked = p.has("ecartes");
+  }
 }
 function hashFor(over = {}) {
   const s = { ...state, ...over };
@@ -195,6 +204,9 @@ function hashFor(over = {}) {
   if (s.q) p.set("q", s.q);
   const manual = [...s.tarifs].filter((id) => id !== "Gratuit" || s.free !== "auto");
   if (manual.length) p.set("tarif", manual.join(","));
+  if ($("source").value) p.set("source", $("source").value);
+  if ($("tri").value === "nom") p.set("tri", "nom");
+  if ($("ecartes").checked) p.set("ecartes", "1");
   if (s.free === "ignored") p.set("sansPrix", "1");
   if (s.vue === "pile" && s.partage.length) p.set("pile", s.partage.join(","));
   else if (s.vue) p.set("vue", s.vue);
@@ -363,7 +375,7 @@ function row(it, plain = false, inPanel = false) {
 // Les huit estampes suivent l'ordre des rayons. Les couleurs servent aussi de repères dans les fiches.
 const papiers = ["#ff764c", "#b2d8a2", "#ff96ad", "#91c5f9", "#ffce49", "#bba7fa", "#c5e575", "#f7b990"];
 const numero = (r) => rayons.indexOf(r) + 1;
-const printStyle = (r) => `--paper:${papiers[numero(r) - 1]};--art:url(estampes/${numero(r)}.svg)`;
+const printStyle = (r) => reserve ? `background-color:${r.couleur}` : `--paper:${papiers[numero(r) - 1]};--art:url(estampes/${numero(r)}.svg)`;
 const swatch = (r) => `<span aria-hidden="true" class="swatch" style="${printStyle(r)}"></span>`;
 const svg = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const bookmark = svg("M6 3h12v18l-6-4-6 4z");
@@ -372,6 +384,10 @@ const pileLabel = (it) => `${t(inPile(it.slug) ? "retirer" : "mettre")} · ${tr(
 const saveButton = (it) => `<button class="save" type="button" data-pile="${esc(it.slug)}" aria-label="${esc(pileLabel(it))}" title="${t(inPile(it.slug) ? "retirer" : "mettre")}" aria-pressed="${inPile(it.slug)}">${bookmark}</button>`;
 
 function renderShelf() {
+  if (reserve) {
+    if (!$("shelf").innerHTML) reserve.build();
+    return updateShelf();
+  }
   if (!$("shelf").innerHTML) {
     $("examples").innerHTML = `<span>${t("try")}</span>` + t("examples").map((label) =>
       `<button type="button" data-example="${label}">${label}</button>`).join("");
@@ -386,9 +402,10 @@ function renderShelf() {
   updateShelf();
 }
 function updateShelf() {
-  document.querySelectorAll(".dos").forEach((d) => d.setAttribute("aria-pressed", d.dataset.rayon ? !state.vue && state.rayon === d.dataset.rayon : state.vue === "catalogue"));
+  reserve?.update();
+  document.querySelectorAll(".dos, .couche[data-rayon], .rail-dos[data-rayon]").forEach((d) => d.setAttribute("aria-pressed", d.dataset.rayon ? !state.vue && state.rayon === d.dataset.rayon : state.vue === "catalogue"));
   const selected = $("shelf").querySelector('[aria-pressed=true]');
-  if (selected && $("shelf").scrollWidth > $("shelf").clientWidth) {
+  if (!reserve && selected && $("shelf").scrollWidth > $("shelf").clientWidth) {
     $("shelf").scrollLeft = selected.offsetLeft - ($("shelf").clientWidth - selected.offsetWidth) / 2;
   }
   document.querySelectorAll("[data-vue]").forEach((b) =>
@@ -456,8 +473,8 @@ function changeDraw(previous) {
   if (previous && $("undo").hidden) $("shuffle").focus();
   $("annonce").textContent = draws.at(-1).map((it) => tr(it, "nom")).join(", ");
 }
-$("shuffle").addEventListener("click", () => changeDraw(false));
-$("undo").addEventListener("click", () => changeDraw(true));
+$("shuffle")?.addEventListener("click", () => changeDraw(false));
+$("undo")?.addEventListener("click", () => changeDraw(true));
 
 // Chaque pastille dit combien d'outils elle donnerait dans la vue en cours (rayon, recherche, autres filtres).
 function renderChips(stack) {
@@ -473,14 +490,14 @@ function renderChips(stack) {
 function viewSelection() {
   const blocks = rayons.map((r) => {
     const all = grouper(items.filter((it) => rayonName(it) === r.nom && it.statut !== "Écarté"), true);
-    const top = sorted(all.filter((it) => !draws.at(-1).includes(it))).slice(0, 3);
+    const top = sorted(all.filter((it) => reserve || !draws.at(-1).includes(it))).slice(0, 3);
     return `<section>
       <div class="rayon-head">${swatch(r)}<h2>${esc(lab.rayon(r.nom))}</h2>
         <button class="link-btn" type="button" data-rayon="${esc(r.nom)}">${t("voirTous", all.length)} →</button></div>
       <ul class="entries vedettes">${top.map((it) => row(it, true)).join("")}</ul>
     </section>`;
   }).join("");
-  $("list").innerHTML = blocks;
+  $("list").innerHTML = (reserve ? reserve.intro() : "") + blocks;
   $("count").textContent = t("dansBib", grouper(filtered(), true).length);
 }
 
@@ -611,6 +628,12 @@ const TITRE = document.title;
 function setTitle() {
   document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : ["nouveautes", "coeurs"].includes(state.vue) ? `${t(state.vue)} — AI library` : state.vue === "pile" ? `${t(state.partage.length ? "pileP" : "pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
 }
+// Deux vraies pages : ouvrir dans un autre onglet et revenir avec le navigateur
+// gardent le même état. Les liens de partage restent indépendants des filtres.
+function editionLink() {
+  $("edition").href = (reserve ? "./" : "reserve.html") + location.search + location.hash;
+}
+
 function render() {
   setTitle();
   renderShelf();
@@ -619,10 +642,13 @@ function render() {
   document.querySelector(".plus .chk").hidden = !!stack;
   renderChips(stack);
   const accueil = !state.rayon && !state.vue && !filtersActive() && !ecartesVisibles() && $("tri").value !== "nom";
-  $("examples").hidden = $("deal").hidden = !accueil;
-  if (accueil) showDraw();
-  else $("prints").innerHTML = "";
-  $("count").classList.toggle("sr", accueil);
+  if (!reserve) {
+    $("examples").hidden = $("deal").hidden = !accueil;
+    if (accueil) showDraw();
+    else $("prints").innerHTML = "";
+    $("count").classList.toggle("sr", accueil);
+  }
+  editionLink();
   if (state.rayon) viewRayon();
   else if (state.vue === "nouveautes") viewNouveautes();
   else if (stack) viewPile(stack);
@@ -734,7 +760,8 @@ function openFiche(slug, push = true) {
   const soeurs = parent ? sorted(declinaisons(parent).filter((k) => k.slug !== it.slug)) : [];
   const f = $("fiche");
   const links = accessList(it);
-  f.style.setProperty("--paper", colorOf(it));
+  const share = new URL(reserve ? "#outil=" + it.slug : "./outil/" + it.slug + "/", location.origin + location.pathname);
+  f.style.setProperty(reserve ? "--bind" : "--paper", colorOf(it));
   f.innerHTML = `
     <div class="bar"><span class="nav">${idx > 0 ? `<button type="button" data-step="-1" aria-label="${t("precAria")}">${t("prec")}</button>` : ""}${idx >= 0 && idx < lastList.length - 1 ? `<button type="button" data-step="1" aria-label="${t("suivAria")}">${t("suiv")}</button>` : ""}<button type="button" data-close>${t("fermer")}</button></span></div>
     <header class="bande" style="${printStyle(rayonOf[it.theme])}">
@@ -745,7 +772,7 @@ function openFiche(slug, push = true) {
       ${it.accroche ? `<p class="acc">${esc(tr(it, "accroche"))}</p>` : ""}
       ${parent ? `<p class="famille">${t("partieDe")} <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(tr(parent, "nom"))}</a></p>` : ""}
       <div class="tags">${pills(it)}${it.annuaire ? `<span class="pill s-annuaire" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integ(it).map((k) => `<span class="pill s-integ" title="${t("integTitre")}">${t("integ")[k]}</span>`).join("")}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
-      <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">${t("copierFiche")}</button>${pileBtn(it)}</div>
+      <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(share.href)}">${t("copierFiche")}</button>${pileBtn(it)}</div>
       ${it.offre ? `<h3>${t("offre")}</h3><p class="offre">${esc(tr(it, "offre"))}</p>` : ""}
       ${utileDesc(it) ? `<h3>${t("sert")}</h3><p>${esc(tr(it, "description"))}</p>` : ""}
       ${(tr(it, "usage") || []).length ? `<h3>${t("usage")}</h3><ul>${tr(it, "usage").map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
@@ -814,7 +841,7 @@ function openCompare(a, b, push = true) {
     return `<select data-compare="${esc(other.slug)}"${first ? " data-first" : ""} aria-label="${t("changer")} · ${esc(tr(it, "nom"))}">${current}${compareOptions(other, it.slug)}</select>`;
   };
   const share = location.origin + location.pathname + "#" + new URLSearchParams({ outil: a, avec: b });
-  f.style.setProperty("--paper", colorOf(A));
+  f.style.setProperty(reserve ? "--bind" : "--paper", colorOf(A));
   f.innerHTML = `
     <div class="bar"><span class="nav"><button type="button" data-copy="${esc(share)}">${t("copyCompare")}</button><button type="button" data-close>${t("fermer")}</button></span></div>
     <header class="bande" style="${printStyle(rayonOf[A.theme])}">
@@ -845,7 +872,7 @@ function openCompare(a, b, push = true) {
 }
 
 // Pendant la fiche, le reste de la page sort du parcours clavier et des lecteurs d'écran.
-const setInert = (on) => document.querySelectorAll(".salle, main, footer, #haut, .evite").forEach((el) => { el.inert = on; });
+const setInert = (on) => document.querySelectorAll(".salle, .outils, main, footer, #haut, #rail, .evite").forEach((el) => { el.inert = on; });
 
 function closeFiche(push = true) {
   // Fiche ouverte depuis la page : on revient en arrière plutôt que d'empiler une entrée de plus.
@@ -858,6 +885,7 @@ function closeFiche(push = true) {
   state.outil = ""; state.avec = "";
   setTitle();
   if (push) replaceHash();
+  editionLink();
   if (!was) return;
   const back = lastFocus?.isConnected ? lastFocus : lastFocus?.dataset.pair ? pairButton(lastFocus.dataset.pair)
     : document.querySelector(`main [data-outil="${CSS.escape(lastFocus?.dataset.outil || was)}"]`);
@@ -876,7 +904,7 @@ function step(d) {
 
 // Après un changement de vue, le focus clavier suit le contenu affiché au lieu de retomber sur la page.
 function focusList() {
-  const h = !$("deal").hidden ? $("decouverte") : $("list").querySelector("h2") || $("list");
+  const h = !reserve && !$("deal").hidden ? $("decouverte") : $("list").querySelector("h2") || $("list");
   h.tabIndex = -1;
   h.focus({ preventScroll: true });
 }
@@ -891,6 +919,10 @@ function selectChapter(theme) {
 
 // ---------- Événements ----------
 document.addEventListener("click", (e) => {
+  if (e.target.closest("#edition, [data-lang]")) {
+    applyQ(); // Inclure aussi les caractères tapés dans les 150 dernières ms.
+    editionLink();
+  }
   const pair = e.target.closest("[data-pair]");
   if (pair) return compareChoice(pair.dataset.pair);
   if (e.target.closest("[data-cancel]")) return cancelChoice();
@@ -925,7 +957,7 @@ document.addEventListener("click", (e) => {
   if (nv) {
     state.vue = nv.dataset.vue; state.rayon = ""; state.theme = ""; state.partage = [];
     pushHash(); render();
-    window.scrollTo({ top: 0 });
+    revealResults();
     return focusList();
   }
   const r = e.target.closest("[data-rayon]");
@@ -933,7 +965,7 @@ document.addEventListener("click", (e) => {
     state.rayon = state.rayon === r.dataset.rayon && r.classList.contains("dos") ? "" : r.dataset.rayon;
     state.theme = ""; state.vue = state.rayon ? "" : "catalogue";
     pushHash(); render();
-    window.scrollTo({ top: 0 });
+    revealResults();
     return focusList();
   }
   const tab = e.target.closest("[data-theme]");
@@ -953,6 +985,7 @@ document.addEventListener("click", (e) => {
     $("q").value = ""; $("source").value = ""; $("tri").value = "pertinence"; $("ecartes").checked = false;
     pushHash(); render();
     window.scrollTo({ top: 0 });
+    if (reserve) return $("home").focus({ preventScroll: true });
     return focusList();
   }
   if (e.target.closest("[data-partout]")) {
@@ -1008,7 +1041,10 @@ document.addEventListener("click", (e) => {
     if (!navigator.clipboard) return fallback();
     navigator.clipboard.writeText(cp.dataset.copy).then(() => { cp.textContent = t("lienCopie"); }, fallback);
   }
-  if (e.target.id === "haut") window.scrollTo({ top: 0 });
+  if (e.target.id === "haut") {
+    window.scrollTo({ top: 0 });
+    if (reserve) $("edition").focus({ preventScroll: true });
+  }
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "/" && $("fiche").hidden && !e.target.closest("input, select, textarea")) { e.preventDefault(); return $("q").focus(); }
@@ -1029,6 +1065,16 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowRight") step(1);
   if (e.key === "ArrowLeft") step(-1);
 });
+// Une page restaurée depuis le cache peut avoir gardé la pile ou la langue d'avant le passage.
+window.addEventListener("pageshow", (e) => {
+  if (!e.persisted) return;
+  try {
+    const saved = localStorage.getItem("lang");
+    if (!LANG_PARAM && ["fr", "en"].includes(saved) && saved !== LANG) return location.reload();
+  } catch { /* stockage bloqué */ }
+  pile = pileSlugs(readPile());
+  render();
+});
 window.addEventListener("popstate", () => {
   const was = state.outil;
   // Retour depuis le dialogue : préserver la position des listes horizontales et le focus.
@@ -1036,7 +1082,7 @@ window.addEventListener("popstate", () => {
     fichePoussee = false;
     return closeFiche(false);
   }
-  readHash(); render();
+  readHash({ restoreFilters: true }); render();
   if (state.outil) return state.avec ? openCompare(state.outil, state.avec, false) : openFiche(state.outil, false);
   fichePoussee = false;
   if (was && !$("fiche").hidden) { state.outil = was; closeFiche(false); }
@@ -1059,17 +1105,22 @@ $("q").addEventListener("input", () => {
   clearTimeout(qTimer);
   qTimer = setTimeout(applyQ, 150);
 });
-function applyQ() { clearTimeout(qTimer); if (state.q === $("q").value.trim()) return; setQuery($("q").value.trim()); replaceHash(); render(); window.scrollTo({ top: 0 }); }
+function revealResults() {
+  if (reserve) document.querySelector(".outils").scrollIntoView();
+  else window.scrollTo({ top: 0 });
+}
+function applyQ() { clearTimeout(qTimer); if (state.q === $("q").value.trim()) return; setQuery($("q").value.trim()); replaceHash(); render(); revealResults(); }
 $("q").addEventListener("keydown", (e) => { if (e.key === "Enter") { applyQ(); focusList(); } });
 for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", () => {
-  render();
+  replaceHash(); render();
+  if (reserve) return revealResults();
   if ($("deal").hidden) window.scrollTo({ top: 0 });
   else document.querySelector(".plus").scrollIntoView({ block: "nearest" });
 });
 for (const [el, prop] of [[document.querySelector(".salle"), "--header-size"], [$("tray"), "--tray-size"]]) {
   new ResizeObserver(() => document.documentElement.style.setProperty(prop, el.offsetHeight + "px")).observe(el);
 }
-new IntersectionObserver(([e]) => { $("haut").hidden = e.isIntersecting || e.boundingClientRect.top >= 0; }).observe($("catalogue").querySelector(".index-top"));
+if (!reserve) new IntersectionObserver(([e]) => { $("haut").hidden = e.isIntersecting || e.boundingClientRect.top >= 0; }).observe($("catalogue").querySelector(".index-top"));
 document.addEventListener("click", (e) => {
   if (!e.target.closest(".plus")) document.querySelector(".plus").open = false;
 });
@@ -1133,8 +1184,9 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     pile = pileSlugs(pile);
     for (const it of items) if (it.famille && bySlug[it.famille]) (enfants[it.famille] ||= []).push(it);
     maxLot = Math.max(1, ...items.map((it) => it.lot || 1));
-    readHash();
+    readHash({ restoreFilters: true });
     render();
+    if (reserve && !state.outil && location.hash) revealResults();
     if (state.outil) state.avec ? openCompare(state.outil, state.avec, false) : openFiche(state.outil, false);
   })
   .catch(() => {
