@@ -19,6 +19,9 @@ magnific
 meshy
 meta-ai
 midjourney
+nvidia-nim
+nvidia-nim-kimi-k3-1-deepseek-v4-1-flash-glm-5-3-flash
+omlx-ai-benchmarks
 perplexity
 perplexity-pro-edu
 ported2browser-com
