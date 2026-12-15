@@ -82,7 +82,7 @@ def entetes(url, timeout):
     try:
         return ur.urlopen(ur.Request(url, headers=UA, method="HEAD"), timeout=timeout)
     except ur.HTTPError as err:
-        if err.code not in (403, 405, 501):
+        if err.code not in (400, 403, 404, 405, 410, 501):
             raise
         err.close()
         return ur.urlopen(ur.Request(url, headers=UA), timeout=timeout)
@@ -173,11 +173,19 @@ def main():
     if args.jours < 0:
         ap.error("--jours doit être positif ou nul")
     fichier = ROOT / "data/medias.json"
-    anciens = json.loads(fichier.read_text()) if fichier.exists() and not args.tout else {}
+    anciens = json.loads(fichier.read_text()) if fichier.exists() else {}
     liens = [e for e in DATA if (e.get("url") or "").startswith(("http://", "https://"))]
-    a_verifier = [e for e in liens if not recent(anciens.get(e["slug"]), e, args.jours)]
+    a_verifier = [e for e in liens if args.tout or not recent(anciens.get(e["slug"]), e, args.jours)]
     with cf.ThreadPoolExecutor(max_workers=16) as pool:
-        anciens.update(pool.map(one, a_verifier))
+        for slug, out in pool.map(one, a_verifier):
+            old = anciens.get(slug)
+            # Au premier passage, les anciennes entrées sont identifiées par leur slug.
+            if (isinstance(old, dict) and old.get("url", out["url"]) == out["url"]
+                    and not out.get("sans_image") and (out["status"] in (0, 408, 429) or out["status"] >= 500)):
+                for key in ("image", "logo"):
+                    if old.get(key):
+                        out.setdefault(key, old[key])
+            anciens[slug] = out
     res = {e["slug"]: anciens[e["slug"]] for e in liens}  # ordre du catalogue, sans les liens retirés
     ecrire(fichier, json.dumps(res, ensure_ascii=False, indent=1))
     morts = sorted(s for s, o in res.items() if not 200 <= o["status"] < 400)

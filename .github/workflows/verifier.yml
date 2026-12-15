@@ -19,6 +19,8 @@ on:
       - "scripts/pages.py"
       - "scripts/verifier_donnees.py"
       - "tests/test_generation.py"
+      - "app.js"
+      - "tests/*.mjs"
       - ".github/workflows/verifier.yml"
 
 permissions:
@@ -50,7 +52,7 @@ jobs:
       - name: Générer les pages de partage
         run: python3 scripts/pages.py
       - name: Tester les offres et les pages générées
-        run: node --test tests/offres.mjs
+        run: node --test tests/offres.mjs tests/recherche.mjs
       - name: Enregistrer les changements
         run: |
           git config user.name "github-actions[bot]"

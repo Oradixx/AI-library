@@ -348,7 +348,9 @@ function logo(it, thumb = "") {
 function checkImage({ target: img, type }) {
   if (!img.matches?.("img[data-f]")) return;
   const min = img.classList.contains("thumb") ? 16 : 8;
-  if (type === "error" || img.naturalWidth < min || img.naturalHeight < min) img.outerHTML = img.dataset.f;
+  // Un SVG avec seulement un viewBox peut se charger sans taille intrinsèque.
+  const tiny = [img.naturalWidth, img.naturalHeight].some((n) => n > 0 && n < min);
+  if (type === "error" || tiny) img.outerHTML = img.dataset.f;
   else img.classList.add("ok");
 }
 document.addEventListener("load", checkImage, true);

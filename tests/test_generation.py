@@ -107,7 +107,15 @@ class Generation(unittest.TestCase):
         medias.write_text(json.dumps(cache))
         lancer(1, "--jours", "13")
         lancer(0)
+        cache = json.loads(medias.read_text())
+        cache["test"].update(logo="ancien", image="image")
+        medias.write_text(json.dumps(cache))
+        self.http.side_effect = TimeoutError()
+        stale = lancer(2, "--tout")["test"]
+        self.assertEqual((stale["logo"], stale["image"], stale["status"]), ("ancien", "image", 0))
         self.fiche["url"] += "nouveau"
+        self.assertNotIn("logo", lancer(2)["test"])
+        self.http.side_effect = lambda *a, **k: Reponse()
         cache = lancer(1)
         del cache["test"]["url"]
         medias.write_text(json.dumps(cache))
@@ -122,6 +130,10 @@ class Generation(unittest.TestCase):
 
     def test_github_et_repli_get(self):
         url = "https://github.com/projet/depot"
+        for code in (400, 404, 410):
+            self.http.side_effect = [HTTPError(url, code, "", {}, None), Reponse()]
+            self.assertEqual(enrich.one(dict(self.fiche, url=url))[1]["status"], 200)
+        self.http.reset_mock()
         self.http.side_effect = [HTTPError(url, 405, "", {}, None), Reponse()]
         _, resultat = enrich.one(dict(self.fiche, url=url))
         self.assertEqual([c.args[0].get_method() for c in self.http.call_args_list], ["HEAD", "GET"])
