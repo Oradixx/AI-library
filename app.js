@@ -18,6 +18,10 @@ const integ = (it) => (it.integrations || []).filter((k) => ["skill", "mcp", "pl
 const integMark = (it) => (integ(it).length ? ` <span class="integ-mark" title="${t("integTitre")}">${integ(it).map((k) => t("integCourt")[k]).join(" · ")}</span>` : "");
 const UI = {
   fr: {
+    examples: ["Créer une vidéo", "Coder en local", "Transcrire un audio"], try: "Essayez",
+    curation: "Choisis à la main", random: "Tirage au hasard", inferred: "Déduit de la recherche",
+    copyCompare: "Copier le lien du comparatif", second: "Choisir un second outil", annuler: "Annuler",
+    chosen: "Sélectionné", incompatible: "Autre catégorie", compareCost: "Coût et conditions",
     outil: ["outil", "outils"], resultat: ["résultat", "résultats"], fiche: ["fiche", "fiches"], nouveaute: ["nouveauté", "nouveautés"],
     declinaison: ["déclinaison", "déclinaisons"], chapitre: ["chapitre", "chapitres"],
     et: "et", tarifs: {}, chips: { Gratuit: "Gratuit", Étudiant: "Étudiant", "Open source": "Open source", Crédits: "Crédits ou essai", Freemium: "Freemium", Payant: "Payant" },
@@ -25,7 +29,7 @@ const UI = {
     ecarte: "Écarté", annuaireMark: "Annuaire", annuaireTitre: "Liste ou annuaire qui renvoie vers d'autres outils", integ: { skill: "Skill", mcp: "Serveur MCP", plugin: "Plugin" }, integCourt: { skill: "Skill", mcp: "MCP", plugin: "Plugin" }, integTitre: "Se branche à votre agent IA (Claude Code, Codex, Cursor…)", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
     proposerAria: "Proposer un outil (ouvre GitHub dans un nouvel onglet)", raccourcis: "Raccourcis", selection: "Sélection",
     dosAria: (nom, n) => `${nom}, ${n} outils`, declinaisonsN: (n) => `+ ${n} ${n > 1 ? "déclinaisons" : "déclinaison"}`,
-    laSelection: "La sélection", introSel: "Trois coups de cœur par rayon. Ouvrez un livre de l'étagère pour parcourir tout le rayon.",
+    aSuivre: "Dans un autre rayon", decouvrir: "À découvrir", ancien: "Tirage précédent", shuffle: "Mélanger", catalogue: "Bibliothèque", tous: "Tous les rayons", explorer: "Explorer", ouCoeurs: " parmi les coups de cœur",
     voirTous: (n) => `Voir les ${n} outils`, dansBib: (n) => `${n} ${n > 1 ? "outils" : "outil"} dans la bibliothèque.`,
     aucun: (ou, quoi) => `Aucun outil ne correspond${ou}${quoi}.`, ouRayon: " dans ce rayon", ouNouv: " parmi les nouveautés",
     quoiQ: (q) => ` à la recherche « ${q} »`, quoiF: (n, l) => ` avec ${n > 1 ? "les filtres" : "le filtre"} ${l}`,
@@ -42,7 +46,7 @@ const UI = {
     verifie: (d) => `Lien vérifié le ${d}. `, ouvrirGh: "Ouvrir le dépôt GitHub", ouvrirHf: "Ouvrir sur Hugging Face", lireArt: "Lire l'article", postX: "Voir le post X",
     ouvrirHote: (h) => `Ouvrir ${h}`, web: "Chercher sur le web", lien404: (s) => `Ce lien répondait ${s} lors de la dernière vérification : l'outil a peut-être changé d'adresse.`,
     corrTitre: (nom) => `Correction : ${nom}`, onglet: " (nouvel onglet)", prec: "Précédent", suiv: "Suivant", precAria: "Outil précédent", suivAria: "Outil suivant",
-    fermer: "Fermer", fermerFiche: "Fermer la fiche", partieDe: "Fait partie de", copierFiche: "Copier le lien de la fiche", sert: "À quoi ça sert",
+    fermer: "Fermer", fermerFiche: "Fermer la fiche", partieDe: "Fait partie de", copierFiche: "Copier le lien", sert: "À quoi ça sert",
     usage: "Cas d'usage", offre: "Offre et points d'attention", decl: "Offres, extensions et déclinaisons", famille: "Dans la même famille",
     comparer: "Comparer", comparerAvec: "Comparer avec", choisir: "Choisir un outil…", gratuits: "Alternatives gratuites", conditions: "Alternatives sous conditions", memeRayon: "Dans le même rayon",
     foot: "Cas d'usage rédigés avec une IA, à vérifier.", signaler: "Signaler une erreur", signalerSr: " (ouvre GitHub dans un nouvel onglet)",
@@ -51,6 +55,10 @@ const UI = {
     erreur: "Le catalogue n'a pas pu se charger. Vérifiez votre connexion, puis rechargez la page.", recharger: "Recharger",
   },
   en: {
+    examples: ["Create a video", "Code locally", "Transcribe audio"], try: "Try",
+    curation: "Hand-picked", random: "Random draw", inferred: "From your search",
+    copyCompare: "Copy comparison link", second: "Pick a second tool", annuler: "Cancel",
+    chosen: "Selected", incompatible: "Different category", compareCost: "Cost and terms",
     outil: ["tool", "tools"], resultat: ["result", "results"], fiche: ["entry", "entries"], nouveaute: ["new tool", "new tools"],
     declinaison: ["variant", "variants"], chapitre: ["chapter", "chapters"],
     et: "and", tarifs: { Gratuit: "Free", Payant: "Paid", Crédits: "Credits", Étudiant: "Student", Essai: "Trial", "Tarif à vérifier": "Check pricing", "Offre à revérifier": "Check offer availability" },
@@ -59,7 +67,7 @@ const UI = {
     ecarte: "Set aside", annuaireMark: "Directory", annuaireTitre: "List or directory that points to other tools", integ: { skill: "Skill", mcp: "MCP server", plugin: "Plugin" }, integCourt: { skill: "Skill", mcp: "MCP", plugin: "Plugin" }, integTitre: "Plugs into your AI agent (Claude Code, Codex, Cursor…)", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
     proposerAria: "Suggest a tool (opens GitHub in a new tab)", raccourcis: "Shortcuts", selection: "Featured",
     dosAria: (nom, n) => `${nom}, ${plural(n, "outil")}`, declinaisonsN: (n) => `+ ${plural(n, "declinaison")}`,
-    laSelection: "The selection", introSel: "Three top picks per shelf. Open a book on the shelf to browse the whole shelf.",
+    aSuivre: "On another shelf", decouvrir: "Discover", ancien: "Previous draw", shuffle: "Shuffle", catalogue: "Library", tous: "All shelves", explorer: "Explore", ouCoeurs: " among top picks",
     voirTous: (n) => `See all ${plural(n, "outil")}`, dansBib: (n) => `${plural(n, "outil")} in the library.`,
     aucun: (ou, quoi) => `No tool matches${ou}${quoi}.`, ouRayon: " in this shelf", ouNouv: " among the new tools",
     quoiQ: (q) => ` for “${q}”`, quoiF: (n, l) => ` with the ${l} ${n > 1 ? "filters" : "filter"}`,
@@ -76,7 +84,7 @@ const UI = {
     verifie: (d) => `Link checked on ${d}. `, ouvrirGh: "Open the GitHub repository", ouvrirHf: "Open on Hugging Face", lireArt: "Read the article", postX: "View the X post",
     ouvrirHote: (h) => `Open ${h}`, web: "Search the web", lien404: (s) => `This link returned ${s} at the last check: the tool may have moved.`,
     corrTitre: (nom) => `Correction: ${nom}`, onglet: " (new tab)", prec: "Previous", suiv: "Next", precAria: "Previous tool", suivAria: "Next tool",
-    fermer: "Close", fermerFiche: "Close the entry", partieDe: "Part of", copierFiche: "Copy the entry link", sert: "What it's for",
+    fermer: "Close", fermerFiche: "Close the entry", partieDe: "Part of", copierFiche: "Copy link", sert: "What it's for",
     usage: "Use cases", offre: "Offer and things to watch", decl: "Plans, extensions and variants", famille: "In the same family",
     comparer: "Compare", comparerAvec: "Compare with", choisir: "Pick a tool…", gratuits: "Free alternatives", conditions: "Conditional alternatives", memeRayon: "On the same shelf",
     foot: "Use cases written with an AI, to be checked.", signaler: "Report an error", signalerSr: " (opens GitHub in a new tab)",
@@ -89,7 +97,7 @@ const UI = {
     ogDesc: "Tools, APIs, hosting, agents, skills and readings, shelved in 8 sections, with free and student offers.",
     ogAlt: "The AI library bookshelf: eight shelves of AI tools arranged like books",
     llms: "Version for AI agents", evite: "Skip to search", rail: "Quick access to shelves", agents: "Browse with an agent", code: "Source code", langue: "Language",
-    shelf: "Shelves and shortcuts", outils: "Search and filters", chercher: "Search", ph: "Search for a tool, a use, a tag", prix: "Price", plus: "More filters",
+    shelf: "Shelves and shortcuts", outils: "Search and filters", chercher: "Search", ph: "What do you want to do?", prix: "Price", plus: "Filters & sort",
     provenance: "Source", toutes: "All", srcDocs: "Notes and documents", srcX: "Spotted on X", srcVeille: "Trend watch", srcRecherche: "Search for the essentials",
     tri: "Sort", triPert: "Recommended first", triNom: "By name", ecartes: "Show set-aside tools", haut: "Back to top",
     pied: "Quotas and free offers change often: check the official site before counting on them. The use cases were written with an AI from the notes and still need checking.",
@@ -154,7 +162,7 @@ const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036
 const esc = (s) => (s || "").toString().replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (/^https?:\/\//.test(u || "") ? u : "");
 const chipLabel = (c) => t("chips")[c.id];
-const colorOf = (it) => (rayonOf[it.theme] || {}).couleur || "#44506a";
+const colorOf = (it) => papiers[rayons.indexOf(rayonOf[it.theme])] || "#efefe7";
 const rayonName = (it) => (rayonOf[it.theme] || {}).nom;
 const isSkill = (it) => rayonName(it) === "Skills" && !it.article && !it.nom.startsWith("Article");
 
@@ -163,11 +171,13 @@ function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   state.rayon = p.get("rayon") || "";
   state.theme = p.get("theme") || "";
-  if (state.theme in aliasThemes) state.theme = aliasThemes[state.theme];
+  if (!rayons.some((r) => r.nom === state.rayon)) state.rayon = "";
+  if (Object.hasOwn(aliasThemes, state.theme)) state.theme = aliasThemes[state.theme];
   // Un vieux lien vers un chapitre déplacé dans un autre rayon suit le chapitre.
   if (state.theme && state.theme !== "*" && rayonOf[state.theme] && state.rayon !== rayonOf[state.theme].nom) state.rayon = rayonOf[state.theme].nom;
-  state.q = p.get("q") || "";
   state.tarifs = new Set((p.get("tarif") || "").split(",").filter(Boolean));
+  state.free = "";
+  setQuery(p.get("q") || "", p.has("sansPrix"));
   state.outil = alias[p.get("outil")] || p.get("outil") || "";
   state.avec = state.outil ? alias[p.get("avec")] || p.get("avec") || "" : "";
   state.vue = p.get("vue") || "";
@@ -183,7 +193,9 @@ function hashFor(over = {}) {
   if (s.rayon) p.set("rayon", s.rayon);
   if (s.theme) p.set("theme", s.theme);
   if (s.q) p.set("q", s.q);
-  if (s.tarifs.size) p.set("tarif", [...s.tarifs].join(","));
+  const manual = [...s.tarifs].filter((id) => id !== "Gratuit" || s.free !== "auto");
+  if (manual.length) p.set("tarif", manual.join(","));
+  if (s.free === "ignored") p.set("sansPrix", "1");
   if (s.vue === "pile" && s.partage.length) p.set("pile", s.partage.join(","));
   else if (s.vue) p.set("vue", s.vue);
   if (s.outil) p.set("outil", s.outil);
@@ -196,12 +208,40 @@ const replaceHash = () => history.replaceState(null, "", hashFor());
 const pushHash = () => history.pushState(null, "", hashFor());
 
 // ---------- Filtres ----------
-// Un mot de 1 ou 2 lettres ne compte qu'en début de mot (« ia » ne trouve plus « via ») ; au-delà, n'importe où.
-const queryWords = () => norm(state.q).split(/\s+/).filter(Boolean);
+// Le champ reste intact. Le tarif reconnu peut être retiré sans réécrire la requête.
+// Les noms comme « Free-LLM » restent recherchables tels quels.
+let terms = [];
+function setQuery(q, ignored = state.free === "ignored") {
+  if (state.free === "auto") state.tarifs.delete("Gratuit");
+  state.q = q;
+  state.free = "";
+  const words = norm(q).replace(/[’',?!:]/g, " ").split(/\s+/).filter(Boolean);
+  const free = /^(gratuite?s?|free)$/;
+  const name = norm(q).trim();
+  const named = words.some((w) => free.test(w)) && items.some((it) => it._nom.includes(name));
+  if (!named && words.some((w) => free.test(w))) {
+    if (state.tarifs.has("Gratuit")) state.free = "manual";
+    else if (ignored) state.free = "ignored";
+    else {
+      state.free = "auto";
+      state.tarifs.add("Gratuit");
+    }
+  }
+  const rest = named ? words : words.filter((w) => !free.test(w));
+  const significant = rest.filter((w) => !/^(je|j|l|veux|voudrais|cherche|pour|un|une|des|du|le|la|les|de|en|sur|mon|ma|to|a|an|the|my|for|i|want|with)$/.test(w));
+  const intent = significant.filter((w) => !/^(outil|outils|logiciel|app|tool|tools|software)$/.test(w));
+  terms = (intent.length || rest.length < words.length ? intent : significant.length ? significant : rest)
+    .map((w) => w === "locally" ? "local" : /^(creer|generer|resumer)$/.test(w) ? w.slice(0, -1) : w);
+}
+// Les mots courts ne comptent qu’en début de mot (« ia » ne trouve pas « via »).
 const hit = (hay, w) => (w.length > 2 ? hay.includes(w) : new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(hay));
-// Pertinence : nom exact, puis nom qui commence par la requête, puis mots dans le nom, les tags, l'accroche.
+// Favoriser un usage complet plutôt que des mots dispersés dans plusieurs sections.
+const matchingUsage = (it) => terms.length > 1 && tr(it, "usage")?.find((u) => {
+  const text = norm(u);
+  return terms.every((w) => hit(text, w));
+});
 function score(it, nomSeul = false) {
-  const q = norm(state.q).trim(), words = queryWords();
+  const q = norm(state.q).trim(), words = terms;
   if (!q) return 0;
   // _nom : le nom dans chaque langue chargée ; le meilleur des deux compte.
   const parNom = (n) => {
@@ -214,23 +254,25 @@ function score(it, nomSeul = false) {
   };
   let s = Math.max(...it._nom.map(parNom));
   if (nomSeul) return s;
+  if (terms.length > 1 && (terms.every((w) => hit(it._acc, w)) || matchingUsage(it))) s += 58;
   for (const w of words) {
     if (it._tags.includes(w)) s += 30;
     if (hit(it._acc, w)) s += 15;
+    if (hit(it._usage, w)) s += 12;
   }
   return s;
 }
-function filtered(ignoreRayon = false, ignoreTarifs = false, pool = items) {
-  const words = queryWords();
+function filtered(ignoreRayon = false, ignoreTarifs = false, pool = items, partout = false) {
   const source = $("source").value, showOut = state.vue === "pile" || $("ecartes").checked;
   const wanted = CHIPS.filter((c) => state.tarifs.has(c.id)).flatMap((c) => c.match);
   return pool.filter((it) => {
     if (!ignoreRayon && state.rayon && (rayonOf[it.theme] || {}).nom !== state.rayon) return false;
     if (!ignoreRayon && chap() && it.theme !== chap()) return false;
+    if (!partout && state.vue === "coeurs" && !it.coeur) return false;
     if (!showOut && it.statut === "Écarté") return false;
     if (source && !(it.source || "").includes(source)) return false;
     if (!ignoreTarifs && wanted.length && !(it.tarif || []).some((t) => wanted.includes(t))) return false;
-    return words.every((w) => hit(it._hay, w));
+    return terms.every((w) => hit(it._hay, w));
   });
 }
 const COLL = new Intl.Collator(LANG);
@@ -254,12 +296,12 @@ const ecartesVisibles = () => $("ecartes").checked;
 const declinaisons = (it) => (enfants[it.slug] || []).filter((k) => k.statut !== "Écarté" || ecartesVisibles());
 const memeFamille = (a, b) => a.famille === b.slug || b.famille === a.slug || (!!a.famille && a.famille === b.famille);
 // memeTheme : dans un rayon, chaque chapitre se lit seul (le produit doit être dans le même thème pour absorber l'offre).
-function grouper(list, memeTheme = false) {
+function grouper(list, memeTheme = false, recherche = state.q) {
   const present = new Map(list.map((it) => [it.slug, it]));
   return list.filter((it) => {
     const p = it.famille && present.get(it.famille);
     if (!p || (memeTheme && p.theme !== it.theme)) return true;
-    return !!state.q && score(it, true) > score(p, true); // le nom seul départage : « copilot » garde la famille groupée
+    return !!recherche && score(it, true) > score(p, true); // le nom seul départage : « copilot » garde la famille groupée
   });
 }
 
@@ -299,70 +341,119 @@ function xDate(it) {
 }
 const fmtDate = (d, mois = "long") => d.toLocaleDateString(LANG === "fr" ? "fr-FR" : "en-US", { day: "numeric", month: mois, year: "numeric" });
 
-function row(it, plain = false) {
+function row(it, plain = false, inPanel = false) {
+  const name = esc(tr(it, "nom"));
+  const slug = esc(it.slug);
+  const usage = !plain && matchingUsage(it);
+  const actions = inPanel ? "" : `<div class="actions">
+    ${it.statut === "Écarté" || (it.annuaire && !peersOf(it).length) ? "" : `<button data-pair="${slug}" aria-pressed="false" aria-label="${t("comparer")} · ${name}">${svg("M3 7h17m-4-4 4 4-4 4m5 6H4m4-4-4 4 4 4")}<span>${t("comparer")}</span></button>`}
+    ${saveButton(it)}
+  </div>`;
   const reading = rayonName(it) === "Lire et apprendre" && !plain;
   const thumb = reading && coverUrl(it);
   const mono = logo({ ...it, slug: "" });
   const visual = thumb ? `<img class="thumb" src="${esc(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.f" data-f='${mono.replace(/'/g, "&#39;")}'>` : logo(it);
   return `<li class="entry${reading ? " reading" : ""}"><a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
     ${visual}
-    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integMark(it)}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
+    <span><span class="nom">${esc(tr(it, "nom"))}</span>${it.annuaire ? ` <span class="annuaire-mark" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integMark(it)}${it.coeur ? ` <span class="coeur-mark">${t("coeurMark")}</span>` : ""}${declinaisons(it).length ? ` <span class="famille-mark" title="${esc(declinaisons(it).map((k) => tr(k, "nom")).join(", "))}">${t("declinaisonsN", declinaisons(it).length)}</span>` : ""}<span class="acc">${esc(usage || accroche(it))}</span>${reading && xDate(it) ? `<span class="date">${esc(fmtDate(xDate(it), "short"))}</span>` : ""}</span>
     <span class="tags">${pills(it)}</span>
-  </a></li>`;
+  </a>${actions}</li>`;
 }
 // ---------- Vues ----------
-// L'étagère : un livre par rayon, son épaisseur suit le nombre d'outils ; à droite, la pile de raccourcis couchés.
+// Les huit estampes suivent l'ordre des rayons. Les couleurs servent aussi de repères dans les fiches.
+const papiers = ["#ff764c", "#b2d8a2", "#ff96ad", "#91c5f9", "#ffce49", "#bba7fa", "#c5e575", "#f7b990"];
+const numero = (r) => rayons.indexOf(r) + 1;
+const printStyle = (r) => `--paper:${papiers[numero(r) - 1]};--art:url(estampes/${numero(r)}.svg)`;
+const swatch = (r) => `<span aria-hidden="true" class="swatch" style="${printStyle(r)}"></span>`;
+const svg = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const bookmark = svg("M6 3h12v18l-6-4-6 4z");
+const pileLabel = (it) => `${t(inPile(it.slug) ? "retirer" : "mettre")} · ${tr(it, "nom")}`;
+
+const saveButton = (it) => `<button class="save" type="button" data-pile="${esc(it.slug)}" aria-label="${esc(pileLabel(it))}" title="${t(inPile(it.slug) ? "retirer" : "mettre")}" aria-pressed="${inPile(it.slug)}">${bookmark}</button>`;
+
 function renderShelf() {
-  if ($("shelf").querySelector(".rang")) return updateShelf();
-  const counts = {};
-  for (const it of items) if (it.statut !== "Écarté") counts[rayonOf[it.theme].nom] = (counts[rayonOf[it.theme].nom] || 0) + 1;
-  const tall = [0.93, 0.85, 0.98, 0.8, 0.9, 0.96, 0.87, 0.94];
-  // Les trois plus gros volumes portent une pièce de titre en cuir.
-  const gros = rayons.map((r) => counts[r.nom] || 0).sort((a, b) => b - a)[2];
-  const spines = rayons.map((r, i) => {
-    const n = counts[r.nom] || 0, nom = lab.rayon(r.nom);
-    return `<button class="dos${n >= gros ? " piece" : ""}" type="button" data-rayon="${esc(r.nom)}" data-n="${n}" aria-pressed="${state.rayon === r.nom}"
-      style="--c:${r.couleur};--h:${tall[i % tall.length]}" aria-label="${esc(t("dosAria", nom, n))}"><span class="voile" aria-hidden="true"></span><span class="titre">${esc(nom)}</span><span class="n">${n}</span></button>`;
-  }).join("");
-  const nouv = items.filter((it) => it.lot === maxLot && it.statut !== "Écarté").length;
-  const home = !state.rayon && !state.vue && !filtersActive();
-  $("shelf").innerHTML = `<div class="etage"><div class="rang">${spines}</div>
-    <div class="pile" role="group" aria-label="${t("raccourcis")}">
-      <button class="couche c1" type="button" data-home aria-pressed="${home}">${t("coeurs")}<span class="signet" aria-hidden="true"></span></button>
-      <button class="couche c2" type="button" data-vue="nouveautes" aria-pressed="${state.vue === "nouveautes"}">${t("nouveautes")} <span class="n">${nouv}</span><span class="signet" aria-hidden="true"></span></button>
-      <button class="couche c4" type="button" data-vue="pile" aria-pressed="${viewingMyPile()}">${t("pile")} <span class="n" data-pile-n>${pile.length}</span><span class="signet" aria-hidden="true"></span></button>
-      <a class="couche c3" href="${REPO}/issues/new?template=outil.yml" target="_blank" rel="noopener" aria-label="${t("proposerAria")}">${t("proposer")}</a>
-      <span class="couche c5" aria-hidden="true"></span>
-    </div></div>`;
-  $("rail").innerHTML = `<div class="rail-rang"><button class="rail-dos rail-accueil" type="button" data-home>${t("selection")}</button>${rayons.map((r) =>
-    `<button class="rail-dos" type="button" data-rayon="${esc(r.nom)}" style="--c:${r.couleur}">${esc(lab.rayon(r.nom))}</button>`).join("")}</div>`;
+  if (!$("shelf").innerHTML) {
+    $("examples").innerHTML = `<span>${t("try")}</span>` + t("examples").map((label) =>
+      `<button type="button" data-example="${label}">${label}</button>`).join("");
+    const active = grouper(items.filter((it) => it.statut !== "Écarté"), true, false);
+    const button = (nom, label, n, mark) => `<button class="dos" type="button" data-rayon="${esc(nom)}">${mark}${esc(label)}<span class="n">${n}</span></button>`;
+    $("shelf").innerHTML = button("", t("tous"), active.length, svg("M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z")) +
+      rayons.map((r) => button(r.nom, lab.rayon(r.nom), active.filter((it) => rayonName(it) === r.nom).length, swatch(r))).join("");
+    $("views").innerHTML = `<button data-vue="" type="button">${t("explorer")}</button>
+      <button data-vue="coeurs" type="button">${svg("M20 5c-2-2-6-2-8 1C10 3 6 3 4 5c-4 4-1 8 8 16 9-8 12-12 8-16Z")}${t("coeurs")}</button>
+      <button data-vue="nouveautes" type="button">${svg("M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z")}${t("nouveautes")}</button>`;
+  }
   updateShelf();
-  sizeSpines();
 }
-// Les nombres ne changent pas après le chargement : on ne met à jour que les états pressés.
 function updateShelf() {
-  const sh = $("shelf");
-  document.querySelectorAll(".dos, .rail-dos[data-rayon]").forEach((d) => d.setAttribute("aria-pressed", state.rayon === d.dataset.rayon));
-  $("rail").querySelector("[data-home]")?.setAttribute("aria-pressed", !state.rayon && !state.vue && !filtersActive());
-  sh.querySelector("[data-home]").setAttribute("aria-pressed", !state.rayon && !state.vue && !filtersActive());
-  sh.querySelector('[data-vue="nouveautes"]').setAttribute("aria-pressed", state.vue === "nouveautes");
-  sh.querySelector('[data-vue="pile"]').setAttribute("aria-pressed", viewingMyPile());
-  sh.querySelector("[data-pile-n]").textContent = pile.length;
-  sh.classList.toggle("ouvert", !!state.rayon);
+  document.querySelectorAll(".dos").forEach((d) => d.setAttribute("aria-pressed", !state.vue && state.rayon === d.dataset.rayon));
+  const selected = $("shelf").querySelector('[aria-pressed=true]');
+  if (selected && $("shelf").scrollWidth > $("shelf").clientWidth) {
+    $("shelf").scrollLeft = selected.offsetLeft - ($("shelf").clientWidth - selected.offsetWidth) / 2;
+  }
+  document.querySelectorAll("[data-vue]").forEach((b) =>
+    b.setAttribute("aria-pressed", b.dataset.vue === "pile" ? viewingMyPile() : !state.rayon && b.dataset.vue === state.vue));
+  document.querySelector("[data-pile-n]").textContent = pile.length;
+  document.querySelectorAll(".save").forEach((b) => {
+    b.setAttribute("aria-pressed", inPile(b.dataset.pile));
+    b.setAttribute("aria-label", pileLabel(bySlug[b.dataset.pile]));
+    b.title = t(inPile(b.dataset.pile) ? "retirer" : "mettre");
+  });
 }
-// Remplit la planche : épaisseur = base + k × outils, un seul k pour tous, réduit si un livre dépasse
-// 1/2,4 de sa hauteur. L'ordre des épaisseurs suit donc toujours l'ordre des nombres d'outils.
-function sizeSpines() {
-  const rang = $("shelf").querySelector(".rang");
-  if (!rang) return;
-  const spines = [...rang.children];
-  const ns = spines.map((s) => Number(s.dataset.n) || 1);
-  const avail = rang.clientWidth - (parseFloat(getComputedStyle(rang).columnGap) || 0) * (spines.length - 1);
-  const base = avail < 480 ? 20 : 30;
-  const fill = (avail - 14 - base * spines.length) / ns.reduce((a, b) => a + b, 0);
-  const k = Math.max(0, Math.min(fill, ...spines.map((s, i) => (s.offsetHeight / 2.4 - base) / ns[i])));
-  spines.forEach((s, i) => { s.style.width = Math.round(base + k * ns[i]) + "px"; });
+
+// Un premier tirage éditorial, puis quatre rayons distincts, sans reprendre les fiches du tirage précédent.
+const draws = [];
+const discoverable = (it) => it && it.statut !== "Écarté" && !it.famille && !it.offreEchue &&
+  (safeUrl(it.url) || safeUrl(it.post)) && ![404, 410].includes(medias[it.slug]?.status);
+function draw(first = false) {
+  const shuffled = [...rayons];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  const picked = first ? ["hermes-agent", "remotion", "duckdb", "tailscale"].map((s) => bySlug[s]).filter(discoverable) : [];
+  for (const r of shuffled) {
+    if (picked.length === 4) break;
+    if (picked.some((it) => rayonName(it) === r.nom)) continue;
+    const pool = items.filter((it) => rayonName(it) === r.nom && discoverable(it) && !draws.at(-1)?.includes(it));
+    if (pool.length) picked.push(pool[Math.floor(Math.random() * pool.length)]);
+  }
+  draws.push(picked);
 }
+
+function showDraw() {
+  if (!draws.length) draw(true);
+  $("undo").hidden = draws.length < 2;
+  $("curation").textContent = t(draws.length === 1 ? "curation" : "random");
+  $("prints").innerHTML = draws.at(-1).map((it) => {
+    const r = rayonOf[it.theme];
+    return `<li class="entry print" style="${printStyle(r)}">
+      <a href="${hashFor({ outil: it.slug, avec: "" })}" data-outil="${esc(it.slug)}">
+        <span class="cover" aria-hidden="true"></span>
+        <span class="nom">${esc(tr(it, "nom"))}</span>
+        <span class="acc">${esc(accroche(it))}</span>
+        <span class="tags">${pills(it)}</span>
+      </a>
+      <button class="to-rayon" data-rayon="${esc(r.nom)}" type="button"><span>0${numero(r)}</span> ${esc(lab.rayon(r.nom))}</button>
+      ${saveButton(it)}
+    </li>`;
+  }).join("");
+}
+function changeDraw(previous) {
+  if (previous && draws.length > 1) draws.pop();
+  else if (!previous) draw();
+  render();
+  $("prints").scrollLeft = 0;
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    $("prints").querySelectorAll(".print").forEach((el, i) => el.animate(
+      [{ transform: "translateY(8px) rotate(1deg)", opacity: .4 }, { transform: "none", opacity: 1 }],
+      { duration: 200, delay: i * 45, easing: "ease-out", fill: "backwards" }));
+  }
+  if (previous && $("undo").hidden) $("shuffle").focus();
+  $("annonce").textContent = draws.at(-1).map((it) => tr(it, "nom")).join(", ");
+}
+$("shuffle").addEventListener("click", () => changeDraw(false));
+$("undo").addEventListener("click", () => changeDraw(true));
 
 // Chaque pastille dit combien d'outils elle donnerait dans la vue en cours (rayon, recherche, autres filtres).
 function renderChips(stack) {
@@ -370,24 +461,23 @@ function renderChips(stack) {
   $("chips").innerHTML = CHIPS.map((c) => {
     const matches = scope.filter((it) => (it.tarif || []).some((t) => c.match.includes(t)));
     const n = stack ? matches.length : grouper(matches, !!state.rayon).length;
-    return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(chipLabel(c))}, ${plural(n, "outil")}">${esc(chipLabel(c))} <span class="n" aria-hidden="true">${n}</span></button>`;
+    const auto = c.id === "Gratuit" && state.free === "auto";
+    return `<button class="chip${n ? "" : " vide"}" type="button" data-chip="${esc(c.id)}" aria-pressed="${state.tarifs.has(c.id)}" aria-label="${esc(chipLabel(c))}${auto ? ", " + t("inferred") : ""}, ${plural(n, "outil")}">${esc(chipLabel(c))}${auto ? ` <span class="derived">${t("inferred")} ×</span>` : ""} <span class="n" aria-hidden="true">${n}</span></button>`;
   }).join("");
 }
 
 function viewSelection() {
   const blocks = rayons.map((r) => {
-    const all = grouper(items.filter((it) => rayonOf[it.theme].nom === r.nom && it.statut !== "Écarté"), true);
-    const top = sorted(all.filter((it) => it.coeur)).slice(0, 3);
-    const fill = sorted(all.filter((it) => !it.coeur && it.statut === "À tester")).slice(0, 3 - top.length);
+    const all = grouper(items.filter((it) => rayonName(it) === r.nom && it.statut !== "Écarté"), true);
+    const top = sorted(all.filter((it) => !draws.at(-1).includes(it))).slice(0, 3);
     return `<section>
-      <div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2>
-        <p>${esc(r.themes.filter((th) => th !== "Écartés").map(lab.theme).join(", "))}</p>
-        <button class="link-btn" type="button" data-rayon="${esc(r.nom)}">${t("voirTous", all.length)}</button></div>
-      <ul class="entries vedettes">${[...top, ...fill].map((it) => row(it, true)).join("")}</ul>
+      <div class="rayon-head">${swatch(r)}<h2>${esc(lab.rayon(r.nom))}</h2>
+        <button class="link-btn" type="button" data-rayon="${esc(r.nom)}">${t("voirTous", all.length)} →</button></div>
+      <ul class="entries vedettes">${top.map((it) => row(it, true)).join("")}</ul>
     </section>`;
   }).join("");
-  $("list").innerHTML = `<div class="intro"><h2>${t("laSelection")}</h2><p>${t("introSel")}</p></div>` + blocks;
-  $("count").textContent = t("dansBib", items.filter((it) => it.statut !== "Écarté").length);
+  $("list").innerHTML = blocks;
+  $("count").textContent = t("dansBib", grouper(filtered(), true).length);
 }
 
 function groupBlock(title, list) {
@@ -398,7 +488,7 @@ function groupBlock(title, list) {
 function emptyState(where) {
   const filters = [...CHIPS.filter((c) => state.tarifs.has(c.id)).map(chipLabel), $("source").value && $("source").selectedOptions[0].text].filter(Boolean);
   const what = (state.q ? t("quoiQ", state.q) : "") + (filters.length ? t("quoiF", filters.length, joinList(filters)) : "");
-  const ailleurs = where && state.q ? grouper(filtered(true)).length : 0;
+  const ailleurs = where && state.q ? grouper(filtered(true, false, items, true)).length : 0;
   return `<div class="empty"><p>${esc(t("aucun", where, what))}</p>
     ${ailleurs ? `<button class="link-btn" type="button" data-partout>${esc(t("partout", ailleurs))}</button>` : ""}<button class="link-btn" type="button" data-clear>${t("effacer")}</button></div>`;
 }
@@ -413,11 +503,17 @@ function viewRayon() {
   const list = sorted(chap() ? base.filter((it) => it.theme === chap()) : base);
   const tcount = (t) => base.filter((it) => it.theme === t).length;
   const themes = r.themes.filter(tcount);
-  const multi = themes.length > 1;
-  const sommaire = multi && !state.theme && !filtersActive();
-  const tab = (val, label, n) => `<button class="tab" type="button" data-theme="${esc(val)}" aria-pressed="${state.theme === val}">${esc(label)}${n == null ? "" : ` <small>${n}</small>`}</button>`;
-  const tabs = !multi ? "" : [tab("", filtersActive() ? t("resultats") : t("sommaire"), filtersActive() ? base.length : null),
-    ...themes.map((th) => tab(th, lab.theme(th), tcount(th))), filtersActive() ? "" : tab("*", t("tout"), base.length)].join("");
+  const multi = themes.length > 1 || !!chap();
+  const sommaire = multi && !state.theme && !filtersActive() && $("tri").value !== "nom";
+  const choices = [
+    ["", filtersActive() || $("tri").value === "nom" ? t("resultats") : t("sommaire"), filtersActive() ? base.length : null],
+    ...r.themes.filter((th) => tcount(th) || th === chap()).map((th) => [th, lab.theme(th), tcount(th)]),
+    ...(!filtersActive() || state.theme === "*" ? [["*", t("tout"), base.length]] : []),
+  ];
+  const tabs = !multi ? "" : `<div class="tabs" role="group" aria-label="${t("chapitres")}">${choices.map(([val, label, n]) =>
+    `<button class="tab" type="button" data-theme="${esc(val)}" aria-pressed="${state.theme === val}">${esc(label)}${n == null ? "" : ` <small>${n}</small>`}</button>`).join("")}</div>
+    <select id="chapters" aria-label="${t("chapitres")}">${choices.map(([val, label, n]) =>
+    `<option value="${esc(val)}" ${state.theme === val ? "selected" : ""}>${esc(label)}${n == null ? "" : ` (${n})`}</option>`).join("")}</select>`;
   let body;
   if (!list.length) body = emptyState(t("ouRayon"));
   else if (sommaire) {
@@ -431,9 +527,9 @@ function viewRayon() {
   else if (state.tarifs.size > 1) body = chipGroups(list).map(([label, g]) => groupBlock(label, g)).join("");
   else if (chap() || !multi || $("tri").value === "nom") body = `<ul class="entries">${list.map((it) => row(it)).join("")}</ul>`;
   else body = r.themes.map((t) => list.filter((it) => it.theme === t)).filter((g) => g.length).map((g) => groupBlock(lab.theme(g[0].theme), g)).join("");
-  $("list").innerHTML = `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2>
+  $("list").innerHTML = `<div class="rayon-head">${swatch(r)}<h2>${esc(lab.rayon(r.nom))}</h2>
     <button class="link-btn" type="button" data-home>${t("retourSel")}</button></div>
-    <div class="tabs" role="group" aria-label="${t("chapitres")}">${tabs}</div>${body}`;
+    ${tabs}${body}`;
   $("count").textContent = sommaire ? t("enChap", plural(base.length, "outil"), lab.rayon(r.nom), plural(themes.length, "chapitre")) : t("dansRayon", plural(list.length, "outil"), lab.rayon(r.nom));
 }
 
@@ -453,7 +549,7 @@ function chipGroups(list) {
 function viewResults() {
   const list = grouper(sorted(filtered(true)));
   if (!list.length) {
-    $("list").innerHTML = emptyState("");
+    $("list").innerHTML = emptyState(state.vue === "coeurs" ? t("ouCoeurs") : "");
     $("count").textContent = plural(0, "resultat");
     return;
   }
@@ -465,12 +561,12 @@ function viewResults() {
     $("count").textContent = `${plural(list.length, "resultat")}${LANG === "fr" ? " : " : ": "}` + groups.map(([label, g]) => `${g.length} ${label.toLowerCase()}`).join(", ");
     return;
   }
-  // Les outils dont le nom correspond passent devant, puis le reste, rangé par rayon.
-  const best = state.q && $("tri").value !== "nom" && list.length > 6 ? list.filter((it) => score(it) >= 120).slice(0, 6) : [];
+  // Les meilleures correspondances par nom ou par usage, puis le reste par rayon.
+  const best = state.q && $("tri").value !== "nom" && list.length > 6 ? list.slice(0, 6) : [];
   const rest = list.filter((it) => !best.includes(it));
   const groups = rayons.map((r) => rest.filter((it) => rayonName(it) === r.nom)).filter((g) => g.length);
   $("list").innerHTML = (best.length ? `<div class="rayon-head"><h2>${t("meilleurs")}</h2></div><ul class="entries">${best.map((it) => row(it)).join("")}</ul>` : "") +
-    groups.map((g) => { const r = rayonOf[g[0].theme]; return `<div class="rayon-head"><span class="swatch" style="background:${r.couleur}"></span><h2>${esc(lab.rayon(r.nom))}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>`; }).join("");
+    groups.map((g) => { const r = rayonOf[g[0].theme]; return `<div class="rayon-head">${swatch(r)}<h2>${esc(lab.rayon(r.nom))}</h2></div><ul class="entries">${g.map((it) => row(it)).join("")}</ul>`; }).join("");
   $("count").textContent = plural(list.length, "resultat");
 }
 
@@ -509,7 +605,7 @@ function viewNouveautes() {
 // Le titre de l'onglet suit la vue : utile dans l'historique, les onglets et pour les lecteurs d'écran.
 const TITRE = document.title;
 function setTitle() {
-  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : state.vue === "nouveautes" ? `${t("nouveautes")} — AI library` : state.vue === "pile" ? `${t(state.partage.length ? "pileP" : "pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
+  document.title = state.rayon ? `${chap() ? lab.theme(chap()) : lab.rayon(state.rayon)} — AI library` : ["nouveautes", "coeurs"].includes(state.vue) ? `${t(state.vue)} — AI library` : state.vue === "pile" ? `${t(state.partage.length ? "pileP" : "pile")} — AI library` : state.q ? `${LANG === "fr" ? `« ${state.q} »` : `“${state.q}”`} — AI library` : TITRE;
 }
 function render() {
   setTitle();
@@ -518,14 +614,65 @@ function render() {
   $("tri").options[0].textContent = t(stack ? "triPile" : "triPert");
   document.querySelector(".plus .chk").hidden = !!stack;
   renderChips(stack);
+  const accueil = !state.rayon && !state.vue && !filtersActive() && !ecartesVisibles() && $("tri").value !== "nom";
+  $("examples").hidden = $("deal").hidden = !accueil;
+  if (accueil) showDraw();
+  else $("prints").innerHTML = "";
+  $("count").classList.toggle("sr", accueil);
   if (state.rayon) viewRayon();
   else if (state.vue === "nouveautes") viewNouveautes();
   else if (stack) viewPile(stack);
-  else if (filtersActive()) viewResults();
+  else if (!accueil) viewResults();
   else viewSelection();
   // Un seul ordre pour toutes les vues, après sélection, regroupement et tri des lignes.
-  lastList = Array.from($("list").querySelectorAll(".entry a[data-outil]"), (a) => bySlug[a.dataset.outil]);
+  lastList = Array.from(document.querySelectorAll("main .entry a[data-outil]"), (a) => bySlug[a.dataset.outil]);
   $("list").classList.toggle("longue", lastList.length > 300);
+  if (firstChoice) choose(firstChoice);
+}
+
+// Garder le premier choix pendant que la recherche change. Le sélecteur propose
+// aussi les candidats compatibles qui ne sont pas dans les résultats courants.
+let firstChoice = "";
+function choose(slug) {
+  firstChoice = slug;
+  const it = bySlug[slug];
+  const peers = new Set(it ? peersOf(it) : []);
+  $("tray").hidden = !it;
+  $("tray").innerHTML = it ? `<strong>${esc(tr(it, "nom"))}</strong>
+    <select aria-label="${t("second")}" id="second"><option value="">${t("second")}</option>${compareOptions(it)}</select>
+    <button type="button" data-cancel>${t("annuler")} ×</button>` : "";
+  $("pair-status").textContent = it ? `${tr(it, "nom")} · ${t("second")}` : "";
+  document.querySelectorAll("[data-pair]").forEach((el) => {
+    const candidate = bySlug[el.dataset.pair];
+    const selected = candidate === it;
+    el.disabled = !!it && !selected && !peers.has(candidate);
+    el.setAttribute("aria-pressed", selected);
+    const label = t(selected ? "chosen" : el.disabled ? "incompatible" : "comparer");
+    el.querySelector("span").textContent = label;
+    el.setAttribute("aria-label", `${selected ? t("annuler") : label} · ${tr(candidate, "nom")}`);
+  });
+}
+
+function pairButton(slug) {
+  return $("list").querySelector(`[data-pair="${CSS.escape(slug)}"]`);
+}
+function cancelChoice() {
+  const button = pairButton(firstChoice);
+  choose("");
+  if (button) button.focus();
+  else $("q").focus();
+}
+function compareChoice(slug) {
+  if (!firstChoice || slug === firstChoice) {
+    choose(firstChoice ? "" : slug);
+    if (firstChoice && !$("list").querySelector('[data-pair]:enabled[aria-pressed=false]')) $("second").focus();
+    return;
+  }
+  if (!peersOf(bySlug[firstChoice]).includes(bySlug[slug])) return;
+  const a = firstChoice;
+  lastFocus = pairButton(slug) || pairButton(a) || $("q");
+  choose("");
+  openCompare(a, slug);
 }
 
 // ---------- Fiche ----------
@@ -542,7 +689,6 @@ function accessList(it) {
   out.push({ href: `https://duckduckgo.com/?q=${encodeURIComponent(it.nom)}`, label: t("web") });
   return out;
 }
-const svg = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ICO = { prec: svg("m15 5-7 7 7 7"), suiv: svg("m9 5 7 7-7 7"), fermer: svg("M6 6l12 12M18 6 6 18") };
 const linkBtn = (l, primary) => `<a class="btn${primary ? " primary" : ""}" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}<span class="sr">${t("onglet")}</span></a>`;
 function accessLinks(it, links) {
@@ -553,9 +699,23 @@ function accessLinks(it, links) {
 
 // Formulaire GitHub pré-rempli avec la fiche : le moyen le plus court de faire remonter une offre périmée.
 const signaler = (it) => `${REPO}/issues/new?template=correction.yml&title=${encodeURIComponent(t("corrTitre", it.nom))}&fiche=${encodeURIComponent(it.slug)}`;
+// Un chemin transversal par mot-clé. Privilégier les liens les plus précis.
+function seeAlso(it) {
+  const others = items.filter((x) => rayonName(x) !== rayonName(it) && discoverable(x) && !memeFamille(it, x));
+  const options = it.tags.map((tag) => ({ tag, matches: others.filter((x) => x.tags.includes(tag)) }))
+    .filter((g) => g.matches.length).sort((a, b) => a.matches.length - b.matches.length);
+  if (!options.length) return "";
+  const { tag, matches } = options[0];
+  const next = matches.find((x) => x.coeur) || matches[0];
+  const r = rayonOf[next.theme];
+  return `<h3>${t("aSuivre")} · #${esc(lab.tag(tag))}</h3>
+    <a class="bridge" href="${hashFor({ outil: next.slug, avec: "" })}" data-outil="${esc(next.slug)}">
+      ${swatch(r)}<span>${esc(lab.rayon(r.nom))} → <strong>${esc(tr(next, "nom"))}</strong><span class="acc">${esc(accroche(next))}</span>
+      <span class="tags">${pills(next)}</span></span></a>`;
+}
 function openFiche(slug, push = true) {
   const it = bySlug[slug];
-  if (!it) return closeFiche(false);
+  if (!it?.slug) return closeFiche(false);
   const m = medias[it.slug] || {};
   const img = coverUrl(it);
   const idx = lastList.findIndex((x) => x.slug === slug);
@@ -569,12 +729,12 @@ function openFiche(slug, push = true) {
   const kids = sorted(declinaisons(it));
   const soeurs = parent ? sorted(declinaisons(parent).filter((k) => k.slug !== it.slug)) : [];
   const f = $("fiche");
-  f.style.setProperty("--bind", colorOf(it));
   const links = accessList(it);
+  f.style.setProperty("--paper", colorOf(it));
   f.innerHTML = `
-    <header class="bande">
-      <div class="bar"><span class="nav">${idx > 0 ? `<button type="button" data-step="-1" aria-label="${t("precAria")}">${t("prec")}</button>` : ""}${idx >= 0 && idx < lastList.length - 1 ? `<button type="button" data-step="1" aria-label="${t("suivAria")}">${t("suiv")}</button>` : ""}<button type="button" data-close>${t("fermer")}</button></span></div>
-      <h2 id="fiche-titre" tabindex="-1">${logo(it)}${esc(tr(it, "nom"))}</h2>
+    <div class="bar"><span class="nav">${idx > 0 ? `<button type="button" data-step="-1" aria-label="${t("precAria")}">${t("prec")}</button>` : ""}${idx >= 0 && idx < lastList.length - 1 ? `<button type="button" data-step="1" aria-label="${t("suivAria")}">${t("suiv")}</button>` : ""}<button type="button" data-close>${t("fermer")}</button></span></div>
+    <header class="bande" style="${printStyle(rayonOf[it.theme])}">
+      <h2 id="fiche-titre" tabindex="-1">${logo(it)}<span>${esc(tr(it, "nom"))}</span></h2>
       <p class="ou">${esc(lab.rayon(rayonOf[it.theme].nom))} › ${esc(lab.theme(it.theme))}${xDate(it) ? esc(t("publie", fmtDate(xDate(it)))) : ""}</p>
     </header>
     <div class="body">
@@ -582,15 +742,16 @@ function openFiche(slug, push = true) {
       ${parent ? `<p class="famille">${t("partieDe")} <a href="${hashFor({ outil: parent.slug, avec: "" })}" data-outil="${esc(parent.slug)}">${esc(tr(parent, "nom"))}</a></p>` : ""}
       <div class="tags">${pills(it)}${it.annuaire ? `<span class="pill s-annuaire" title="${t("annuaireTitre")}">${t("annuaireMark")}</span>` : ""}${integ(it).map((k) => `<span class="pill s-integ" title="${t("integTitre")}">${t("integ")[k]}</span>`).join("")}${it.licence ? `<span class="pill">${esc(it.licence)}</span>` : ""}${it.coeur ? `<span class="pill s-coeur">${t("coeurMark")}</span>` : ""}</div>
       <div class="acces">${accessLinks(it, links)}<button class="btn" type="button" data-copy="${esc(location.origin + location.pathname.replace(/index\.html$/, "") + "outil/" + it.slug + "/")}">${t("copierFiche")}</button>${pileBtn(it)}</div>
+      ${it.offre ? `<h3>${t("offre")}</h3><p class="offre">${esc(tr(it, "offre"))}</p>` : ""}
       ${utileDesc(it) ? `<h3>${t("sert")}</h3><p>${esc(tr(it, "description"))}</p>` : ""}
       ${(tr(it, "usage") || []).length ? `<h3>${t("usage")}</h3><ul>${tr(it, "usage").map((u) => `<li>${esc(u)}</li>`).join("")}</ul>` : ""}
-      ${it.offre ? `<h3>${t("offre")}</h3><p class="offre">${esc(tr(it, "offre"))}</p>` : ""}
-      ${kids.length ? `<h3>${t("decl")}</h3><ul class="entries vedettes">${kids.map((k) => row(k, true)).join("")}</ul>` : ""}
+      ${kids.length ? `<h3>${t("decl")}</h3><ul class="entries vedettes">${kids.map((k) => row(k, true, true)).join("")}</ul>` : ""}
       ${soeurs.length ? `<h3>${t("famille")}</h3><div class="alts">${soeurs.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(tr(a, "nom"))}</a>`).join("")}</div>` : ""}
       ${img ? `<img class="apercu" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
       ${comparePicker(it)}
-      ${gratuits.length ? `<h3>${t("gratuits")}</h3><ul class="entries vedettes">${gratuits.map((a) => row(a, true)).join("")}</ul>` : ""}
-      ${conditions.length ? `<h3>${t("conditions")}</h3><ul class="entries vedettes">${conditions.map((a) => row(a, true)).join("")}</ul>` : ""}
+      ${seeAlso(it)}
+      ${gratuits.length ? `<h3>${t("gratuits")}</h3><ul class="entries vedettes">${gratuits.map((a) => row(a, true, true)).join("")}</ul>` : ""}
+      ${conditions.length ? `<h3>${t("conditions")}</h3><ul class="entries vedettes">${conditions.map((a) => row(a, true, true)).join("")}</ul>` : ""}
       ${alts.length ? `<h3>${t("memeRayon")}</h3><div class="alts">${alts.map((a) => `<a href="${hashFor({ outil: a.slug, avec: "" })}" data-outil="${esc(a.slug)}">${esc(tr(a, "nom"))}</a>`).join("")}</div>` : ""}
       <p class="foot">${m.verifie ? esc(t("verifie", fmtDate(new Date(m.verifie)))) : ""}${t("foot")}
         <a href="${esc(signaler(it))}" target="_blank" rel="noopener">${t("signaler")}<span class="sr">${t("signalerSr")}</span></a></p>
@@ -634,9 +795,8 @@ function comparePicker(it) {
 }
 function openCompare(a, b, push = true) {
   const A = bySlug[a], B = bySlug[b];
-  if (!A || !B || a === b) return A ? openFiche(a, push) : closeFiche(false);
+  if (!A?.slug || !B?.slug || a === b || !!A.annuaire !== !!B.annuaire) return A ? openFiche(a, push) : closeFiche(false);
   const f = $("fiche");
-  f.style.setProperty("--bind", colorOf(A));
   const licence = (it) => [it.tarif?.includes("Open source") && "Open source", it.licence].filter(Boolean).join(" · ");
   const tagsA = new Set(A.tags || []), tagsB = new Set(B.tags || []);
   const tags = (it, other) => (it.tags || []).map((g) => `<span class="pill${other.has(g) ? " commun" : ""}">${esc(lab.tag(g))}</span>`).join("") || "—";
@@ -645,24 +805,30 @@ function openCompare(a, b, push = true) {
   const ligne = (label, fa, fb) => `<div class="cmp-row"><h3>${label}</h3><div>${fa}</div><div>${fb}</div></div>`;
   const txt = (v) => (v ? `<p>${esc(v)}</p>` : "<p>—</p>");
   const nomA = tr(A, "nom"), nomB = tr(B, "nom");
+  const picker = (it, other, first) => {
+    if (!peersOf(other).includes(it)) return "";
+    return `<select data-compare="${esc(other.slug)}"${first ? " data-first" : ""} aria-label="${t("changer")} · ${esc(tr(it, "nom"))}">${compareOptions(other, it.slug)}</select>`;
+  };
+  const share = location.origin + location.pathname + "#" + new URLSearchParams({ outil: a, avec: b });
+  f.style.setProperty("--paper", colorOf(A));
   f.innerHTML = `
-    <header class="bande">
-      <div class="bar"><span class="nav"><button type="button" data-outil="${esc(a)}">${t("retourFiche")}</button><button type="button" data-close>${t("fermer")}</button></span></div>
+    <div class="bar"><span class="nav"><button type="button" data-copy="${esc(share)}">${t("copyCompare")}</button><button type="button" data-close>${t("fermer")}</button></span></div>
+    <header class="bande" style="${printStyle(rayonOf[A.theme])}">
       <h2 id="fiche-titre" tabindex="-1">${t("comparer")}</h2>
       <p class="ou">${esc(lab.rayon(rayonOf[A.theme].nom))} › ${esc(lab.theme(A.theme))}${A.theme !== B.theme ? ` ${t("et")} ${esc(lab.theme(B.theme))}` : ""}</p>
     </header>
     <div class="body">
       <div class="cmp-row cmp-head"><span></span>
         <div><a href="${hashFor({ outil: a, avec: "" })}" data-outil="${esc(a)}">${logo(A)}${esc(nomA)}</a></div>
-        <div><a href="${hashFor({ outil: b, avec: "" })}" data-outil="${esc(b)}">${logo(B)}${esc(nomB)}</a>
-          <label class="cmp-pick">${t("changer")} <select data-compare="${esc(a)}">${compareOptions(A, b)}</select></label></div>
+        <div><a href="${hashFor({ outil: b, avec: "" })}" data-outil="${esc(b)}">${logo(B)}${esc(nomB)}</a></div>
       </div>
+      ${ligne(t("changer"), picker(A, B, true), picker(B, A, false))}
       ${ligne(t("enBref"), txt(tr(A, "accroche")), txt(tr(B, "accroche")))}
       ${ligne(t("tarif"), `<div class="tags">${pills(A, false)}</div>`, `<div class="tags">${pills(B, false)}</div>`)}
-      ${ligne(t("licence"), txt(licence(A)), txt(licence(B)))}
+      ${A.offre || B.offre ? ligne(t("compareCost"), txt(tr(A, "offre")), txt(tr(B, "offre"))) : ""}
+      ${licence(A) || licence(B) ? ligne(t("licence"), txt(licence(A)), txt(licence(B))) : ""}
       ${ligne(t("sert"), txt(tr(A, "description")), txt(tr(B, "description")))}
       ${ligne(t("usage"), list(A), list(B))}
-      ${ligne(t("offre"), txt(tr(A, "offre")), txt(tr(B, "offre")))}
       ${ligne(t("motsCles"), `<div class="tags">${tags(A, tagsB)}</div>`, `<div class="tags">${tags(B, tagsA)}</div>`)}
       ${ligne(t("acces"), `<div class="acces">${links(A)}</div>`, `<div class="acces">${links(B)}</div>`)}
       <p class="foot">${t("footComp")}</p>
@@ -675,7 +841,7 @@ function openCompare(a, b, push = true) {
 }
 
 // Pendant la fiche, le reste de la page sort du parcours clavier et des lecteurs d'écran.
-const setInert = (on) => document.querySelectorAll(".salle, .outils, main, footer, #haut, #rail").forEach((el) => { el.inert = on; });
+const setInert = (on) => document.querySelectorAll(".salle, main, footer, #haut, .evite").forEach((el) => { el.inert = on; });
 
 function closeFiche(push = true) {
   // Fiche ouverte depuis la page : on revient en arrière plutôt que d'empiler une entrée de plus.
@@ -689,7 +855,9 @@ function closeFiche(push = true) {
   setTitle();
   if (push) replaceHash();
   if (!was) return;
-  const back = lastFocus && document.contains(lastFocus) ? lastFocus : $("list").querySelector(`[data-outil="${CSS.escape(was)}"]`);
+  const back = lastFocus?.isConnected ? lastFocus : lastFocus?.dataset.pair ? pairButton(lastFocus.dataset.pair)
+    : document.querySelector(`main [data-outil="${CSS.escape(lastFocus?.dataset.outil || was)}"]`);
+  lastFocus = null;
   if (back) back.focus();
   else { $("list").tabIndex = -1; $("list").focus({ preventScroll: true }); }
 }
@@ -704,12 +872,30 @@ function step(d) {
 
 // Après un changement de vue, le focus clavier suit le contenu affiché au lieu de retomber sur la page.
 function focusList() {
-  const h = $("list").querySelector("h2");
-  if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+  const h = !$("deal").hidden ? $("decouverte") : $("list").querySelector("h2") || $("list");
+  h.tabIndex = -1;
+  h.focus({ preventScroll: true });
+}
+
+function selectChapter(theme) {
+  state.theme = theme;
+  replaceHash();
+  render();
+  const control = $("chapters")?.offsetWidth ? $("chapters") : $("list").querySelector(`[data-theme="${CSS.escape(theme)}"]`);
+  control?.focus();
 }
 
 // ---------- Événements ----------
 document.addEventListener("click", (e) => {
+  const pair = e.target.closest("[data-pair]");
+  if (pair) return compareChoice(pair.dataset.pair);
+  if (e.target.closest("[data-cancel]")) return cancelChoice();
+  const example = e.target.closest("[data-example]");
+  if (example) {
+    $("q").value = example.dataset.example;
+    $("q").focus();
+    return applyQ();
+  }
   const lb = e.target.closest("[data-lang]");
   if (lb) {
     // Garde le choix, retire ?lang= de l'adresse et recharge : le hash (vue, fiche, recherche) reste.
@@ -735,7 +921,7 @@ document.addEventListener("click", (e) => {
   if (nv) {
     state.vue = nv.dataset.vue; state.rayon = ""; state.theme = ""; state.partage = [];
     pushHash(); render();
-    $("list").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    window.scrollTo({ top: 0 });
     return focusList();
   }
   const r = e.target.closest("[data-rayon]");
@@ -743,25 +929,25 @@ document.addEventListener("click", (e) => {
     state.rayon = state.rayon === r.dataset.rayon && r.classList.contains("dos") ? "" : r.dataset.rayon;
     state.theme = ""; state.vue = "";
     pushHash(); render();
-    $("list").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    window.scrollTo({ top: 0 });
     return focusList();
   }
   const tab = e.target.closest("[data-theme]");
-  if (tab) {
-    state.theme = tab.dataset.theme; replaceHash(); render();
-    return $("list").querySelector(`[data-theme="${CSS.escape(state.theme)}"]`)?.focus();
-  }
+  if (tab) return selectChapter(tab.dataset.theme);
   const c = e.target.closest("[data-chip]");
   if (c) {
     const id = c.dataset.chip;
+    if (id === "Gratuit" && state.free) state.free = state.tarifs.has(id) ? "ignored" : "auto";
     state.tarifs.has(id) ? state.tarifs.delete(id) : state.tarifs.add(id);
     replaceHash(); render();
     return $("chips").querySelector(`[data-chip="${CSS.escape(id)}"]`).focus();
   }
   if (e.target.closest("[data-home]") || e.target.closest("#home")) {
-    e.preventDefault(); state.rayon = ""; state.theme = ""; state.vue = ""; state.q = ""; state.tarifs.clear();
-    $("q").value = ""; $("source").value = "";
+    if (firstChoice) choose("");
+    e.preventDefault(); state.rayon = ""; state.theme = ""; state.vue = ""; setQuery(""); state.tarifs.clear();
+    $("q").value = ""; $("source").value = ""; $("tri").value = "pertinence"; $("ecartes").checked = false;
     pushHash(); render();
+    window.scrollTo({ top: 0 });
     return focusList();
   }
   if (e.target.closest("[data-partout]")) {
@@ -770,7 +956,7 @@ document.addEventListener("click", (e) => {
     return focusList();
   }
   if (e.target.closest("[data-clear]")) {
-    state.q = ""; state.tarifs.clear(); $("q").value = ""; $("source").value = "";
+    setQuery(""); state.tarifs.clear(); $("q").value = ""; $("source").value = "";
     replaceHash(); render();
     return $("q").focus();
   }
@@ -782,6 +968,14 @@ document.addEventListener("click", (e) => {
     const slug = pb.dataset.pile;
     pile = inPile(slug) ? pile.filter((s) => s !== slug) : [...pile, slug];
     savePile();
+    if (viewingMyPile() && !pb.closest("#fiche")) {
+      const index = lastList.indexOf(bySlug[slug]);
+      if (firstChoice === slug) choose("");
+      render();
+      const buttons = $("list").querySelectorAll(".save");
+      const next = buttons[index] || buttons[index - 1];
+      return next ? next.focus() : focusList();
+    }
     if (viewingMyPile()) {
       // La fiche peut sortir de la liste ou la rejoindre. Recalculer aussi ses deux barres de navigation.
       const scroll = $("fiche").scrollTop;
@@ -791,7 +985,7 @@ document.addEventListener("click", (e) => {
       $("fiche").querySelector("[data-pile]").focus({ preventScroll: true });
     } else {
       pb.setAttribute("aria-pressed", inPile(slug));
-      pb.textContent = inPile(slug) ? t("retirer") : t("mettre");
+      if (pb.closest("#fiche")) pb.textContent = inPile(slug) ? t("retirer") : t("mettre");
       updateShelf();
     }
     return;
@@ -804,28 +998,55 @@ document.addEventListener("click", (e) => {
   const md = e.target.closest("[data-pile-md]");
   if (md) return navigator.clipboard?.writeText(pileMarkdown()).then(() => { md.textContent = t("mdCopie"); });
   const cp = e.target.closest("[data-copy]");
-  if (cp) navigator.clipboard?.writeText(cp.dataset.copy).then(() => { cp.textContent = t("lienCopie"); });
+  if (cp) {
+    const fallback = () => window.prompt(t("copierFiche"), cp.dataset.copy);
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(cp.dataset.copy).then(() => { cp.textContent = t("lienCopie"); }, fallback);
+  }
   if (e.target.id === "haut") window.scrollTo({ top: 0 });
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "/" && $("fiche").hidden && !e.target.closest("input, select, textarea")) { e.preventDefault(); return $("q").focus(); }
-  if ($("fiche").hidden) return;
-  if (e.key === "Escape") closeFiche();
+  if ($("fiche").hidden) {
+    if (e.key === "Escape" && firstChoice && !document.querySelector(".plus").open) {
+      e.preventDefault();
+      cancelChoice();
+    }
+    return;
+  }
+  if (e.key === "Escape") return closeFiche();
+  if (e.key === "Tab") {
+    const controls = [...$("fiche").querySelectorAll("button, a[href], select")].filter((el) => el.offsetWidth && !el.disabled);
+    if (e.shiftKey && document.activeElement === controls[0]) { e.preventDefault(); controls.at(-1)?.focus(); }
+    else if (!e.shiftKey && document.activeElement === controls.at(-1)) { e.preventDefault(); controls[0]?.focus(); }
+  }
   if (e.target.closest("input, select, textarea")) return;
   if (e.key === "ArrowRight") step(1);
   if (e.key === "ArrowLeft") step(-1);
 });
 window.addEventListener("popstate", () => {
   const was = state.outil;
+  // Retour depuis le dialogue : préserver la position des listes horizontales et le focus.
+  if (was && new URL(hashFor({ outil: "", avec: "" }), location.href).href === location.href) {
+    fichePoussee = false;
+    return closeFiche(false);
+  }
   readHash(); render();
   if (state.outil) return state.avec ? openCompare(state.outil, state.avec, false) : openFiche(state.outil, false);
   fichePoussee = false;
   if (was && !$("fiche").hidden) { state.outil = was; closeFiche(false); }
 });
 document.addEventListener("change", (e) => {
+  if (e.target.id === "second" && e.target.value) return compareChoice(e.target.value);
+  if (e.target.id === "chapters") return selectChapter(e.target.value);
   const sel = e.target.closest("[data-compare]");
   // Remplace l'entrée d'historique : « Fermer » referme tout, comme depuis une fiche.
-  if (sel && sel.value) { openCompare(sel.dataset.compare, sel.value, false); replaceHash(); }
+  if (sel && sel.value) {
+    if (sel.hasAttribute("data-first")) openCompare(sel.value, sel.dataset.compare, false);
+    else openCompare(sel.dataset.compare, sel.value, false);
+    replaceHash();
+    $("fiche").querySelector(sel.hasAttribute("data-first") ? "[data-first]" : "[data-compare]:not([data-first])")?.focus({ preventScroll: true });
+  }
 });
 // La frappe s'affiche tout de suite ; la liste se recalcule quand on marque une pause (sinon chaque lettre reconstruit 800+ lignes).
 let qTimer;
@@ -833,13 +1054,24 @@ $("q").addEventListener("input", () => {
   clearTimeout(qTimer);
   qTimer = setTimeout(applyQ, 150);
 });
-function applyQ() { clearTimeout(qTimer); if (state.q === $("q").value.trim()) return; state.q = $("q").value.trim(); replaceHash(); render(); }
-$("q").addEventListener("keydown", (e) => { if (e.key === "Enter") applyQ(); });
-for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", render);
-new ResizeObserver(sizeSpines).observe($("shelf"));
-// Le rail apparaît quand l'étagère sort de l'écran, pour changer de rayon sans remonter.
-// Le bouton « Revenir en haut » suit la même règle : il apparaît dès que l'étagère n'est plus visible.
-new IntersectionObserver(([e]) => { $("rail").hidden = e.isIntersecting || !$("rail").childElementCount; $("haut").hidden = e.isIntersecting; }).observe($("shelf"));
+function applyQ() { clearTimeout(qTimer); if (state.q === $("q").value.trim()) return; setQuery($("q").value.trim()); replaceHash(); render(); window.scrollTo({ top: 0 }); }
+$("q").addEventListener("keydown", (e) => { if (e.key === "Enter") { applyQ(); focusList(); } });
+for (const id of ["source", "tri", "ecartes"]) $(id).addEventListener("input", () => {
+  render();
+  if ($("deal").hidden) window.scrollTo({ top: 0 });
+  else document.querySelector(".plus").scrollIntoView({ block: "nearest" });
+});
+new IntersectionObserver(([e]) => { $("haut").hidden = e.isIntersecting || e.boundingClientRect.top >= 0; }).observe($("catalogue").querySelector(".index-top"));
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".plus")) document.querySelector(".plus").open = false;
+});
+document.addEventListener("keydown", (e) => {
+  const plus = document.querySelector(".plus");
+  if (e.key === "Escape" && plus.open && $("fiche").hidden) {
+    plus.open = false;
+    plus.querySelector("summary").focus();
+  }
+});
 
 // ---------- Chargement ----------
 // Même règle que scripts/pages.py, avant la recherche et le regroupement des familles.
@@ -886,6 +1118,7 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
       retirerPromotion(it, e, auj);
       const tags = [...(it.tags || []), ...(LANG === "en" ? (it.tags || []).map(lab.tag) : [])];
       return { ...it, coeur: !!it.coeur, _nom: [...new Set([norm(it.nom).trim(), norm(e.nom || "").trim()].filter(Boolean))], _tags: norm(tags.join(" ")), _acc: norm([it.accroche, e.accroche].join(" ")),
+        _usage: norm([...(it.usage || []), ...(e.usage || [])].join(" ")),
         _hay: norm([it.nom, e.nom, it.accroche, e.accroche, it.description, e.description, it.offre, it.offre && e.offre, it.theme, lab.theme(it.theme), it.licence, ...(it.usage || []), ...(e.usage || []), ...tags, ...(it.integrations || []).flatMap((k) => [k, UI.fr.integ[k], UI.en.integ[k]])].join(" ")) };
     });
     for (const it of items) bySlug[it.slug] = it;
@@ -895,7 +1128,6 @@ Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), ge
     readHash();
     render();
     if (state.outil) state.avec ? openCompare(state.outil, state.avec, false) : openFiche(state.outil, false);
-    else if (state.rayon || state.vue || filtersActive()) $("list").scrollIntoView();
   })
   .catch(() => {
     $("list").innerHTML = `<div class="empty"><p>${t("erreur")}</p>

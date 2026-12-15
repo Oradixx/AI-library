@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="#191a18">
+<defs><g id="step" stroke="#191a18" stroke-width="1.5">
+<path d="M0 0 78-32l23 10-78 32Z" fill="#fff9e9"/><path d="M0 0v48l23 10V10Z"/><path d="M23 10v48l78-32v-48Z" fill="#ff96ad"/>
+</g></defs>
+<g transform="translate(56 99)"><use href="#step" x="0" y="0"/>
+<use href="#step" x="23" y="-11"/>
+<use href="#step" x="46" y="-22"/>
+<use href="#step" x="69" y="-33"/>
+<use href="#step" x="92" y="-44"/>
+<use href="#step" x="115" y="-55"/>
+</g><path transform="translate(102 37) scale(0.9)" fill="#191a18" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/><path transform="translate(273 109) scale(1.0)" fill="#fff9e9" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/>
+</svg>

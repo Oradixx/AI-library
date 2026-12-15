@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="#191a18">
+<defs><path id="ray" d="M-6 10-14 79H14L6 10Z"/></defs><g transform="translate(160 90) scale(1.2 1) rotate(12)"><use href="#ray" transform="rotate(0.0)"/>
+<use href="#ray" transform="rotate(22.5)"/>
+<use href="#ray" transform="rotate(45.0)"/>
+<use href="#ray" transform="rotate(67.5)"/>
+<use href="#ray" transform="rotate(90.0)"/>
+<use href="#ray" transform="rotate(112.5)"/>
+<use href="#ray" transform="rotate(135.0)"/>
+<use href="#ray" transform="rotate(157.5)"/>
+<use href="#ray" transform="rotate(180.0)"/>
+<use href="#ray" transform="rotate(202.5)"/>
+<use href="#ray" transform="rotate(225.0)"/>
+<use href="#ray" transform="rotate(247.5)"/>
+<use href="#ray" transform="rotate(270.0)"/>
+<use href="#ray" transform="rotate(292.5)"/>
+<use href="#ray" transform="rotate(315.0)"/>
+<use href="#ray" transform="rotate(337.5)"/>
+<circle r="29" fill="#fff9e9"/><circle r="14"/></g><path transform="translate(38 118) scale(1.0)" fill="#fff9e9" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/><path transform="translate(272 44) scale(0.65)" fill="#191a18" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/>
+</svg>

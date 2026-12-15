@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI library — outils, API, agents et skills</title>
   <meta name="description" content="Bibliothèque triable d'outils tech, design et agents IA, d'API et d'hébergements, avec les offres gratuites et étudiantes.">
-  <meta name="theme-color" content="#2b1d16">
+  <meta name="theme-color" content="#f8f7f2">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AI library">
   <meta property="og:locale" content="fr_FR">
@@ -16,71 +16,107 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="L'étagère d'AI library : huit rayons d'outils IA rangés comme des livres">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=reliures-1" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="canonical" href="https://oradixx.github.io/AI-library/">
   <meta property="og:title" content="AI library">
   <meta property="og:description" content="Outils, API, hébergements, agents, skills et lectures, rangés en 8 rayons, avec les offres gratuites et étudiantes.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Alegreya+Sans+SC:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Version pour les agents IA" data-i18n-attr="title:llms">
-  <link rel="stylesheet" href="style.css?v=202612141720">
+  <link rel="preload" href="revue/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="revue/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=reliures-1">
 </head>
 <body>
   <a class="evite" href="#q" data-evite data-i18n="evite">Aller à la recherche</a>
-  <nav id="rail" class="rail" data-i18n-attr="aria-label:rail" aria-label="Accès rapide aux rayons" hidden></nav>
   <header class="salle">
-    <div class="tete">
-      <h1><a href="./" id="home" aria-label="AI library"><span id="logo" aria-hidden="true">AI library</span></a></h1>
-      <p class="meta"><span id="maj"></span><span class="liens">
-        <span class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:langue"><button type="button" lang="fr" data-lang="fr" aria-label="Français" aria-pressed="true">FR</button><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button></span>
-        <a href="agents.html" data-i18n="agents">Naviguer avec un agent</a><a href="https://github.com/Oradixx/AI-library" data-i18n="code">Code source</a></span></p>
+    <div class="tete wrap">
+      <h1><a href="./" id="home"><img src="favicon.svg?v=reliures-1" width="42" height="40" alt="">AI library</a></h1>
+      <div class="search">
+        <label class="recherche">
+          <span class="sr" data-i18n="chercher">Rechercher</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <input id="q" type="search" enterkeyhint="search" data-i18n-attr="placeholder:ph" placeholder="Que voulez-vous faire ?" autocomplete="off">
+          <kbd class="raccourci" aria-hidden="true">/</kbd>
+        </label>
+        <div id="examples" hidden></div>
+      </div>
+      <a class="proposer" href="https://github.com/Oradixx/AI-library/issues/new?template=outil.yml" target="_blank" rel="noopener" data-i18n-attr="aria-label:proposerAria" aria-label="Proposer un outil (ouvre GitHub dans un nouvel onglet)"><span aria-hidden="true">＋</span><span data-i18n="proposer">Proposer un outil</span></a>
+      <span class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:langue"><button type="button" lang="fr" data-lang="fr" aria-label="Français" aria-pressed="true">FR</button><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button></span>
+      <button class="stack" type="button" data-vue="pile" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+        <span data-i18n="pile">Ma pile</span><span data-pile-n>0</span>
+      </button>
     </div>
-    <nav id="shelf" class="meuble" data-i18n-attr="aria-label:shelf" aria-label="Rayons et raccourcis"></nav>
   </header>
 
-  <section class="outils" data-i18n-attr="aria-label:outils" aria-label="Recherche et filtres">
-    <div class="ligne">
-      <label class="recherche">
-        <span class="sr" data-i18n="chercher">Rechercher</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
-        <input id="q" type="search" data-i18n-attr="placeholder:ph" placeholder="Rechercher un outil, un usage, un tag" autocomplete="off">
-        <kbd class="raccourci" aria-hidden="true">/</kbd>
-      </label>
-      <div id="chips" class="chips" role="group" data-i18n-attr="aria-label:prix" aria-label="Tarif"></div>
-      <details class="plus">
-        <summary data-i18n="plus">Plus de filtres</summary>
-        <div class="plus-corps">
-          <label><span data-i18n="provenance">Provenance</span> <select id="source">
-            <option value="" data-i18n="toutes">Toutes</option>
-            <option value="Documents" data-i18n="srcDocs">Notes et documents</option>
-            <option value="Signets X" data-i18n="srcX">Repérés sur X</option>
-            <option value="Veille" data-i18n="srcVeille">Veille des tendances</option>
-            <option value="Recherche" data-i18n="srcRecherche">Recherche des incontournables</option>
-          </select></label>
-          <label><span data-i18n="tri">Tri</span> <select id="tri">
-            <option value="pertinence" data-i18n="triPert">Recommandés d'abord</option>
-            <option value="nom" data-i18n="triNom">Par nom</option>
-          </select></label>
-          <label class="chk"><input id="ecartes" type="checkbox"> <span data-i18n="ecartes">Afficher les outils écartés</span></label>
+  <main class="wrap">
+    <section id="deal" aria-labelledby="decouverte" hidden>
+      <div class="deal-top">
+        <div>
+          <p id="curation"></p>
+          <h2 id="decouverte" data-i18n="decouvrir">À découvrir</h2>
         </div>
-      </details>
-    </div>
-    <p id="count" class="count" aria-live="polite"></p>
-  </section>
+        <button id="undo" type="button" data-i18n-attr="aria-label:ancien,title:ancien" aria-label="Tirage précédent" title="Tirage précédent" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg>
+        </button>
+        <button id="shuffle" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c6 0 8-12 14-12h2m-3-3 3 3-3 3"/></svg>
+          <span data-i18n="shuffle">Mélanger</span>
+        </button>
+      </div>
+      <p class="sr" id="annonce" aria-live="polite"></p>
+      <ul id="prints"></ul>
+    </section>
 
-  <main id="list"></main>
+    <div id="catalogue">
+      <div class="index-top">
+        <h2 data-i18n="catalogue">Bibliothèque</h2>
+        <nav id="views" data-i18n-attr="aria-label:raccourcis" aria-label="Raccourcis"></nav>
+      </div>
+      <nav id="shelf" data-i18n-attr="aria-label:shelf" aria-label="Rayons et raccourcis"></nav>
+      <div class="results">
+        <section class="outils" data-i18n-attr="aria-label:outils" aria-label="Recherche et filtres">
+          <div class="ligne">
+            <div id="chips" class="chips" role="group" data-i18n-attr="aria-label:prix" aria-label="Tarif"></div>
+            <details class="plus">
+              <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg><span data-i18n="plus">Filtres et tri</span></summary>
+              <div class="plus-corps">
+                <label><span data-i18n="provenance">Provenance</span> <select id="source">
+                  <option value="" data-i18n="toutes">Toutes</option>
+                  <option value="Documents" data-i18n="srcDocs">Notes et documents</option>
+                  <option value="Signets X" data-i18n="srcX">Repérés sur X</option>
+                  <option value="Veille" data-i18n="srcVeille">Veille des tendances</option>
+                  <option value="Recherche" data-i18n="srcRecherche">Recherche des incontournables</option>
+                </select></label>
+                <label><span data-i18n="tri">Tri</span> <select id="tri">
+                  <option value="pertinence" data-i18n="triPert">Recommandés d'abord</option>
+                  <option value="nom" data-i18n="triNom">Par nom</option>
+                </select></label>
+                <label class="chk"><input id="ecartes" type="checkbox"> <span data-i18n="ecartes">Afficher les outils écartés</span></label>
+              </div>
+            </details>
+          </div>
+          <p id="count" class="count" aria-live="polite"></p>
+        </section>
+        <div id="list"></div>
+      </div>
+    </div>
+    <div id="tray" hidden></div>
+    <p id="pair-status" class="sr" role="status"></p>
+  </main>
 
   <div id="veil" class="veil" hidden></div>
   <aside id="fiche" class="fiche" role="dialog" aria-modal="true" aria-labelledby="fiche-titre" hidden></aside>
 
   <button id="haut" class="haut" type="button" data-i18n="haut" hidden>Revenir en haut</button>
 
-  <footer>
+  <footer class="wrap">
+    <div class="meta"><span id="maj"></span>
+      <a href="agents.html" data-i18n="agents">Naviguer avec un agent</a>
+      <a href="https://github.com/Oradixx/AI-library" data-i18n="code">Code source</a>
+    </div>
     <p data-i18n="pied">Les quotas et offres gratuites changent souvent : vérifiez sur le site officiel avant de compter dessus. Les cas d'usage ont été rédigés avec une IA à partir des notes et restent à vérifier.</p>
   </footer>
-  <script src="app.js?v=202612141720"></script>
-  <script src="logo.js?v=202612041900"></script>
+  <script src="app.js?v=reliures-1"></script>
 </body>
 </html>

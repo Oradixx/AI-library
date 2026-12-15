@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="#191a18">
+<defs>
+<clipPath id="disc"><circle r="71"/></clipPath>
+<ellipse id="orbit" rx="132" ry="25" fill="none" stroke="#191a18" stroke-width="2.4"/>
+</defs>
+<g transform="translate(161 90) rotate(-23)">
+<use href="#orbit"/>
+<g clip-path="url(#disc)" transform="rotate(43)">
+<circle r="71" fill="#fff9e9"/>
+<path fill="none" stroke="#191a18" stroke-width="3.20" d="M-78 -75q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="3.47" d="M-78 -68q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="3.74" d="M-78 -61q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.01" d="M-78 -54q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.28" d="M-78 -47q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.55" d="M-78 -40q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.82" d="M-78 -33q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.09" d="M-78 -26q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.36" d="M-78 -19q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.63" d="M-78 -12q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.90" d="M-78 -5q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.63" d="M-78 2q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.36" d="M-78 9q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="5.09" d="M-78 16q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.82" d="M-78 23q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.55" d="M-78 30q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.28" d="M-78 37q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="4.01" d="M-78 44q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="3.74" d="M-78 51q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="3.47" d="M-78 58q78 23 156 0"/>
+<path fill="none" stroke="#191a18" stroke-width="3.20" d="M-78 65q78 23 156 0"/>
+</g>
+<circle r="71" fill="none" stroke="#191a18" stroke-width="1.5"/>
+<path d="M-132 0a132 25 0 0 0 264 0" fill="none" stroke="#fff9e9" stroke-width="7"/>
+<path d="M-132 0a132 25 0 0 0 264 0" fill="none" stroke="#191a18" stroke-width="2.4"/>
+<circle cx="97" cy="17" r="7"/><circle cx="-108" cy="-14" r="4"/>
+</g><path transform="translate(59 73) scale(0.9)" fill="#191a18" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/><path transform="translate(77 61) scale(0.4)" fill="#fff9e9" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/><path transform="translate(255 132) scale(0.85)" fill="#191a18" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/><path transform="translate(275 114) scale(0.45)" fill="#fff9e9" d="M0-20Q1-1 16 0Q1 1 0 20Q-1 1-16 0Q-1-1 0-20Z"/>
+</svg>
