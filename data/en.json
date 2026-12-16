@@ -4813,6 +4813,17 @@
     "Automatically switch from one free model to another"
    ]
   },
+  "freestyle": {
+   "_src": "27ddc743b5",
+   "accroche": "Real Linux VMs for AI agents, ready in 65 ms and cloneable while running",
+   "description": "Platform of full Linux virtual machines for AI agents, built for tasks that run for hours, days or weeks. A VM starts in 65 ms; you can clone it while running, memory included, pause it and resume it later. Network access denied by default with per-VM rules, preview URLs with custom domains, WireGuard tunnels to your own cloud, and nested Docker and VMs.",
+   "usage": [
+    "Give an agent a full Linux VM for a long task",
+    "Clone a running VM to try several approaches in parallel",
+    "Expose an agent's app on a preview URL"
+   ],
+   "offre": "Free at $0: 10 concurrent VMs, hard limits with no paid overage. Hobby at $50 per month (40 VMs) and Pro at $500 per month (400 VMs), the plan fee covering usage dollar for dollar. Each month, every plan includes 200 vCPU hours and 400 GiB-hours of memory; 50 GB of transfer on Free, 500 GB on paid plans. Beyond that: $0.04032 per vCPU hour."
+  },
   "freevps-surge-sh": {
    "_src": "61b9868193",
    "accroche": "Directory of 21 free hosts for bots, sites and servers with each trap listed",

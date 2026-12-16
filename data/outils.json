@@ -35717,5 +35717,33 @@
   "slug": "n3-code",
   "coeur": false,
   "lot": 20
+ },
+ {
+  "nom": "Freestyle",
+  "theme": "Sandboxes et isolation",
+  "url": "https://www.freestyle.sh",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "accroche": "Vraies VM Linux pour agents IA, prêtes en 65 ms et clonables en marche",
+  "description": "Plateforme de machines virtuelles Linux complètes pour agents IA, pensées pour des tâches qui durent des heures, des jours ou des semaines. Une VM démarre en 65 ms ; on peut la cloner en marche, mémoire comprise, la mettre en pause puis la reprendre. Accès réseau refusé par défaut avec règles par VM, URL de prévisualisation avec domaine personnalisé, tunnels WireGuard vers son propre cloud, Docker et VM imbriquées possibles.",
+  "usage": [
+   "Donner à un agent une VM Linux complète pour une tâche longue",
+   "Cloner une VM en marche pour tester plusieurs pistes en parallèle",
+   "Exposer l'appli d'un agent sur une URL de prévisualisation"
+  ],
+  "offre": "Free à 0 $ : 10 VM simultanées, plafonds stricts sans dépassement payant. Hobby à 50 $ par mois (40 VM) et Pro à 500 $ par mois (400 VM), l'abonnement couvrant l'usage au même montant. Chaque mois, toutes les formules incluent 200 h de vCPU et 400 h de Go de mémoire ; transfert de 50 Go en Free, 500 Go en payant. Au-delà : 0,04032 $ l'heure de vCPU.",
+  "tags": [
+   "sandbox",
+   "cloud",
+   "agent"
+  ],
+  "slug": "freestyle",
+  "coeur": false,
+  "lot": 20
  }
 ]
