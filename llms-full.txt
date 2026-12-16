@@ -1,4 +1,4 @@
-# AI library : index complet (1246 outils)
+# AI library : index complet (1247 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -72,6 +72,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - herdr / Herdr GPUI — Multiplexeur de terminal pour agents, avec une version native GPUI légère. Gratuit, Open source. https://herdrui.dev (herdr-herdr-gpui)
 - insomnia — Garde le Mac et ses agents actifs, même capot fermé. Gratuit, Open source. (insomnia)
 - keel (Avid) — Harnais macOS où un décideur choisit parmi des options préparées, avec journal des décisions. Gratuit, Open source. (keel-avid)
+- Kilo Desktop (Kilo by Anaconda) — Appli de bureau de Kilo, l'agent de code racheté par Anaconda, avec notebooks et environnements conda intégrés. Freemium. Déclinaison de Kilo Code. https://www.anaconda.com/blog/kilo-desktop (kilo-desktop-kilo-by-anaconda)
 - Maestro — Un centre de commande pour lancer plusieurs agents et des lots de tâches. Gratuit, Open source. https://github.com/RunMaestro/Maestro (maestro-runmaestro)
 - Mainplane — Harnais d'agents auto-hébergé qui relie vos ordinateurs et se pilote depuis le téléphone. Gratuit, Open source. https://mainplane.ai (mainplane)
 - Melon — Navigateur Mac où chaque projet a son espace : onglets, agents Claude et Codex, terminaux, code et notes. Gratuit, Open source. https://melon.surf (melon)

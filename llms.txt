@@ -1,6 +1,6 @@
 # AI library
 
-> Bibliothèque française d'environ 1246 outils IA : agents, modèles, API et offres gratuites ou étudiantes, hébergement,
+> Bibliothèque française d'environ 1247 outils IA : agents, modèles, API et offres gratuites ou étudiantes, hébergement,
 > outils pour construire, design, skills et lectures. Chaque outil a une fiche : description, cas d'usage, offre réelle
 > (quotas, conditions), licence (dont Open source), tarifs et conditions (Gratuit, Étudiant, Crédits, Essai, Freemium, Payant).
 

@@ -24369,8 +24369,8 @@
    "Open source"
   ],
   "statut": "Noté",
-  "description": "Agent de code open source disponible en extension VS Code et JetBrains et en CLI. Il modifie le code et lance des commandes à partir d'une consigne, avec le fournisseur de modèle choisi. Le dépôt Kilo-Org/kilocode est sous licence MIT.",
-  "offre": "Extension et CLI gratuites ; on paie l'usage du modèle au tarif du fournisseur. Formules payantes (Teams, Kilo Pass) à vérifier sur kilocode.ai/pricing. Projets open source : de 15 à 25 sièges Enterprise, jusqu'à 200 $ de crédits par mois et revues de code, sur candidature.",
+  "description": "Agent de code open source disponible en extension VS Code et JetBrains et en CLI, racheté par Anaconda en juillet 2026 et désormais vendu sous le nom Kilo by Anaconda, avec une appli de bureau. Il modifie le code et lance des commandes à partir d'une consigne, avec le fournisseur de modèle choisi. Le dépôt Kilo-Org/kilocode est sous licence MIT.",
+  "offre": "Extension et CLI gratuites ; on paie l'usage du modèle au tarif du fournisseur via Kilo Gateway, ou avec ses propres clés. Kilo Pass dès 19 $ par mois avec jusqu'à 50 % de crédits en plus ; Teams à 15 $ par utilisateur et par mois. Projets open source : de 15 à 25 sièges Enterprise, jusqu'à 200 $ de crédits par mois et revues de code, sur candidature.",
   "licence": "MIT",
   "tags": [
    "agent-de-code",
@@ -35797,6 +35797,45 @@
    "routeur"
   ],
   "slug": "pirouter",
+  "coeur": false,
+  "lot": 20
+ },
+ {
+  "nom": "Kilo Desktop (Kilo by Anaconda)",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://www.anaconda.com/blog/kilo-desktop",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "famille": "kilo-code",
+  "liens": [
+   {
+    "label": "Kilo by Anaconda sur la marketplace Claude",
+    "url": "https://claude.com/marketplace/agents-products/kilo-by-anaconda"
+   },
+   {
+    "label": "Tarifs",
+    "url": "https://kilo.ai/pricing"
+   }
+  ],
+  "accroche": "Appli de bureau de Kilo, l'agent de code racheté par Anaconda, avec notebooks et environnements conda intégrés",
+  "description": "Appli de bureau de Kilo, l'agent de code open source racheté par Anaconda en juillet 2026 et vendu sous le nom Kilo by Anaconda. Elle réunit dans une même fenêtre l'agent (modes Code, Plan, Ask et Debug, avec sous-agents en parallèle), des notebooks que l'agent modifie directement, des environnements conda créés sans terminal et plus de 500 modèles, y compris locaux. Un espace de travail regroupe plusieurs dossiers pour que l'agent lise l'analyse pendant qu'il écrit le service. La session suit l'utilisateur entre l'appli, VS Code, JetBrains et la CLI.",
+  "usage": [
+   "Faire modifier un notebook de données par un agent, cellule par cellule",
+   "Faire planifier puis coder un changement sur plusieurs dépôts à la fois",
+   "Préparer un environnement conda pour un projet sans passer par le terminal"
+  ],
+  "offre": "Gratuit pour les particuliers, avec ses propres clés, des modèles locaux (Ollama, LM Studio) ou des modèles gratuits ; Kilo Gateway au prix des fournisseurs, sans marge ; Kilo Pass dès 19 $ par mois avec jusqu'à 50 % de crédits en plus. Teams à 15 $ par utilisateur et par mois, avec 14 jours d'essai Enterprise.",
+  "tags": [
+   "agent-de-code",
+   "notebook",
+   "mac"
+  ],
+  "slug": "kilo-desktop-kilo-by-anaconda",
   "coeur": false,
   "lot": 20
  }

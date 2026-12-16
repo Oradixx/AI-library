@@ -7035,15 +7035,30 @@
    ]
   },
   "kilo-code": {
-   "_src": "09ce2da4b8",
-   "accroche": "Open-source code agent as VS Code, JetBrains extension and CLI, with your model of choice",
-   "description": "Open-source code agent available as VS Code and JetBrains extension and CLI. It modifies code and runs commands from an instruction, with the chosen model provider. The Kilo-Org/kilocode repository is MIT licensed.",
-   "offre": "Free extension and CLI; you pay model usage at the provider's price. Paid plans (Teams, Kilo Pass) to check on kilocode.ai/pricing. Open source projects: 15 to 25 Enterprise seats, up to $200 of credits per month and code reviews, on application.",
+   "_src": "7a1388cc1e",
+   "accroche": "Open source coding agent as a VS Code and JetBrains extension and a CLI, with the model of your choice",
+   "description": "Open source coding agent available as a VS Code and JetBrains extension and as a CLI, acquired by Anaconda in July 2026 and now sold as Kilo by Anaconda, with a desktop app. It edits code and runs commands from a prompt, with the model provider of your choice. The Kilo-Org/kilocode repository is MIT licensed.",
    "usage": [
     "Fix a bug in an existing repository from VS Code",
-    "Run a code agent in the terminal",
-    "Compare multiple model providers on the same task"
-   ]
+    "Run a coding agent in the terminal",
+    "Compare several model providers on the same task"
+   ],
+   "offre": "Free extension and CLI; you pay for model usage at the provider's rate through Kilo Gateway, or with your own keys. Kilo Pass from $19 per month with up to 50% bonus credits; Teams at $15 per user per month. Open source projects: 15 to 25 Enterprise seats, up to $200 in credits per month and code reviews, on application."
+  },
+  "kilo-desktop-kilo-by-anaconda": {
+   "_src": "567807b206",
+   "liens": [
+    "Kilo by Anaconda on the Claude marketplace",
+    "Pricing"
+   ],
+   "accroche": "Desktop app for Kilo, the coding agent bought by Anaconda, with built-in notebooks and conda environments",
+   "description": "Desktop app for Kilo, the open source coding agent acquired by Anaconda in July 2026 and sold as Kilo by Anaconda. It brings together in one window the agent (Code, Plan, Ask and Debug modes, with parallel sub-agents), notebooks the agent edits directly, conda environments created without a terminal and more than 500 models, including local ones. A workspace groups several folders so the agent can read the analysis while it writes the service. Sessions follow the user between the app, VS Code, JetBrains and the CLI.",
+   "usage": [
+    "Have an agent edit a data notebook, cell by cell",
+    "Have it plan then code a change across several repositories at once",
+    "Set up a conda environment for a project without the terminal"
+   ],
+   "offre": "Free for individuals, with your own keys, local models (Ollama, LM Studio) or free models; Kilo Gateway at provider prices, with no markup; Kilo Pass from $19 per month with up to 50% bonus credits. Teams at $15 per user per month, with a 14-day Enterprise trial."
   },
   "kilo-gateway": {
    "_src": "459ba91ce6",
