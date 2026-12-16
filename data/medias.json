@@ -7563,5 +7563,12 @@
   "status": 200,
   "logo": "https://pirouter.ai/brand/pirouter-favicon.svg",
   "image": "https://pirouter.ai/brand/og-default.png"
+ },
+ "kilo-desktop-kilo-by-anaconda": {
+  "url": "https://www.anaconda.com/blog/kilo-desktop",
+  "verifie": "2026-12-16",
+  "status": 200,
+  "logo": "https://www.anaconda.com/wp-content/uploads/2025/05/cropped-favicon-180x180.png",
+  "image": "https://www.anaconda.com/wp-content/uploads/2026/10/Blog-Featured-Abstract-2.webp"
  }
 }
