@@ -7556,5 +7556,12 @@
   "status": 200,
   "logo": "https://www.freestyle.sh/favicon.png",
   "image": "https://www.freestyle.sh/og/site/index.png?v=2026-05-04"
+ },
+ "pirouter": {
+  "url": "https://pirouter.ai",
+  "verifie": "2026-12-16",
+  "status": 200,
+  "logo": "https://pirouter.ai/brand/pirouter-favicon.svg",
+  "image": "https://pirouter.ai/brand/og-default.png"
  }
 }
