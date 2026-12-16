@@ -1,4 +1,4 @@
-# AI library : index complet (1245 outils)
+# AI library : index complet (1246 outils)
 
 Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans data/outils.json)
 [Annuaire] : liste ou annuaire qui renvoie vers d'autres outils, ce n'est pas un outil en soi.
@@ -569,6 +569,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - OpenRouter — Agrégateur qui donne accès à de nombreux modèles par une seule API. Freemium. https://openrouter.ai (openrouter)
 - OVHcloud AI Endpoints — API compatible OpenAI d'OVHcloud pour 33 modèles ouverts hébergés en Europe, sans conservation des données. Gratuit, Payant. Déclinaison de OVHcloud. https://endpoints.ai.cloud.ovh.net/ (ovhcloud-ai-endpoints)
 - Phala Private Inference — Inférence en enclave sécurisée avec un reçu vérifiable pour chaque réponse. Crédits. https://phala.com (phala-private-inference)
+- pirouter — Routeur de LLM à une seule clé, compatible OpenAI, Anthropic et Gemini, payé par portefeuille prépayé. Crédits, Gratuit. https://pirouter.ai (pirouter)
 - Radius (Earendil) — Compte unique pour les modèles et outils de l'agent Pi, par Earendil. Payant. Déclinaison de Pi. https://radius.earendil.com (radius-earendil)
 - RedPill — Une API qui prouve, réponse par réponse, que le modèle tourne en enclave. Crédits. https://redpill.ai (redpill-ai)
 - Regolo.ai — Inférence italienne de modèles ouverts, avec un essai de 30 jours à un million de jetons par jour, sans carte. Essai, Payant. https://regolo.ai (regolo-ai)

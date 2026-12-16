@@ -35751,5 +35751,41 @@
   "slug": "freestyle",
   "coeur": false,
   "lot": 20
+ },
+ {
+  "nom": "pirouter",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://pirouter.ai",
+  "tarif": [
+   "Crédits",
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Ajout éditorial",
+  "post": "",
+  "licence": "",
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://pirouter.ai/pricing"
+   }
+  ],
+  "accroche": "Routeur de LLM à une seule clé, compatible OpenAI, Anthropic et Gemini, payé par portefeuille prépayé",
+  "description": "Passerelle qui donne accès à 59 modèles (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Grok…) avec une seule clé API : on garde son SDK OpenAI, Anthropic ou Gemini et on change seulement l'adresse de base. Les appels passent par le point d'entrée le plus proche, basculent vers un autre fournisseur si l'un tombe, et ne seraient pas conservés. Nouveau revendeur passant par des clouds tiers (Azure, Volcengine, Wangsu) : à réserver au code public, sans données privées.",
+  "usage": [
+   "Essayer des modèles GPT gratuitement pendant les promotions",
+   "Appeler plusieurs fournisseurs avec une seule clé et un seul solde",
+   "Comparer ses prix à ceux d'OpenRouter"
+  ],
+  "offre": "Portefeuille prépayé sans abonnement ni frais de recharge, crédit sans expiration ; paiement par carte, Alipay, WeChat Pay ou USDT. Promotion jusqu'au 16 décembre 2026 : GPT-6.2 Sol et GPT-6.2 Astra gratuits, avec limites de débit et contexte de 512K en entrée. Jusqu'à 20 $ de crédits offerts en utilisant l'API chaque jour.",
+  "offre_fin": "2026-12-16",
+  "tags": [
+   "api",
+   "agrégateur",
+   "routeur"
+  ],
+  "slug": "pirouter",
+  "coeur": false,
+  "lot": 20
  }
 ]

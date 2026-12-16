@@ -10586,6 +10586,20 @@
     "Receive your agent's questions on your phone while it runs for a long time"
    ]
   },
+  "pirouter": {
+   "_src": "71ff2f55a8",
+   "liens": [
+    "Pricing"
+   ],
+   "accroche": "Single-key LLM router compatible with OpenAI, Anthropic and Gemini, paid from a prepaid wallet",
+   "description": "Gateway giving access to 59 models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Grok…) with a single API key: you keep your OpenAI, Anthropic or Gemini SDK and only change the base URL. Calls go through the nearest entry point, fail over to another provider if one goes down, and are said not to be stored. New reseller routing through third-party clouds (Azure, Volcengine, Wangsu): keep it for public code, with no private data.",
+   "usage": [
+    "Try GPT models for free during promotions",
+    "Call several providers with one key and one balance",
+    "Compare its prices with OpenRouter's"
+   ],
+   "offre": "Prepaid wallet with no subscription or top-up fee, credit never expires; payment by card, Alipay, WeChat Pay or USDT. Promotion until December 16, 2026: GPT-6.2 Sol and GPT-6.2 Astra free, rate-limited, with 512K input context. Up to $20 in credits for using the API every day."
+  },
   "pixverse": {
    "_src": "f7ce6ba20c",
    "accroche": "Video generation from text, a photo or a clip",
