@@ -2474,7 +2474,7 @@
   "famille": "microsoft-azure"
  },
  {
-  "nom": "Google Cloud (e2-micro + essai)",
+  "nom": "Google Cloud Compute Engine (e2-micro + essai)",
   "theme": "Hébergement, VPS et PaaS",
   "url": "https://cloud.google.com/free",
   "tarif": [
@@ -2482,8 +2482,8 @@
    "Essai"
   ],
   "statut": "Noté",
-  "description": "Petite machine virtuelle e2-micro gratuite sans limite de durée, dans une région américaine, avec un crédit d'essai de 300 $ valable 90 jours. Elle sert à faire tourner un petit service en continu et à explorer Google Cloud.",
-  "offre": "1 Go de sortie gratuit puis 0,12 $/Go ; pas de GPU pendant l'essai.",
+  "description": "Machines virtuelles de Google Cloud (Compute Engine), prédéfinies ou sur mesure de 1 à 96 vCPU, avec GPU et TPU pour l'IA. Le palier gratuit donne chaque mois une VM e2-micro sans limite de durée dans une région américaine, et les nouveaux clients reçoivent 300 $ de crédit d'essai valable 90 jours.",
+  "offre": "Palier gratuit mensuel : 1 VM e2-micro, 30 Go de disque persistant standard, 1 Go de sortie. Ensuite à l'usage, à partir de 0,01 $ (e2-micro) ; disque persistant dès 0,04 $ par Go et par mois. Remises : VM Spot jusqu'à 91 %, engagement jusqu'à 70 %, usage soutenu jusqu'à 30 %. Nouveaux clients : 300 $ de crédit sur 90 jours, sans GPU pendant l'essai.",
   "licence": "",
   "tags": [
    "vps",
@@ -2492,15 +2492,21 @@
   "source": "Documents et fil",
   "post": "",
   "slug": "google-cloud-e2-micro-essai",
-  "accroche": "Petite VM gratuite sans limite de durée et crédit d'essai sur Google Cloud",
+  "accroche": "VM de Google Cloud, dont une e2-micro gratuite chaque mois et 300 $ de crédit d'essai",
   "usage": [
-   "Faire tourner un petit service en continu dans une région US",
-   "Explorer les services Google Cloud avec le crédit d'essai",
+   "Faire tourner un petit service en continu sur la VM e2-micro gratuite",
+   "Lancer des tâches tolérantes aux pannes sur des VM Spot bon marché",
    "Surveiller le trafic sortant pour éviter les frais"
   ],
   "coeur": false,
   "lot": 1,
-  "famille": "google-cloud"
+  "famille": "google-cloud",
+  "liens": [
+   {
+    "label": "Tarifs Compute Engine",
+    "url": "https://cloud.google.com/products/compute#pricing"
+   }
+  ]
  },
  {
   "nom": "AWS (Free plan, Lightsail, S3)",
@@ -35505,14 +35511,14 @@
   "post": "https://x.com/finkd/status/2130331586524819547",
   "licence": "",
   "famille": "meta-muse",
-  "accroche": "Petit modèle rapide de Meta, gratuit sur l'API jusqu'au 15 décembre 2026",
-  "description": "Modèle léger de la famille Muse de Meta, sorti le 8 décembre 2026 et présenté comme un bon compromis entre prix et qualité. Il est disponible sur la Meta Model API, sur Muse Code et dans une version gratuite limitée sur OpenRouter.",
+  "accroche": "Petit modèle rapide et bon marché de Meta, avec une version gratuite sur OpenRouter",
+  "description": "Modèle léger de la famille Muse de Meta, sorti le 8 décembre 2026 et présenté comme un bon compromis entre prix et qualité. Il est disponible sur la Meta Model API, sur Muse Code et dans une version gratuite limitée sur OpenRouter. La semaine de gratuité sur l'API de Meta a pris fin le 15 décembre 2026.",
   "usage": [
    "Appeler un modèle bon marché pour des tâches simples",
-   "Tester la famille Muse sans payer"
+   "Tester la famille Muse sans payer via OpenRouter"
   ],
-  "offre": "Gratuit sur la Meta Model API jusqu'au 15 décembre 2026, avec limites de débit ; ensuite payant au token. Version gratuite sur OpenRouter avec 200 requêtes par jour.",
-  "offre_fin": "2026-12-15",
+  "offre": "Meta Model API : 0,07 $ par million de tokens en entrée, 0,35 $ en sortie, 0,002 $ en entrée mise en cache, contexte de 1M sans supplément. Version gratuite sur OpenRouter (meta/muse-ember-1.1:free) avec 200 requêtes par jour.",
+  "offre_fin": null,
   "tags": [
    "meta",
    "api",

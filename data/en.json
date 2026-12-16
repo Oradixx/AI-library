@@ -5414,16 +5414,19 @@
    ]
   },
   "google-cloud-e2-micro-essai": {
-   "_src": "5b3edb970c",
-   "nom": "Google Cloud (e2-micro + trial)",
-   "accroche": "Small free VM without time limit and trial credit on Google Cloud",
-   "description": "Small e2-micro VM free without time limit in an American region with a $300 trial credit valid for 90 days. Useful for running a small service continuously and exploring Google Cloud.",
-   "offre": "1 GB free egress then $0.12/GB; no GPU during trial.",
+   "_src": "054df883de",
+   "nom": "Google Cloud Compute Engine (e2-micro + trial)",
+   "liens": [
+    "Compute Engine pricing"
+   ],
+   "accroche": "Google Cloud VMs, including a free e2-micro every month and $300 in trial credit",
+   "description": "Google Cloud virtual machines (Compute Engine), predefined or custom from 1 to 96 vCPUs, with GPUs and TPUs for AI. The free tier gives one e2-micro VM every month with no time limit in a US region, and new customers get $300 in trial credit valid for 90 days.",
    "usage": [
-    "Run a small service continuously in a US region",
-    "Explore Google Cloud services with trial credit",
+    "Run a small service continuously on the free e2-micro VM",
+    "Run fault-tolerant jobs on cheap Spot VMs",
     "Monitor outgoing traffic to avoid fees"
-   ]
+   ],
+   "offre": "Monthly free tier: 1 e2-micro VM, 30 GB of standard persistent disk, 1 GB of egress. Then pay as you go, from $0.01 (e2-micro); persistent disk from $0.04 per GB per month. Discounts: Spot VMs up to 91%, committed use up to 70%, sustained use up to 30%. New customers: $300 in credit over 90 days, no GPU during the trial."
   },
   "google-cloud-memory-bank": {
    "_src": "6622ee5bdb",
@@ -8987,14 +8990,14 @@
    "offre": "$299 in the US, with 12 months of Verizon 5G; the following plan has not been priced yet. Limited to people 18 and over living in the US, ordered by asking Muse or at Meta Lab stores."
   },
   "muse-ember-1-1-meta": {
-   "_src": "cf844f8ed6",
-   "accroche": "Meta's small, fast model, free on the API until December 15, 2026",
-   "description": "Lightweight model in Meta's Muse family, released on December 8, 2026 and presented as a good balance between price and quality. It is available on the Meta Model API, on Muse Code and in a limited free version on OpenRouter.",
+   "_src": "1e4276b600",
+   "accroche": "Meta's small, fast and cheap model, with a free version on OpenRouter",
+   "description": "Lightweight model in Meta's Muse family, released on December 8, 2026 and presented as a good balance between price and quality. It is available on the Meta Model API, in Muse Code and as a limited free version on OpenRouter. The free week on Meta's API ended on December 15, 2026.",
    "usage": [
     "Call a cheap model for simple tasks",
-    "Try the Muse family without paying"
+    "Try the Muse family for free via OpenRouter"
    ],
-   "offre": "Free on the Meta Model API until December 15, 2026, with rate limits; then paid per token. Free version on OpenRouter with 200 requests per day."
+   "offre": "Meta Model API: $0.07 per million input tokens, $0.35 output, $0.002 cached input, 1M context with no surcharge. Free version on OpenRouter (meta/muse-ember-1.1:free) with 200 requests per day."
   },
   "muse-spark-open-kernel-challenge": {
    "_src": "cb690c350f",
