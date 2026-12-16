@@ -12939,14 +12939,19 @@
    ]
   },
   "token-harbor": {
-   "_src": "032fc5df69",
-   "accroche": "API provider offering a free allocation without a credit card",
-   "description": "API provider offering a free allocation without a credit card. It lets you try models via API without providing a card and prototype an AI app with this allocation. Free.",
-   "offre": "",
+   "_src": "20f813b549",
+   "liens": [
+    "Pricing",
+    "Connect a coding agent"
+   ],
+   "accroche": "One OpenAI-compatible API for the major models, with a free allowance and plans for agents",
+   "description": "API provider from TH Technology (Singapore) giving access to the major models (Claude, GPT, Gemini, Kimi, Qwen, GLM, DeepSeek…) with a single OpenAI-compatible key. One command sets up Claude Code, Codex CLI, opencode, pi or Qwen Code to route through Token Harbor, and uninstalling reverts it. It promises not to swap the requested model and not to train on paid calls; free models are only enabled with the user's consent. Third-party reseller: keep it for public code, with no private data.",
    "usage": [
-    "Try models via API without providing a credit card",
-    "Prototype an AI app with the free allocation"
-   ]
+    "Try models by API without giving a credit card",
+    "Connect Claude Code or Codex to other models in one command",
+    "Run an agent around the clock on cheap models with the Agent Pass"
+   ],
+   "offre": "Free with no card: allowance renewed over a rolling 7 days (DeepSeek V4.1 Flash, MiMo V2.6 Flash). Agent Pass at $1.99 per month ($0.99 the first month) with $10 of included usage; Office Pass at $9.99 ($35 of usage, adds Claude Sonnet 5.5); Frontier Pass at $99 ($180 of usage, adds Claude Opus 5.5 and GPT-6.3 Astra). Then pay as you go with 5 to 15% off."
   },
   "tokscale": {
    "_src": "ee44dbed7c",

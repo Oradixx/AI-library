@@ -11732,11 +11732,12 @@
   "theme": "Accès API gratuits et quotas",
   "url": "https://tokenharbor.ai",
   "tarif": [
-   "Gratuit"
+   "Freemium",
+   "Crédits"
   ],
   "statut": "Noté",
-  "description": "Fournisseur d'API qui offre une allocation gratuite sans carte bancaire. Il permet d'essayer des modèles par API sans donner de carte et de prototyper une appli IA avec cette allocation. Gratuit.",
-  "offre": "",
+  "description": "Fournisseur d'API de TH Technology (Singapour) qui donne accès aux grands modèles (Claude, GPT, Gemini, Kimi, Qwen, GLM, DeepSeek…) avec une seule clé compatible OpenAI. Une commande configure Claude Code, Codex CLI, opencode, pi ou Qwen Code pour passer par Token Harbor, et la désinstallation l'annule. Il promet de ne pas remplacer le modèle demandé et de ne pas entraîner sur les appels payants ; les modèles gratuits ne sont activés qu'avec l'accord de l'utilisateur. Revendeur tiers : à réserver au code public, sans données privées.",
+  "offre": "Gratuit sans carte : allocation renouvelée sur 7 jours glissants (DeepSeek V4.1 Flash, MiMo V2.6 Flash). Agent Pass à 1,99 $ par mois (0,99 $ le premier mois) avec 10 $ d'usage inclus ; Office Pass à 9,99 $ (35 $ d'usage, ajoute Claude Sonnet 5.5) ; Frontier Pass à 99 $ (180 $ d'usage, ajoute Claude Opus 5.5 et GPT-6.3 Astra). Ensuite paiement à l'usage avec 5 à 15 % de remise.",
   "licence": "",
   "tags": [
    "api",
@@ -11745,13 +11746,24 @@
   "source": "Signets X",
   "post": "https://x.com/pengsonal/status/2113879225644273717",
   "slug": "token-harbor",
-  "accroche": "Fournisseur d'API qui offre une allocation gratuite sans carte bancaire",
+  "accroche": "Une API compatible OpenAI pour les grands modèles, avec une allocation gratuite et des forfaits pour agents",
   "usage": [
    "Essayer des modèles par API sans donner de carte bancaire",
-   "Prototyper une appli IA avec l'allocation gratuite"
+   "Brancher Claude Code ou Codex sur d'autres modèles en une commande",
+   "Faire tourner un agent jour et nuit sur des modèles bon marché avec le forfait Agent Pass"
   ],
   "coeur": false,
-  "lot": 1
+  "lot": 1,
+  "liens": [
+   {
+    "label": "Tarifs",
+    "url": "https://tokenharbor.ai/pricing"
+   },
+   {
+    "label": "Brancher un agent de code",
+    "url": "https://tokenharbor.ai/connect"
+   }
+  ]
  },
  {
   "nom": "IteraCompute",

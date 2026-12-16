@@ -601,7 +601,7 @@ Format : Nom — accroche. Tarifs. Lien officiel. (slug, fiche complète dans da
 - Qiniu Cloud (conatus-free) — Offre gratuite temporaire de Qiniu Cloud, terminée le 30 novembre 2026. Gratuit. https://qiniu.com (qiniu-cloud-conatus-free)
 - River AI — Fournisseur d'API qui offre des crédits pour utiliser DeepSeek V4.1 Flash. Crédits. https://river.ai (river-ai)
 - Tinsel Alpha — Petit modèle de code gratuit quelques jours sur OpenCode Zen, 1 M de contexte. Gratuit. Déclinaison de OpenCode. https://opencode.ai/zen (tinsel-alpha)
-- Token Harbor — Fournisseur d'API qui offre une allocation gratuite sans carte bancaire. Gratuit. https://tokenharbor.ai (token-harbor)
+- Token Harbor — Une API compatible OpenAI pour les grands modèles, avec une allocation gratuite et des forfaits pour agents. Freemium, Crédits. https://tokenharbor.ai (token-harbor)
 - WorkBuddy — Accès gratuit à DeepSeek V4.1 Flash avec des limites souples. Freemium. https://workbuddy.ai (workbuddy)
 - Yeta — Plateforme qui donne accès à DeepSeek V4.1 Flash par API, avec crédits à l'inscription. Crédits. https://platform.yeta.ai (yeta)
 - zro.moonmath.ai — Une clé gratuite pour utiliser DeepSeek et GLM dans vos outils de code. Gratuit. https://zro.moonmath.ai (zro-moonmath-ai)
