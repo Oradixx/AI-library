@@ -1,6 +1,6 @@
 ---
 name: AI library
-description: A binder's bookcase of AI tools, buckram volumes on a walnut shelf, titles stamped in hot-foil gold under a brass relief nameplate.
+description: An illustrated catalogue of AI tools with a second edition, La Réserve, modelled on a walnut bookcase.
 colors:
   foil-gold: "#d8a63c"
   foil-gold-light: "#e9c46a"
@@ -35,42 +35,58 @@ colors:
   shortcut-green: "#2a5444"
   shortcut-blue: "#34417a"
 typography:
+  catalogue-heading:
+    fontFamily: "Newsreader, Georgia, Times New Roman, serif"
+    fontSize: "clamp(2.6rem, 4.45vw, 4.6rem)"
+    fontWeight: 510
+    lineHeight: 1
+    letterSpacing: "-0.046em"
+  catalogue-count:
+    fontFamily: "SFMono-Regular, Consolas, Liberation Mono, monospace"
+    fontSize: "0.8rem"
+    fontWeight: 400
+    lineHeight: 1.25
+  catalogue-body:
+    fontFamily: "DM Sans, Helvetica Neue, Helvetica, Arial, sans-serif"
+    fontSize: "1rem"
+    fontWeight: 400
+    lineHeight: 1.45
   display:
     fontFamily: "Alfa Slab One, serif"
-    fontSize: "clamp(3rem, 7vw, 6rem)"
+    fontSize: "clamp(3rem, 5.8vw, 5.3rem)"
     fontWeight: 400
     lineHeight: 0.8
   headline:
-    fontFamily: "Alegreya Sans SC, Alegreya Sans, sans-serif"
+    fontFamily: "Newsreader, Georgia, serif"
     fontSize: "2rem"
     fontWeight: 700
     lineHeight: 1.1
     letterSpacing: "0.03em"
   title:
-    fontFamily: "Alegreya Sans SC, Alegreya Sans, sans-serif"
+    fontFamily: "Newsreader, Georgia, serif"
     fontSize: "1.3rem"
     fontWeight: 700
     lineHeight: 1.2
     letterSpacing: "0.03em"
   title-small:
-    fontFamily: "Alegreya Sans SC, Alegreya Sans, sans-serif"
+    fontFamily: "Newsreader, Georgia, serif"
     fontSize: "1.1rem"
     fontWeight: 700
     lineHeight: 1.2
     letterSpacing: "0.05em"
   spine:
-    fontFamily: "Alegreya Sans SC, Alegreya Sans, sans-serif"
-    fontSize: "1.2rem"
-    fontWeight: 700
+    fontFamily: "Newsreader, Georgia, serif"
+    fontSize: "1.38rem"
+    fontWeight: 600
     lineHeight: 1
     letterSpacing: "0.06em"
   body:
-    fontFamily: "Alegreya Sans, sans-serif"
-    fontSize: "1.0625rem"
+    fontFamily: "DM Sans, sans-serif"
+    fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
   label:
-    fontFamily: "Alegreya Sans, sans-serif"
+    fontFamily: "DM Sans, sans-serif"
     fontSize: "0.8rem"
     fontWeight: 500
     lineHeight: 1.3
@@ -189,7 +205,9 @@ components:
 
 ## Overview
 
-**Creative North Star: "Reliure toilée"**
+The default catalogue (`index.html`) uses illustrated covers, a light paper background and a key beside the search field. The key opens La Réserve (`reserve.html`). Both editions share the type families described below. The bookcase, palette and binding rules in this guide apply to La Réserve.
+
+### La Réserve — Reliure toilée
 
 The site is a binder's room at night: a dark walnut wall, one real bookcase, and on its shelf eight buckram volumes, one per rayon. Their titles are stamped in hot-foil gold small caps between double filets, the way a bindery finishes a spine; the three largest volumes carry a dark leather title label. On the top of the case, seen slightly from above, rests the brass name in two welded pieces: « AI » standing flat on its feet, « library » leaning on the foot of its l and the loop of its y. Everything below the case (search, price chips, shelf-lists of tools) reads as linen text on the same walnut wall, hanging off thin gold rules. A tool's fiche is a sheet of linen paper slid out from the right, headed by a band of its rayon's cloth.
 
@@ -241,23 +259,24 @@ Price pills carry their own soft hues on walnut (Gratuit green, Étudiant blue, 
 
 ## Typography
 
-**Display Font:** Alfa Slab One (with serif), for the site title only
-**Stamp Font:** Alegreya Sans SC (with Alegreya Sans, sans-serif)
-**Body Font:** Alegreya Sans (with sans-serif)
+Both editions load Newsreader (200–800) and DM Sans (100–1000) locally from `revue/`. Newsreader sets editorial headings and tool names on covers. DM Sans sets running text, search fields, filters and La Réserve counts. Only La Réserve loads Alfa Slab One from `reserve/` for the brass nameplate.
 
-**Character:** A heavy slab serif is the cast brass of the nameplate; its slabs let the letters touch without their stems fusing. Below it, two cuts of one family: the small-caps cut is the binder's stamp, used for anything titled; the regular cut is the reading face.
+### Default catalogue
 
-### Hierarchy
-- **Display** (Alfa Slab One 400, clamp(3rem, 7vw, 6rem)): the site title only, drawn as SVG by `logo.js`. Letters of each word are moved together until they touch; each word rests on the convex edge under its centre of gravity, so « library » tilts onto its l and y. The brass thickness is the face scaled toward the vanishing point of the case top (its edges inset 1.4 % over 20px), and a contact shadow darkens where the brass is close to the wood. The plain text « AI library » shows until the drawing is ready.
+Use Newsreader 510 for the main headings and fiche title, and 610 for cover titles. Set body text in DM Sans 400 at 1rem with a line height of 1.45. Counts and keyboard hints use the system monospace stack starting with SFMono-Regular. The responsive sizes and fallback stacks live in `style.css`.
+
+### La Réserve
+
+- **Display** (Alfa Slab One 400, clamp(3rem, 5.8vw, 5.3rem)): the site title only, drawn as SVG by `logo.js`. Letters of each word are moved together until they touch; each word rests on the convex edge under its centre of gravity, so « library » tilts onto its l and y. The brass thickness is the face scaled toward the vanishing point of the case top (its edges inset 1.4 % over 20px), and a contact shadow darkens where the brass is close to the wood. The plain text « AI library » shows until the drawing is ready.
 - **Headline** (700, 2rem, 1.1): rayon headings in Pale Foil; the fiche title (2rem, 0.02em) in Spine Foil on the band. 1.7rem on phone.
 - **Title** (700, 1.3rem, 1.2): sub-theme headings within a rayon, in linen.
 - **Title Small** (700, 1.1rem, 1.2, 0.05em): section headings inside the fiche (« À quoi ça sert », « Cas d'usage »), in the rayon cloth on paper.
-- **Spine** (700, 1.2rem, 1, 0.06em): spine titles, set vertically and read bottom to top; lying-book titles at 1.05rem, 0.05em. 0.86rem on phone.
-- **Body** (400, 1.0625rem, 1.5): all reading text; 1rem on phone; descriptions held to about 60ch, fiche paragraphs to 65ch at 1.55. Paragraphs and list items use `text-wrap: pretty`, headings `balance`.
+- **Spine** uses Newsreader 600 in small caps, 1.38rem on vertical spines and 1.1rem on horizontal books. Narrow layouts use the sizes in `reserve/style.css`.
+- **Body** uses DM Sans 400 at 1rem with a line height of 1.5.
 - **Label** (500, 0.8rem): price and status pills. Counts everywhere (spine counts, chip counts, tab counts, result count) use tabular figures.
 
 ### Named Rules
-**The Stamp Rule.** Small caps mean "this is a title stamped on a book, a shelf heading, or the nameplate". Never set running text, buttons or metadata in the small-caps cut. The one small inline exception in the build is the « Coup de cœur » mark after a tool name.
+**The Stamp Rule.** Apply `font-variant: small-caps` to Newsreader for the inscription and book titles. Keep running text and controls in mixed case.
 
 **The Tabular Count Rule.** Every number that counts tools is set in tabular figures so counts align on spines, chips and tabs.
 
