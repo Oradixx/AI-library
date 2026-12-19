@@ -24,7 +24,7 @@
   <link rel="alternate" type="text/plain" href="llms.txt" title="Version pour les agents IA" data-i18n-attr="title:llms">
   <link rel="preload" href="revue/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="revue/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=serrure-1">
+  <link rel="stylesheet" href="style.css?v=serrure-2">
 </head>
 <body>
   <a class="evite" href="#q" data-evite data-i18n="evite">Aller à la recherche</a>
@@ -33,7 +33,19 @@
       <h1><span class="coin" id="logo-livres">
         <a href="./" id="home"><svg class="marque" viewBox="0 0 42 40" width="42" height="40" aria-hidden="true"><path d="M1 6h7v30H1zm10 0h7v30h-7z"/></svg>AI library</a>
         <button class="livre" id="livre" type="button" aria-expanded="false" data-i18n-attr="aria-label:livreAria,title:livreTitre" aria-label="Tirer le livre penché du logo" title="Tirez-moi vers le bas"><svg viewBox="0 0 42 40" aria-hidden="true"><path class="zone" d="m20 8 6.7-2.2L36 34.3l-6.7 2.2z"/><path class="corps" d="m20 8 6.7-2.2L36 34.3l-6.7 2.2z"/></svg></button>
-        <button class="serrure" id="serrure" type="button" hidden data-i18n-attr="aria-label:serrureAria,title:serrureAria" aria-label="Serrure de La Réserve : activer pour l'ouvrir" title="Serrure de La Réserve : activer pour l'ouvrir"><svg viewBox="0 0 42 40" aria-hidden="true"><rect class="zone" x="18" y="-10" width="36" height="44" rx="8"/><rect class="plaque" x="19.5" y="3" width="17" height="22" rx="5"/><g class="trou"><circle cx="28" cy="11.5" r="3"/><path d="m26.5 13.5h3l1 7.5h-5z"/></g></svg></button>
+        <button class="serrure" id="serrure" type="button" hidden data-i18n-attr="aria-label:serrureAria,title:serrureAria" aria-label="Serrure de La Réserve : activer pour l'ouvrir" title="Serrure de La Réserve : activer pour l'ouvrir">
+          <svg viewBox="0 0 42 40" aria-hidden="true">
+            <rect class="zone" x="18" y="-10" width="36" height="44" rx="8"/>
+            <path class="plaque" d="M26 5C27.5 .5 32.5 .5 34 5C41 7 41 20 34 22C32.5 26.5 27.5 26.5 26 22C19 20 19 7 26 5Z"/>
+            <path stroke="#fff4da" stroke-width="1.1" d="M25 8Q21 13.5 25 19"/>
+            <path stroke="#b48141" stroke-width="1.1" d="M35 8Q39 13.5 35 19"/>
+            <g fill="#825728" stroke="none">
+              <circle cx="30" cy="4.7" r="1"/>
+              <circle cx="30" cy="22.3" r="1"/>
+            </g>
+            <path class="trou" d="M28.5 14.2a3.4 3.4 0 1 1 3 0L33 19.5h-6Z"/>
+          </svg>
+        </button>
       </span></h1>
       <div class="search">
         <label class="recherche">

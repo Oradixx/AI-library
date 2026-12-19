@@ -513,14 +513,17 @@ footer { margin-top: 60px; padding: 24px 0 80px; border-top: 1px solid var(--lin
 .livre:focus-visible .corps { stroke: #2e56c0; stroke-width: 1.8; paint-order: stroke }
 .coin.amorce .livre path { animation: amorce .55s ease-in-out }
 .coin.declic .livre path { animation: declic .24s ease-out }
-.serrure .zone { fill: transparent; pointer-events: all; cursor: pointer }
-.serrure .plaque { fill: #c89a4b; stroke: #825728; stroke-width: 1.5; pointer-events: all; cursor: pointer; transition: fill .15s, filter .15s }
-.serrure .trou { fill: #825728; stroke: none }
+.serrure svg { display: block }
+.serrure .zone { fill: transparent; stroke: none; pointer-events: all; cursor: pointer }
+.serrure .plaque { fill: #e6cfa1; stroke: #825728; stroke-width: 1.6; transition: fill .18s, filter .18s }
+.serrure .trou { fill: #482b16; stroke: none; filter: drop-shadow(0 1px #fff4da); transition: fill .2s }
+.serrure:hover .plaque { fill: #f5daa0; filter: drop-shadow(0 1px #e6cfa1) }
 .serrure:focus-visible { outline: none }
-.serrure:focus-visible .plaque { stroke: #2e56c0; stroke-width: 2 }
-.coin.ouvert .serrure { animation: apparait .3s ease-out }
-.serrure.proche .plaque { fill: #e6bd6c; filter: drop-shadow(0 0 3px #f2c76a) drop-shadow(0 0 7px #f2c76a99) }
-.serrure.ouverte .plaque { fill: #f0cf86 }
+.serrure:focus-visible .plaque { stroke: #2e56c0; stroke-width: 2.4 }
+.coin.ouvert .serrure { animation: apparait .26s .07s ease-out both }
+.serrure.proche .plaque { fill: #f8d481; filter: drop-shadow(0 0 3px #edba51) drop-shadow(0 0 6px #edba5199) }
+.serrure.ouverte .plaque { fill: #ffe4a3; filter: drop-shadow(0 0 5px #edba51) }
+.serrure.ouverte .trou { fill: #fffefa }
 .cle { touch-action: none; cursor: grab; user-select: none; -webkit-user-drag: none }
 .cle.tenue { opacity: .3 }
 .cle.tenue span { display: none }
