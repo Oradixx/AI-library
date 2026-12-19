@@ -8,6 +8,15 @@
         "value": "sans\",sans-serif",
         "createdAt": "2026-11-21T17:36:45.930Z",
         "reason": "agent: parse fragment of the CSS shorthand font: ... \"Alegreya Sans\", sans-serif; Alegreya Sans is declared in DESIGN.md typography"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T01:05:24.942Z",
+        "reason": "user confirmed: fond papier crème volontaire"
       }
     ]
   }

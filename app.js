@@ -31,7 +31,11 @@ const UI = {
     et: "et", tarifs: {}, chips: { Gratuit: "Gratuit", Étudiant: "Étudiant", "Open source": "Open source", Crédits: "Crédits ou essai", Freemium: "Freemium", Payant: "Payant" },
     echeance: (d) => `La date limite du ${d} est passée.`,
     ecarte: "Écarté", annuaireMark: "Annuaire", annuaireTitre: "Liste ou annuaire qui renvoie vers d'autres outils", integ: { skill: "Skill", mcp: "Serveur MCP", plugin: "Plugin" }, integCourt: { skill: "Skill", mcp: "MCP", plugin: "Plugin" }, integTitre: "Se branche à votre agent IA (Claude Code, Codex, Cursor…)", coeurMark: "Coup de cœur", coeurs: "Coups de cœur", nouveautes: "Nouveautés", pile: "Ma pile", proposer: "Proposer un outil",
-    proposerAria: "Proposer un outil (ouvre GitHub dans un nouvel onglet)", raccourcis: "Raccourcis", selection: "Sélection",
+    proposerAria: "Proposer un outil (ouvre GitHub dans un nouvel onglet)",
+    agentsLien: "Agents IA", agentsAria: "Agents IA : télécharger la skill bibliothécaire search-ai-library et llms.txt",
+    livreAria: "Tirer le livre penché du logo", livreTitre: "Tirez-moi vers le bas", livreOuvert: "Remettre le livre en place",
+    serrureAria: "Serrure de La Réserve : activer pour l'ouvrir", serrureDecouverte: "Une serrure est apparue : glissez la clé dessus, ou touchez la serrure.",
+    indiceCle: "Il manque une serrure… Un livre dépasse.", cleArmee: "Clé prête : touchez la serrure.", ouverture: "La Réserve s'ouvre…", raccourcis: "Raccourcis", selection: "Sélection",
     dosAria: (nom, n) => `${nom}, ${n} outils`, declinaisonsN: (n) => `+ ${n} ${n > 1 ? "déclinaisons" : "déclinaison"}`,
     aSuivre: "Dans un autre rayon", decouvrir: "À découvrir", ancien: "Tirage précédent", shuffle: "Mélanger", catalogue: "Bibliothèque", tous: "Tous les rayons", explorer: "Explorer", ouCoeurs: " parmi les coups de cœur",
     voirTous: (n) => `Voir les ${n} outils`, dansBib: (n) => `${n} ${n > 1 ? "outils" : "outil"} dans la bibliothèque.`,
@@ -70,7 +74,11 @@ const UI = {
     chips: { Gratuit: "Free", Étudiant: "Student", "Open source": "Open source", Crédits: "Credits or trial", Freemium: "Freemium", Payant: "Paid" },
     echeance: (d) => `The deadline was ${d}.`,
     ecarte: "Set aside", annuaireMark: "Directory", annuaireTitre: "List or directory that points to other tools", integ: { skill: "Skill", mcp: "MCP server", plugin: "Plugin" }, integCourt: { skill: "Skill", mcp: "MCP", plugin: "Plugin" }, integTitre: "Plugs into your AI agent (Claude Code, Codex, Cursor…)", coeurMark: "Top pick", coeurs: "Top picks", nouveautes: "What's new", pile: "My stack", proposer: "Suggest a tool",
-    proposerAria: "Suggest a tool (opens GitHub in a new tab)", raccourcis: "Shortcuts", selection: "Featured",
+    proposerAria: "Suggest a tool (opens GitHub in a new tab)",
+    agentsLien: "AI agents", agentsAria: "AI agents: download the search-ai-library librarian skill and llms.txt",
+    livreAria: "Pull the tilted book of the logo", livreTitre: "Pull me down", livreOuvert: "Put the book back",
+    serrureAria: "La Réserve keyhole: activate to open it", serrureDecouverte: "A keyhole appeared: drag the key onto it, or tap the keyhole.",
+    indiceCle: "Missing a keyhole… A book is sticking out.", cleArmee: "Key ready: tap the keyhole.", ouverture: "La Réserve is opening…", raccourcis: "Shortcuts", selection: "Featured",
     dosAria: (nom, n) => `${nom}, ${plural(n, "outil")}`, declinaisonsN: (n) => `+ ${plural(n, "declinaison")}`,
     aSuivre: "On another shelf", decouvrir: "Discover", ancien: "Previous draw", shuffle: "Shuffle", catalogue: "Library", tous: "All shelves", explorer: "Explore", ouCoeurs: " among top picks",
     voirTous: (n) => `See all ${plural(n, "outil")}`, dansBib: (n) => `${plural(n, "outil")} in the library.`,
@@ -1206,6 +1214,185 @@ const majDe = (r) => {
   const d = new Date(r.headers.get("Last-Modified") || "");
   if (!isNaN(d)) $("maj").textContent = t("maj", fmtDate(d, "short"));
 };
+// ---------- Easter egg : livre tiré, serrure cachée, clé à glisser (page principale seulement) ----------
+// Le 3e livre du logo se tire vers le bas (souris, tactile ou clavier) et dévoile une serrure ; la clé glissée
+// dessus (ou la serrure activée) ouvre La Réserve. Sans serrure visible, la clé n'ouvre rien et donne un indice.
+if (!reserve && typeof matchMedia === "function") { // Navigateur seulement (les tests chargent app.js sans lui).
+  const logo = $("logo-livres"), livre = $("livre"), serrure = $("serrure"), cle = $("edition"), indice = $("indice");
+  const calme = matchMedia("(prefers-reduced-motion: reduce)");
+  const COURSE = 22, SEUIL = 13; // en unités du logo (viewBox 42 × 40), soit environ 22 px sur grand écran
+  let ouvert = false, occupe = false, fantome = null, indiceTimer = 0;
+  const echelle = () => livre.getBoundingClientRect().width / 42 || 1;
+  const placer = (u) => livre.style.setProperty("--ty", u);
+  const flash = (el, classe, ms) => { el.classList.remove(classe); void el.offsetWidth; el.classList.add(classe); setTimeout(() => el.classList.remove(classe), ms); };
+  function dire(texte, ms = 4500) {
+    clearTimeout(indiceTimer);
+    indice.textContent = texte;
+    const r = cle.getBoundingClientRect();
+    indice.style.top = `${r.bottom + 8}px`;
+    indice.style.right = `${Math.max(12, innerWidth - r.right)}px`;
+    indice.classList.add("visible");
+    indiceTimer = setTimeout(() => { indice.classList.remove("visible"); indice.textContent = ""; }, ms);
+  }
+  function reveler() {
+    if (ouvert) return;
+    ouvert = true;
+    placer(COURSE);
+    serrure.hidden = false;
+    logo.classList.add("ouvert");
+    flash(logo, "declic", 260);
+    livre.setAttribute("aria-expanded", "true");
+    livre.title = t("livreOuvert");
+    livre.setAttribute("aria-label", t("livreOuvert"));
+    dire(t("serrureDecouverte"));
+  }
+  function ranger() {
+    ouvert = false;
+    placer(0);
+    serrure.hidden = true;
+    logo.classList.remove("ouvert");
+    cle.classList.remove("armee");
+    clearTimeout(indiceTimer);
+    indice.classList.remove("visible");
+    indice.textContent = "";
+    livre.setAttribute("aria-expanded", "false");
+    livre.setAttribute("aria-label", t("livreAria"));
+    livre.title = t("livreTitre");
+  }
+  // Tirer le livre : retour élastique sous le seuil, verrouillage au-delà ; sans mouvement, amorce (souris) ou révélation (tactile).
+  let tire = null;
+  livre.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0 || occupe || tire) return;
+    tire = { y: e.clientY, u: 0, id: e.pointerId, bouge: false };
+    livre.setPointerCapture(e.pointerId);
+  });
+  livre.addEventListener("pointermove", (e) => {
+    if (!tire || e.pointerId !== tire.id) return;
+    const dy = e.clientY - tire.y;
+    if (!tire.bouge && Math.abs(dy) < 4) return;
+    if (ouvert) return; // Livre déjà tiré : seul un appui le remet en place.
+    tire.bouge = true;
+    livre.classList.add("glisse");
+    tire.u = Math.max(0, Math.min(COURSE + 3, dy / echelle()));
+    placer(tire.u);
+  });
+  const finTire = (e) => {
+    if (!tire || e.pointerId !== tire.id) return;
+    const { u, bouge } = tire;
+    tire = null;
+    livre.classList.remove("glisse");
+    if (e.type !== "pointerup") return placer(ouvert ? COURSE : 0);
+    if (bouge) return u >= SEUIL ? reveler() : placer(0);
+    if (ouvert) ranger();
+    else if (e.pointerType === "mouse") flash(logo, "amorce", 600);
+    else reveler(); // Tap tactile ou stylet : pas besoin de tirer sur un petit écran.
+  };
+  livre.addEventListener("pointerup", finTire);
+  livre.addEventListener("pointercancel", finTire);
+  livre.addEventListener("lostpointercapture", finTire);
+  livre.addEventListener("click", (e) => { if (e.detail === 0) (ouvert ? ranger : reveler)(); }); // Clavier : Entrée / Espace.
+
+  // Ouvrir : la clé entre dans la serrure, tourne d'un quart de tour, puis on navigue.
+  function deverrouiller() {
+    if (occupe) return;
+    occupe = true;
+    applyQ();
+    editionLink();
+    const r = serrure.querySelector(".plaque").getBoundingClientRect();
+    const g = fantome || creerFantome();
+    pose(g, r.left + r.width / 2, r.top + r.height / 2 + 2);
+    serrure.classList.add("ouverte");
+    serrure.classList.remove("proche");
+    dire(t("ouverture"), 1500);
+    const ms = calme.matches ? 0 : 420;
+    requestAnimationFrame(() => g.classList.add("tourne"));
+    setTimeout(() => location.assign(cle.href), ms);
+  }
+  const pose = (g, cx, cy) => { g.style.transform = `translate(${cx - 20}px, ${cy - 22}px)`; };
+  function creerFantome() {
+    fantome = document.createElement("div");
+    fantome.className = "cle-fantome";
+    fantome.setAttribute("aria-hidden", "true");
+    fantome.append(cle.querySelector("svg").cloneNode(true));
+    document.body.append(fantome);
+    return fantome;
+  }
+  serrure.addEventListener("click", () => ouvert && deverrouiller());
+
+  // Glisser la clé : le clone suit le pointeur ; près de la serrure (≈ 40 px de marge) elle s'illumine et attire la clé.
+  const MARGE = 40;
+  const pres = (x, y) => {
+    if (!ouvert) return null;
+    const r = serrure.querySelector(".plaque").getBoundingClientRect();
+    return x > r.left - MARGE && x < r.right + MARGE && y > r.top - MARGE && y < r.bottom + MARGE ? r : null;
+  };
+  let cleDrag = null, apresGlisse = false;
+  cle.addEventListener("dragstart", (e) => e.preventDefault());
+  cle.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0 || occupe || cleDrag) return;
+    cleDrag = { x: e.clientX, y: e.clientY, id: e.pointerId, bouge: false };
+    cle.setPointerCapture(e.pointerId);
+  });
+  cle.addEventListener("pointermove", (e) => {
+    if (!cleDrag || e.pointerId !== cleDrag.id) return;
+    if (!cleDrag.bouge) {
+      if (Math.hypot(e.clientX - cleDrag.x, e.clientY - cleDrag.y) < 6) return;
+      cleDrag.bouge = true;
+      creerFantome();
+      cle.classList.add("tenue");
+      clearTimeout(indiceTimer);
+      indice.classList.remove("visible");
+      cle.classList.remove("armee");
+    }
+    const r = pres(e.clientX, e.clientY);
+    serrure.classList.toggle("proche", !!r);
+    if (r) pose(fantome, r.left + r.width / 2, r.top + r.height / 2 + 2);
+    else pose(fantome, e.clientX, e.clientY);
+  });
+  const finCle = (e) => {
+    if (!cleDrag || e.pointerId !== cleDrag.id) return;
+    const { bouge } = cleDrag;
+    cleDrag = null;
+    if (!bouge) return;
+    apresGlisse = true;
+    setTimeout(() => { apresGlisse = false; }, 0);
+    cle.classList.remove("tenue");
+    serrure.classList.remove("proche");
+    if (e.type === "pointerup" && pres(e.clientX, e.clientY)) return deverrouiller();
+    // Lâchée ailleurs : la clé retourne en place (avec l'indice si la serrure manque).
+    const g = fantome, r = cle.getBoundingClientRect();
+    fantome = null;
+    g.classList.add("retour");
+    pose(g, r.left + r.width / 2, r.top + r.height / 2);
+    setTimeout(() => g.remove(), calme.matches ? 0 : 260);
+    if (!ouvert && e.type === "pointerup") refuser();
+  };
+  cle.addEventListener("pointerup", finCle);
+  cle.addEventListener("pointercancel", finCle);
+  cle.addEventListener("lostpointercapture", finCle);
+  function refuser() {
+    flash(cle, "refus", 500);
+    dire(t("indiceCle"));
+  }
+  cle.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return; // Ouverture dans un autre onglet : comportement du lien.
+    e.preventDefault();
+    if (apresGlisse || occupe) return;
+    if (!ouvert) return refuser();
+    if (e.detail === 0) return deverrouiller(); // Clavier : la serrure est visible, on ouvre directement.
+    cle.classList.add("armee");
+    dire(t("cleArmee"));
+  });
+  serrure.addEventListener("click", () => cle.classList.remove("armee"));
+  addEventListener("pageshow", (e) => { // Retour arrière : repartir d'un état propre.
+    if (!e.persisted) return;
+    occupe = false;
+    fantome?.remove(); fantome = null;
+    serrure.classList.remove("ouverte", "proche");
+    cle.classList.remove("tenue", "armee");
+  });
+}
+
 Promise.all([getJSON("data/outils.json", majDe), getJSON("data/rayons.json"), getJSON("data/medias.json").catch(() => ({})), getJSON("data/alias.json").catch(() => ({})), getJSON("data/alias-themes.json").catch(() => ({})), LANG === "en" ? getJSON("data/en.json").catch(() => ({})) : {}])
   .then(([data, rs, md, al, at, en]) => {
     rayons = rs; medias = md; alias = al; aliasThemes = at;

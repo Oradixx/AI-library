@@ -24,13 +24,17 @@
   <link rel="alternate" type="text/plain" href="llms.txt" title="Version pour les agents IA" data-i18n-attr="title:llms">
   <link rel="preload" href="revue/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="revue/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=cle-2">
+  <link rel="stylesheet" href="style.css?v=serrure-1">
 </head>
 <body>
   <a class="evite" href="#q" data-evite data-i18n="evite">Aller à la recherche</a>
   <header class="salle">
     <div class="tete wrap">
-      <h1><a href="./" id="home"><img src="favicon.svg?v=reliures-1" width="42" height="40" alt="">AI library</a></h1>
+      <h1><span class="coin" id="logo-livres">
+        <a href="./" id="home"><svg class="marque" viewBox="0 0 42 40" width="42" height="40" aria-hidden="true"><path d="M1 6h7v30H1zm10 0h7v30h-7z"/></svg>AI library</a>
+        <button class="livre" id="livre" type="button" aria-expanded="false" data-i18n-attr="aria-label:livreAria,title:livreTitre" aria-label="Tirer le livre penché du logo" title="Tirez-moi vers le bas"><svg viewBox="0 0 42 40" aria-hidden="true"><path class="zone" d="m20 8 6.7-2.2L36 34.3l-6.7 2.2z"/><path class="corps" d="m20 8 6.7-2.2L36 34.3l-6.7 2.2z"/></svg></button>
+        <button class="serrure" id="serrure" type="button" hidden data-i18n-attr="aria-label:serrureAria,title:serrureAria" aria-label="Serrure de La Réserve : activer pour l'ouvrir" title="Serrure de La Réserve : activer pour l'ouvrir"><svg viewBox="0 0 42 40" aria-hidden="true"><rect class="zone" x="18" y="-10" width="36" height="44" rx="8"/><rect class="plaque" x="19.5" y="3" width="17" height="22" rx="5"/><g class="trou"><circle cx="28" cy="11.5" r="3"/><path d="m26.5 13.5h3l1 7.5h-5z"/></g></svg></button>
+      </span></h1>
       <div class="search">
         <label class="recherche">
           <span class="sr" data-i18n="chercher">Rechercher</span>
@@ -48,8 +52,10 @@
           <span data-i18n="entrer">Ouvrir La Réserve</span>
         </a>
         <div id="examples" hidden></div>
+        <span class="indice" id="indice" role="status" aria-live="polite"></span>
       </div>
       <a class="proposer" href="https://github.com/Oradixx/AI-library/issues/new?template=outil.yml" target="_blank" rel="noopener" data-i18n-attr="aria-label:proposerAria" aria-label="Proposer un outil (ouvre GitHub dans un nouvel onglet)"><span aria-hidden="true">＋</span><span data-i18n="proposer">Proposer un outil</span></a>
+      <a class="agents" href="agents.html" data-i18n-attr="aria-label:agentsAria,title:agentsAria" aria-label="Agents IA : télécharger la skill bibliothécaire search-ai-library et llms.txt" title="Agents IA : télécharger la skill bibliothécaire search-ai-library et llms.txt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 4 4-4 4M12 17h7"/></svg><span data-i18n="agentsLien">Agents IA</span></a>
       <span class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:langue"><button type="button" lang="fr" data-lang="fr" aria-label="Français" aria-pressed="true">FR</button><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button></span>
       <button class="stack" type="button" data-vue="pile" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
@@ -126,6 +132,6 @@
     </div>
     <p data-i18n="pied">Les quotas et offres gratuites changent souvent : vérifiez sur le site officiel avant de compter dessus. Les cas d'usage ont été rédigés avec une IA à partir des notes et restent à vérifier.</p>
   </footer>
-  <script src="app.js?v=reserve-2"></script>
+  <script src="app.js?v=serrure-1"></script>
 </body>
 </html>
