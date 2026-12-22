@@ -11,7 +11,6 @@ comet-perplexity
 datacamp
 designeer-xyz
 driftbase-app
-free-llm-com
 le-chat-mistral
 lovable
 magnific
@@ -21,6 +20,7 @@ midjourney
 nvidia-nim
 nvidia-nim-kimi-k3-1-deepseek-v4-1-flash-glm-5-3-flash
 perplexity
+perplexity-for-engineering
 perplexity-pro-edu
 ported2browser-com
 rareui-com
