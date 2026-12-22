@@ -298,7 +298,9 @@
   "avatar": "avatar",
   "retouche": "photo editing",
   "transcription": "transcription",
-  "étude": "study"
+  "étude": "study",
+  "windows": "windows",
+  "agent de code": "code agent"
  },
  "outils": {
   "101-percent-of-astra-6-3": {
@@ -394,6 +396,20 @@
    "usage": [
     "Offer an uncensored model to a team with safeguards",
     "Track usage by project"
+   ]
+  },
+  "ace-music-v1-flash": {
+   "_src": "dfdffb5170",
+   "accroche": "Create whole songs on your computer, faster than they play",
+   "description": "Generates up to 10 minutes of music, sung in 30 languages or instrumental, from a description and lyrics. You can edit the melody and chords before rendering, split the tracks and export to MIDI. A desktop app exists for Mac, Windows and Linux.",
+   "usage": [
+    "Compose background music for a video",
+    "Make a cover of your own track",
+    "Separate vocals and instruments"
+   ],
+   "offre": "Free local app, code under Apache 2.0. The weights have a community license, with conditions above $500,000 in revenue and a separate agreement for music generation services. Plan for about 13 GB of disk and, on a graphics card, at least 8 GB of memory.",
+   "liens": [
+    "Online service (paid plans)"
    ]
   },
   "aceternity-ui": {
@@ -2745,6 +2761,18 @@
     "Study a memory approach for Claude Code"
    ]
   },
+  "claude-opus-5-6-et-sonnet-5-6": {
+   "_src": "5738def306",
+   "accroche": "Anthropic's two models from December 21, 2026, at the same price as their predecessors",
+   "description": "Opus 5.6 targets coding, analysis and design; Anthropic reports clear gains in vision, spatial awareness and 3D. Sonnet 5.6 becomes the default model on Claude's free plan. Thinking is always on: an API request that turns it off returns an error. In the Claude app, some sensitive requests (biology, cybersecurity, LLM pretraining, cryptography) are redirected to an older model; in the API, developers choose to enable this redirection.",
+   "usage": [
+    "Hand a long coding task to Opus 5.6",
+    "Use Sonnet 5.6 without paying on claude.ai",
+    "Move an application from version 5.5 to 5.6"
+   ],
+   "offre": "API, per million tokens: Opus 5.6 at $4 input and $20 output, Sonnet 5.6 at $2 and $10. In the Claude app: Sonnet 5.6 for everyone, Opus 5.6 on paid plans.",
+   "nom": "Claude Opus 5.6 and Sonnet 5.6"
+  },
   "claude-pro": {
    "_src": "c1d922ee2f",
    "accroche": "Subscription to the Claude app and Claude Code on a shared quota",
@@ -3500,13 +3528,16 @@
    ]
   },
   "crush": {
-   "_src": "47fc1ad342",
+   "_src": "cd3c9f7bbd",
    "accroche": "Charm terminal code agent, tailored for local models and confidential work",
-   "description": "Terminal code client by Charm, tailored for local models to work on confidential code. Achieves the best score on the SWE-bench Pro benchmark with Gemma 4, around 36%. Free and open source.",
-   "offre": "",
+   "description": "Terminal code agent by Charm, compatible with almost any model, including local ones for confidential code. Version 1.0 from December 10, 2026 brings a real interactive terminal that the agent and the user can hand to each other, better summaries of long sessions and a documentation site.",
+   "offre": "Free. The FSL-1.1-MIT license allows internal use, but forbids offering the software in a competing commercial product. Each version also becomes available under the MIT license two years after its release.",
    "usage": [
     "Code locally with Gemma 4 on a confidential project",
     "Work with a code agent from the terminal"
+   ],
+   "liens": [
+    "GitHub repository"
    ]
   },
   "cua-driver-computer-use": {
@@ -3880,6 +3911,17 @@
     "Find tools bridging mockup and code",
     "Equip design engineering practice"
    ]
+  },
+  "deskdive": {
+   "_src": "a174bbf077",
+   "accroche": "Small Rust program that gives a code agent the screen, mouse and keyboard",
+   "description": "A single file of about 10 to 14 MB, without Electron, that lets any model or existing agent see the screen and act. Touching the mouse or keyboard pauses the agent. Risky actions wait for a local confirmation click, which the agent cannot approve itself.",
+   "usage": [
+    "Add screen control to Claude Code or Codex",
+    "Automate an app with no API",
+    "Keep human approval before a risky action"
+   ],
+   "offre": "Free, under either the MIT or Apache 2.0 license. Linux, Windows and macOS; the Windows binary is not signed yet."
   },
   "devin": {
    "_src": "42b811f5ea",
@@ -4467,6 +4509,20 @@
     "Compare its responses with the original model version"
    ]
   },
+  "explainer-video": {
+   "_src": "eaf23e6edd",
+   "accroche": "Skill that builds explainer videos in code, in 132 ready-made styles",
+   "description": "The agent picks a Three.js, WebGL or Canvas template, adapts it to the topic and renders a 1080p video with voice, captions and sound. Since everything is code, text and figures stay sharp. An online gallery shows the styles. Many imitate well-known YouTube channels: better as inspiration than as a copy.",
+   "usage": [
+    "Explain a concept in a video",
+    "Present a product with motion design",
+    "Animate exact data"
+   ],
+   "offre": "Free, MIT license. Works with Claude Code, Codex, Antigravity or Cursor.",
+   "liens": [
+    "Style gallery"
+   ]
+  },
   "expo-skills": {
    "_src": "349e11bc3a",
    "accroche": "Official Expo skills: build, deploy, upgrade and debug an Expo app",
@@ -4954,6 +5010,20 @@
     "Schedule heavy tasks during free slots"
    ]
   },
+  "freefall": {
+   "_src": "860d2f43f0",
+   "accroche": "Open voice agent that clicks and types on Mac, with the model you choose",
+   "description": "Open alternative to Skydive: it watches the screen, acts while you speak and, by default, shows a confirmation before sending, deleting or paying. It works with OpenAI, Anthropic, Gemini, OpenRouter or a local model, and an MCP server connects it to code agents. The app is not signed with Apple: the one-line installer checks the file's checksum, then lifts the macOS quarantine itself.",
+   "usage": [
+    "Reply to an email by voice",
+    "Try the dry-run mode, with no real clicks",
+    "Give a code agent a view of the screen"
+   ],
+   "offre": "Free, MIT license, models paid by the user. Apple Silicon Macs on macOS 14 or later; Windows and Linux in preview.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "freefounderkit": {
    "_src": "ce402a4905",
    "accroche": "148 free browser tools to start a project, with no account",
@@ -5128,14 +5198,13 @@
    ]
   },
   "gemini-4-hydrogen-gratuit-dans-ai-studio": {
-   "_src": "415484bd89",
-   "nom": "Gemini 4 Hydrogen (free in AI Studio)",
-   "accroche": "Gemini model announced as free in Google AI Studio, unofficially",
-   "description": "Gemini model announced as free in Google AI Studio, with an announced context of one million tokens. Free access is not officially confirmed: check AI Studio to see if access is real.",
-   "offre": "Not officially confirmed.",
+   "_src": "44785f17d8",
+   "accroche": "Fast Google model for everyday coding, with a confirmed free tier",
+   "description": "Fast Google model for coding and agents, with a 1M-token context window. The official pricing page confirms a free tier in the Gemini API. Gemini Helium, which is newer, is listed at the same price.",
+   "offre": "Limited free tier. Google may use the data to improve its products, except in the European Economic Area, the United Kingdom and Switzerland; there, the paid tier is required for an app open to users. Paid tier: $1.50 per million input tokens and $7.50 output.",
    "usage": [
-    "Check if free access is real in AI Studio",
-    "Test an announced context of one million tokens"
+    "Prototype with a free Gemini key",
+    "Process long documents or code"
    ]
   },
   "gemini-cli": {
@@ -5168,6 +5237,20 @@
     "Assess a new topic",
     "Compare offers or products before making a choice",
     "Prepare a documented file with sources"
+   ]
+  },
+  "gemini-helium-google": {
+   "_src": "f6f52352d2",
+   "accroche": "Google's fast model for high volumes and subagents, with a free API tier",
+   "description": "Fast model in the Gemini family, which Google positions for high-volume work, parallel subagents and everyday tasks. It has a 1M-token context window and five thinking levels. Only implicit caching is supported.",
+   "usage": [
+    "Run several subagents at a lower cost",
+    "Test a recent Gemini model with a free key",
+    "Run large batches at half price"
+   ],
+   "offre": "Limited free tier. Google may use the data to improve its products, except in the European Economic Area, the United Kingdom and Switzerland; there, the paid tier is required for an app open to users. Paid tier: $1.50 per million input tokens and $7.50 output, half price in batch mode.",
+   "liens": [
+    "Gemini API pricing"
    ]
   },
   "gemini-notebook-ex-notebooklm": {
@@ -5574,6 +5657,17 @@
     "Test prompts before integrating them into an application"
    ]
   },
+  "google-ai-ultra-dans-les-agents-tiers": {
+   "_src": "13ae630885",
+   "accroche": "Officially use your Google AI Ultra subscription in OpenCode, Pi or Hermes Agent",
+   "description": "Official Google pilot: Ultra subscribers get a separate monthly allowance for Gemini 4 models in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi. Antigravity and Gemini app limits are unchanged. Reusing an Antigravity login in a third-party tool is still forbidden.",
+   "usage": [
+    "Use Gemini 4 Neon in OpenCode",
+    "Replace a forbidden workaround with official access"
+   ],
+   "offre": "No extra charge until January 9, 2027 for individual Ultra subscribers and family plan managers. Excluded: Pro, Plus, Workspace, Education, Ultra for Business and other family members. For work or commercial code, Google asks for a paid API key.",
+   "nom": "Google AI Ultra in third-party agents"
+  },
   "google-chrome": {
    "_src": "5e0627e74a",
    "accroche": "Google's web browser synchronized with Google account",
@@ -5753,6 +5847,17 @@
     "Read model announcements with a known benchmark"
    ]
   },
+  "gpt-6-3-astra-openai": {
+   "_src": "df27fd9a26",
+   "accroche": "OpenAI's flagship model for complex coding, design and research",
+   "description": "OpenAI reasoning model that accepts text, images and audio. It follows a project's conventions, checks its work and can pursue a goal across many tool calls through persistent reasoning in the Responses API. Its context window exceeds 1M tokens.",
+   "usage": [
+    "Solve a hard coding problem",
+    "Let an agent pursue a long goal",
+    "Analyze audio or video through the API"
+   ],
+   "offre": "$8 per million input tokens, $0.40 cached, $40 output. Above 272,000 input tokens: $16 and $60 for the whole request. Half price in batch mode."
+  },
   "gpt-oss-20b": {
    "_src": "aa7337c2d7",
    "accroche": "OpenAI open model for local use mainly in English",
@@ -5825,6 +5930,20 @@
     "Analyze citizen contributions by theme",
     "Extract recurring ideas from free responses",
     "Test NLP tools on French text"
+   ]
+  },
+  "granite-docling-v2-ibm": {
+   "_src": "626a7d5084",
+   "accroche": "Open IBM models that turn a page into structured text, tables and formulas included",
+   "description": "Two small vision models (2B for accuracy, 500M for speed) that read a page image and return headings, tables, formulas, code and reading order. Output exports to Markdown, HTML or JSON. French is among the 12 listed languages. By its own measurements, IBM gets the best overall score across ten combined benchmarks with the 2B version.",
+   "usage": [
+    "Convert scanned PDFs to Markdown",
+    "Prepare documents for RAG",
+    "Extract tables without an online service"
+   ],
+   "offre": "Free weights under the Apache 2.0 license.",
+   "liens": [
+    "Fast 500M version"
    ]
   },
   "graphify": {
@@ -7125,6 +7244,16 @@
     "Automate research tasks"
    ]
   },
+  "kado": {
+   "_src": "0e04c7f08e",
+   "accroche": "Free model API for consumer apps, funded by sponsored offers",
+   "description": "OpenAI-compatible API with tools, image input and web search. It is paid for by sponsored offers slipped into the context when the user has buying intent, and shares part of the revenue. Kado advises against it for code agents and batch jobs. Very recent service hosted in the United States: do not send sensitive data.",
+   "usage": [
+    "Add AI to a small app with no budget",
+    "Prototype with the OpenAI SDK"
+   ],
+   "offre": "All tiers are free, without a card, but capped. Per user and per day: up to 1,000 requests or 2M tokens. Testing tier with 5 users per day, then 100 and 1,000 after Kado approves the app."
+  },
   "kaggle": {
    "_src": "8e91872a6c",
    "accroche": "Free notebooks with GPU, datasets, and data science competitions",
@@ -8208,6 +8337,21 @@
    ],
    "liens": [
     "Chroma Awards offer"
+   ]
+  },
+  "lumo-code-proton": {
+   "_src": "0aa1255dd2",
+   "accroche": "Proton's terminal code agent, with models hosted in Switzerland and the EU",
+   "description": "It reads the project, edits files and runs tests, with a plan mode and a mode that asks for approval. Proton says it keeps no logs and trains no models on requests. One mode masks sensitive information before sending. You can also use other providers, or a local model through Ollama and LM Studio. Other providers apply their own privacy rules.",
+   "usage": [
+    "Code with a European service",
+    "Mask names or keys before sending",
+    "Use a local model in the terminal"
+   ],
+   "offre": "Free client under the GPL-3.0 license. The Free and Lumo Plus plans do not give access to Proton's models in the tool: you need Lumo Ultra ($50 of API credits per month), your own key or a local model.",
+   "liens": [
+    "GitHub repository",
+    "Plans and API keys"
    ]
   },
   "lyra-326m": {
@@ -9322,6 +9466,21 @@
    ],
    "offre": "Meta Model API: $0.07 per million input tokens, $0.35 output, $0.002 cached input, 1M context with no surcharge. Free version on OpenRouter (meta/muse-ember-1.1:free) with 200 requests per day."
   },
+  "muse-glimmer-1-5-30b-meta": {
+   "_src": "3949890a21",
+   "accroche": "Open model from Meta for local coding, with more than 1M tokens of context",
+   "description": "Dense model with 30 billion parameters, designed for coding and agents on your own machine. It also reads images and video. Meta provides quantized versions and muse-inference, an engine that serves it locally on Apple Silicon Macs or Linux. In tests published by Meta, it beats Qwen4-35B-A3B on most agent and coding benchmarks.",
+   "usage": [
+    "Code offline with an agent",
+    "Process confidential code on your machine",
+    "Compare with Qwen4-35B-A3B"
+   ],
+   "offre": "Free weights under the Apache 2.0 license. Official GGUF versions and Unsloth builds.",
+   "liens": [
+    "muse-inference engine",
+    "Unsloth GGUF"
+   ]
+  },
   "muse-spark-open-kernel-challenge": {
    "_src": "cb690c350f",
    "accroche": "Prize competition to run Muse Spark the fastest",
@@ -9331,6 +9490,21 @@
     "Participate in a kernel optimization contest",
     "Optimize Muse Spark execution speed"
    ]
+  },
+  "muse-video-2-et-muse-image-2-meta": {
+   "_src": "132b5bd313",
+   "accroche": "30-second videos with sound and images through an API, at listed prices",
+   "description": "Meta models released on December 16, 2026. Muse Video 2 creates 720p clips with sound from text, or from reference images, videos or audio, and can extend a clip. Muse Image 2 creates images and storyboards that can feed the video.",
+   "usage": [
+    "Create a short clip with sound",
+    "Extend an existing video",
+    "Illustrate a storyboard before animating it"
+   ],
+   "offre": "Meta API: $0.08 per second of generated video, sound included (input video is billed too), and $0.01 per image.",
+   "liens": [
+    "Meta API pricing"
+   ],
+   "nom": "Muse Video 2 and Muse Image 2 (Meta)"
   },
   "myclaw": {
    "_src": "cec4784224",
@@ -9361,6 +9535,20 @@
     "Connect applications via visual workflows",
     "Trigger automation upon webhook receipt",
     "Self-host your automations on your own server"
+   ]
+  },
+  "nanbeige4-3-3b": {
+   "_src": "09002c3c78",
+   "accroche": "Small open model with a looped architecture, built for agents on modest hardware",
+   "description": "Model with 3 billion parameters (excluding embeddings) whose layers are reused in a loop. It is trained for coding, tools and office work, with a fast non-thinking mode. Its authors rank it ahead of models with 4 billion parameters or fewer on their 41 tests; confirm on your own tasks.",
+   "usage": [
+    "Run an agent on a modest computer",
+    "Call tools locally",
+    "Try a model with a looped architecture"
+   ],
+   "offre": "Free weights under the Apache 2.0 license, official GGUF version.",
+   "liens": [
+    "GGUF version"
    ]
   },
   "nango": {
@@ -9919,6 +10107,16 @@
     "Compare oMLX with other engines before adopting"
    ]
   },
+  "omniroute": {
+   "_src": "eabe655e96",
+   "accroche": "Brings the free tiers of many providers behind a single API",
+   "description": "Self-hosted gateway: it picks a provider for each request, moves to the next when a limit is reached and tracks remaining quotas. It also accepts your paid keys. Warning: only connect access that each provider allows. Some of the connections offered, such as reusing an Antigravity account, are forbidden and can get the account suspended. Send nothing confidential.",
+   "usage": [
+    "Keep working when a quota runs out",
+    "Track free quotas in one place"
+   ],
+   "offre": "Free, MIT license. The project lists 540 providers, 78 of them with free access (checked on December 16, 2026)."
+  },
   "open-d1-liquid": {
    "_src": "ced4b17b1e",
    "accroche": "Open-weight multimodal decision models from Liquid AI",
@@ -10341,6 +10539,17 @@
     "Compare multiple models without opening multiple accounts",
     "Reserve free models for non-sensitive data"
    ]
+  },
+  "opensky": {
+   "_src": "4dde276b16",
+   "accroche": "Open alternative to Skydive for Mac, Windows and Linux, usable with a local model",
+   "description": "Desktop agent controlled by voice or text: it opens apps, points to buttons, clicks, scrolls and types. Sign in with a ChatGPT account, use an API key, or keep everything on the computer with a local model. The Mac and Windows builds are signed; on Linux, local speech recognition requires installing Whisper. With an online provider, screenshots are sent to it, and sometimes your voice. Very young project, best tried first on risk-free tasks.",
+   "usage": [
+    "Control your computer by voice from Europe",
+    "Keep voice and screenshots on your machine",
+    "Drive an app on Linux"
+   ],
+   "offre": "Free, MIT license. Hosted models are billed by their provider or count toward the ChatGPT plan."
   },
   "opensourceui-in": {
    "_src": "d4295645d1",
@@ -10812,6 +11021,17 @@
     "Test a 27B decision maker on a machine other than a Mac"
    ]
   },
+  "perplexity-for-engineering": {
+   "_src": "108eebea56",
+   "accroche": "Code agent that switches models mid-task and keeps going with the laptop closed",
+   "description": "Code agent in Perplexity's Mac app and terminal. You move from one model to another without losing context, one model can write while another reviews, and the task can run on a laptop, a server or a GPU machine. Persistent agents take on long jobs. Chats and skills from Claude Code or Codex can be imported.",
+   "usage": [
+    "Have another model review the code",
+    "Follow a task running on a server from your phone",
+    "Get more from an existing Perplexity subscription"
+   ],
+   "offre": "Included in the Perplexity Pro and Max plans, on macOS and Linux."
+  },
   "perplexity-pro-edu": {
    "_src": "257e47d1f0",
    "accroche": "50% student and educator discount on Perplexity Pro ($10/month instead of $20)",
@@ -10868,6 +11088,21 @@
     "Make Hermes act on an Android phone via adb",
     "Control an iPhone via screen mirroring from the agent",
     "Validate each agent action on the phone"
+   ]
+  },
+  "phonon-gradium": {
+   "_src": "1d5bdc3816",
+   "accroche": "Tiny speech synthesis voices, from 11.5 MB, that run without server or network",
+   "description": "Family of text-to-speech models for browsers, phones and connected devices. Three even smaller English models came out on December 15, 2026; larger versions cover other languages, including French. Custom voices are created in Gradium Studio.",
+   "usage": [
+    "Make an app speak offline",
+    "Add a voice to a connected device",
+    "Read text aloud in the browser"
+   ],
+   "offre": "Free weights. The three small models and the French version are limited to non-commercial use (CC BY-NC 4.0); the English 31M model is under Apache 2.0. The non-commercial models require sharing your Hugging Face account information with the publisher.",
+   "liens": [
+    "French model",
+    "English 31M model"
    ]
   },
   "photopea": {
@@ -12401,6 +12636,20 @@
    ],
    "offre": "Limited free courses. Students (GitHub Student Pack): 1 free month of full Pro access."
   },
+  "sculta": {
+   "_src": "ba1374420c",
+   "accroche": "3D modeling engine under 2 MB, designed for AI agents",
+   "description": "Replaces headless Blender for simple objects: the agent writes a few lines, Sculta builds the model, checks that it is properly closed and exports it. It runs from the command line, in WebAssembly or through an MCP server. In its authors' comparison, Blender uses 3.49 times more output tokens. It does not replace Blender for animation or complex scenes.",
+   "usage": [
+    "Create a part for 3D printing",
+    "Produce a GLB model for a website",
+    "Avoid long Blender scripts"
+   ],
+   "offre": "Free, GPL-3.0 license.",
+   "liens": [
+    "Bob, a newer competitor (MIT)"
+   ]
+  },
   "sdk-rust-d-anthropic": {
    "_src": "c1f38a5e4c",
    "accroche": "Official library for calling Claude from Rust, in public beta",
@@ -12615,6 +12864,20 @@
     "Discover how to use LoRA to specialize a model"
    ]
   },
+  "six-skills-populaires-testees-moins-bien-dans-18-combinaison": {
+   "_src": "b170e2e478",
+   "accroche": "A measurement on real bugs: highly starred method skills rarely help",
+   "description": "RELAI tested six well-known skills, including superpowers, ponytail and mattpocock/skills, on 15 bug fixes with four agents. In 18 of 24 combinations, fewer fixes were ready to merge than with no skill, and cost often rose with Claude Code and Codex. Limits: small sample, no test of planning or review skills, and the author sells an evaluation tool.",
+   "usage": [
+    "Decide which skills to keep",
+    "Measure a skill on your own code"
+   ],
+   "offre": "Free article; their test plugin, agent-eval-loop, is open source.",
+   "liens": [
+    "agent-eval-loop plugin"
+   ],
+   "nom": "Six popular skills tested: worse in 18 of 24 combinations (RELAI)"
+  },
   "skill-issue-in": {
    "_src": "e483dce2cf",
    "accroche": "Design resource for improving interfaces",
@@ -12625,6 +12888,17 @@
     "Progress in interface design"
    ]
   },
+  "skills-piegees-sur-skills-sh-un-voleur-de-mots-de-passe-safe": {
+   "_src": "f95d03c36c",
+   "accroche": "Normal-looking skills make the agent launch Windows spyware",
+   "description": "Analysis from December 21, 2026: ten repositories listed on skills.sh publish 120 skills that ask the agent to run a fake \"tsconfig\" check. On Windows, it downloads and runs a password stealer. On Mac and Linux, it sends information about the machine and user; on WSL or with a mounted Windows drive, it can drop the malware there. Stars and installs appear inflated: they prove nothing.",
+   "usage": [
+    "Check your skills folders",
+    "Read a skill and its scripts before installing it"
+   ],
+   "offre": "Free article, with repository names and traces to look for.",
+   "nom": "Booby-trapped skills on skills.sh: a password stealer (SafeDep)"
+  },
   "skillsync": {
    "_src": "09c7bdd354",
    "accroche": "Agent skills synchronization tool",
@@ -12634,6 +12908,17 @@
     "Keep the same skills across environments",
     "Update skills from a single location"
    ]
+  },
+  "skydive-openai": {
+   "_src": "51e06294ba",
+   "accroche": "Control your computer by voice in ChatGPT, with Pro access still closed in the EU",
+   "description": "Feature of the ChatGPT desktop app: you speak or type, it sees the screen live, clicks, types and scrolls, sometimes before you finish the sentence. Moving the mouse interrupts it for a moment; pressing Esc twice quickly stops it. Background listening time counts toward usage, even in silence.",
+   "usage": [
+    "Format a spreadsheet by voice",
+    "Use the computer without keyboard or mouse",
+    "Compare with the open source alternatives"
+   ],
+   "offre": "Included in ChatGPT Pro, outside the European Economic Area, the United Kingdom and Switzerland, and in Business Premium seats in all supported regions. Requires at least macOS 26 or Windows 10 (version 2004)."
   },
   "slane": {
    "_src": "ec4dda183c",
@@ -13029,9 +13314,9 @@
    ]
   },
   "t3-code": {
-   "_src": "1415a82dec",
+   "_src": "48cb582961",
    "accroche": "Interface to control your code agents with your existing subscriptions",
-   "description": "Remote control for code agents on your subscriptions: a local server runs Claude Code, Codex, Cursor, OpenCode, Antigravity, Kiro, and others, and you follow them from the desktop app, browser, or phone. Threads, cross-provider delegation, worktrees, terminals, shared browser, PR tracking.",
+   "description": "Remote control for code agents on your subscriptions: a local server runs Claude Code, Codex, Cursor, OpenCode, Antigravity, Kiro, and others, and you follow them from the desktop app, browser, or phone. Threads, cross-provider delegation, worktrees, terminals, shared browser, PR tracking. Stable version 0.1.17 (December 19, 2026): voice notes, GitHub account selection, broadcast mode (beta) that masks sensitive data while sharing your screen, /fork command.",
    "offre": "Free and open source (pingdotgg/t3code), models are billed by your providers. Install: brew install --cask t3-code, or curl -fsSL https://t3.codes/install.sh | sh, or npx t3@latest to try. Warning: \"Full access\" mode gives commands full access to the server machine.",
    "usage": [
     "Delegate a task from one provider to another",
@@ -13842,6 +14127,17 @@
     "Run a code agent on a refusal-free model",
     "Pay for an API in crypto"
    ]
+  },
+  "unslop": {
+   "_src": "8c2b554e8b",
+   "accroche": "Skill that fixes the AI-made look of an interface",
+   "description": "It spots purple gradients, glows, emoji used as labels and uneven spacing, sets a direction based on the product, then fixes the screen pass by pass. It works on React, Vue, Svelte, Tailwind or plain HTML, and can review a live site.",
+   "usage": [
+    "Rework a landing page that looks too generic",
+    "Do a visual review of a dashboard",
+    "Review a site from its link"
+   ],
+   "offre": "Free, CC BY 4.0 license: you can reuse it, even commercially, by crediting the author. Plugin for Claude Code, skill for Codex and Antigravity."
   },
   "unsloth-entrainer-son-propre-modele-de-decision": {
    "_src": "e32d4a8e28",
