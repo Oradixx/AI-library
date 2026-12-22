@@ -306,7 +306,7 @@
  },
  "claude-in-chrome": {
   "url": "https://claude.ai/chrome",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "claude-code-router": {
@@ -413,7 +413,7 @@
  },
  "nvidia-nim": {
   "url": "https://build.nvidia.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 0,
   "image": "https://build.nvidia.com/opengraph-image.jpg?opengraph-image.0y-0ix58xknbk.jpg",
   "logo": "https://build.nvidia.com/favicon.ico?favicon.40e0a499ra0f3.ico"
@@ -510,7 +510,7 @@
  },
  "claude-pro": {
   "url": "https://claude.ai",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "google-ai-plus": {
@@ -774,7 +774,7 @@
  },
  "datacamp": {
   "url": "https://www.datacamp.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "weights-biases": {
@@ -791,7 +791,7 @@
  },
  "snowflake": {
   "url": "https://www.snowflake.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "databricks-free-edition": {
@@ -2400,7 +2400,7 @@
  },
  "reddit-r-localaistack-reglages-qwen3-6": {
   "url": "https://www.reddit.com/r/LocalAIStack/",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "ban-anthropic-des-jetons-d-abonnement-tiers": {
@@ -2615,7 +2615,7 @@
  },
  "nvidia-nim-kimi-k3-1-deepseek-v4-1-flash-glm-5-3-flash": {
   "url": "https://build.nvidia.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 0,
   "image": "https://build.nvidia.com/opengraph-image.jpg?opengraph-image.0y-0ix58xknbk.jpg",
   "logo": "https://build.nvidia.com/favicon.ico?favicon.40e0a499ra0f3.ico"
@@ -2676,7 +2676,7 @@
  },
  "perplexity-pro-edu": {
   "url": "https://www.perplexity.ai",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "github-copilot-via-student-pack": {
@@ -2715,7 +2715,7 @@
  },
  "claude-code-credit-offert-claim-credit": {
   "url": "https://claude.ai/code",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "cloudflare-durable-objects-pour-codex": {
@@ -3009,12 +3009,12 @@
  },
  "ported2browser-com": {
   "url": "https://ported2browser.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "driftbase-app": {
   "url": "https://driftbase.app",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 0
  },
  "eloshapes": {
@@ -3058,7 +3058,7 @@
  },
  "designeer-xyz": {
   "url": "https://designeer.xyz",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "designeng-tools": {
@@ -3091,7 +3091,7 @@
  },
  "rareui-com": {
   "url": "https://rareui.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 429
  },
  "palletism-art": {
@@ -3103,7 +3103,7 @@
  },
  "amicro-dev": {
   "url": "https://amicro.dev",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 429
  },
  "skill-issue-in": {
@@ -4377,7 +4377,7 @@
  },
  "uber-software-factory": {
   "url": "https://www.uber.com/blog/efficient-software-factory/",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 406
  },
  "unsloth-mcp-engines": {
@@ -4881,7 +4881,7 @@
  },
  "claude-ai": {
   "url": "https://claude.ai",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "gemini": {
@@ -4892,12 +4892,12 @@
  },
  "le-chat-mistral": {
   "url": "https://chat.mistral.ai",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "perplexity": {
   "url": "https://www.perplexity.ai",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "grok": {
@@ -4932,7 +4932,7 @@
  },
  "meta-ai": {
   "url": "https://www.meta.ai",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "freevps-surge-sh": {
@@ -5333,12 +5333,12 @@
  },
  "canva-design": {
   "url": "https://www.canva.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "midjourney": {
   "url": "https://www.midjourney.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "adobe-firefly": {
@@ -5356,7 +5356,7 @@
  },
  "lovable": {
   "url": "https://lovable.dev",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "bolt-new": {
@@ -5771,7 +5771,7 @@
  },
  "chroma-awards": {
   "url": "https://submit.chromaawards.com/",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 429
  },
  "elevenlabs": {
@@ -5804,7 +5804,7 @@
  },
  "meshy": {
   "url": "https://www.meshy.ai/",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "floyo": {
@@ -5830,7 +5830,7 @@
  },
  "magnific": {
   "url": "https://magnific.ai/",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "hyper3d": {
@@ -6104,7 +6104,7 @@
  },
  "t3-chat": {
   "url": "https://t3.chat",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 429
  },
  "poe": {
@@ -6184,7 +6184,7 @@
  },
  "free-llm-com": {
   "url": "https://free-llm.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "openusage": {
@@ -6252,7 +6252,7 @@
  },
  "vultr": {
   "url": "https://www.vultr.com",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "google-cloud": {
@@ -6464,7 +6464,7 @@
  },
  "akamai-cloud-linode": {
   "url": "https://www.akamai.com/lp/free-credit-100",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "civo": {
@@ -6476,7 +6476,7 @@
  },
  "amd-developer-cloud": {
   "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 0
  },
  "nebius": {
@@ -7043,7 +7043,7 @@
  },
  "comet-perplexity": {
   "url": "https://www.perplexity.ai/comet",
-  "verifie": "2026-12-19",
+  "verifie": "2026-12-22",
   "status": 403
  },
  "chatgpt-atlas": {
@@ -7570,5 +7570,341 @@
   "status": 200,
   "logo": "https://www.anaconda.com/wp-content/uploads/2025/05/cropped-favicon-180x180.png",
   "image": "https://www.anaconda.com/wp-content/uploads/2026/10/Blog-Featured-Abstract-2.webp"
+ },
+ "mobile-dive-skydive-pour-ios": {
+  "url": "https://github.com/PallavAg/mobile-dive",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/PallavAg.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/PallavAg/mobile-dive"
+ },
+ "agentweb": {
+  "url": "https://www.agentweb.us",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://www.agentweb.us/apple-touch-icon.png?v=8",
+  "image": "https://www.agentweb.us/agentweb-social-card-2026-10.jpg"
+ },
+ "noca-nvidia-open-computer-agent": {
+  "url": "https://github.com/NVIDIA/NOCA",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/NVIDIA.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA"
+ },
+ "holo4-h-company": {
+  "url": "https://huggingface.co/Hcompany/Holo4-27B",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Hcompany/Holo4-27B.png"
+ },
+ "toolbox-pour-mac": {
+  "url": "https://mactoolbox.app",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://mactoolbox.app/apple-touch-icon.png",
+  "image": "https://mactoolbox.app/og.jpg"
+ },
+ "c-3d-styles": {
+  "url": "https://github.com/petergpt/cpp-3d-styles",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/petergpt.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/petergpt/cpp-3d-styles"
+ },
+ "liveterminal": {
+  "url": "https://liveterminal.ai",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://liveterminal.ai/favicon.svg"
+ },
+ "polyroom": {
+  "url": "https://polyroom.ai/en/",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://polyroom.ai/assets/brand/favicon.svg",
+  "image": "https://polyroom.ai/assets/media/og-home-en.png"
+ },
+ "mexerica": {
+  "url": "https://www.mexerica.app",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://www.mexerica.app/assets/apple-touch-icon-180.png",
+  "image": "https://mexerica.app/assets/capa-compartilhamento-mascote-1200x630.png"
+ },
+ "rank-agents": {
+  "url": "https://rankagents.app/explore",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://rankagents.app/brand/radar-scout-apple.png",
+  "image": "https://rankagents.app/brand/radar-scout-alternatives-v2.png"
+ },
+ "superbot": {
+  "url": "https://superbot.gg",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://superbot.gg/site/assets/apple-touch-icon.png",
+  "image": "https://superbot.gg/site/assets/og/home.png?v=10"
+ },
+ "loyal-6gb": {
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/LoyalAI/loyal-6gb.png"
+ },
+ "pack-of-pups-loyal": {
+  "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/LoyalAI/Pack-of-Pups.png"
+ },
+ "learn-system-design-sysdojo": {
+  "url": "https://learnsystem.design",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://learnsystem.design/logo-512.png",
+  "image": "https://learnsystem.design/og.png"
+ },
+ "rakazo": {
+  "url": "https://rakazo.com",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://rakazo.com/apple-touch-icon.png",
+  "image": "https://rakazo.com/og-image.png"
+ },
+ "why-posts-go-viral-volume": {
+  "url": "https://tryvolume.app/why-posts-go-viral",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "raycast-agents": {
+  "url": "https://www.raycast.com/agents",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://www.raycast.com/favicon-production.png",
+  "image": "https://www.raycast.com/agents/opengraph-image-cuxnnc.jpg?opengraph-image.3q3g7o2p1gpk8.jpg"
+ },
+ "bitts": {
+  "url": "https://bitts.io",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://bitts.io/icon.svg?f9fab8da09aa14f9",
+  "image": "https://bitts.io/share/bitts-card-4.png"
+ },
+ "berry-turing-machines": {
+  "url": "https://strawberry.ai",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://strawberry.ai/strawberry.svg",
+  "image": "https://strawberry.ai/preview.png"
+ },
+ "fxbot": {
+  "url": "https://fxbot.sh",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://fxbot.sh/icon-192.png",
+  "image": "https://fxbot.sh/card.png"
+ },
+ "oh-my-hermes": {
+  "url": "https://omher.app",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://omher.app/assets/omh-logo-pinklight-180.png",
+  "image": "https://omher.app/assets/og/omh-share.png"
+ },
+ "101-percent-of-astra-6-3": {
+  "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "vovy": {
+  "url": "https://www.vovy.ai",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://www.vovy.ai/apple-touch-icon.png?v=4",
+  "image": "https://www.vovy.ai/og-image.jpg?v=3"
+ },
+ "slane": {
+  "url": "https://slane.app",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://slane.app/icon.svg?icon.44dgzfbrwf9hh.svg",
+  "image": "https://slane.app/og/home.png"
+ },
+ "loopy": {
+  "url": "https://github.com/itsthecsguy/loopy",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/itsthecsguy.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/itsthecsguy/loopy"
+ },
+ "baku": {
+  "url": "https://github.com/anomalyco/baku",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/anomalyco.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/anomalyco/baku"
+ },
+ "vm-bridge": {
+  "url": "https://github.com/vkpdeveloper/vmbridge",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/vkpdeveloper.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/vkpdeveloper/vmbridge"
+ },
+ "alphasignal": {
+  "url": "https://alphasignal.ai",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://alphasignal.ai/apple-icon.png",
+  "image": "https://alphasignal.ai/api/news/preview/entity/site/card.jpg"
+ },
+ "bivia-articul8": {
+  "url": "https://articul8.ai/bivia",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://articul8.ai/assets/logos/bivia-mark-512.png",
+  "image": "https://www.articul8.ai/bivia/assets/bivia-share.png"
+ },
+ "autopilotkit": {
+  "url": "https://autopilotkit.dev",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "mistral-5-nano-et-flash-nemochonk": {
+  "url": "https://mistral.ai/news/mistral-5/",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://mistral.ai/favicon.ico",
+  "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
+ },
+ "deepseek-v4-1-flash-1214-uncensored-atomic-chat": {
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://huggingface.co/favicon.ico",
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF.png"
+ },
+ "bug-hunt-bench": {
+  "url": "https://bughunt.productcompass.pm/?preset=featured",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://bughunt.productcompass.pm/assets/apple-touch-icon.png",
+  "image": "https://bughunt.productcompass.pm/og-image.png?v=2026-12-22-fa33b8e2"
+ },
+ "ui-motion-shortlime": {
+  "url": "https://shortlime.com/fr/ui-motion",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "knowledge-work-plugins-anthropic": {
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "claude-quickstarts": {
+  "url": "https://github.com/anthropics/claude-quickstarts",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/anthropics.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/anthropics/claude-quickstarts"
+ },
+ "sdk-rust-d-anthropic": {
+  "url": "https://github.com/anthropics/anthropic-sdk-rust",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://github.com/anthropics.png?size=64",
+  "image": "https://opengraph.githubassets.com/1/anthropics/anthropic-sdk-rust"
+ },
+ "repenser-les-bonnes-pratiques-de-claude-code": {
+  "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://claude.dev/shared/img/favicon.svg",
+  "image": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
+ },
+ "comment-l-equipe-de-claude-code-utilise-les-artefacts": {
+  "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://claude.com/icon.svg",
+  "image": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og"
+ },
+ "claude-usage-double-pour-les-fetes-2026": {
+  "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://support.claude.com/assets/favicon",
+  "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
+ },
+ "louer-une-machine-de-32-go-pour-ses-agents-le-comparatif": {
+  "url": "https://x.com/tjaz_erzen/status/2132854573593170365",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://x.com/favicon.ico"
+ },
+ "moonstone": {
+  "url": "https://moonstone.chat",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://moonstone.chat/apple-touch-icon.png",
+  "image": "https://moonstone.chat/_next/static/media/site.0o1_r8o8ex5zk.png"
+ },
+ "winfloat": {
+  "url": "https://www.winfloat.com",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://cf-cdn.winfloat.com/art/winfloat-icon-256.png",
+  "image": "https://cf-cdn.winfloat.com/og/winfloat-og-5.png"
+ },
+ "trendtrack": {
+  "url": "https://www.trendtrack.io",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "done-alta": {
+  "url": "https://www.altahq.com/done",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "ugc-hooks-composio": {
+  "url": "https://composio.dev/ugc-hooks",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "plubby": {
+  "url": "https://plubby.in",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://plubby.in/assets/shaded-awake.png"
+ },
+ "openkodo": {
+  "url": "https://openkodo.ai",
+  "verifie": "2026-12-22",
+  "status": 200,
+  "logo": "https://openkodo.ai/favicon.svg",
+  "image": "https://openkodo.ai/og.png"
+ },
+ "freefounderkit": {
+  "url": "https://freefounderkit.com",
+  "verifie": "2026-12-22",
+  "sans_image": true,
+  "status": 200
+ },
+ "open-roles-crazyjobs": {
+  "url": "https://www.crazyjobs.xyz",
+  "verifie": "2026-12-22",
+  "status": 200
  }
 }
