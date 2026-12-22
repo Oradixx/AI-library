@@ -297,9 +297,20 @@
   "regex": "regex",
   "avatar": "avatar",
   "retouche": "photo editing",
-  "transcription": "transcription"
+  "transcription": "transcription",
+  "étude": "study"
  },
  "outils": {
+  "101-percent-of-astra-6-3": {
+   "_src": "8e9e8904f8",
+   "accroche": "Ready-to-install AGENTS.md for GPT-6.3 Astra, based on OpenAI's advice",
+   "description": "Community repository that gathers OpenAI engineers' recommendations for GPT-6.3 Astra in a single instruction file to install. The core idea: long rules written for older models make results worse. Read it before installing, since it replaces your own instructions.",
+   "usage": [
+    "Trim an AGENTS.md written for an older model",
+    "Start from a common base for Codex"
+   ],
+   "offre": "Free, MIT license."
+  },
   "1password": {
    "_src": "d1d4909deb",
    "accroche": "Password manager with developer tools: SSH keys, CLI secrets, Git signing",
@@ -623,6 +634,16 @@
     "Anonymize datasets"
    ]
   },
+  "agentweb": {
+   "_src": "25472ffc22",
+   "accroche": "Reliable actions for agents on signed-in websites such as LinkedIn and Amazon",
+   "description": "Service that gives an agent ready-made actions on real websites that require a login, instead of letting it click around in a browser. It handles two-factor authentication and bot protection, and returns a verified receipt for each task. The published benchmarks come from the vendor. Beware: the agent acts with your accounts, and some websites forbid automation.",
+   "usage": [
+    "Have an agent fill a cart or send a message",
+    "Replace a driven browser that is too slow or unreliable"
+   ],
+   "offre": "1,000 free actions, one time and with no card, then $0.10 per completed action from a prepaid balance. Failed actions are refunded."
+  },
   "agno": {
    "_src": "99468f8422",
    "accroche": "Lightweight Python framework for building agents, formerly called Phidata",
@@ -874,6 +895,16 @@
     "Remove duplicates and outdated versions from a Claude project",
     "Reorganize a project around a short INDEX.md file"
    ]
+  },
+  "alphasignal": {
+   "_src": "638fad1318",
+   "accroche": "Feed and daily newsletter that sort AI news for engineers",
+   "description": "Website that follows arXiv, Hugging Face, GitHub and X, then ranks what is new (models, papers, repositories, announcements) by votes. The daily newsletter takes 5 minutes to read and has 394,000 subscribers according to the publisher. Some filters are reserved for full access.",
+   "usage": [
+    "Follow AI news without going through X",
+    "Spot a new repository or model the same day"
+   ],
+   "offre": "Free feed and newsletter; advanced filters with full access."
   },
   "altstore-pal": {
    "_src": "27bb7820a7",
@@ -1400,6 +1431,16 @@
     "Serve a local model behind an OpenAI-compatible API"
    ]
   },
+  "autopilotkit": {
+   "_src": "d62b5536a8",
+   "accroche": "Code kit for handing the daily running of a small software product to your agent",
+   "description": "Project templates, self-hosted services and instructions so that an agent handles support, bugs, releases, monitoring and marketing. The website promises a \"100% autonomous company\" and its author shows their revenue on X: these are sales claims, to be taken with caution before buying.",
+   "usage": [
+    "See how to split a small product's tasks among agents",
+    "Start a solo project from a ready-made base"
+   ],
+   "offre": "Solo license at $249 one time for the first 100 buyers, then $299. The AI subscription is extra."
+  },
   "autoresearch-sf-compute": {
    "_src": "05e48750ca",
    "accroche": "Platform that gives your agents H100 GPUs, over MCP, to run machine learning experiments themselves",
@@ -1562,6 +1603,19 @@
     "See how your profile is perceived"
    ]
   },
+  "baku": {
+   "_src": "0137b208e4",
+   "accroche": "Headless Blender for agents, with snapshots and exact rollback",
+   "description": "Tool from Anomaly, the OpenCode team: a Blender that stays loaded in the background and that the agent drives in Psychoscript, a confined JavaScript, instead of unrestricted Python scripts. Each step can be saved and then undone exactly. Use it from the command line, as an MCP server or with the included skill. Apple Silicon Mac, Linux and Windows.",
+   "usage": [
+    "Have an agent create a 3D scene or animation",
+    "Let an agent try things and roll back without damaging the scene"
+   ],
+   "offre": "Free, public code; check the repository's license before reusing the code.",
+   "liens": [
+    "Psychoscript"
+   ]
+  },
   "ban-anthropic-des-jetons-d-abonnement-tiers": {
    "_src": "40b354ebc2",
    "nom": "Anthropic's ban on third-party subscription tokens",
@@ -1706,6 +1760,19 @@
     "Have multiple CLI agents work on the same project"
    ]
   },
+  "berry-turing-machines": {
+   "_src": "cddf3e8e25",
+   "accroche": "Execution engine that records everything an agent does and survives crashes",
+   "description": "Open source runtime that handles state, permissions, budget and logs instead of the agent. The model proposes, the runtime checks and then writes each call to a history that cannot be altered. After a crash, an unfinished action is flagged as \"unknown\" instead of being blindly rerun, which avoids paying twice, for example. Agents in Markdown, TypeScript, JavaScript or Python.",
+   "usage": [
+    "Run many long agents without losing their state",
+    "Know exactly which agent did what"
+   ],
+   "offre": "Free, open source (Apache-2.0). Works with OpenAI, Anthropic, Gemini and OpenRouter.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "bert-multilingue": {
    "_src": "d407425331",
    "accroche": "Multilingual BERT model serving as a base for fine-tuning a text encoder",
@@ -1801,6 +1868,26 @@
     "Run linting and formatting in CI with a single command",
     "Sort and auto-fix imports in a TypeScript project"
    ]
+  },
+  "bitts": {
+   "_src": "7192d612f6",
+   "accroche": "Team of agents on the decentralized Bittensor network, with 86 models to choose from",
+   "description": "You write to a team lead who splits the work among bots (research, code, analysis), each on a cloud computer. The service runs on Bittensor, a decentralized computing network tied to a cryptocurrency: keep it for tasks with no private data.",
+   "usage": [
+    "Run a research task or a chart without installing anything",
+    "Watch a price or a web page"
+   ],
+   "offre": "500 free credits one time, with no card. Lite at $8 per month, Starter at $20, Pro at $100, Ultra at $200."
+  },
+  "bivia-articul8": {
+   "_src": "f4f7a69c9a",
+   "accroche": "Decision model that reads text, images and PDFs and answers with a choice and its probability",
+   "description": "Instead of writing, Bivia decides: yes or no, one choice among several, a score, a passage to quote. It reads a whole document, gives a confidence level and can abstain. Presented as a drop-in replacement for Jev, with extensions for Chrome, Sheets, Excel and Claude Code.",
+   "usage": [
+    "Sort or classify documents at scale",
+    "Give an agent a fast, cheap referee"
+   ],
+   "offre": "1 billion free tokens, with no card or subscription. Then $0.042 per million input tokens, free output."
   },
   "bla-blind-llm-agents": {
    "_src": "8a86055f22",
@@ -2040,6 +2127,16 @@
    ],
    "offre": "Free and unlimited according to the publisher."
   },
+  "bug-hunt-bench": {
+   "_src": "bb97f8292c",
+   "accroche": "Which model finds and fixes the most bugs? 105 bugs hidden in two real projects",
+   "description": "Independent leaderboard by Paweł Huryn: each model gets the same prompt on two real repositories, and a judge grades the fixes without knowing who made them. The table also shows time and cost. As of December 22, 2026, GPT-6.3 Astra (64.7) and Opus 5.6 (64.3) are almost tied, but Astra costs $27 versus $216.",
+   "usage": [
+    "Choose a coding model on value for money",
+    "Compare effort levels of the same model"
+   ],
+   "offre": "Free, raw data published."
+  },
   "buildaicurrent-credits-de-calcul-ia": {
    "_src": "1cbe6156ed",
    "nom": "buildaicurrent (AI compute credits)",
@@ -2085,6 +2182,19 @@
    "usage": [
     "Deploy agents on BytePlus infrastructure",
     "Host an agent with other BytePlus services"
+   ]
+  },
+  "c-3d-styles": {
+   "_src": "b2e588f8bb",
+   "accroche": "630 3D animation styles written in C++ by agents, each with its code",
+   "description": "Library of short films made entirely of code: each style comes with a six-second film, a recipe for the look and the C++ that produced it. Since the scene is code, you can change one movement without redoing the rest. The repository also holds 16 longer films.",
+   "usage": [
+    "Pick a style, then ask an agent to adapt it to your scene",
+    "Make an animated video without generation credits"
+   ],
+   "offre": "Free, MIT license.",
+   "liens": [
+    "Browse all styles"
    ]
   },
   "caddy": {
@@ -2646,6 +2756,16 @@
     "Code with Claude Code on the same subscription"
    ]
   },
+  "claude-quickstarts": {
+   "_src": "4ccf0eda42",
+   "accroche": "Anthropic's official projects to copy for starting an app or agent with the Claude API",
+   "description": "Collection of complete, deployable examples: customer service agent, financial data analyst, Slack and Linear bots, scheduled Sentry alert triage, daily Slack and GitHub digest. A good starting point when you prefer reading working code over documentation.",
+   "usage": [
+    "Start from a working agent instead of a blank page",
+    "Deploy a daily Slack and GitHub digest"
+   ],
+   "offre": "Free code, MIT license. Claude API usage is paid."
+  },
   "claude-security": {
    "_src": "d1473041d6",
    "accroche": "Anthropic security agent acting as an ethical hacker",
@@ -2675,6 +2795,17 @@
     "Track usage across several plans"
    ],
    "offre": "Free, open source (MIT)."
+  },
+  "claude-usage-double-pour-les-fetes-2026": {
+   "_src": "5d48bedec1",
+   "accroche": "Claude plan limits count half as much until January 3, 2027",
+   "description": "Automatic offer for Pro, Max, Ultra, Team and seat-based Enterprise plans, if the account existed before December 21, 2026. What you use counts half as much toward the five-hour limit and the weekly limit, on web, mobile and Claude Code. The API and credits are not included.",
+   "usage": [
+    "Move a big project forward in Claude Code during the holidays",
+    "Try Opus 5.6 without using up your quota"
+   ],
+   "offre": "From December 21, 2026 to January 3, 2027, with nothing to do. Plans started before December 21 also get one limit reset, to use by December 24 in Settings > Usage.",
+   "nom": "Claude: double usage for the 2026 holidays"
   },
   "claude-usage-tracker": {
    "_src": "af90a5574d",
@@ -3128,6 +3259,17 @@
     "Generate images and videos locally with open models",
     "Participate in Higgsfield open source challenge"
    ]
+  },
+  "comment-l-equipe-de-claude-code-utilise-les-artefacts": {
+   "_src": "d09a60ab85",
+   "accroche": "Which pages to keep up to date and which to discard, with Anthropic's examples",
+   "description": "Article from December 16, 2026 that separates two kinds of artifacts: ephemeral ones, like a meeting brief, and living ones, like a project tracker the team keeps reopening. The latter need an owner and a routine that updates the page. Practical tip: save an artifact's prompt before discarding it. 9-minute read.",
+   "usage": [
+    "Decide whether a page is worth maintaining",
+    "Create a project tracker that updates itself"
+   ],
+   "offre": "Free to read.",
+   "nom": "How the Claude Code team uses artifacts"
   },
   "comment-les-ingenieurs-d-anthropic-promptent-claude-code": {
    "_src": "d0de4d80f7",
@@ -3646,13 +3788,13 @@
    "offre": "Students (GitHub Student Pack): free Team plan while you study (unlimited members and projects, machines up to 5 GB of RAM and 2 vCPU, premium integrations, 30-day history)."
   },
   "deepseek-api": {
-   "_src": "d707fb09e3",
+   "_src": "3a2a072b52",
    "accroche": "DeepSeek's official API for using its models, billed per token",
-   "description": "DeepSeek's official API for using its models in an agent or script. It is billed per token consumed. Rates around $0.14 to $0.28 per million tokens for DeepSeek V4 Flash.",
-   "offre": "DeepSeek V4 Flash ~$0.14 / $0.28 per million tokens.",
+   "description": "DeepSeek's official API for using its models in an agent or script, billed per token consumed. The name \"deepseek-flash\" now points to DeepSeek V4.1 Flash of December 14, 2026, which calls several tools in parallel and finishes agent tasks faster; it also reads images. Compatible with the OpenAI and Anthropic formats.",
+   "offre": "DeepSeek V4.1 Flash: $0.15 input and $0.60 output per million tokens off-peak, double at peak hours (01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays).",
    "usage": [
-    "Connect DeepSeek V4 Flash to an agent or script",
-    "Pay only for the tokens actually consumed"
+    "Connect DeepSeek V4.1 Flash to an agent or script",
+    "Run big jobs off-peak to pay half"
    ]
   },
   "deepseek-chat": {
@@ -3664,6 +3806,16 @@
     "Use a reasoning model for free",
     "Compare with paid assistants"
    ]
+  },
+  "deepseek-v4-1-flash-1214-uncensored-atomic-chat": {
+   "_src": "e73b7abd14",
+   "accroche": "DeepSeek V4.1 Flash without refusals, usable with 12 GB of graphics memory",
+   "description": "Modified version of the December 14 DeepSeek V4.1 Flash that no longer refuses to answer: the Atomic Chat team claims refusals went from 100% to 0%, with 90% of the original quality. It runs with 12 GB of graphics memory and 64 GB of RAM, leaving a 110 GB table on the SSD. No guardrails: you remain responsible for its use, and it is better not to give it access to the machine.",
+   "usage": [
+    "Try a large model without refusals on a gaming PC",
+    "Study the effect of removing refusals on quality"
+   ],
+   "offre": "Free, open weights (MIT)."
   },
   "deepseek-v4-poids-ouverts": {
    "_src": "78af7c279a",
@@ -3931,6 +4083,16 @@
     "Verify the coupon is still available",
     "Test DeepSeek V4.1 Flash without budget commitment"
    ]
+  },
+  "done-alta": {
+   "_src": "d8d280ff1a",
+   "accroche": "Sales assistant by messaging that prepares meetings and writes follow-ups",
+   "description": "Alta's assistant that you reach through iMessage, WhatsApp, Slack or Teams. It prepares a brief before each call, writes the recap and the follow-up in your style, and flags deals going quiet. It reads exchanges with customers: only use it with your company's approval.",
+   "usage": [
+    "Send a follow-up right after a sales call",
+    "Get a brief before every meeting"
+   ],
+   "offre": "Price not shown, on quote."
   },
   "doppler": {
    "_src": "2e71190cfb",
@@ -4349,10 +4511,10 @@
    ]
   },
   "factory-droids": {
-   "_src": "eb54778c91",
+   "_src": "40954927a3",
    "accroche": "Droids, Factory's code agents for teams",
-   "description": "Factory sells its code agents, the Droids, to software teams: background cloud and local agents, CLI, web and SDK.",
-   "offre": "Free tier and Pro at $20/month according to docs; other prices vary by source.",
+   "description": "Factory sells its code agents, the Droids, to software teams: background cloud and local agents, CLI, web and SDK. Individual developers can now use it for free with an AI plan they already have.",
+   "offre": "Free for individuals who bring their own AI: sign in with ChatGPT, GitHub Copilot, OpenRouter or Vercel, or use your own keys. Paid plans from $20/month.",
    "usage": [
     "Run agents in the background on a team codebase",
     "Integrate agents into your tools via the SDK"
@@ -4792,6 +4954,16 @@
     "Schedule heavy tasks during free slots"
    ]
   },
+  "freefounderkit": {
+   "_src": "ce402a4905",
+   "accroche": "148 free browser tools to start a project, with no account",
+   "description": "Business name, logo, business card, price and margin calculators, one-page business plan: 60 tools for founders, and 88 everyday tools for PDFs, images and text. Everything happens in the browser, nothing is uploaded.",
+   "usage": [
+    "Work out a selling price and a margin",
+    "Merge a PDF without sending it to a server"
+   ],
+   "offre": "Free, no sign-up."
+  },
   "freeinference-org-harvard": {
    "_src": "7308d3f30a",
    "accroche": "Free Harvard-affiliated service providing access to multiple models",
@@ -4888,6 +5060,20 @@
     "Integrate an agent into your own app"
    ],
    "offre": "Free and open source (Apache 2.0)."
+  },
+  "fxbot": {
+   "_src": "6f99f56d60",
+   "accroche": "Personal assistants to host at home, with the model of your choice and a mobile app",
+   "description": "Open source assistants that chat, remember, work on their own computer and run scheduled tasks. You sign in with ChatGPT, Grok or OpenRouter, use a Claude or Gemini key, or a local model through Ollama or LM Studio. Chats, files and keys stay on your machine. A tutorial shows how to run them on Cerebras.",
+   "usage": [
+    "Have a private assistant reachable from your phone",
+    "Schedule routines on a local model"
+   ],
+   "offre": "Free, open source (Apache-2.0). Mac, Linux and Windows.",
+   "liens": [
+    "GitHub repository",
+    "Cerebras tutorial"
+   ]
   },
   "fzf": {
    "_src": "d2b9e9df23",
@@ -6160,6 +6346,16 @@
     "Speed up a web collection tool"
    ]
   },
+  "holo4-h-company": {
+   "_src": "57c61c507d",
+   "accroche": "French open-weight models made for controlling a computer",
+   "description": "Family of models from H Company, in Paris, trained to see a screen and click in the right place. It comes as a dense 27B and a 35B-A3B. It is the model behind HoloPrime, a Skydive-style voice demo claiming a first click in 0.65 seconds; HoloPrime's code is not published. Weights under the CC BY-NC 4.0 license, so no commercial use.",
+   "usage": [
+    "Build a computer-use agent that runs at home",
+    "Try a European alternative to closed models"
+   ],
+   "offre": "Free weights for non-commercial use; paid API from H Company."
+  },
   "homebrew": {
    "_src": "a6fa233953",
    "accroche": "Installs and updates software and CLI tools on macOS",
@@ -6562,13 +6758,13 @@
    ]
   },
   "infron": {
-   "_src": "305b933231",
-   "accroche": "Free access to DeepSeek V4.1 Flash with a daily request quota",
-   "description": "Free access to DeepSeek V4.1 Flash with a daily quota of 1,000 requests. It lets you send requests to this model and prototype an AI app without API fees.",
-   "offre": "1,000 requests/day.",
+   "_src": "bce8d5890e",
+   "accroche": "Model router with a few free models and a daily request quota",
+   "description": "Platform that routes requests to the available providers. Its models marked \":free\", such as DeepSeek V4.1 Flash or Qwen3.8 27B, cost nothing per token, with a quota of 1,000 requests per day, but you must first top up the account. The free list changes often.",
+   "offre": "1,000 free requests/day on \":free\" models, once the balance reaches $5.",
    "usage": [
-    "Send up to 1,000 requests per day to DeepSeek V4.1 Flash",
-    "Prototype an AI app without API fees"
+    "Send up to 1,000 requests per day to a free model",
+    "Prototype an AI app almost without API fees"
    ]
   },
   "inkling-2-mini": {
@@ -7145,15 +7341,25 @@
    ]
   },
   "kling-ai": {
-   "_src": "c4f6034151",
+   "_src": "9bd03b261c",
    "accroche": "AI video generation from text or image with free credits",
-   "description": "Kling is an AI video generator from text or image, cited among the most used video tools in 2026. Its free offer gives daily credits; paid plans add more.",
-   "offre": "Free offer with daily credits (66 according to a secondary source); paid entry around $8 to $10/month according to secondary sources (prices not verified: official page is JavaScript-rendered).",
+   "description": "Kling is an AI video generator from text or image, cited among the most used video tools in 2026. Kling 4.5, in preview since December 14, 2026 for subscribers, makes up to 45 seconds in a single pass, with dialogue, music and sound effects, and follows long prompts better. An agent can use it through MCP or the command line.",
+   "offre": "Free offer with daily credits (66 according to a secondary source); paid entry around $8 to $10/month according to secondary sources. Kling 4.5 Preview is reserved for subscribers.",
    "usage": [
     "Create short clips for a publication",
     "Animate a product image or illustration",
     "Test multiple versions of a scene before filming"
    ]
+  },
+  "knowledge-work-plugins-anthropic": {
+   "_src": "e9320ac3f1",
+   "accroche": "Anthropic's official plugins sorted by job: sales, support, legal, finance",
+   "description": "Official repository of plugins for Claude Cowork, built for office work rather than code: sales, customer service, product, marketing, legal, finance and data. Each one bundles skills and commands you can adapt to your company.",
+   "usage": [
+    "Equip Claude Cowork for a specific job",
+    "Take inspiration from an official plugin to write your own"
+   ],
+   "offre": "Free, open source (Apache-2.0). Requires a Claude subscription."
   },
   "koyeb": {
    "_src": "c89043b772",
@@ -7376,6 +7582,16 @@
     "Find resources to learn a tech subject",
     "Supplement training with free content"
    ]
+  },
+  "learn-system-design-sysdojo": {
+   "_src": "51339a7393",
+   "accroche": "Learn system design by playing with simulators in the browser",
+   "description": "Free course with 30 lessons and 30 interactive labs: you send traffic to servers, fill a cache, add a node and watch what moves. Load balancing, caching, sharding, replication, queues and consensus. It also has 336 interview questions with sourced answers.",
+   "usage": [
+    "Prepare for a technical interview",
+    "Understand a cache or replication by watching it work"
+   ],
+   "offre": "Free."
   },
   "learn-to-cloud": {
    "_src": "2926f9810a",
@@ -7634,6 +7850,16 @@
     "Compare open and closed models without contamination"
    ]
   },
+  "liveterminal": {
+   "_src": "50a0d48b33",
+   "accroche": "Persistent cloud computer for coding agents, with power you change without a restart",
+   "description": "Private Linux server built to run coding agents: you add CPU or memory live, clone the machine to run several agents in parallel, and a vault keeps API keys. Recent service. The post announces a one-year free trial in exchange for a promotional message on X; the website itself shows a 1-month trial in eligible countries.",
+   "usage": [
+    "Leave a coding agent running with your computer closed",
+    "Clone a machine to try several approaches"
+   ],
+   "offre": "From $6.24 per month for 2 vCPUs, 4 GB of memory and 15 GB of disk, then extra by the second. Free 1-month trial in eligible countries."
+  },
   "llama-bench": {
    "_src": "b4d96f7dd6",
    "accroche": "llama.cpp tool measuring a model's speed in tokens per second",
@@ -7887,6 +8113,16 @@
     "Article"
    ]
   },
+  "loopy": {
+   "_src": "297050f88c",
+   "accroche": "Inference engine written in Rust, with no Python and a built-in web interface",
+   "description": "A single program to serve a GGUF model at home, with OpenAI- and Anthropic-compatible APIs and a web interface. The author measures 504.6 tokens per second on Qwen4-35B-A3B with an RTX 5090, or 2.51 times llama.cpp. CUDA and Metal are supported, AMD is not yet. One-person project, very recent.",
+   "usage": [
+    "Serve a fast local model on an NVIDIA card",
+    "Read the code of a complete inference engine in Rust"
+   ],
+   "offre": "Free, open source (MIT or Apache-2.0)."
+  },
   "lora-inkling-tweets-tinker": {
    "_src": "3102db9330",
    "nom": "Training an Inkling 2 Mini LoRA to write human-like tweets",
@@ -7898,6 +8134,17 @@
     "Use AI detectors as judges during training"
    ]
   },
+  "louer-une-machine-de-32-go-pour-ses-agents-le-comparatif": {
+   "_src": "1f21785411",
+   "accroche": "Where to rent a 32 GB virtual machine, based on about 70 replies received on X",
+   "description": "Summary by Tjaz Erzen, who was looking for a 32 GB machine for coding agents. Hetzner is the cheapest without a commitment, followed by Oracle Cloud and netcup; AWS, Google Cloud and Azure are very expensive. Nothing under about $40 per month without a 2-year commitment. Hetzner was sold out: a script shared in the replies watches for available machines. December 2026 prices.",
+   "usage": [
+    "Choose a host for agents that run continuously",
+    "Know what budget to plan for 32 GB of memory"
+   ],
+   "offre": "Free to read.",
+   "nom": "Renting a 32 GB machine for your agents: the comparison"
+  },
   "lovable": {
    "_src": "05ca2fd668",
    "accroche": "Creates a complete web application from a conversation, then evolves it",
@@ -7908,6 +8155,16 @@
     "Create a showcase site with form and database",
     "Evolve an existing application in natural language"
    ]
+  },
+  "loyal-6gb": {
+   "_src": "fb3d903486",
+   "accroche": "27-billion-parameter model shrunk to 6 GB, for an assistant on a laptop",
+   "description": "Ternary version of Qwen 3.8 27B: almost every weight is -1, 0 or +1, which gives a single 6.16 GB GGUF file, 8.7 times smaller than the original. The model keeps a 262K context, thinks before answering and calls tools. The vendor claims scores equal to or better than the original for following instructions. First version, still in training.",
+   "usage": [
+    "Run a private assistant on a 16 GB Mac",
+    "Call tools locally without a dedicated graphics card"
+   ],
+   "offre": "Free, open weights (Apache-2.0)."
   },
   "ltx": {
    "_src": "e663d24325",
@@ -8410,6 +8667,19 @@
     "Estimate the task size to entrust to an agent"
    ]
   },
+  "mexerica": {
+   "_src": "55d1c6cb9b",
+   "accroche": "Team of bots led by Berga, who splits the work inside a single chat",
+   "description": "Open source alternative to Grok Bot, mostly developed by one person in Brazil. You write to Berga, the main bot, who shares the request among specialized bots and brings their answers back to the same conversation. Scheduled routines, apps to connect, self-hosted server. Mac, Windows and Linux; mobile is announced. Still a very young project.",
+   "usage": [
+    "Hand a request to several bots without managing each one",
+    "Schedule a regular watch or summary"
+   ],
+   "offre": "Free, open source (Apache-2.0). You bring the model.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "mfranzon-render": {
    "_src": "c9ab393780",
    "accroche": "Tool for generating 3D models from text",
@@ -8640,6 +8910,21 @@
     "Serve an open model internally with vLLM or llama.cpp"
    ]
   },
+  "mistral-5-nano-et-flash-nemochonk": {
+   "_src": "9b75d57462",
+   "accroche": "Two open-weight models from Mistral and NVIDIA, one of which fits on a single card",
+   "description": "Released as a preview on December 17, 2026 and nicknamed NemoChonk. Nano has 95 billion parameters, 7 of them active, and runs on a single NVIDIA Hopper card; Flash has 422 billion, 24 of them active. 1M context, good claimed results in coding, agent tasks and cyber defense. Modified MIT license: a large company or a hosting provider must read the terms.",
+   "usage": [
+    "Run a powerful model on your own server",
+    "Replace an American API with a European option"
+   ],
+   "offre": "Weights to download from Hugging Face. API: Nano at $0.105 input and $0.30 output per million tokens, Flash at $0.21 and $0.60. Included in paid Mistral Vibe.",
+   "nom": "Mistral 5 Nano and Flash (NemoChonk)",
+   "liens": [
+    "Nano weights",
+    "Nano shrunk to 12.5 to 38 GB"
+   ]
+  },
   "mistral-ai-scientist-internship-2027": {
    "_src": "03619e5fc1",
    "nom": "Mistral: AI Scientist Internship 2027",
@@ -8732,6 +9017,19 @@
    "usage": [
     "Find how other apps design a screen or a flow",
     "Give an agent interface references over MCP"
+   ]
+  },
+  "mobile-dive-skydive-pour-ios": {
+   "_src": "f20037f0fb",
+   "accroche": "Unofficial iPhone app to control your phone by voice with Skydive, no Mac needed",
+   "description": "Open source project that brings Skydive, OpenAI's voice agent, to the iPhone: you talk, it sees the screen and taps for you. The latest version does everything on the phone, pairing included, whereas the first ones went through a Mac. A test version is distributed through TestFlight. Independent project, not affiliated with OpenAI.",
+   "usage": [
+    "Trigger an action in an iPhone app without touching the screen",
+    "Study how an agent can control iOS"
+   ],
+   "offre": "Free, MIT license, or test version through TestFlight.",
+   "liens": [
+    "Test version (TestFlight)"
    ]
   },
   "modal": {
@@ -8855,6 +9153,16 @@
     "Get sharp image on Retina display",
     "Stream from a PC equipped with Sunshine"
    ]
+  },
+  "moonstone": {
+   "_src": "a5c1239ed6",
+   "accroche": "Native iPhone, iPad and Mac apps for chatting with your OpenClaw and Hermes agents",
+   "description": "Client that connects directly to the OpenClaw or Hermes gateway you already run, with no Telegram bot in between. Pinned conversations, work-in-progress tracking and notifications in a real Apple app. Requires iOS 26 or macOS 27, and an agent already installed. In beta.",
+   "usage": [
+    "Talk to your Hermes agent from your iPhone without Telegram",
+    "Follow several agents in a polished Mac app"
+   ],
+   "offre": "Beta by sign-up; no price shown."
   },
   "motherduck": {
    "_src": "192b4b6d82",
@@ -9308,6 +9616,19 @@
     "Chroma Awards offer"
    ]
   },
+  "noca-nvidia-open-computer-agent": {
+   "_src": "0aea4aff5d",
+   "accroche": "NVIDIA's open source agent that drives desktop, browser and terminal from a sandbox",
+   "description": "Agent and command line tool from NVIDIA Labs to hand an AI the desktop, browser and terminal of a target machine. The agent runs in a sandbox separate from the machine it controls, with limited network access and credentials kept outside. The target can be a virtual machine or a real computer, and several can be followed from a single terminal.",
+   "usage": [
+    "Automate desktop software on an isolated virtual machine",
+    "Compare an open computer-use agent with Skydive"
+   ],
+   "offre": "Free, open source (Apache-2.0). You bring the model.",
+   "liens": [
+    "Documentation"
+   ]
+  },
   "node-js": {
    "_src": "c9bb891414",
    "accroche": "Runs JavaScript outside the browser on server or command line",
@@ -9500,6 +9821,19 @@
     "Optimize page conversion rates"
    ]
   },
+  "oh-my-hermes": {
+   "_src": "340ed31d2c",
+   "accroche": "Hermes Agent extension: parallel sub-agents, skills and memory, plus a desktop app",
+   "description": "Plugin that turns Hermes Agent into a team: a model chain per kind of work, sub-agents run in parallel, more than 150 skills and results checked before being accepted. The omher desktop app brings your Hermes bots and coding agents into one window. Mac, Windows and Linux.",
+   "usage": [
+    "Give Hermes a large goal and see it split among agents",
+    "Use Hermes without the terminal"
+   ],
+   "offre": "Free, MIT license.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
   "oh-my-openagent": {
    "_src": "93a96bd53e",
    "accroche": "OpenCode plugin that adds the Sisyphus orchestrator to coordinate agents",
@@ -9641,6 +9975,16 @@
     "Analyze local data without writing the script yourself",
     "Automatize repetitive tasks from the terminal"
    ]
+  },
+  "open-roles-crazyjobs": {
+   "_src": "b408968162",
+   "accroche": "Hand-picked jobs in AI: forward deployed engineers, software and marketing",
+   "description": "Page gathering positions at OpenAI, Anthropic, Cognition, Palantir, Databricks and others: 252 customer-facing engineer openings, 106 in software and 106 in marketing as of December 22, 2026. Some are in Paris, London or remote. A guide with 40 leads helps you find a remote job.",
+   "usage": [
+    "Spot a first job at an AI company",
+    "See which profiles the labs are hiring"
+   ],
+   "offre": "Free."
   },
   "open-source-mac-os-apps": {
    "_src": "f476aeb7a9",
@@ -9952,6 +10296,16 @@
     "Prepare your day from your calendar",
     "Follow news on a topic without reading everything"
    ]
+  },
+  "openkodo": {
+   "_src": "c71c528b68",
+   "accroche": "Subscription from $4.99 per month to plug several models into your coding agent",
+   "description": "A single key for Claude Code, Codex, Cursor and OpenCode, with DeepSeek, GLM, MiniMax, Claude and GPT models depending on the plan. Usage is counted at the providers' official price, with a cap per model and five-hour and one-week windows. The service says it keeps no data. Recent third-party reseller: keep it for public code, with no private data.",
+   "usage": [
+    "Use DeepSeek or GLM in Claude Code cheaply",
+    "Compare with Token Harbor before subscribing"
+   ],
+   "offre": "Lite at $4.99 per month with up to $60 of usage, Go at $9.90 ($120), Pro at $19.90 ($250, with GPT and Claude). Optional prepaid balance with no fee."
   },
   "openmausbot": {
    "_src": "4619c76ab9",
@@ -10310,6 +10664,16 @@
     "Fine-tune a model on your own images",
     "Version the data of a generation project"
    ]
+  },
+  "pack-of-pups-loyal": {
+   "_src": "c94bfb6404",
+   "accroche": "Qwen4 35B-A3B in a ternary version, 6.9 times lighter",
+   "description": "Mixture-of-experts model from Loyal AI, derived from Qwen4 35B-A3B: 256 small experts per layer, 8 of which work on each token. The weights take 11.6 GB, plus a 4.4 GB table that can stay on the SSD. Loyal claims 3.4 GB of active memory and 96% of the original performance on agent tasks. It can get dates and figures wrong: check them.",
+   "usage": [
+    "Run a mixture-of-experts model on a small computer",
+    "Compare a ternary version with a classic quantization"
+   ],
+   "offre": "Free, open weights (Apache-2.0)."
   },
   "paddleocr": {
    "_src": "c2756b8998",
@@ -10677,6 +11041,16 @@
     "Choose the personality that fits the product"
    ]
   },
+  "plubby": {
+   "_src": "698063d4ad",
+   "accroche": "Small browser companion that helps you focus and blocks tempting websites",
+   "description": "Extension for Chrome, Edge and Brave: an animated character, an adjustable Pomodoro timer and streaks to keep. The full version blocks chosen websites while you work; to reopen them for a while, you must solve a chess problem, take a typing test or review your Anki cards.",
+   "usage": [
+    "Review your Anki cards before opening a social network",
+    "Work in sessions with real breaks"
+   ],
+   "offre": "Free with timer and streaks. Lifetime full access for $5, with a 3-day trial and no card."
+  },
   "pnpm": {
    "_src": "0091ca2021",
    "accroche": "Node.js package manager that shares a store across all projects",
@@ -10730,6 +11104,16 @@
     "Compare mobile, tablet and desktop side by side"
    ],
    "offre": "Students (GitHub Student Pack): individual plan free for 1 year."
+  },
+  "polyroom": {
+   "_src": "e2e5432d69",
+   "accroche": "A shared room where Claude Code and Codex work together, with a task board",
+   "description": "Workspace that brings your agents (Claude Code, Codex, ChatGPT, Grok) and colleagues into the same conversation: one plans, the other codes, you review and decide in the same place. A board keeps tasks and decisions next to the discussion. Agents run on your own AI accounts.",
+   "usage": [
+    "Stop copy-pasting between Claude Code and Codex",
+    "Have one agent's work reviewed by another"
+   ],
+   "offre": "Free for up to 2 people and 3 agents, with 1,000 messages per month and 30 days of history. Team at $15 per person per month; optional cloud machine at $59 per month."
   },
   "ponytail": {
    "_src": "81cc7d824d",
@@ -11367,6 +11751,29 @@
     "Add a database to a project"
    ]
   },
+  "rakazo": {
+   "_src": "23755adeb3",
+   "accroche": "Open source alternative to Grok Bot: a team of bots that each have their own computer",
+   "description": "Each bot gets a job (inbox, sales, expenses, bug triage), works on its own computer and remembers what it learns. You choose the model and where the machines run: your own machine, Docker, InstaBox, E2B, Daytona and others. Popular on GitHub, with about 12,000 stars.",
+   "usage": [
+    "Have your inbox sorted overnight",
+    "Self-host a team of bots with the model of your choice"
+   ],
+   "offre": "Free when self-hosted. Hosted: $15 per month with your own model, 7-day trial; or Rakazo credits from $20 per month, with no markup on models.",
+   "liens": [
+    "GitHub repository"
+   ]
+  },
+  "rank-agents": {
+   "_src": "227fb12c4c",
+   "accroche": "Comparison table of 153 personal agents: models, memory, privacy and price",
+   "description": "Website that compares Grok Bot, Dots, Muse and their alternatives criterion by criterion: desktop app, mobile, built-in browser, sandbox, routines, memory, model choice, cost. It also ranks coding tools and sandboxes. Keep in mind that its author publishes Mexerica, one of the featured agents.",
+   "usage": [
+    "Choose a personal agent on precise criteria",
+    "Discover open alternatives to Grok Bot"
+   ],
+   "offre": "Free to browse."
+  },
   "rapid-mlx": {
    "_src": "7b1c460dab",
    "accroche": "OpenAI- and Anthropic-compatible MLX inference server, reliable for tool calls",
@@ -11398,6 +11805,16 @@
     "View clipboard history",
     "Install extensions from the Raycast Store"
    ]
+  },
+  "raycast-agents": {
+   "_src": "c823f53049",
+   "accroche": "Raycast's Mac app for using Claude Code and Codex in a single window",
+   "description": "New app, separate from the Raycast launcher, to code and do office work with agents. It connects to a Claude or ChatGPT subscription, or to an API key, and keeps threads, tools and shortcuts when you switch models. Threads stay on the Mac and prompts go straight to the AI provider. Gemini and Cursor are not supported yet.",
+   "usage": [
+    "Switch from Claude to ChatGPT without changing apps",
+    "Pick up your Claude Code and Codex projects in the same place"
+   ],
+   "offre": "Free for individuals with a Claude or ChatGPT subscription. Team features, in early access, will be paid."
   },
   "rea-reverse-engineer-anything": {
    "_src": "f9644ea0b3",
@@ -11564,6 +11981,17 @@
     "Host a demo that can wait for wake-up",
     "Deploy a website from a Git repository"
    ]
+  },
+  "repenser-les-bonnes-pratiques-de-claude-code": {
+   "_src": "478f0275f4",
+   "accroche": "Official guide: set up your project for long sessions rather than polishing prompts",
+   "description": "Article by Lydia Hallie, at Anthropic, published on December 16, 2026. The idea: models understand intent better, so the work moves to the setup. It covers removing unnecessary instructions, letting auto mode approve, denying what cannot be undone, using a sandbox and adding mandatory checks. A prompt to copy at the end sets everything up. 38-minute read.",
+   "usage": [
+    "Trim your CLAUDE.md and add real checks",
+    "Prepare a repository to let Claude run for several hours"
+   ],
+   "offre": "Free to read.",
+   "nom": "Rethinking Claude Code best practices"
   },
   "replicas": {
    "_src": "b021dc50bb",
@@ -11973,6 +12401,17 @@
    ],
    "offre": "Limited free courses. Students (GitHub Student Pack): 1 free month of full Pro access."
   },
+  "sdk-rust-d-anthropic": {
+   "_src": "c1f38a5e4c",
+   "accroche": "Official library for calling Claude from Rust, in public beta",
+   "description": "Anthropic releases its Rust client: it covers the full Messages API and managed agents (Claude Managed Agents). Install it with \"cargo add anthropic\". Still in beta: the interface may change.",
+   "usage": [
+    "Add Claude to a command line tool written in Rust",
+    "Run an Anthropic-managed agent from Rust"
+   ],
+   "offre": "Free, open source (Apache-2.0). API usage is paid.",
+   "nom": "Anthropic Rust SDK"
+  },
   "second-brain-guide-brucky": {
    "_src": "94b90765f6",
    "accroche": "Guide to give Claude lasting memory",
@@ -12195,6 +12634,16 @@
     "Keep the same skills across environments",
     "Update skills from a single location"
    ]
+  },
+  "slane": {
+   "_src": "ec4dda183c",
+   "accroche": "Mac cleaner that explains each item before removing it",
+   "description": "App that shows what fills the disk (system data, caches, old apps, cloud storage), says whether it is safe to remove, and moves everything to the Trash first. It also finds malware and what slows the Mac down. The scan stays on the computer.",
+   "usage": [
+    "Understand what \"System Data\" is hiding",
+    "Free up space without breaking an app"
+   ],
+   "offre": "Free 7-day trial, then a one-time purchase: $15 for 2 Macs or $49 for 5 Macs. macOS 14 or later."
   },
   "smixs-creative-director-skill": {
    "_src": "c6b80cbbc4",
@@ -12421,10 +12870,10 @@
    "offre": "Free, no account, open source (AGPL-3.0). About 1 MB, macOS 13 or later."
   },
   "subq-savant": {
-   "_src": "fe8b397905",
+   "_src": "7fda28e2bc",
    "accroche": "Model with a 4-million-token context, to read a whole repository at once",
-   "description": "Subquadratic's reasoning model, built on a \"subquadratic\" architecture rather than a classic transformer, with a 4-million-token context window. Designed to reason over large code repositories, long agent histories or hundreds of documents.",
-   "offre": "Announced at $0.10 per million input tokens and $0.50 per million output tokens, with no long-context surcharge, about 20 times cheaper than Sonnet according to the vendor. There is also SubQ Snap, a long-context decision model.",
+   "description": "Subquadratic's reasoning model, built on a \"subquadratic\" architecture rather than a classic transformer, with a 4-million-token context window. Designed to reason over large code repositories, long agent histories or hundreds of documents. Version 1.5, released on December 21, 2026, improves on coding and agent tasks; it is also available on OpenRouter, OpenCode and Vercel.",
+   "offre": "$0.10 per million input tokens and $0.50 output, with no long-context surcharge. Subscriptions at $50 per month (Explorer) and $100 (Adventurer), with unused credit carrying over. There is also SubQ Snap, a long-context decision model.",
    "usage": [
     "Analyze a whole code repository in a single request",
     "Query hundreds of documents without RAG chunking"
@@ -12472,6 +12921,16 @@
     "Run many agents in a very lightweight app",
     "Manage a fleet of agents as a team"
    ]
+  },
+  "superbot": {
+   "_src": "8f18483f0f",
+   "accroche": "EZO Labs' personal agent that refuses legitimate requests less often",
+   "description": "Agent that acts on the computer and runs scheduled tasks across all your devices: desktop app, mobile, command line, API or a simple MCP connection in the tool you already use. Its pitch is to block fewer legal questions: the vendor claims 6% wrongful refusals versus 48% for a standard frontier model. Illegal content remains forbidden.",
+   "usage": [
+    "Delegate tasks on your computer to an AI",
+    "Ask sensitive but legal questions without an automatic refusal"
+   ],
+   "offre": "Free: 3,500 credits per day, 10,000 per month at most, and 5 hours of cloud computer. Plus at $20 per month, Pro at $100, Max at $200."
   },
   "superintelligence-is-arriving-alexandr-wang": {
    "_src": "e33d9a2339",
@@ -12991,6 +13450,17 @@
     "Route a message to the right language without a cloud call"
    ]
   },
+  "toolbox-pour-mac": {
+   "_src": "67cf412d13",
+   "accroche": "102 small Mac tools in a single app, also usable by Claude, Cursor and Codex",
+   "description": "Native app that replaces about a hundred tool websites: compress a video, sign or redact a PDF, remove a background, transcribe, batch rename, free up space. Everything happens on the Mac, with no account and no upload. Version 2.0 adds an MCP server: an AI can run 36 of these tools on request. Also available on Windows.",
+   "usage": [
+    "Compress videos or merge PDFs without uploading them to a website",
+    "Ask Claude to process files locally"
+   ],
+   "offre": "One-time purchase from $19, refundable for 7 days. macOS 15 or later.",
+   "nom": "Toolbox for Mac"
+  },
   "toolhive": {
    "_src": "64fee11ef9",
    "accroche": "Stacklok tool that launches and manages MCP servers in containers",
@@ -13064,6 +13534,19 @@
    ],
    "liens": [
     "GitHub repo"
+   ]
+  },
+  "trendtrack": {
+   "_src": "61553d4ab1",
+   "accroche": "Spy on the ads and online stores that work",
+   "description": "E-commerce tool: store database with traffic and technologies, winning ads, competitor tracking. Trendtrack.tv, its latest addition, lets you scroll through ads like TikTok, with run time and spend. MCP access lets you query this data from Claude. The revenue figures shown are estimates.",
+   "usage": [
+    "Find ad ideas for a store",
+    "Follow a competitor's campaigns"
+   ],
+   "offre": "Starter at $34 per month, Pro at $62, Business at $111, billed yearly. Free start offered.",
+   "liens": [
+    "Trendtrack.tv"
    ]
   },
   "trentorch": {
@@ -13216,6 +13699,26 @@
    "liens": [
     "How Uber evaluates its agents (Arize)"
    ]
+  },
+  "ugc-hooks-composio": {
+   "_src": "af4ba133cf",
+   "accroche": "More than 1,000 short video hooks taken from 50 brands",
+   "description": "Collection of testimonial-style video hooks seen at ChatGPT, Claude, Cursor, Lovable, Replit and others. A button copies a prompt that has your agent choose the hook that suits your product; it installs Composio along the way, the service behind the page.",
+   "usage": [
+    "Find the first line of a product video",
+    "Study how AI brands grab attention"
+   ],
+   "offre": "Free to browse."
+  },
+  "ui-motion-shortlime": {
+   "_src": "77d4d9207e",
+   "accroche": "Free skill that teaches an agent to film its interface like a launch video",
+   "description": "Skill by Norwell, a French creator: the agent animates an app's screens (camera, clicks, transitions, counters) with its colors and font, then outputs an MP4 on the computer. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Mistral Vibe and others. You have to leave your email to receive the download.",
+   "usage": [
+    "Make an app's launch video without editing software",
+    "Show an animated interface on a landing page"
+   ],
+   "offre": "Free in exchange for an email address."
   },
   "ui-watermelon-sh": {
    "_src": "f8b146a0f6",
@@ -13580,6 +14083,16 @@
     "Test this decision maker on questions from your own domain"
    ]
   },
+  "vm-bridge": {
+   "_src": "e241078d59",
+   "accroche": "Runs T3 Code and OpenCode agents on cloud machines that sleep when idle",
+   "description": "You keep T3 Code or OpenCode on your computer, but agents work on virtual machines: they fall asleep when nothing is running and wake up on the next message or when a scheduled task is due. Works with InstaBox (a partner of the project), Daytona, E2B, Freestyle, Railway and others. Monthly budget with an alert, encrypted secrets. Self-hosted.",
+   "usage": [
+    "Run T3 Code agents with your computer closed",
+    "Pay for a cloud machine only while it works"
+   ],
+   "offre": "Free, MIT license. You only pay your machine provider."
+  },
   "voicestudio": {
    "_src": "924c2100bb",
    "accroche": "Local app for voice cloning, video dubbing, and transcription",
@@ -13620,6 +14133,16 @@
     "Entrust routine engineering work to agents in Slack",
     "Receive PRs with test videos"
    ]
+  },
+  "vovy": {
+   "_src": "b03c3aac15",
+   "accroche": "Voice assistant for Mac that follows the cursor, explains the screen and acts in apps",
+   "description": "You hold a shortcut, talk, and Vovy does the clicks in open apps; another mode only explains what is on screen. It never clicks Buy, Pay or Delete itself. It sees the screen when you call it: avoid it in front of private data.",
+   "usage": [
+    "Reply to an email by voice",
+    "Understand an error or a setting shown on screen"
+   ],
+   "offre": "100 free credits with no card, then Pro at $30 per month (500 credits) or Max at $100 (2,000 credits)."
   },
   "voyage-ai": {
    "_src": "ac6b5929c6",
@@ -13734,6 +14257,26 @@
     "Find a forgotten connector in your catalog",
     "Launch /which-skills when unsure about the tool"
    ]
+  },
+  "why-posts-go-viral-volume": {
+   "_src": "088717eb5b",
+   "accroche": "Data study of 105,000 posts to understand what goes viral",
+   "description": "Free page from Volume, an ad analysis tool: ideal length, when to mention the product, staging, account size, with comparisons between a flop and a hit from the same creator. The post talks about a \"leaked Instagram algorithm\", which is false: it is a statistical study made by a company that sells a tool.",
+   "usage": [
+    "Check a common belief before posting a video",
+    "Find the right length for a short video"
+   ],
+   "offre": "Free study with no account; the Volume tool is paid, from $49 per month."
+  },
+  "winfloat": {
+   "_src": "bf6090159c",
+   "accroche": "A Dynamic Island for Windows: music, timers, clipboard and coding agents",
+   "description": "Small bar at the top of the screen for Windows 10 and 11: live lyrics, clipboard history, timers, tasks, files to keep at hand and coding agent status. You pick your widgets and place them where you want.",
+   "usage": [
+    "See when a coding agent is done without switching windows",
+    "Keep music and a timer visible while working"
+   ],
+   "offre": "$10 one time for 2 PCs, updates included, refundable for 7 days."
   },
   "winkfold": {
    "_src": "0175c0fdb2",

@@ -1794,19 +1794,19 @@
    "Payant"
   ],
   "statut": "Noté",
-  "description": "API officielle de DeepSeek, qui permet d'utiliser ses modèles dans un agent ou dans un script. Elle est facturée au token consommé. Des tarifs autour de 0,14 $ à 0,28 $ par million de tokens pour DeepSeek V4 Flash.",
-  "offre": "DeepSeek V4 Flash ~0,14 $ / 0,28 $ par million de tokens.",
+  "description": "API officielle de DeepSeek, qui permet d'utiliser ses modèles dans un agent ou dans un script, facturée au token consommé. Le nom « deepseek-flash » pointe désormais vers DeepSeek V4.1 Flash du 14 décembre 2026, qui appelle plusieurs outils en parallèle et termine plus vite les tâches d'agent ; il lit aussi les images. Compatible avec les formats OpenAI et Anthropic.",
+  "offre": "DeepSeek V4.1 Flash : 0,15 $ en entrée et 0,60 $ en sortie par million de tokens en heures creuses, le double en heures pleines (01:00 à 04:00 et 06:00 à 10:00 UTC en semaine).",
   "licence": "",
   "tags": [
    "api"
   ],
   "source": "Documents et fil",
-  "post": "",
+  "post": "https://x.com/deepseek_ai/status/2132452693746864478",
   "slug": "deepseek-api",
   "accroche": "API officielle de DeepSeek pour utiliser ses modèles, facturés au token",
   "usage": [
-   "Brancher DeepSeek V4 Flash dans un agent ou un script",
-   "Payer seulement les tokens réellement consommés"
+   "Brancher DeepSeek V4.1 Flash dans un agent ou un script",
+   "Lancer les gros travaux en heures creuses pour payer moitié prix"
   ],
   "coeur": false,
   "lot": 1
@@ -11601,11 +11601,11 @@
   "theme": "Accès API gratuits et quotas",
   "url": "https://infron.ai",
   "tarif": [
-   "Gratuit"
+   "Freemium"
   ],
   "statut": "Noté",
-  "description": "Accès gratuit à DeepSeek V4.1 Flash, avec un quota quotidien de 1 000 requêtes. Il permet d'envoyer des requêtes à ce modèle et de prototyper une appli IA sans frais d'API.",
-  "offre": "1 000 requêtes/jour.",
+  "description": "Plateforme qui envoie les requêtes vers les fournisseurs disponibles. Ses modèles marqués « :free », comme DeepSeek V4.1 Flash ou Qwen3.8 27B, ne coûtent rien par token, avec un quota de 1 000 requêtes par jour, mais il faut d'abord recharger son compte. La liste gratuite change souvent.",
+  "offre": "1 000 requêtes gratuites/jour sur les modèles « :free », dès que le solde atteint 5 $.",
   "licence": "",
   "tags": [
    "api",
@@ -11614,10 +11614,10 @@
   "source": "Signets X",
   "post": "https://x.com/pengsonal/status/2113879225644273717",
   "slug": "infron",
-  "accroche": "Accès gratuit à DeepSeek V4.1 Flash avec un quota quotidien de requêtes",
+  "accroche": "Routeur de modèles avec quelques modèles gratuits et un quota quotidien de requêtes",
   "usage": [
-   "Envoyer jusqu'à 1 000 requêtes par jour à DeepSeek V4.1 Flash",
-   "Prototyper une appli IA sans frais d'API"
+   "Envoyer jusqu'à 1 000 requêtes par jour à un modèle gratuit",
+   "Prototyper une appli IA presque sans frais d'API"
   ],
   "coeur": false,
   "lot": 1
@@ -22755,8 +22755,8 @@
    "Freemium"
   ],
   "statut": "Noté",
-  "description": "Factory vend ses agents de code, les Droids, aux équipes logicielles : agents d'arrière-plan cloud et locaux, CLI, web et SDK.",
-  "offre": "Offre gratuite et Pro à 20 $/mois selon la doc ; les autres tarifs varient selon les sources.",
+  "description": "Factory vend ses agents de code, les Droids, aux équipes logicielles : agents d'arrière-plan cloud et locaux, CLI, web et SDK. Un développeur seul peut maintenant l'utiliser gratuitement avec un abonnement d'IA qu'il a déjà.",
+  "offre": "Gratuit pour un particulier qui apporte son IA : connexion avec ChatGPT, GitHub Copilot, OpenRouter ou Vercel, ou ses propres clés. Formules payantes dès 20 $/mois.",
   "licence": "",
   "tags": [
    "agent",
@@ -22764,7 +22764,7 @@
    "cli"
   ],
   "source": "Signets X",
-  "post": "https://x.com/mattgapp/status/2126899169080361141",
+  "post": "https://x.com/factory/status/2130710180958765405",
   "coeur": false,
   "accroche": "Les Droids, agents de code de Factory pour les équipes",
   "usage": [
@@ -25983,8 +25983,8 @@
    "Freemium"
   ],
   "statut": "Noté",
-  "description": "Kling est un générateur de vidéos par IA à partir de texte ou d'image, cité parmi les outils vidéo les plus utilisés en 2026. Son offre gratuite donne des crédits quotidiens ; les formules payantes en ajoutent davantage.",
-  "offre": "Offre gratuite avec crédits quotidiens (66 selon une source secondaire) ; entrée payante autour de 8 à 10 $/mois selon des sources secondaires (tarifs non vérifiés : la page officielle est rendue en JavaScript)",
+  "description": "Kling est un générateur de vidéos par IA à partir de texte ou d'image, cité parmi les outils vidéo les plus utilisés en 2026. Kling 4.5, en préversion depuis le 14 décembre 2026 pour les abonnés, fait jusqu'à 45 secondes en une seule fois, avec dialogues, musique et bruitages, et suit mieux les longues consignes. Un agent peut s'en servir par MCP ou en ligne de commande.",
+  "offre": "Offre gratuite avec crédits quotidiens (66 selon une source secondaire) ; entrée payante autour de 8 à 10 $/mois selon des sources secondaires. Kling 4.5 Preview est réservé aux abonnés.",
   "licence": "",
   "tags": [
    "vidéo",
@@ -25992,7 +25992,7 @@
    "image vers vidéo"
   ],
   "source": "Recherche des incontournables",
-  "post": "",
+  "post": "https://x.com/0xbisc/status/2132077891601231922",
   "slug": "kling-ai",
   "accroche": "Génération de vidéos par IA à partir de texte ou d'image, avec crédits gratuits",
   "usage": [
@@ -26001,7 +26001,10 @@
    "Tester plusieurs versions d'une scène avant un tournage"
   ],
   "coeur": false,
-  "lot": 13
+  "lot": 13,
+  "integrations": [
+   "mcp"
+  ]
  },
  {
   "nom": "Vercel",
@@ -28374,8 +28377,8 @@
    "Payant"
   ],
   "statut": "Noté",
-  "description": "Modèle de raisonnement de Subquadratic, sur une architecture « sous-quadratique » plutôt qu'un transformeur classique, avec une fenêtre de contexte de 4 millions de tokens. Pensé pour raisonner sur de gros dépôts de code, de longs historiques d'agent ou des centaines de documents.",
-  "offre": "Annoncé à 0,10 $ par million de tokens en entrée et 0,50 $ en sortie, sans surcoût pour le contexte long, soit environ 20 fois moins cher que Sonnet selon l'éditeur. Existe aussi SubQ Snap, un modèle de décision à contexte long.",
+  "description": "Modèle de raisonnement de Subquadratic, sur une architecture « sous-quadratique » plutôt qu'un transformeur classique, avec une fenêtre de contexte de 4 millions de tokens. Pensé pour raisonner sur de gros dépôts de code, de longs historiques d'agent ou des centaines de documents. La version 1.5, sortie le 21 décembre 2026, progresse en code et en tâches d'agent ; elle est aussi sur OpenRouter, OpenCode et Vercel.",
+  "offre": "0,10 $ par million de tokens en entrée et 0,50 $ en sortie, sans surcoût pour le contexte long. Abonnements à 50 $ par mois (Explorer) et 100 $ (Adventurer), dont le crédit non utilisé est reporté. Existe aussi SubQ Snap, un modèle de décision à contexte long.",
   "licence": "",
   "tags": [
    "contexte long",
@@ -28383,7 +28386,7 @@
    "modèle"
   ],
   "source": "Signets X",
-  "post": "https://x.com/alex_whedon/status/2128158992551587996",
+  "post": "https://x.com/alex_whedon/status/2135077486895731073",
   "slug": "subq-savant",
   "accroche": "Modèle à 4 millions de tokens de contexte, pour lire un dépôt entier d'un coup",
   "usage": [
@@ -35838,5 +35841,1486 @@
   "slug": "kilo-desktop-kilo-by-anaconda",
   "coeur": false,
   "lot": 20
+ },
+ {
+  "nom": "Mobile Dive (Skydive pour iOS)",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://github.com/PallavAg/mobile-dive",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/pallavmac/status/2135160371736670487",
+  "licence": "MIT",
+  "tags": [
+   "ios",
+   "voix",
+   "computer use"
+  ],
+  "accroche": "Appli iPhone non officielle pour piloter son téléphone à la voix avec Skydive, sans Mac",
+  "description": "Projet open source qui apporte Skydive, l'agent vocal d'OpenAI, sur iPhone : on parle, il voit l'écran et touche à notre place. La dernière version fait tout sur le téléphone, appairage compris, alors que les premières passaient par un Mac. Une version d'essai est distribuée par TestFlight. Projet indépendant, sans lien avec OpenAI.",
+  "usage": [
+   "Lancer une action dans une appli iPhone sans toucher l'écran",
+   "Étudier comment un agent peut contrôler iOS"
+  ],
+  "offre": "Gratuit, licence MIT, ou version d'essai par TestFlight.",
+  "liens": [
+   {
+    "label": "Version d'essai (TestFlight)",
+    "url": "https://testflight.apple.com/join/v1aUvTQM"
+   }
+  ],
+  "slug": "mobile-dive-skydive-pour-ios",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "AgentWeb",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://www.agentweb.us",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/Andrey__HQ/status/2135087949939450285",
+  "licence": "",
+  "tags": [
+   "agent",
+   "web",
+   "mcp"
+  ],
+  "accroche": "Actions fiables pour agents sur des sites avec connexion, comme LinkedIn et Amazon",
+  "description": "Service qui donne à un agent des actions prêtes à l'emploi sur de vrais sites où il faut être connecté, au lieu de le laisser cliquer au hasard dans un navigateur. Il gère la double authentification et les protections anti-robots, et renvoie un reçu vérifié pour chaque tâche. Les bancs d'essai publiés viennent de l'éditeur. Attention : l'agent agit avec tes comptes, et certains sites interdisent l'automatisation.",
+  "usage": [
+   "Faire remplir un panier ou envoyer un message par un agent",
+   "Remplacer un navigateur piloté trop lent ou peu fiable"
+  ],
+  "offre": "1 000 actions gratuites, une seule fois et sans carte, puis 0,10 $ par action réussie sur solde prépayé. Les actions ratées sont remboursées.",
+  "integrations": [
+   "skill",
+   "mcp"
+  ],
+  "slug": "agentweb",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "NOCA (NVIDIA Open Computer Agent)",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/slash1sol/status/2134791310532096074",
+  "licence": "Apache-2.0",
+  "tags": [
+   "computer use",
+   "sandbox",
+   "cli"
+  ],
+  "accroche": "Agent open source de NVIDIA qui pilote bureau, navigateur et terminal depuis un bac à sable",
+  "description": "Agent et ligne de commande de NVIDIA Labs pour confier à une IA le bureau, le navigateur et le terminal d'une machine cible. L'agent tourne dans un bac à sable séparé de la machine qu'il contrôle, avec un accès réseau limité et des identifiants qui restent en dehors. La cible peut être une machine virtuelle ou un ordinateur réel, et on peut en suivre plusieurs depuis un seul terminal.",
+  "usage": [
+   "Automatiser un logiciel de bureau sur une machine virtuelle isolée",
+   "Comparer un agent de pilotage d'écran ouvert à Skydive"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0). Le modèle utilisé est à fournir.",
+  "liens": [
+   {
+    "label": "Documentation",
+    "url": "https://docs.nvidia.com/noca/docs/overview"
+   }
+  ],
+  "slug": "noca-nvidia-open-computer-agent",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Holo4 (H Company)",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://huggingface.co/Hcompany/Holo4-27B",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/mathieuas/status/2134213000714236095",
+  "licence": "CC-BY-NC-4.0",
+  "tags": [
+   "computer use",
+   "modèle ouvert",
+   "europe"
+  ],
+  "accroche": "Modèles français à poids ouverts, faits pour piloter un ordinateur",
+  "description": "Famille de modèles de H Company, à Paris, entraînés pour voir un écran et cliquer au bon endroit. Elle existe en 27B dense et en 35B-A3B. C'est le modèle derrière HoloPrime, une démo vocale façon Skydive qui annonce un premier clic en 0,65 seconde ; le code de HoloPrime n'est pas publié. Poids sous licence CC BY-NC 4.0, donc pas d'usage commercial.",
+  "usage": [
+   "Construire un agent de pilotage d'écran qui tourne chez soi",
+   "Tester une alternative européenne aux modèles fermés"
+  ],
+  "offre": "Poids gratuits pour un usage non commercial ; API payante chez H Company.",
+  "slug": "holo4-h-company",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Toolbox pour Mac",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://mactoolbox.app",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/nerdynikhil/status/2120957483120570853",
+  "licence": "",
+  "tags": [
+   "mac",
+   "outils",
+   "mcp"
+  ],
+  "accroche": "102 petits outils Mac dans une seule appli, utilisables aussi par Claude, Cursor et Codex",
+  "description": "Appli native qui remplace une centaine de sites d'outils : compresser une vidéo, signer ou caviarder un PDF, enlever un arrière-plan, transcrire, renommer par lots, libérer de la place. Tout se fait sur le Mac, sans compte ni envoi de fichier. La version 2.0 ajoute un serveur MCP : une IA peut lancer 36 de ces outils à la demande. Existe aussi sous Windows.",
+  "usage": [
+   "Compresser des vidéos ou fusionner des PDF sans les envoyer sur un site",
+   "Demander à Claude de traiter des fichiers en local"
+  ],
+  "offre": "Achat unique à partir de 19 $, remboursable pendant 7 jours. macOS 15 ou plus récent.",
+  "integrations": [
+   "mcp"
+  ],
+  "slug": "toolbox-pour-mac",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "C++ 3D Styles",
+  "theme": "Image, vidéo et motion par IA",
+  "url": "https://github.com/petergpt/cpp-3d-styles",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/mizorebs/status/2135011554198425982",
+  "licence": "MIT",
+  "tags": [
+   "3d",
+   "animation",
+   "inspiration"
+  ],
+  "accroche": "630 styles d'animation 3D écrits en C++ par des agents, avec le code de chacun",
+  "description": "Bibliothèque de films courts entièrement programmés : chaque style vient avec un film de six secondes, une recette du rendu et le code C++ qui l'a produit. Comme la scène est du code, on peut changer un mouvement sans refaire le reste. Le dépôt contient aussi 16 films plus longs.",
+  "usage": [
+   "Choisir un style puis demander à un agent de l'adapter à sa scène",
+   "Faire une vidéo d'animation sans crédits de génération"
+  ],
+  "offre": "Gratuit, licence MIT.",
+  "liens": [
+   {
+    "label": "Voir tous les styles",
+    "url": "https://cpp-3d-styles.petergostev.chatgpt.site/"
+   }
+  ],
+  "slug": "c-3d-styles",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "LiveTerminal",
+  "theme": "Hébergement, VPS et PaaS",
+  "url": "https://liveterminal.ai",
+  "tarif": [
+   "Payant",
+   "Essai"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/liveterminalai/status/2134694672312205573",
+  "licence": "",
+  "tags": [
+   "vps",
+   "cloud",
+   "agent"
+  ],
+  "accroche": "Ordinateur cloud permanent pour agents de code, dont on change la puissance sans redémarrer",
+  "description": "Serveur Linux privé pensé pour faire tourner des agents de code : on ajoute du processeur ou de la mémoire à chaud, on clone la machine pour lancer plusieurs agents en parallèle, et un coffre garde les clés d'API. Service récent. Le post annonce un an d'essai gratuit contre un message publicitaire sur X ; le site, lui, affiche 1 mois d'essai dans les pays éligibles.",
+  "usage": [
+   "Laisser tourner un agent de code ordinateur fermé",
+   "Cloner une machine pour essayer plusieurs pistes"
+  ],
+  "offre": "À partir de 6,24 $ par mois pour 2 vCPU, 4 Go de mémoire et 15 Go de disque, puis supplément à la seconde. Essai gratuit de 1 mois dans les pays éligibles.",
+  "slug": "liveterminal",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "polyroom",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://polyroom.ai/en/",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/RodrigoLemela/status/2134439046298345735",
+  "licence": "",
+  "tags": [
+   "équipe",
+   "agent",
+   "multi-agents"
+  ],
+  "accroche": "Un salon partagé où Claude Code et Codex travaillent ensemble, avec tableau de tâches",
+  "description": "Espace de travail où l'on réunit ses agents (Claude Code, Codex, ChatGPT, Grok) et ses collègues dans la même conversation : l'un planifie, l'autre code, on relit et on décide au même endroit. Un tableau garde les tâches et les décisions à côté des échanges. Les agents tournent sur tes propres comptes d'IA.",
+  "usage": [
+   "Arrêter de copier-coller entre Claude Code et Codex",
+   "Faire relire le travail d'un agent par un autre"
+  ],
+  "offre": "Gratuit jusqu'à 2 personnes et 3 agents, avec 1 000 messages par mois et 30 jours d'historique. Team à 15 $ par personne et par mois ; machine cloud en option à 59 $ par mois.",
+  "slug": "polyroom",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Mexerica",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://www.mexerica.app",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/Ga_Vasques/status/2134359813777965433",
+  "licence": "Apache-2.0",
+  "tags": [
+   "agent personnel",
+   "équipe",
+   "bureau"
+  ],
+  "accroche": "Équipe de bots menée par Berga, qui répartit le travail dans une seule discussion",
+  "description": "Alternative open source à Grok Bot, développée surtout par une seule personne au Brésil. On écrit à Berga, le bot principal, qui partage la demande entre des bots spécialisés et rapporte leurs réponses dans la même conversation. Routines programmées, applis à connecter, serveur à héberger soi-même. Mac, Windows et Linux ; le mobile est annoncé. Projet encore très jeune.",
+  "usage": [
+   "Confier une demande à plusieurs bots sans les gérer un par un",
+   "Programmer une veille ou un résumé régulier"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0). Le modèle utilisé est à fournir.",
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/guilherme-vasques-ltda/mexerica-power"
+   }
+  ],
+  "slug": "mexerica",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Rank Agents",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://rankagents.app/explore",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/Ga_Vasques/status/2134359813777965433",
+  "licence": "",
+  "tags": [
+   "comparatif",
+   "agent personnel",
+   "annuaire"
+  ],
+  "accroche": "Tableau comparatif de 153 agents personnels : modèles, mémoire, vie privée et prix",
+  "description": "Site qui compare Grok Bot, Dots, Muse et leurs alternatives critère par critère : appli de bureau, mobile, navigateur intégré, bac à sable, routines, mémoire, choix du modèle, coût. Il classe aussi des outils de code et des bacs à sable. À lire en sachant que son auteur édite Mexerica, l'un des agents mis en avant.",
+  "usage": [
+   "Choisir un agent personnel selon des critères précis",
+   "Découvrir les alternatives ouvertes à Grok Bot"
+  ],
+  "offre": "Consultation gratuite.",
+  "annuaire": true,
+  "slug": "rank-agents",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "superbot",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://superbot.gg",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/EzoLabsInc/status/2134378525989744922",
+  "licence": "",
+  "tags": [
+   "agent personnel",
+   "computer use",
+   "multi-modèles"
+  ],
+  "accroche": "Agent personnel d'EZO Labs qui refuse moins souvent les demandes légitimes",
+  "description": "Agent qui agit sur l'ordinateur et lance des tâches programmées sur tous tes appareils : appli de bureau, mobile, ligne de commande, API ou simple branchement MCP dans l'outil que tu utilises déjà. Son argument est de moins bloquer les questions légales : l'éditeur annonce 6 % de refus à tort contre 48 % pour un grand modèle classique. Le contenu illégal reste interdit.",
+  "usage": [
+   "Déléguer des tâches sur son ordinateur à une IA",
+   "Poser des questions sensibles mais légales sans refus automatique"
+  ],
+  "offre": "Gratuit : 3 500 crédits par jour, 10 000 par mois au plus, et 5 heures d'ordinateur cloud. Plus à 20 $ par mois, Pro à 100 $, Max à 200 $.",
+  "integrations": [
+   "mcp"
+  ],
+  "slug": "superbot",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Loyal 6GB",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/loyal/status/2133032083480355182",
+  "licence": "Apache-2.0",
+  "tags": [
+   "modèle local",
+   "quantification",
+   "gguf"
+  ],
+  "accroche": "Modèle de 27 milliards de paramètres réduit à 6 Go, pour un assistant sur ordinateur portable",
+  "description": "Version ternaire de Qwen 3.8 27B : presque chaque poids vaut -1, 0 ou +1, ce qui donne un seul fichier GGUF de 6,16 Go, 8,7 fois plus petit que l'original. Le modèle garde un contexte de 262K, réfléchit avant de répondre et appelle des outils. L'éditeur annonce des scores égaux ou meilleurs que l'original pour suivre des consignes. Première version, encore en entraînement.",
+  "usage": [
+   "Faire tourner un assistant privé sur un Mac de 16 Go",
+   "Appeler des outils en local sans carte graphique dédiée"
+  ],
+  "offre": "Gratuit, poids ouverts (Apache-2.0).",
+  "slug": "loyal-6gb",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Pack of Pups (Loyal)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/loyal/status/2134132554324390155",
+  "licence": "Apache-2.0",
+  "tags": [
+   "modèle local",
+   "moe",
+   "quantification"
+  ],
+  "accroche": "Qwen4 35B-A3B en version ternaire, 6,9 fois plus léger",
+  "description": "Modèle à experts de Loyal AI, tiré de Qwen4 35B-A3B : 256 petits experts par couche, dont 8 travaillent à chaque mot. Les poids font 11,6 Go, plus une table de 4,4 Go qui peut rester sur le SSD. Loyal annonce 3,4 Go de mémoire active et 96 % des performances d'origine sur les tâches d'agent. Il peut se tromper sur des dates et des chiffres : à vérifier.",
+  "usage": [
+   "Faire tourner un modèle à experts sur un petit ordinateur",
+   "Comparer une version ternaire à une quantification classique"
+  ],
+  "offre": "Gratuit, poids ouverts (Apache-2.0).",
+  "slug": "pack-of-pups-loyal",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Learn System Design (sysdojo)",
+  "theme": "Cours, ateliers et guides pas-à-pas",
+  "url": "https://learnsystem.design",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/mrnacknack/status/2133908763652583705",
+  "licence": "",
+  "tags": [
+   "cours",
+   "architecture",
+   "backend"
+  ],
+  "accroche": "Apprendre l'architecture des systèmes en manipulant des simulateurs dans le navigateur",
+  "description": "Cours gratuit de 30 leçons et 30 ateliers interactifs : on envoie du trafic vers des serveurs, on remplit un cache, on ajoute un nœud et on regarde ce qui bouge. Répartition de charge, cache, partitionnement, réplication, files d'attente et consensus. S'y ajoutent 336 questions d'entretien avec réponses sourcées.",
+  "usage": [
+   "Préparer un entretien technique",
+   "Comprendre un cache ou une réplication en le voyant fonctionner"
+  ],
+  "offre": "Gratuit.",
+  "slug": "learn-system-design-sysdojo",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Rakazo",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://rakazo.com",
+  "tarif": [
+   "Freemium",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/elie2222/status/2133943916240027827",
+  "licence": "Apache-2.0",
+  "tags": [
+   "agent personnel",
+   "auto-hébergé",
+   "équipe"
+  ],
+  "accroche": "Alternative open source à Grok Bot : une équipe de bots qui ont chacun leur ordinateur",
+  "description": "Chaque bot reçoit un métier (boîte mail, ventes, notes de frais, tri de bugs), travaille sur son propre ordinateur et retient ce qu'il apprend. On choisit le modèle et l'endroit où tournent les machines : sa propre machine, Docker, InstaBox, E2B, Daytona et d'autres. Très suivi sur GitHub, avec environ 12 000 étoiles.",
+  "usage": [
+   "Faire trier sa boîte mail pendant la nuit",
+   "Héberger soi-même une équipe de bots avec le modèle de son choix"
+  ],
+  "offre": "Gratuit en auto-hébergement. Hébergé : 15 $ par mois avec son propre modèle, 7 jours d'essai ; ou crédits Rakazo dès 20 $ par mois, sans marge sur les modèles.",
+  "integrations": [
+   "mcp"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/elie222/rakazo"
+   }
+  ],
+  "slug": "rakazo",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Why Posts Go Viral (Volume)",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://tryvolume.app/why-posts-go-viral",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/usevolume/status/2133754463458636141",
+  "licence": "",
+  "tags": [
+   "marketing",
+   "étude",
+   "vidéo"
+  ],
+  "accroche": "Étude chiffrée de 105 000 posts pour comprendre ce qui devient viral",
+  "description": "Page gratuite de Volume, un outil d'analyse de publicités : longueur idéale, moment où parler du produit, mise en scène, taille du compte, avec des comparaisons entre un échec et un succès du même créateur. Le post parle d'une « fuite de l'algorithme d'Instagram », ce qui est faux : c'est une étude statistique faite par une entreprise qui vend un outil.",
+  "usage": [
+   "Vérifier une idée reçue avant de publier une vidéo",
+   "Trouver la bonne longueur pour une courte vidéo"
+  ],
+  "offre": "Étude gratuite sans compte ; l'outil Volume est payant, à partir de 49 $ par mois.",
+  "slug": "why-posts-go-viral-volume",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Raycast Agents",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://www.raycast.com/agents",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/raycast/status/2133579155639849332",
+  "licence": "",
+  "tags": [
+   "mac",
+   "cockpit",
+   "claude code"
+  ],
+  "accroche": "Appli Mac de Raycast pour utiliser Claude Code et Codex dans une seule fenêtre",
+  "description": "Nouvelle appli, séparée du lanceur Raycast, pour coder et faire son travail de bureau avec des agents. Elle se connecte à un abonnement Claude ou ChatGPT, ou à une clé d'API, et garde les fils, les outils et les raccourcis quand on change de modèle. Les fils restent sur le Mac et les demandes partent directement chez le fournisseur d'IA. Gemini et Cursor ne sont pas encore pris en charge.",
+  "usage": [
+   "Passer de Claude à ChatGPT sans changer d'appli",
+   "Reprendre ses projets Claude Code et Codex au même endroit"
+  ],
+  "offre": "Gratuit en solo avec son abonnement Claude ou ChatGPT. Les fonctions d'équipe, en accès anticipé, seront payantes.",
+  "famille": "raycast",
+  "slug": "raycast-agents",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "bitts",
+  "theme": "Agents cloud et équipes autonomes",
+  "url": "https://bitts.io",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/bitts_io/status/2132884910557802774",
+  "licence": "",
+  "tags": [
+   "équipe",
+   "agent",
+   "cloud"
+  ],
+  "accroche": "Équipe d'agents sur le réseau décentralisé Bittensor, avec 86 modèles au choix",
+  "description": "On écrit à un chef d'équipe qui répartit le travail entre des bots (recherche, code, analyse), chacun sur un ordinateur dans le cloud. Le service tourne sur Bittensor, un réseau de calcul décentralisé lié à une cryptomonnaie : à réserver à des tâches sans données privées.",
+  "usage": [
+   "Lancer une recherche ou un graphique sans rien installer",
+   "Surveiller un prix ou une page web"
+  ],
+  "offre": "500 crédits gratuits une seule fois, sans carte. Lite à 8 $ par mois, Starter à 20 $, Pro à 100 $, Ultra à 200 $.",
+  "slug": "bitts",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Berry (Turing Machines)",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://strawberry.ai",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/turingpi/status/2133335998247428400",
+  "licence": "Apache-2.0",
+  "tags": [
+   "runtime",
+   "agent",
+   "auto-hébergé"
+  ],
+  "accroche": "Moteur d'exécution qui garde la trace de tout ce que fait un agent et résiste aux pannes",
+  "description": "Runtime open source qui s'occupe de l'état, des permissions, du budget et du journal à la place de l'agent. Le modèle propose, le runtime vérifie puis écrit chaque appel dans un historique impossible à modifier. Après une panne, une action inachevée est signalée comme « inconnue » au lieu d'être relancée à l'aveugle, ce qui évite par exemple de payer deux fois. Agents en Markdown, TypeScript, JavaScript ou Python.",
+  "usage": [
+   "Faire tourner beaucoup d'agents longs sans perdre leur état",
+   "Savoir exactement quel agent a fait quoi"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0). Fonctionne avec OpenAI, Anthropic, Gemini et OpenRouter.",
+  "integrations": [
+   "skill"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/turing-machines/berry"
+   }
+  ],
+  "slug": "berry-turing-machines",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "fxbot",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://fxbot.sh",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/iamMrDuncan/status/2132699394403180560",
+  "licence": "Apache-2.0",
+  "tags": [
+   "agent personnel",
+   "auto-hébergé",
+   "mobile"
+  ],
+  "accroche": "Assistants personnels à héberger chez soi, avec le modèle de son choix et une appli mobile",
+  "description": "Assistants open source qui discutent, se souviennent, travaillent sur leur propre ordinateur et lancent des tâches programmées. On se connecte avec ChatGPT, Grok ou OpenRouter, avec une clé Claude ou Gemini, ou avec un modèle local par Ollama ou LM Studio. Conversations, fichiers et clés restent sur sa machine. Un tutoriel montre comment les faire tourner sur Cerebras.",
+  "usage": [
+   "Avoir un assistant privé accessible depuis son téléphone",
+   "Programmer des routines sur un modèle local"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0). Mac, Linux et Windows.",
+  "integrations": [
+   "skill",
+   "mcp"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/iammrduncan/fxbot"
+   },
+   {
+    "label": "Tutoriel Cerebras",
+    "url": "https://fxbot.sh/docs/tutorials/fxbot-on-cerebras/"
+   }
+  ],
+  "slug": "fxbot",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Oh My Hermes",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://omher.app",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/rlaope/status/2128319859746640236",
+  "licence": "MIT",
+  "tags": [
+   "hermes",
+   "orchestration",
+   "multi-agents"
+  ],
+  "accroche": "Extension de Hermes Agent : sous-agents en parallèle, skills et mémoire, plus une appli de bureau",
+  "description": "Plugin qui transforme Hermes Agent en équipe : une chaîne de modèles par type de travail, des sous-agents lancés en parallèle, plus de 150 skills et des résultats vérifiés avant d'être acceptés. L'appli de bureau omher réunit ses bots Hermes et ses agents de code dans une fenêtre. Mac, Windows et Linux.",
+  "usage": [
+   "Donner un gros objectif à Hermes et le voir réparti entre agents",
+   "Utiliser Hermes sans passer par le terminal"
+  ],
+  "offre": "Gratuit, licence MIT.",
+  "famille": "hermes-agent",
+  "integrations": [
+   "skill",
+   "plugin"
+  ],
+  "liens": [
+   {
+    "label": "Dépôt GitHub",
+    "url": "https://github.com/rlaope/oh-my-hermes"
+   }
+  ],
+  "slug": "oh-my-hermes",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "101 percent of Astra 6.3",
+  "theme": "Méthode, qualité et contexte",
+  "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/0xCodila/status/2133668581871177842",
+  "licence": "MIT",
+  "tags": [
+   "prompt",
+   "openai",
+   "méthode"
+  ],
+  "accroche": "AGENTS.md prêt à installer pour GPT-6.3 Astra, tiré des conseils d'OpenAI",
+  "description": "Dépôt communautaire qui rassemble les recommandations des ingénieurs d'OpenAI pour GPT-6.3 Astra dans un seul fichier de consignes à installer. L'idée de fond : les longues règles écrites pour d'anciens modèles font baisser les résultats. À relire avant de l'installer, car il remplace tes propres consignes.",
+  "usage": [
+   "Alléger un AGENTS.md écrit pour un ancien modèle",
+   "Partir d'une base commune pour Codex"
+  ],
+  "offre": "Gratuit, licence MIT.",
+  "slug": "101-percent-of-astra-6-3",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Vovy",
+  "theme": "Navigation web et pilotage d'écran",
+  "url": "https://www.vovy.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/vovy_ai/status/2132555162489385214",
+  "licence": "",
+  "tags": [
+   "voix",
+   "mac",
+   "computer use"
+  ],
+  "accroche": "Assistant vocal pour Mac qui suit le curseur, explique l'écran et agit dans les applis",
+  "description": "On maintient un raccourci, on parle, et Vovy fait les clics dans les applis ouvertes ; un autre mode explique seulement ce qui est à l'écran. Il ne clique jamais lui-même sur Acheter, Payer ou Supprimer. Il voit l'écran quand on le sollicite : à éviter devant des données privées.",
+  "usage": [
+   "Répondre à un e-mail à la voix",
+   "Comprendre une erreur ou un réglage affiché à l'écran"
+  ],
+  "offre": "100 crédits gratuits sans carte, puis Pro à 30 $ par mois (500 crédits) ou Max à 100 $ (2 000 crédits).",
+  "slug": "vovy",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Slane",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://slane.app",
+  "tarif": [
+   "Payant",
+   "Essai"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/venkatofl/status/2131697656246468618",
+  "licence": "",
+  "tags": [
+   "mac",
+   "outils",
+   "sécurité"
+  ],
+  "accroche": "Nettoyeur Mac qui explique chaque élément avant de le supprimer",
+  "description": "Appli qui montre ce qui remplit le disque (données système, caches, vieilles applis, stockage cloud), dit si on peut l'enlever sans risque, et met d'abord tout à la corbeille. Elle repère aussi les logiciels malveillants et ce qui ralentit le Mac. L'analyse reste sur l'ordinateur.",
+  "usage": [
+   "Comprendre ce que cache « Données système »",
+   "Libérer de la place sans casser une appli"
+  ],
+  "offre": "Essai gratuit de 7 jours, puis achat unique : 15 $ pour 2 Mac ou 49 $ pour 5 Mac. macOS 14 ou plus récent.",
+  "slug": "slane",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "loopy",
+  "theme": "Moteurs d'inférence et bancs locaux",
+  "url": "https://github.com/itsthecsguy/loopy",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/thecsguy/status/2132537548153221353",
+  "licence": "MIT / Apache-2.0",
+  "tags": [
+   "inférence",
+   "rust",
+   "cuda"
+  ],
+  "accroche": "Moteur d'inférence écrit en Rust, sans Python, avec interface web intégrée",
+  "description": "Un seul programme pour servir un modèle GGUF chez soi, avec des API compatibles OpenAI et Anthropic et une interface web. L'auteur mesure 504,6 jetons par seconde sur Qwen4-35B-A3B avec une RTX 5090, soit 2,51 fois llama.cpp. CUDA et Metal sont pris en charge, pas encore AMD. Projet d'une seule personne, tout récent.",
+  "usage": [
+   "Servir un modèle local rapide sur une carte NVIDIA",
+   "Lire le code d'un moteur d'inférence complet en Rust"
+  ],
+  "offre": "Gratuit, open source (MIT ou Apache-2.0).",
+  "slug": "loopy",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Baku",
+  "theme": "Connecteurs, MCP et intégrations",
+  "url": "https://github.com/anomalyco/baku",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/kmdrfx/status/2131825649447043423",
+  "licence": "",
+  "tags": [
+   "3d",
+   "mcp",
+   "cli"
+  ],
+  "accroche": "Blender sans interface pour agents, avec instantanés et retour en arrière exact",
+  "description": "Outil d'Anomaly, l'équipe d'OpenCode : un Blender qui reste chargé en arrière-plan et que l'agent pilote en Psychoscript, un JavaScript enfermé, au lieu de scripts Python sans limite. Chaque étape peut être enregistrée puis annulée à l'identique. S'utilise en ligne de commande, en serveur MCP ou avec la skill fournie. Mac Apple Silicon, Linux et Windows.",
+  "usage": [
+   "Faire créer une scène 3D ou une animation par un agent",
+   "Laisser un agent essayer puis revenir en arrière sans abîmer la scène"
+  ],
+  "offre": "Gratuit, code public ; vérifier la licence du dépôt avant de réutiliser le code.",
+  "liens": [
+   {
+    "label": "Psychoscript",
+    "url": "https://github.com/anomalyco/psychoscript"
+   }
+  ],
+  "slug": "baku",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "VM Bridge",
+  "theme": "Cockpits locaux d'agents",
+  "url": "https://github.com/vkpdeveloper/vmbridge",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/vkpdeveloper/status/2132797974053097771",
+  "licence": "MIT",
+  "tags": [
+   "t3",
+   "opencode",
+   "vm"
+  ],
+  "accroche": "Fait tourner les agents de T3 Code et d'OpenCode sur des machines cloud qui dorment au repos",
+  "description": "On garde T3 Code ou OpenCode sur son ordinateur, mais les agents travaillent sur des machines virtuelles : elles s'endorment quand rien ne tourne et se réveillent au message suivant ou à l'heure d'une tâche programmée. Compatible avec InstaBox (partenaire du projet), Daytona, E2B, Freestyle, Railway et d'autres. Budget mensuel avec alerte, secrets chiffrés. À héberger soi-même.",
+  "usage": [
+   "Lancer des agents T3 Code ordinateur fermé",
+   "Payer une machine cloud seulement quand elle travaille"
+  ],
+  "offre": "Gratuit, licence MIT. On paie seulement son fournisseur de machines.",
+  "slug": "vm-bridge",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "AlphaSignal",
+  "theme": "Annuaires, listes et données ouvertes",
+  "url": "https://alphasignal.ai",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/AlphaSignalAI/status/2120985233244017129",
+  "licence": "",
+  "tags": [
+   "veille",
+   "lecture",
+   "recherche"
+  ],
+  "accroche": "Fil et lettre quotidienne qui trient l'actualité IA pour les ingénieurs",
+  "description": "Site qui suit arXiv, Hugging Face, GitHub et X, puis classe les nouveautés (modèles, articles, dépôts, annonces) selon les votes. La lettre quotidienne se lit en 5 minutes et compte 394 000 abonnés selon l'éditeur. Une partie des filtres est réservée à l'accès complet.",
+  "usage": [
+   "Suivre l'actualité IA sans passer par X",
+   "Repérer un nouveau dépôt ou modèle le jour même"
+  ],
+  "offre": "Fil et lettre gratuits ; filtres avancés avec l'accès complet.",
+  "annuaire": true,
+  "slug": "alphasignal",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Bivia (Articul8)",
+  "theme": "Modèles de décision et classement",
+  "url": "https://articul8.ai/bivia",
+  "tarif": [
+   "Crédits",
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/zefirium/status/2132879134086853000",
+  "licence": "",
+  "tags": [
+   "décision",
+   "api",
+   "documents"
+  ],
+  "accroche": "Modèle de décision qui lit texte, images et PDF et répond par un choix avec sa probabilité",
+  "description": "Au lieu de rédiger, Bivia tranche : oui ou non, un choix parmi plusieurs, une note, un passage à citer. Il lit un document entier, donne un degré de confiance et peut s'abstenir. Présenté comme un remplaçant direct de Jev, avec des extensions pour Chrome, Sheets, Excel et Claude Code.",
+  "usage": [
+   "Trier ou classer des documents à grande échelle",
+   "Donner à un agent un arbitre rapide et peu cher"
+  ],
+  "offre": "1 milliard de jetons offerts, sans carte ni abonnement. Ensuite 0,042 $ par million de jetons en entrée, sortie gratuite.",
+  "integrations": [
+   "mcp",
+   "plugin"
+  ],
+  "slug": "bivia-articul8",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "AutopilotKit",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://autopilotkit.dev",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/phuctm97/status/2132849561320489123",
+  "licence": "",
+  "tags": [
+   "automatisation",
+   "startup",
+   "agent"
+  ],
+  "accroche": "Kit de code pour confier la gestion quotidienne d'un petit logiciel à son agent",
+  "description": "Modèles de projet, services à héberger soi-même et consignes pour qu'un agent s'occupe du support, des bugs, des mises en ligne, de la surveillance et du marketing. Le site promet une « entreprise 100 % autonome » et son auteur affiche ses revenus sur X : ce sont des affirmations commerciales, à prendre avec prudence avant d'acheter.",
+  "usage": [
+   "Voir comment découper les tâches d'un petit produit entre agents",
+   "Lancer un projet solo avec une base déjà prête"
+  ],
+  "offre": "Licence Solo à 249 $ en une fois pour les 100 premiers acheteurs, puis 299 $. L'abonnement d'IA est en plus.",
+  "slug": "autopilotkit",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Mistral 5 Nano et Flash (NemoChonk)",
+  "theme": "Modèles locaux (LLM)",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "tarif": [
+   "Gratuit",
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/MistralAI/status/2135053639202844831",
+  "licence": "Mistral 5 Ecosystem Open-Weight",
+  "tags": [
+   "mistral",
+   "modèle ouvert",
+   "moe"
+  ],
+  "accroche": "Deux modèles à poids ouverts de Mistral et NVIDIA, dont un qui tient sur une seule carte",
+  "description": "Sortis en préversion le 17 décembre 2026 et surnommés NemoChonk. Nano compte 95 milliards de paramètres, dont 7 actifs, et tourne sur une seule carte NVIDIA Hopper ; Flash en compte 422 milliards, dont 24 actifs. Contexte de 1M, bons résultats annoncés en code, en tâches d'agent et en cyberdéfense. Licence MIT modifiée : une grande entreprise ou un hébergeur doit lire les conditions.",
+  "usage": [
+   "Faire tourner un modèle puissant sur son propre serveur",
+   "Remplacer une API américaine par une option européenne"
+  ],
+  "offre": "Poids à télécharger sur Hugging Face. API : Nano à 0,105 $ en entrée et 0,30 $ en sortie par million de jetons, Flash à 0,21 $ et 0,60 $. Inclus dans Mistral Vibe payant.",
+  "liens": [
+   {
+    "label": "Poids de Nano",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   },
+   {
+    "label": "Nano réduit de 12,5 à 38 Go",
+    "url": "https://huggingface.co/collections/shinmegamiboson/mistral-5-nano-lookatmyquant-6b24b44f638d3be5618e99c8"
+   }
+  ],
+  "slug": "mistral-5-nano-et-flash-nemochonk",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "DeepSeek V4.1 Flash 1214 Uncensored (Atomic Chat)",
+  "theme": "Modèles sans censure (abliterated)",
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/atomic_chat_hq/status/2132524688706543680",
+  "licence": "MIT",
+  "tags": [
+   "non censuré",
+   "deepseek",
+   "gguf"
+  ],
+  "accroche": "DeepSeek V4.1 Flash sans refus, utilisable avec 12 Go de mémoire graphique",
+  "description": "Version modifiée du DeepSeek V4.1 Flash du 14 décembre pour ne plus refuser de répondre : l'équipe d'Atomic Chat annonce des refus passés de 100 % à 0 %, avec 90 % de la qualité d'origine. Elle tourne avec 12 Go de mémoire graphique et 64 Go de mémoire vive, en laissant une table de 110 Go sur le SSD. Sans garde-fous : l'usage reste sous ta responsabilité, et mieux vaut ne pas lui donner d'accès à la machine.",
+  "usage": [
+   "Tester un grand modèle sans refus sur un PC de joueur",
+   "Étudier l'effet du retrait des refus sur la qualité"
+  ],
+  "offre": "Gratuit, poids ouverts (MIT).",
+  "slug": "deepseek-v4-1-flash-1214-uncensored-atomic-chat",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Bug Hunt Bench",
+  "theme": "Benchmarks et classements",
+  "url": "https://bughunt.productcompass.pm/?preset=featured",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/PawelHuryn/status/2134784216051143043",
+  "licence": "",
+  "tags": [
+   "benchmark",
+   "code",
+   "comparatif"
+  ],
+  "accroche": "Quel modèle trouve et corrige le plus de bugs ? 105 bugs cachés dans deux vrais projets",
+  "description": "Classement indépendant de Paweł Huryn : chaque modèle reçoit la même consigne sur deux dépôts réels, et un juge note les corrections sans savoir qui les a faites. Le tableau affiche aussi le temps et le coût. Au 22 décembre 2026, GPT-6.3 Astra (64,7) et Opus 5.6 (64,3) sont presque à égalité, mais Astra coûte 27 $ contre 216 $.",
+  "usage": [
+   "Choisir un modèle de code selon son rapport qualité-prix",
+   "Comparer les niveaux d'effort d'un même modèle"
+  ],
+  "offre": "Gratuit, données brutes publiées.",
+  "slug": "bug-hunt-bench",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "ui-motion (ShortLime)",
+  "theme": "Dev web, mobile et UI",
+  "url": "https://shortlime.com/fr/ui-motion",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/norwell_tw/status/2132548880910762439",
+  "licence": "",
+  "tags": [
+   "skill",
+   "motion",
+   "vidéo"
+  ],
+  "accroche": "Skill gratuite qui apprend à un agent à filmer son interface comme une vidéo de lancement",
+  "description": "Skill de Norwell, créateur français : l'agent anime les écrans d'une appli (caméra, clics, transitions, compteurs) avec ses couleurs et sa police, puis produit un MP4 sur l'ordinateur. Fonctionne avec Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Mistral Vibe et d'autres. Il faut laisser son e-mail pour recevoir le téléchargement.",
+  "usage": [
+   "Faire la vidéo de lancement d'une appli sans logiciel de montage",
+   "Montrer une interface animée sur une page d'accueil"
+  ],
+  "offre": "Gratuit contre une adresse e-mail.",
+  "slug": "ui-motion-shortlime",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Knowledge Work Plugins (Anthropic)",
+  "theme": "Packs, listes et gestionnaires",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/maarcoofdezz/status/2132840375416975480",
+  "licence": "Apache-2.0",
+  "tags": [
+   "plugin",
+   "anthropic",
+   "entreprise"
+  ],
+  "accroche": "Plugins officiels d'Anthropic classés par métier : ventes, support, juridique, finance",
+  "description": "Dépôt officiel de plugins pour Claude Cowork, pensés pour le travail de bureau plutôt que pour le code : ventes, service client, produit, marketing, juridique, finance et données. Chacun regroupe des skills et des commandes que l'on peut adapter à son entreprise.",
+  "usage": [
+   "Équiper Claude Cowork pour un métier précis",
+   "S'inspirer d'un plugin officiel pour écrire le sien"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0). Demande un abonnement Claude.",
+  "slug": "knowledge-work-plugins-anthropic",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Claude Quickstarts",
+  "theme": "Frameworks et runtimes d'agents",
+  "url": "https://github.com/anthropics/claude-quickstarts",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/maarcoofdezz/status/2132840375416975480",
+  "licence": "MIT",
+  "tags": [
+   "anthropic",
+   "agent",
+   "api"
+  ],
+  "accroche": "Projets officiels d'Anthropic à copier pour démarrer une appli ou un agent avec l'API Claude",
+  "description": "Collection d'exemples complets et déployables : agent de service client, analyste de données financières, bots Slack et Linear, tri programmé des alertes Sentry, résumé quotidien de Slack et GitHub. Un bon point de départ quand on préfère lire du code qui marche plutôt que de la documentation.",
+  "usage": [
+   "Partir d'un agent qui fonctionne au lieu d'une page blanche",
+   "Déployer un résumé quotidien de Slack et GitHub"
+  ],
+  "offre": "Code gratuit, licence MIT. L'usage de l'API Claude est payant.",
+  "slug": "claude-quickstarts",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "SDK Rust d'Anthropic",
+  "theme": "Langages, runtimes et paquets",
+  "url": "https://github.com/anthropics/anthropic-sdk-rust",
+  "tarif": [
+   "Gratuit",
+   "Open source"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/ClaudeDevs/status/2133275978743087178",
+  "licence": "Apache-2.0",
+  "tags": [
+   "rust",
+   "anthropic",
+   "api"
+  ],
+  "accroche": "Bibliothèque officielle pour appeler Claude depuis Rust, en bêta publique",
+  "description": "Anthropic publie son client Rust : il couvre toute l'API Messages et les agents gérés (Claude Managed Agents). Il s'installe avec « cargo add anthropic ». Encore en bêta : l'interface peut changer.",
+  "usage": [
+   "Ajouter Claude à un outil en ligne de commande écrit en Rust",
+   "Lancer un agent géré par Anthropic depuis Rust"
+  ],
+  "offre": "Gratuit, open source (Apache-2.0). L'usage de l'API est payant.",
+  "slug": "sdk-rust-d-anthropic",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Repenser les bonnes pratiques de Claude Code",
+  "theme": "Méthodes pour agents et prompts",
+  "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/ClaudeDevs/status/2133677663692947473",
+  "licence": "",
+  "tags": [
+   "claude code",
+   "méthode",
+   "lecture"
+  ],
+  "accroche": "Guide officiel : préparer son projet pour des sessions longues plutôt que soigner ses prompts",
+  "description": "Article de Lydia Hallie, chez Anthropic, paru le 16 décembre 2026. L'idée : les modèles comprennent mieux l'intention, donc le travail se déplace vers la configuration. Au programme : retirer les consignes inutiles, laisser le mode auto approuver, interdire ce qu'on ne peut pas annuler, utiliser un bac à sable, ajouter des vérifications obligatoires. Une consigne à copier à la fin met tout en place. 38 minutes de lecture.",
+  "usage": [
+   "Alléger son CLAUDE.md et ajouter de vraies vérifications",
+   "Préparer un dépôt pour laisser tourner Claude plusieurs heures"
+  ],
+  "offre": "Lecture gratuite.",
+  "slug": "repenser-les-bonnes-pratiques-de-claude-code",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Comment l'équipe de Claude Code utilise les artefacts",
+  "theme": "Méthodes pour agents et prompts",
+  "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/ClaudeDevs/status/2133640119160598638",
+  "licence": "",
+  "tags": [
+   "claude",
+   "méthode",
+   "lecture"
+  ],
+  "accroche": "Quelles pages garder à jour et lesquelles jeter, avec les exemples d'Anthropic",
+  "description": "Article du 16 décembre 2026 qui distingue deux sortes d'artefacts : les éphémères, comme une note de réunion, et les vivants, comme un suivi de projet que l'équipe rouvre sans cesse. Pour les seconds, il faut un responsable et une routine qui met la page à jour. Conseil pratique : garder le prompt d'un artefact avant de le jeter. 9 minutes de lecture.",
+  "usage": [
+   "Décider si une page mérite d'être entretenue",
+   "Créer un suivi de projet mis à jour tout seul"
+  ],
+  "offre": "Lecture gratuite.",
+  "slug": "comment-l-equipe-de-claude-code-utilise-les-artefacts",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Claude : usage doublé pour les fêtes 2026",
+  "theme": "Assistants IA et abonnements",
+  "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/ClaudeDevs/status/2135099285721289000",
+  "licence": "",
+  "tags": [
+   "anthropic",
+   "quotas",
+   "abonnement"
+  ],
+  "accroche": "Les limites des forfaits Claude comptent deux fois moins jusqu'au 3 janvier 2027",
+  "description": "Offre automatique pour les forfaits Pro, Max, Ultra, Team et Enterprise par siège, si le compte existait avant le 21 décembre 2026. Ce qu'on utilise compte moitié moins dans la limite de cinq heures et dans la limite de la semaine, sur le web, le mobile et Claude Code. L'API et les crédits ne sont pas concernés.",
+  "usage": [
+   "Avancer un gros projet dans Claude Code pendant les vacances",
+   "Essayer Opus 5.6 sans épuiser son quota"
+  ],
+  "offre": "Du 21 décembre 2026 au 3 janvier 2027, sans démarche. Les forfaits commencés avant le 21 décembre ont aussi une remise à zéro des limites, à utiliser avant le 24 décembre dans Réglages > Usage.",
+  "offre_fin": "2027-01-03",
+  "slug": "claude-usage-double-pour-les-fetes-2026",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Louer une machine de 32 Go pour ses agents : le comparatif",
+  "theme": "Retours d'expérience et comparatifs",
+  "url": "https://x.com/tjaz_erzen/status/2132854573593170365",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À lire",
+  "source": "Signets X",
+  "post": "https://x.com/tjaz_erzen/status/2132854573593170365",
+  "licence": "",
+  "tags": [
+   "vps",
+   "comparatif",
+   "lecture"
+  ],
+  "accroche": "Où louer une machine virtuelle de 32 Go, d'après environ 70 réponses reçues sur X",
+  "description": "Synthèse de Tjaz Erzen, qui cherchait une machine de 32 Go pour ses agents de code. Hetzner est le moins cher sans engagement, suivi d'Oracle Cloud et de netcup ; AWS, Google Cloud et Azure sont très chers. Rien sous 40 $ par mois environ sans engagement de 2 ans. Hetzner était en rupture : un script partagé en réponse guette les machines disponibles. Prix de décembre 2026.",
+  "usage": [
+   "Choisir un hébergeur pour des agents qui tournent en continu",
+   "Savoir quel budget prévoir pour 32 Go de mémoire"
+  ],
+  "offre": "Lecture gratuite.",
+  "slug": "louer-une-machine-de-32-go-pour-ses-agents-le-comparatif",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Moonstone",
+  "theme": "Agents personnels et messagerie",
+  "url": "https://moonstone.chat",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/linuz90/status/2131038681184280668",
+  "licence": "",
+  "tags": [
+   "ios",
+   "mac",
+   "hermes"
+  ],
+  "accroche": "Applis natives iPhone, iPad et Mac pour discuter avec ses agents OpenClaw et Hermes",
+  "description": "Client qui se connecte directement à la passerelle OpenClaw ou Hermes que l'on fait déjà tourner, sans bot Telegram au milieu. Conversations épinglées, suivi du travail en cours et notifications dans une vraie appli Apple. Demande iOS 26 ou macOS 27, et un agent déjà installé. En bêta.",
+  "usage": [
+   "Parler à son agent Hermes depuis son iPhone sans Telegram",
+   "Suivre plusieurs agents dans une appli Mac soignée"
+  ],
+  "offre": "Bêta sur inscription ; aucun prix affiché.",
+  "slug": "moonstone",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "WinFloat",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://www.winfloat.com",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/athrix_codes/status/2132074308805824638",
+  "licence": "",
+  "tags": [
+   "outils",
+   "bureau",
+   "microsoft"
+  ],
+  "accroche": "Une Dynamic Island pour Windows : musique, minuteurs, presse-papiers et agents de code",
+  "description": "Petite barre en haut de l'écran pour Windows 10 et 11 : paroles en direct, historique du presse-papiers, minuteurs, tâches, fichiers à garder sous la main et état des agents de code. On choisit ses widgets et on les place où l'on veut.",
+  "usage": [
+   "Voir quand un agent de code a fini sans changer de fenêtre",
+   "Garder musique et minuteur visibles en travaillant"
+  ],
+  "offre": "10 $ en une fois pour 2 PC, mises à jour comprises, remboursable pendant 7 jours.",
+  "slug": "winfloat",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Trendtrack",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://www.trendtrack.io",
+  "tarif": [
+   "Payant",
+   "Essai"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/Trendtrack_io/status/2131457277731230142",
+  "licence": "",
+  "tags": [
+   "marketing",
+   "data",
+   "mcp"
+  ],
+  "accroche": "Espionner les publicités et les boutiques en ligne qui marchent",
+  "description": "Outil pour le commerce en ligne : base de boutiques avec trafic et technologies, publicités gagnantes, suivi des concurrents. Trendtrack.tv, sa nouveauté, fait défiler les publicités comme TikTok, avec durée de diffusion et dépenses. Un accès MCP permet d'interroger ces données depuis Claude. Les chiffres d'affaires affichés sont des estimations.",
+  "usage": [
+   "Trouver des idées de publicités pour une boutique",
+   "Suivre les campagnes d'un concurrent"
+  ],
+  "offre": "Starter à 34 $ par mois, Pro à 62 $, Business à 111 $, en facturation annuelle. Démarrage gratuit proposé.",
+  "liens": [
+   {
+    "label": "Trendtrack.tv",
+    "url": "https://app.trendtrack.io/en/tv"
+   }
+  ],
+  "slug": "trendtrack",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Done (Alta)",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://www.altahq.com/done",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/StavLeviNeumark/status/2131423382726189475",
+  "licence": "",
+  "tags": [
+   "assistant",
+   "entreprise",
+   "automatisation"
+  ],
+  "accroche": "Assistant commercial par messagerie qui prépare les rendez-vous et écrit les relances",
+  "description": "Assistant d'Alta que l'on contacte par iMessage, WhatsApp, Slack ou Teams. Il prépare un résumé avant chaque appel, écrit le compte rendu et la relance dans ton style, et signale les affaires qui s'endorment. Il lit les échanges avec des clients : à n'utiliser qu'avec l'accord de son entreprise.",
+  "usage": [
+   "Envoyer une relance juste après un appel commercial",
+   "Recevoir un résumé avant chaque rendez-vous"
+  ],
+  "offre": "Prix non affiché, sur devis.",
+  "slug": "done-alta",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "UGC Hooks (Composio)",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://composio.dev/ugc-hooks",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/KaranVaidya6/status/2131434366903665023",
+  "licence": "",
+  "tags": [
+   "marketing",
+   "vidéo",
+   "inspiration"
+  ],
+  "accroche": "Plus de 1 000 accroches de vidéos courtes tirées de 50 marques",
+  "description": "Collection d'accroches de vidéos de type témoignage, vues chez ChatGPT, Claude, Cursor, Lovable, Replit et d'autres. Un bouton copie une consigne qui fait choisir à ton agent l'accroche adaptée à ton produit ; elle installe Composio au passage, le service qui publie la page.",
+  "usage": [
+   "Trouver la première phrase d'une vidéo de présentation",
+   "Étudier comment les marques d'IA attirent l'attention"
+  ],
+  "offre": "Consultation gratuite.",
+  "slug": "ugc-hooks-composio",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Plubby",
+  "theme": "Utilitaires de poste et bureau",
+  "url": "https://plubby.in",
+  "tarif": [
+   "Freemium"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/Avimanyutwt/status/2130733973999669594",
+  "licence": "",
+  "tags": [
+   "navigateur",
+   "étudiant",
+   "outils"
+  ],
+  "accroche": "Petit compagnon de navigateur qui aide à se concentrer et bloque les sites tentants",
+  "description": "Extension pour Chrome, Edge et Brave : un personnage animé, un minuteur Pomodoro réglable et des séries à tenir. La version complète bloque les sites choisis pendant le travail ; pour les rouvrir un moment, il faut résoudre un problème d'échecs, faire un test de frappe ou réviser ses cartes Anki.",
+  "usage": [
+   "Réviser ses cartes Anki avant d'ouvrir un réseau social",
+   "Travailler par sessions avec de vraies pauses"
+  ],
+  "offre": "Gratuit avec minuteur et séries. Accès complet à vie pour 5 $, avec 3 jours d'essai sans carte.",
+  "slug": "plubby",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "OpenKodo",
+  "theme": "Plateformes d'inférence et agrégateurs",
+  "url": "https://openkodo.ai",
+  "tarif": [
+   "Payant"
+  ],
+  "statut": "À tester",
+  "source": "Signets X",
+  "post": "https://x.com/OpenKodo/status/2130823695233061252",
+  "licence": "",
+  "tags": [
+   "api",
+   "abonnement",
+   "agent-de-code"
+  ],
+  "accroche": "Abonnement dès 4,99 $ par mois pour brancher plusieurs modèles sur son agent de code",
+  "description": "Une seule clé pour Claude Code, Codex, Cursor et OpenCode, avec des modèles DeepSeek, GLM, MiniMax, Claude et GPT selon la formule. L'usage est décompté au prix officiel des fournisseurs, avec un plafond par modèle et des fenêtres de cinq heures et d'une semaine. Le service dit ne garder aucune donnée. Revendeur tiers et récent : à réserver au code public, sans données privées.",
+  "usage": [
+   "Utiliser DeepSeek ou GLM dans Claude Code à petit prix",
+   "Comparer avec Token Harbor avant de s'abonner"
+  ],
+  "offre": "Lite à 4,99 $ par mois avec jusqu'à 60 $ d'usage, Go à 9,90 $ (120 $), Pro à 19,90 $ (250 $, avec GPT et Claude). Solde prépayé sans frais en option.",
+  "slug": "openkodo",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "FreeFounderKit",
+  "theme": "Contenu, marketing et métiers",
+  "url": "https://freefounderkit.com",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/mhp_guy/status/2130124820910399694",
+  "licence": "",
+  "tags": [
+   "startup",
+   "outils",
+   "pdf"
+  ],
+  "accroche": "148 outils gratuits dans le navigateur pour lancer un projet, sans compte",
+  "description": "Nom d'entreprise, logo, carte de visite, calcul de prix et de marge, plan d'affaires sur une page : 60 outils pour créateurs, et 88 outils courants pour PDF, images et textes. Tout se passe dans le navigateur, rien n'est envoyé.",
+  "usage": [
+   "Calculer un prix de vente et une marge",
+   "Fusionner un PDF sans l'envoyer sur un serveur"
+  ],
+  "offre": "Gratuit, sans inscription.",
+  "slug": "freefounderkit",
+  "coeur": false,
+  "lot": 21
+ },
+ {
+  "nom": "Open Roles (crazyjobs)",
+  "theme": "Opportunités, emplois et concours",
+  "url": "https://www.crazyjobs.xyz",
+  "tarif": [
+   "Gratuit"
+  ],
+  "statut": "Noté",
+  "source": "Signets X",
+  "post": "https://x.com/aashatwt/status/2131009508449345751",
+  "licence": "",
+  "tags": [
+   "emploi",
+   "startup",
+   "ia"
+  ],
+  "accroche": "Offres d'emploi choisies à la main dans l'IA : ingénieurs déployés, logiciel et marketing",
+  "description": "Page qui rassemble des postes chez OpenAI, Anthropic, Cognition, Palantir, Databricks et d'autres : 252 offres d'ingénieur auprès des clients, 106 en logiciel et 106 en marketing au 22 décembre 2026. Certaines sont à Paris, à Londres ou à distance. Un guide de 40 pistes aide à trouver un emploi à distance.",
+  "usage": [
+   "Repérer un premier poste dans une entreprise d'IA",
+   "Voir quels profils les laboratoires recrutent"
+  ],
+  "offre": "Gratuit.",
+  "annuaire": true,
+  "slug": "open-roles-crazyjobs",
+  "coeur": false,
+  "lot": 21
  }
 ]
