@@ -25148,7 +25148,7 @@
   ],
   "statut": "Noté",
   "description": "Redis stocke des structures de données en mémoire (chaînes, hachages, listes, flux) et sert de cache, de file de messages ou de magasin de sessions. Depuis la version 8, il est aussi publié sous licence AGPLv3.",
-  "offre": "Édition open source auto-hébergeable, sous un choix de licences dont AGPLv3 ; Redis Cloud est une offre hébergée payante.",
+  "offre": "Édition open source auto-hébergeable, sous un choix de licences dont AGPLv3. Redis Cloud propose un plan gratuit pour une seule base de données de 30 Mo maximum, ainsi que des formules payantes.",
   "licence": "AGPL-3.0",
   "tags": [
    "cache",
