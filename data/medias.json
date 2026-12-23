@@ -306,7 +306,7 @@
  },
  "claude-in-chrome": {
   "url": "https://claude.ai/chrome",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "claude-code-router": {
@@ -413,7 +413,7 @@
  },
  "nvidia-nim": {
   "url": "https://build.nvidia.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 0,
   "image": "https://build.nvidia.com/opengraph-image.jpg?opengraph-image.0y-0ix58xknbk.jpg",
   "logo": "https://build.nvidia.com/favicon.ico?favicon.40e0a499ra0f3.ico"
@@ -510,7 +510,7 @@
  },
  "claude-pro": {
   "url": "https://claude.ai",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "google-ai-plus": {
@@ -774,7 +774,7 @@
  },
  "datacamp": {
   "url": "https://www.datacamp.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "weights-biases": {
@@ -791,7 +791,7 @@
  },
  "snowflake": {
   "url": "https://www.snowflake.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "databricks-free-edition": {
@@ -2400,7 +2400,7 @@
  },
  "reddit-r-localaistack-reglages-qwen3-6": {
   "url": "https://www.reddit.com/r/LocalAIStack/",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "ban-anthropic-des-jetons-d-abonnement-tiers": {
@@ -2615,7 +2615,7 @@
  },
  "nvidia-nim-kimi-k3-1-deepseek-v4-1-flash-glm-5-3-flash": {
   "url": "https://build.nvidia.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 0,
   "image": "https://build.nvidia.com/opengraph-image.jpg?opengraph-image.0y-0ix58xknbk.jpg",
   "logo": "https://build.nvidia.com/favicon.ico?favicon.40e0a499ra0f3.ico"
@@ -2676,7 +2676,7 @@
  },
  "perplexity-pro-edu": {
   "url": "https://www.perplexity.ai",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "github-copilot-via-student-pack": {
@@ -2715,7 +2715,7 @@
  },
  "claude-code-credit-offert-claim-credit": {
   "url": "https://claude.ai/code",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "cloudflare-durable-objects-pour-codex": {
@@ -3009,12 +3009,12 @@
  },
  "ported2browser-com": {
   "url": "https://ported2browser.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "driftbase-app": {
   "url": "https://driftbase.app",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 0
  },
  "eloshapes": {
@@ -3058,7 +3058,7 @@
  },
  "designeer-xyz": {
   "url": "https://designeer.xyz",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "designeng-tools": {
@@ -3091,7 +3091,7 @@
  },
  "rareui-com": {
   "url": "https://rareui.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 429
  },
  "palletism-art": {
@@ -3103,7 +3103,7 @@
  },
  "amicro-dev": {
   "url": "https://amicro.dev",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 429
  },
  "skill-issue-in": {
@@ -4377,7 +4377,7 @@
  },
  "uber-software-factory": {
   "url": "https://www.uber.com/blog/efficient-software-factory/",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 406
  },
  "unsloth-mcp-engines": {
@@ -4881,7 +4881,7 @@
  },
  "claude-ai": {
   "url": "https://claude.ai",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "gemini": {
@@ -4892,12 +4892,12 @@
  },
  "le-chat-mistral": {
   "url": "https://chat.mistral.ai",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "perplexity": {
   "url": "https://www.perplexity.ai",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "grok": {
@@ -4932,7 +4932,7 @@
  },
  "meta-ai": {
   "url": "https://www.meta.ai",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "freevps-surge-sh": {
@@ -5333,12 +5333,12 @@
  },
  "canva-design": {
   "url": "https://www.canva.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "midjourney": {
   "url": "https://www.midjourney.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "adobe-firefly": {
@@ -5356,7 +5356,7 @@
  },
  "lovable": {
   "url": "https://lovable.dev",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "bolt-new": {
@@ -5771,7 +5771,7 @@
  },
  "chroma-awards": {
   "url": "https://submit.chromaawards.com/",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 429
  },
  "elevenlabs": {
@@ -5804,7 +5804,7 @@
  },
  "meshy": {
   "url": "https://www.meshy.ai/",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "floyo": {
@@ -5830,7 +5830,7 @@
  },
  "magnific": {
   "url": "https://magnific.ai/",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "hyper3d": {
@@ -6104,7 +6104,7 @@
  },
  "t3-chat": {
   "url": "https://t3.chat",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 429
  },
  "poe": {
@@ -6254,7 +6254,7 @@
  },
  "vultr": {
   "url": "https://www.vultr.com",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "google-cloud": {
@@ -6466,7 +6466,7 @@
  },
  "akamai-cloud-linode": {
   "url": "https://www.akamai.com/lp/free-credit-100",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "civo": {
@@ -6478,7 +6478,7 @@
  },
  "amd-developer-cloud": {
   "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 0
  },
  "nebius": {
@@ -7045,7 +7045,7 @@
  },
  "comet-perplexity": {
   "url": "https://www.perplexity.ai/comet",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "chatgpt-atlas": {
@@ -8027,7 +8027,7 @@
  },
  "perplexity-for-engineering": {
   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-  "verifie": "2026-12-22",
+  "verifie": "2026-12-23",
   "status": 403
  },
  "google-ai-ultra-dans-les-agents-tiers": {
