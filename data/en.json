@@ -12109,10 +12109,10 @@
    ]
   },
   "redis": {
-   "_src": "4b1dc1de83",
+   "_src": "179109a562",
    "accroche": "In-memory key-value store for caching, message queues and sessions",
    "description": "Redis stores data structures in memory (strings, hashes, lists, streams) and serves as a cache, message queue or session store. Since version 8, it is also released under AGPLv3 license.",
-   "offre": "Open-source self-hostable edition under various licenses including AGPLv3; Redis Cloud is a paid hosted offer.",
+   "offre": "Self-hosted open-source edition under a choice of licenses including AGPLv3. Redis Cloud offers a free plan for a single database of up to 30 MB, as well as paid plans.",
    "usage": [
     "Cache API or AI model responses to reduce calls",
     "Store short-term conversation or agent state",
